@@ -1,0 +1,231 @@
+{
+  "reading": "California Herps is a field guide to California’s reptiles and amphibians: snakes, lizards, turtles, frogs and salamanders. It helps people identify and observe wild animals through photographs, calls, range maps, regional guides, behavior, references and reports, while attending to native and established non-native species and their conservation status. Its language is that of field herping and natural history: subspecies, range, scales, bands, stripes, life history, calls and sightings. Its distinctive texture is the close attention to variation and uncertainty: neighboring regions and islands, historical ranges, changing taxonomy, overlooked salamanders, things mistaken for snakes, and individual observations alongside broad checklists. Collections from Baja and farther afield place California in a wider context.",
+  "enemies": [
+    {
+      "idea": "Band Inspector",
+      "source": "/identification/desertherps.html",
+      "why": "A segmented snake machine circles a target and paints complete rings around it; crossing a fresh band seals it into a tightening loop. Its strict distinction between bands and stripes becomes a movement puzzle."
+    },
+    {
+      "idea": "Stripe Runner",
+      "source": "/identification/desertherps.html",
+      "why": "A head-to-tail striped machine lays parallel tracks that accelerate anything moving along them, including its own ambushes. Crews can turn its lanes against it."
+    },
+    {
+      "idea": "Rostral Ram",
+      "source": "/snakes/pages/p.c.catenifer.html",
+      "why": "A gophersnake-shaped burrower drives its blunt protruding snout into cover and shoves it aside; its keeled scale plates catch on narrow gaps, giving a nimble crew a way past."
+    },
+    {
+      "idea": "Startled Swallower",
+      "source": "/snakes/pages/c.c.mormon.html",
+      "why": "A yellow-bellied racer drags a captured machine snake through the grass; a sudden distraction makes it drop its cargo, which may become a second moving hazard."
+    },
+    {
+      "idea": "Ghost Subspecies",
+      "source": "/snakes/pages/l.zonata.html",
+      "why": "A mountain kingsnake wears the obsolete identity of its former subspecies and flickers between conflicting classifications, leaving a false body behind whenever it changes."
+    },
+    {
+      "idea": "Venter Beacon",
+      "source": "/lizards/pages/s.o.bocourtii.html",
+      "why": "A fence-lizard machine flashes blue belly patches against a dark throat to coordinate nearby swarm units. It must expose the beacon to issue orders, inviting a well-timed interruption."
+    },
+    {
+      "idea": "Split Alligator",
+      "source": "/lizards/pages/e.multicarinata.html",
+      "why": "An alligator-lizard automaton divides into two rival subspecies bodies, each insisting the other is the anomaly; separated parts can be lured into fighting over territory."
+    },
+    {
+      "idea": "Range Enforcer",
+      "source": "/snakes/snakesmaps.html",
+      "why": "A rubber-boa machine trails colored boundaries for northern, southern and uncertain ranges. Crossing a line makes it change tactics, while the uncertain zone makes its targeting hesitate."
+    },
+    {
+      "idea": "Scale Counter",
+      "source": "/identification/snakesid/gartersnakeskey.html",
+      "why": "A gartersnake inspector counts upper labial scales on anything it catches, clamping down to keep its subject still; decoy markings can throw its count into a loop."
+    },
+    {
+      "idea": "Blue Shedder",
+      "source": "/behavior/snakelifehistory.html",
+      "why": "A rattlesnake machine clouds its own sensors blue before shedding a brittle outer casing. It is nearly blind during the shed but leaves the empty shell twitching as a decoy."
+    },
+    {
+      "idea": "Knob Oracle",
+      "source": "/behavior/lizardlifehistory.html",
+      "why": "A knob-tailed gecko drone swings its mysterious spherical tail like a sensor, guessing wildly at what it measures. Its sweeps telegraph danger even as its guesses misdirect other machines."
+    },
+    {
+      "idea": "Rock-Outcrop Heaver",
+      "source": "/lizards/lizardspics2.html",
+      "why": "A broad desert lizard machine basks on a rock outcrop until it tips the whole perch downhill, loose armor flapping and blunt tail steering the slide."
+    },
+    {
+      "idea": "Burrow Plow",
+      "source": "/behavior/turtlelifehistory.html",
+      "why": "A turtle machine excavates a burrow beneath a route and emerges shell-first, leaving a tunnel that can shelter a crew or collapse under pursuit."
+    },
+    {
+      "idea": "Call Mimic",
+      "source": "/frogs/frogscalls.html",
+      "why": "A frog automaton repeats calls as lures, then answers itself from a different pool. Listening for the impossible call-and-response timing reveals which pool contains the machine."
+    },
+    {
+      "idea": "Feature Thief",
+      "source": "/frogs/ranidfrogsfeatures.html",
+      "why": "A ranid comparison machine steals visible frog features and assembles mismatched masks; matching its current parts to the right pattern exposes its unarmored core."
+    },
+    {
+      "idea": "Hidden Abundance",
+      "source": "/info/identification.html",
+      "why": "Moist-skinned salamander machines hide in seams and appear singly, but each discovery wakes others nearby. The crew can trace their damp routes before the whole colony stirs."
+    },
+    {
+      "idea": "Newt Mass",
+      "source": "/behavior/salamanderlifehistory.html",
+      "why": "A submerged cluster of little newt machines joins into a rolling ball that blocks a crossing. Break its cohesion and individual units scatter into harmless-looking currents before regrouping."
+    },
+    {
+      "idea": "False Snake",
+      "source": "/identification/snakesid/snakes.id.html",
+      "why": "A plastic-snake impostor lies still among ordinary objects until examined. The crew must distinguish its repeated mechanical movement from an actual animal or inert debris."
+    },
+    {
+      "idea": "Historic Range Crawler",
+      "source": "/lizards/lizardsmaps.html",
+      "why": "A lizard drone redraws an old range as a moving fence and attacks anything outside it, even when the landscape has changed. Shifting its map marker redirects the fence."
+    },
+    {
+      "idea": "Status Clerk",
+      "source": "/lizards/pages/e.c.coerulea.html",
+      "why": "An alligator-lizard machine stamps targets according to a special-animals list and ignores anything it labels of no concern, allowing a marked decoy to pass its patrol."
+    },
+    {
+      "idea": "Island Isolator",
+      "source": "/islands/caislandherps.html",
+      "why": "An island survey machine cuts a route into isolated patches and builds different little mechanical populations on each; reconnecting the patches makes its incompatible patrols collide."
+    },
+    {
+      "idea": "Tadpole Foundry",
+      "source": "/info/findfrogs.html",
+      "why": "A frog machine releases tadpole-shaped scouts that mature into different sensor forms as they travel. Interrupting the sequence changes the patrols the crew must face."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Quiet Observer",
+      "source": "/info/observations.html",
+      "why": "A surviving field observer records sightings without capturing animals and can warn the crew where swarm movements differ from ordinary wildlife."
+    },
+    {
+      "idea": "Call-and-Response Chorus",
+      "source": "/frogs/frogscalls.html",
+      "why": "Uninfected frog-call recorders answer with natural rhythms, helping the crew locate one another and detect the mimic’s artificial timing."
+    },
+    {
+      "idea": "The Unseen Salamanders",
+      "source": "/info/identification.html",
+      "why": "A hidden network of salamander-shaped scouts uses damp cracks to carry messages past patrols; their abundance becomes an advantage once the crew knows where to look."
+    },
+    {
+      "idea": "Range Keeper",
+      "source": "/turtles/turtlesmaps.html",
+      "why": "A surviving turtle-range surveyor remembers that maps show general historic ranges, and points out gaps in the swarm’s rigid boundary patrols."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Identifier",
+      "source": "/info/identification.html",
+      "why": "A composite of snake, lizard, turtle, frog and salamander machinery tries to classify the crew by visible traits, then deploys the corresponding capture method. Changing silhouette and disrupting its comparisons opens successive weak points."
+    },
+    {
+      "idea": "The Atlas of Lost Ranges",
+      "source": "/snakes/snakesmaps.html",
+      "why": "A vast rubber-boa machine drapes colored historic and uncertain ranges across the battlefield, forcing everyone to conform. Crews can exploit overlapping and uncertain zones to make its territorial commands contradict one another."
+    },
+    {
+      "idea": "The Living Checklist",
+      "source": "/info/lists.html",
+      "why": "A many-limbed inventory engine tries to complete its list by turning every encountered creature into a specimen. Each unchecked category powers a different attack; rescuing its captives deprives it of the observations it needs."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A crew finds a racer machine swallowing a smaller snake-shaped drone; startling the racer frees the captive, which wriggles toward a drain carrying a useful part.",
+      "source": "/snakes/pages/c.c.mormon.html",
+      "why": "A quick choice between pursuit and diversion creates a miniature chase."
+    },
+    {
+      "idea": "A pool seems to contain one newt machine until its surface ripples with hundreds; the mass rolls aside briefly whenever a current breaks its formation.",
+      "source": "/behavior/salamanderlifehistory.html",
+      "why": "Timing and observation can make the crossing possible without a fight."
+    },
+    {
+      "idea": "A rattlesnake machine lies motionless and blue beneath a discarded casing; its shed shell starts twitching just as the crew approaches.",
+      "source": "/behavior/snakelifehistory.html",
+      "why": "The apparent threat and the vulnerable machine are in different places."
+    },
+    {
+      "idea": "A gartersnake inspector cannot decide how many upper labial scales a painted supply case has and has halted a patrol to recount.",
+      "source": "/identification/snakesid/gartersnakeskey.html",
+      "why": "The crew can sneak past or alter the markings to steer the patrol."
+    },
+    {
+      "idea": "Three frog calls answer from separate pools, but one repeats at exactly the same interval every time.",
+      "source": "/frogs/frogscalls.html",
+      "why": "Careful listeners can identify the machine’s hiding place."
+    },
+    {
+      "idea": "A turtle burrow collapses under a heavy swarm unit and opens a dry passage beneath the path.",
+      "source": "/behavior/turtlelifehistory.html",
+      "why": "A hazard creates a temporary shortcut with a risk of another collapse."
+    },
+    {
+      "idea": "A range patrol refuses to cross the orange zone between two rubber-boa territories, leaving a narrow uncertain corridor.",
+      "source": "/snakes/snakesmaps.html",
+      "why": "A map detail becomes a safe route that may close as patrols shift."
+    },
+    {
+      "idea": "A fence-lizard machine exposes blue belly patches to signal its neighbors, but a dark-bodied variant sends a signal the others do not recognize.",
+      "source": "/lizards/pages/s.o.bocourtii.html",
+      "why": "The crew can use the confused interval to pass or redirect attention."
+    },
+    {
+      "idea": "A discarded plastic snake is surrounded by machines trying to identify it; one keeps mistaking its own cable for the animal.",
+      "source": "/identification/snakesid/snakes.id.html",
+      "why": "A harmless object creates an absurd distraction and a chance to recover the cable."
+    },
+    {
+      "idea": "An old mountain-kingsnake classification causes two patrols to claim the same machine as different subspecies.",
+      "source": "/snakes/pages/l.zonata.html",
+      "why": "The dispute leaves a guarded route briefly unattended."
+    },
+    {
+      "idea": "A desert outcrop starts moving: a broad lizard machine has been basking on it and is pushing the rock into the path.",
+      "source": "/lizards/lizardspics2.html",
+      "why": "The crew can use the sliding rock as cover or risk being cut off."
+    },
+    {
+      "idea": "A salamander scout emerges from a moist crack with a warning, then retreats as hidden swarm copies appear in neighboring seams.",
+      "source": "/info/identification.html",
+      "why": "The crew must distinguish a helpful messenger from the ambush it reveals."
+    },
+    {
+      "idea": "A regional survey machine has fenced off an island of dry ground and is trying to inventory everything stranded there.",
+      "source": "/islands/caislandherps.html",
+      "why": "Opening a crossing can free trapped wildlife and scatter the survey patrol."
+    },
+    {
+      "idea": "A field report describes a strange sighting near a pond; following the observation leads to a machine impersonating a frog call rather than the animal itself.",
+      "source": "/info/observations.html",
+      "why": "A small investigation rewards attention to evidence and avoids disturbing wildlife."
+    },
+    {
+      "idea": "Two alligator-lizard machines split a patrol route along a freshly drawn boundary and both abandon the middle while arguing over it.",
+      "source": "/lizards/pages/e.multicarinata.html",
+      "why": "A changing classification creates a brief opening."
+    }
+  ]
+}

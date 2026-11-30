@@ -1,0 +1,14 @@
+{
+  "thread": "Begin among frogs and salamanders at the water's edge, follow turtles through wetlands, and venture onto dry ground among lizards and snakes. The swarm can grow gills, carry a shell, or slip between sun-warmed rocks.",
+  "candidates": [
+    {"name": "AmphibiaWeb", "url": "https://amphibiaweb.org/", "why": "Frogs, salamanders and caecilians offer an array of calls, body shapes, habitats and life cycles, from aquatic larvae to adults."},
+    {"name": "Discover Maryland's Herps", "url": "https://dnr.maryland.gov/wildlife/pages/plants_wildlife/herps/index.aspx", "why": "Field guides to local frogs, salamanders, turtles, snakes and lizards bring the swarm into real ponds, marshes and woods."},
+    {"name": "California Herps", "url": "https://californiaherps.com/index.html", "why": "Species accounts, range maps and recordings lead from wetland amphibians to desert tortoises, horned lizards and snakes."},
+    {"name": "Utah Species Field Guide", "url": "https://wildlife.utah.gov/fieldguide", "why": "Utah's native species guide adds spotted frogs, turtles, lizards and snakes from mountain waters to dry country."},
+    {"name": "Froglife", "url": "https://www.froglife.org/", "why": "British amphibians and reptiles, ponds, habitat projects and identification resources offer newts, toads and grass snakes for the journey."},
+    {"name": "West Virginia Amphibians and Reptiles", "url": "https://wvdnr.gov/plants-animals/amphibians-reptiles/", "why": "A state rich in salamanders also introduces frogs, turtles, snakes and lizards from Appalachian streams and forests."},
+    {"name": "Indiana Amphibians and Reptiles", "url": "https://www.in.gov/dnr/fish-and-wildlife/nongame-and-endangered-wildlife/amphibians-and-reptiles/", "why": "Crawfish frogs, snapping turtles and Kirtland's snakes connect seasonal wetlands with the surrounding land."},
+    {"name": "Amphibian Ark", "url": "https://www.amphibianark.org/", "why": "Species programs and conservation tools introduce unusual amphibians and the habitats and techniques used to care for them."},
+    {"name": "The Reptile Database", "url": "https://www.reptile-database.org/", "why": "A taxonomic catalogue branches into lizards, snakes, turtles, crocodiles, tuataras and the burrowing amphisbaenians."}
+  ]
+}

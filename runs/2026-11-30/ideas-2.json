@@ -1,0 +1,241 @@
+{
+  "reading": "The Utah Division of Wildlife Resources manages and sustains the state's wildlife and habitat while helping people hunt, fish, watch wildlife and participate in decisions. Its work spans hatcheries, invasive-species prevention, research, habitat restoration, public and private land access, education, enforcement and conservation of overlooked native species. It speaks in the practical vocabulary of harvest reports, permits, drawings, guidebook revisions, WMAs, CWMUs, stocking, species of greatest conservation or information need, and food, water and shelter. This is a distinctly Utah landscape of Great Salt Lake wetlands, sage-grouse country, community ponds and wintering elk, held together by a tension between access, regulated harvest and long-term stewardship. Its public meetings, volunteers, local facilities, recipes and field knowledge make it a working relationship between people and wildlife, not just a catalog of animals.",
+  "enemies": [
+    {
+      "idea": "Deadline hounds follow every permit holder, growing faster whenever a hunt ends without a harvest report—even if nothing was caught.",
+      "source": "/harvest",
+      "why": "A chase can be stopped by finding and filing an honest empty report."
+    },
+    {
+      "idea": "A sample collector tries to take teeth and blood from machines and vehicles to test them as big game.",
+      "source": "/harvest",
+      "why": "Players can feed it decoy samples or exploit its meticulous inspection routine."
+    },
+    {
+      "idea": "Revision elk shed antlers made of conflicting seasons; every fallen tine changes the local rules of movement.",
+      "source": "/guidebooks",
+      "why": "The battlefield evolves until the crew finds the current revision."
+    },
+    {
+      "idea": "The drawing-odds buck shuffles its antlers like lottery balls and assigns each pursuer a different chance of being allowed to approach.",
+      "source": "/biggame",
+      "why": "A visible odds puzzle makes chasing the quarry a tactical gamble."
+    },
+    {
+      "idea": "Bounty coyotes stamp anything that scares a metal mule deer as a predator, then collect each other for rewards.",
+      "source": "/coyote",
+      "why": "The crew can turn the incentive loop against the pack."
+    },
+    {
+      "idea": "A band-recovery pheasant fits numbered bands to passing machines and summons retrievers to bring them back.",
+      "source": "/uplandgame",
+      "why": "Removing or swapping a band redirects the pursuers."
+    },
+    {
+      "idea": "Duck-stamp skimmers mark anything crossing water as a migrating bird and pursue unmarked boats in formation.",
+      "source": "/waterfowl",
+      "why": "The crew can use the flock’s recognition rules to slip through."
+    },
+    {
+      "idea": "A field-day instructor drone declares every movement unsafe and locks the landscape into an endless practical exam.",
+      "source": "/huntereducation",
+      "why": "Passing its safety drills opens routes that brute force would close."
+    },
+    {
+      "idea": "A Walk-in Access surveyor unfolds leased boundaries under its feet and ejects anyone who crosses by the wrong means.",
+      "source": "/walkinaccess",
+      "why": "Its moving patchwork creates a navigation puzzle with temporary safe ground."
+    },
+    {
+      "idea": "Hatchery sorters mistake bolts for fingerlings, grading them by size and stocking rivers with wriggling metal fry.",
+      "source": "/hatcheries",
+      "why": "The fry mature into hazards unless the sorting machinery is redirected."
+    },
+    {
+      "idea": "Decontamination mussels cling to boats and insist on cleaning, draining and drying everything aboard, including the crew’s water supply.",
+      "source": "/mussels",
+      "why": "The same machine offers safe passage if its wash cycle is cleverly routed."
+    },
+    {
+      "idea": "A taxonomic grafting machine joins cactus spines to trout and moth wings to tortoise shells whenever its classification search has multiple matches.",
+      "source": "/fieldguide",
+      "why": "Hybrid enemies telegraph their abilities through recognizable family traits."
+    },
+    {
+      "idea": "Information-need moths erase their own tracks and swarm any surveyor trying to count them.",
+      "source": "/uwap",
+      "why": "The crew must learn about a creature that reacts to observation."
+    },
+    {
+      "idea": "A county-line warden changes its access check halfway across a management area and traps travelers between two jurisdictions.",
+      "source": "/wmas",
+      "why": "Moving the warden across its own boundary creates an opening."
+    },
+    {
+      "idea": "A habitat assembler supplies food, water and shelter in the wrong proportions: seed avalanches, flood jets and cages built as shelter.",
+      "source": "/habitatcouncil",
+      "why": "Each essential resource doubles as a tool and an obstacle."
+    },
+    {
+      "idea": "A rosy-finch bander tags moving limbs instead of birds, calling aerial collectors to retrieve the bands.",
+      "source": "/podcast",
+      "why": "Marked players can lure the collectors into helping reach high places."
+    },
+    {
+      "idea": "A falconry apprentice machine keeps upgrading itself toward master by capturing increasingly large objects with its mechanical raptor.",
+      "source": "/falconry",
+      "why": "The crew can interrupt its staged progression before it carries away their vehicle."
+    },
+    {
+      "idea": "A first-come permit dispenser grows legs and races anyone approaching, awarding the last permit to itself.",
+      "source": "/remainingpermits",
+      "why": "A race becomes a heist with a clear, portable prize."
+    },
+    {
+      "idea": "A fish-stocking barge counts every splash as a successful release and keeps dropping metal fish wherever the crew makes noise.",
+      "source": "/fishing",
+      "why": "Quiet movement and decoy splashes reshape the encounter."
+    },
+    {
+      "idea": "A winter elk-viewing machine projects lifelike herds and corrals visitors whenever they try to get closer for a better look.",
+      "source": "/hardware",
+      "why": "The crew must distinguish living elk from projections without disturbing the herd."
+    },
+    {
+      "idea": "A slams collector assembles a trophy from different upland birds, swapping its movement and defenses as each component takes damage.",
+      "source": "/uplandgame",
+      "why": "Recognizable bird behaviors create distinct phases in a compact encounter."
+    },
+    {
+      "idea": "A fee accountant feeds on licenses and reroutes habitat funds into producing more collectors.",
+      "source": "/funding",
+      "why": "Cutting its revenue loop weakens other machines in the area."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Volunteer habitat crews quietly repair water sources and cover while mapping safe routes around the swarm.",
+      "source": "/dedicatedhunters",
+      "why": "Their service projects give the crew useful goals and tangible refuge."
+    },
+    {
+      "idea": "A surviving hatchery keeper protects real fingerlings in a biosafe side channel and can use water flow to carry messages.",
+      "source": "/hatcheries",
+      "why": "Saving the fish earns a practical route through a machine-held waterway."
+    },
+    {
+      "idea": "Wildlife viewers spot genuine animals from a respectful distance and teach the crew to recognize swarm decoys.",
+      "source": "/viewing",
+      "why": "Patient observation becomes a counter to ambushes."
+    },
+    {
+      "idea": "A field-guide botanist knows the local plant families and marks living habitat that the grafting machines have misclassified.",
+      "source": "/fieldguide",
+      "why": "Knowledge creates routes that preserve the real ecosystem."
+    },
+    {
+      "idea": "A regional advisory circle gathers reports from several regions and shares which routes remain open.",
+      "source": "/meetings",
+      "why": "Community knowledge gives the crew a reason to help scattered outposts."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Statewide Management Engine is a roaming landscape of hatchery pipes, permit drawers and metal antlers. It tries to maximize harvest, access and habitat by replacing every living relationship with a measurable machine process.",
+      "source": "/about",
+      "why": "The crew must break the feedback loops between its stocking, licensing and habitat modules while protecting real wildlife."
+    },
+    {
+      "idea": "The Great Habitat Accountant walks on three enormous legs labeled food, water and shelter, converting every valley into an identical machine enclosure.",
+      "source": "/habitatcouncil",
+      "why": "Disabling one leg alone makes the others overcompensate; restoring a balanced living habitat exposes its core."
+    },
+    {
+      "idea": "The Regional Consensus is a many-voiced swarm that turns advisory meetings into a moving fortress, voting to redraw routes and reassign species whenever it hears a proposal.",
+      "source": "/meetings",
+      "why": "Players can seed competing proposals across regions to split its attention and reach its decision core."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A check station keeps asking a crew member for a harvest report after a completely unsuccessful outing; its scanner will accept the truth if they can reach the terminal.",
+      "source": "/harvest",
+      "why": "A small bureaucratic standoff rewards an honest report."
+    },
+    {
+      "idea": "At a community pond, a stocking machine is about to release metal fry among real fish; a nearby youth fishing club needs help diverting its chute.",
+      "source": "/fishing/communityponds",
+      "why": "A quick rescue has a visible consequence for a familiar neighborhood place."
+    },
+    {
+      "idea": "A boat leaving the water is caught in an endless clean-drain-dry cycle; rerouting the wash water frees it without spreading the hitchhiking machines.",
+      "source": "/mussels",
+      "why": "The crew solves a mechanical problem while honoring the purpose of inspection."
+    },
+    {
+      "idea": "An antler-gathering machine has mistaken a fallen branch for a shed and is guarding it from a herd trying to pass.",
+      "source": "/biggame",
+      "why": "The crew can swap the decoy and clear the migration route."
+    },
+    {
+      "idea": "An old guidebook revision and a newer correction are issuing opposite instructions to two patrols at a narrow crossing.",
+      "source": "/guidebooks",
+      "why": "Finding the current version lets the crew resolve a conflict without a fight."
+    },
+    {
+      "idea": "A landowner and a public angler are stranded on opposite sides of a Walk-in Access boundary while a surveyor redraws it.",
+      "source": "/walkinaccess",
+      "why": "The crew can restore a shared passage without treating private land as ownerless."
+    },
+    {
+      "idea": "A habitat project has working water and shelter but its seed dispenser is jammed; hungry animals are approaching a swarm-controlled feeder.",
+      "source": "/habitatcouncil",
+      "why": "Repairing one of three basic needs changes where the animals gather."
+    },
+    {
+      "idea": "A field guide sorter cannot decide whether a machine wearing both trout scales and cactus spines belongs in water or desert.",
+      "source": "/fieldguide",
+      "why": "Its indecision creates a chance to separate a hybrid from the living habitat."
+    },
+    {
+      "idea": "A county boundary cuts across a WMA, and two access wardens disagree over a paddler drifting between them.",
+      "source": "/wmas",
+      "why": "The crew can coordinate the wardens long enough to open a safe crossing."
+    },
+    {
+      "idea": "A flock of mechanical swans performs a perfect waterfowl identification drill while a real flock waits to land.",
+      "source": "/waterfowl",
+      "why": "Careful observation reveals a way to lure the decoys away."
+    },
+    {
+      "idea": "A wildlife crossing is being dismantled by machines that count only road traffic; animals are gathering on the far side.",
+      "source": "/blog",
+      "why": "Restoring the crossing protects both the route and its users."
+    },
+    {
+      "idea": "A winter elk-viewing station projects a herd into an empty clearing while real elk shelter out of sight nearby.",
+      "source": "/hardware",
+      "why": "The crew can redirect visitors and avoid disturbing the actual herd."
+    },
+    {
+      "idea": "A regional advisory meeting needs one missing field report before it can agree where to send its remaining volunteers.",
+      "source": "/meetings",
+      "why": "Delivering evidence changes which outpost receives help."
+    },
+    {
+      "idea": "A reservoir habitat structure has snagged a swarm stocking hose; freeing it will release either real fish or metal fry depending on which valve the crew closes.",
+      "source": "/blog",
+      "why": "A compact inspection puzzle ties fish habitat to a meaningful choice."
+    },
+    {
+      "idea": "A falconry inspection machine has mistaken a glider for an escaped raptor and is attempting to build it a perch.",
+      "source": "/falconry",
+      "why": "The crew can satisfy the inspection with a harmless substitute."
+    },
+    {
+      "idea": "A recipe-minded camp has found a working smoker, but the swarm keeps delivering bolts instead of trout.",
+      "source": "/recipes",
+      "why": "Sorting a ridiculous supply delivery earns a warm meal and a safe stop."
+    }
+  ]
+}

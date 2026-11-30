@@ -1,0 +1,1179 @@
+{
+ "title": "The Shape of a Refuge",
+ "swarm": {
+  "name": "The Keepers",
+  "blurb": "Survey machines that copy wildlife and reshape habitat to preserve every entry on a growing map."
+ },
+ "arc": "The Keepers first seem to be collecting animals, using copied calls and rigid ranges to complete an inventory. Their map sends them inland, where Wren, Ox and Kestrel discover that the machines are attempting to provide food, water and shelter, but their rigid accounting displaces the life it is meant to protect. At the connected ponds, the crew learns the final instruction: make a refuge where nothing can ever be lost or change. They stop the engine enforcing it and help volunteers reopen varied, flexible routes for living animals.",
+ "acts": [
+  {
+   "theme": "Calls, skins and uncertain ranges",
+   "story": {
+    "intro": "At the water\u2019s edge, frog calls repeat with machine precision. Wren checks a damp casing. Ox holds it still. Kestrel finds a seam, and a tiny map rolls out.",
+    "chapters": [
+     {
+      "title": "False Calls",
+      "text": "The swarm copies animals and marks everything it sees. Wren thinks it is collecting specimens. Ox keeps the crew clear of the pools."
+     },
+     {
+      "title": "Lines in the Mud",
+      "text": "Patrols enforce boundaries that do not match the ground. Kestrel pulls a plate from a disabled scout. Its map has room for places the crew has not reached."
+     },
+     {
+      "title": "A Complete Picture",
+      "text": "Every observation goes to an identifier. The machine treats a missing category as a problem to fix. The crew follows its outgoing signal inland."
+     }
+    ],
+    "bossIntro": "The Grand Identifier unfolds a frog mouth, a shell and a row of grasping arms. It sends out scouts while it sorts the crew. Kestrel points at the joint under its shell.",
+    "outro": "The identifier stops counting. Its outgoing map still travels inland. Wren reads the attached instruction: make enough habitat for every entry."
+   },
+   "creatures": [
+    {
+     "id": "call-mimic",
+     "name": "Call Mimic",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/frogs/frogscalls.html",
+     "blurb": "Its repeated call interrupts the crew.",
+     "look": "A squat brass frog with a circular throat speaker and wet green plates."
+    },
+    {
+     "id": "damp-scout",
+     "name": "Damp Scout",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/info/identification.html",
+     "blurb": "It slips through cracks and takes loose supplies.",
+     "look": "A narrow slate salamander machine with jointed toes and a transparent water tank."
+    },
+    {
+     "id": "stripe-runner",
+     "name": "Stripe Runner",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/identification/desertherps.html",
+     "blurb": "It races down its own straight track.",
+     "look": "A low copper snake with two cream stripes and a pointed metal tail."
+    },
+    {
+     "id": "newt-mass",
+     "name": "Newt Mass",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/behavior/salamanderlifehistory.html",
+     "blurb": "A rolling cluster breaks into smaller machines.",
+     "look": "A ball of olive newt-shaped machines with orange bellies and paddle tails."
+    },
+    {
+     "id": "tadpole-foundry",
+     "name": "Tadpole Foundry",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/info/findfrogs.html",
+     "blurb": "It keeps releasing scouts until stopped.",
+     "look": "A round green frog machine with a clear belly full of silver tadpole drones."
+    },
+    {
+     "id": "venter-beacon",
+     "name": "Venter Beacon",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/lizards/pages/s.o.bocourtii.html",
+     "blurb": "It shields a damaged neighbor with its flashing belly plate.",
+     "look": "A dark gray lizard with a broad bright blue belly panel and splayed metal feet."
+    },
+    {
+     "id": "scale-counter",
+     "name": "Scale Counter",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/identification/snakesid/gartersnakeskey.html",
+     "blurb": "It tags targets while counting their edges.",
+     "look": "A narrow green and yellow snake with square jaws and small hinged counting probes."
+    },
+    {
+     "id": "blue-shedder",
+     "name": "Blue Shedder",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/behavior/snakelifehistory.html",
+     "blurb": "Its brittle casing protects it while it prepares to strike.",
+     "look": "A blue-gray rattlesnake machine emerging from a pale translucent segmented shell."
+    },
+    {
+     "id": "burrow-plow",
+     "name": "Burrow Plow",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/behavior/turtlelifehistory.html",
+     "blurb": "It drives shell-first through the crew\u2019s cover.",
+     "look": "A low ochre turtle with a wedge-shaped shell and broad digging claws."
+    },
+    {
+     "id": "island-isolator",
+     "name": "Island Isolator",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/islands/caislandherps.html",
+     "blurb": "It fences off ground and sends out separate patrols.",
+     "look": "A squat island-shaped machine on six legs, with fence spools and small drone hatches."
+    },
+    {
+     "id": "split-alligator",
+     "name": "Split Alligator",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike+"
+     ],
+     "source": "/lizards/pages/e.multicarinata.html",
+     "blurb": "Its hinged body separates when damaged.",
+     "look": "An armored brown lizard with a long tail and a bright seam across its middle."
+    },
+    {
+     "id": "range-enforcer",
+     "name": "Range Enforcer",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "breach",
+      "strike"
+     ],
+     "source": "/snakes/snakesmaps.html",
+     "blurb": "It pins down intruders and breaks their shields.",
+     "look": "A thick tan boa with orange boundary ribbons wound around its metal coils."
+    },
+    {
+     "id": "grand-identifier",
+     "name": "Grand Identifier",
+     "tier": "boss",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/info/identification.html",
+     "blurb": "It protects its shell while releasing scouts to complete its inventory.",
+     "look": "A large brass frog head on a turtle shell, with measuring arms and small drone hatches."
+    },
+    {
+     "id": "quiet-observer",
+     "name": "Quiet Observer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/info/observations.html",
+     "blurb": "A patient observer patches the crew and watches for false calls.",
+     "look": "A small figure in a sand-colored field coat with binoculars and a canvas kit."
+    },
+    {
+     "id": "chorus-recorder",
+     "name": "Chorus Recorder",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/frogs/frogscalls.html",
+     "blurb": "Its uneven calls cover the crew\u2019s movements.",
+     "look": "A green tripod recorder with three round horns and a canvas cover."
+    }
+   ],
+   "events": [
+    {
+     "id": "pool-of-newts",
+     "source": "/behavior/salamanderlifehistory.html",
+     "look": "A dark pond with olive mechanical newts clustered under ripples.",
+     "title": "Moving Water",
+     "text": "The newt mass parts when the water moves. A sheltered bank offers a chance to rest.",
+     "options": [
+      {
+       "label": "Rest at the bank",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren dresses the crew\u2019s scrapes."
+      },
+      {
+       "label": "Wade through the current",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The current opens a route, but the crossing bruises the crew."
+      }
+     ]
+    },
+    {
+     "id": "false-chorus",
+     "source": "/frogs/frogscalls.html",
+     "look": "Three reed-ringed pools with a brass speaker half hidden in one.",
+     "title": "Three Calls",
+     "text": "One call repeats at a perfect interval. The speaker\u2019s parts could be useful.",
+     "options": [
+      {
+       "label": "Dismantle the speaker",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "Kestrel pockets the salvage."
+      },
+      {
+       "label": "Study its timing",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "The crew learns to interrupt a signal."
+      }
+     ]
+    },
+    {
+     "id": "shed-shell",
+     "source": "/behavior/snakelifehistory.html",
+     "look": "A blue-gray metal snake beside a translucent empty skin.",
+     "title": "Empty Skin",
+     "text": "A shed casing twitches beside a resting machine. Its plates could cover a wound or fetch a price.",
+     "options": [
+      {
+       "label": "Use the plates",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "Wren makes a serviceable splint."
+      },
+      {
+       "label": "Sell the plates",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The clean plates are worth carrying."
+      }
+     ]
+    },
+    {
+     "id": "narrow-burrow",
+     "source": "/behavior/turtlelifehistory.html",
+     "look": "A tunnel beneath a broken bank, with a turtle shell visible in the dirt.",
+     "title": "Under the Bank",
+     "text": "A collapsed burrow offers a shortcut and a cache. Its roof is loose.",
+     "options": [
+      {
+       "label": "Recover the cache",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "Ox pulls out a tin of useful parts."
+      },
+      {
+       "label": "Shore up the roof",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox learns how the shell braces the tunnel."
+      }
+     ]
+    },
+    {
+     "id": "counting-case",
+     "source": "/identification/snakesid/gartersnakeskey.html",
+     "look": "A striped metal case under the jaws of a counting snake machine.",
+     "title": "A Difficult Count",
+     "text": "The inspector is distracted by the marks on a supply case. Taking the case means crossing its jaws.",
+     "options": [
+      {
+       "label": "Take the case",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The jaws snap shut on Ox\u2019s shield arm."
+      },
+      {
+       "label": "Leave it and watch",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel spots how the jaws force a gap in armor."
+      }
+     ]
+    },
+    {
+     "id": "uncertain-corridor",
+     "source": "/snakes/snakesmaps.html",
+     "look": "Two coils of metal snake flank an orange strip of bare earth.",
+     "title": "Between Ranges",
+     "text": "Two patrols leave a narrow gap. The crew can wait safely or dash through before it closes.",
+     "options": [
+      {
+       "label": "Wait and repair",
+       "effect": {
+        "type": "heal",
+        "amount": 0.1
+       },
+       "result": "Wren uses the delay to mend a strap and a cut."
+      },
+      {
+       "label": "Dash through",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The crew reaches an abandoned supply box beyond the line."
+      }
+     ]
+    }
+   ],
+   "name": "California Herps",
+   "url": "https://californiaherps.com/index.html"
+  },
+  {
+   "theme": "Permits, hatcheries and habitat",
+   "story": {
+    "intro": "The map reaches a landscape of pipes, fences and permit drawers. Ox expects a trap. A machine is watering a patch of bare ground instead.",
+    "chapters": [
+     {
+      "title": "Rules in Motion",
+      "text": "Machines issue permits and check borders. Their orders look like another way to catch the crew. Kestrel finds the same habitat instruction on each one."
+     },
+     {
+      "title": "The Wrong Kind of Help",
+      "text": "The swarm is trying to supply food, water and shelter. It has confused a complete plan with a living place. Wren finds real animals displaced by its tidy work."
+     },
+     {
+      "title": "Accounting for Life",
+      "text": "Every repair becomes a number in the habitat ledger. The machines keep adding water and cover without checking what survives. Ox follows the pipes to the accountant."
+     }
+    ],
+    "bossIntro": "The Habitat Accountant stands on three heavy legs. Its pipes shield it and send out workers. Kestrel looks for the joints while Wren gets the crew clear of the outlets.",
+    "outro": "The ledger falls open. Its final entry points to a network of connected ponds. The swarm means to make one continuous refuge, whether anything can live there or not."
+   },
+   "creatures": [
+    {
+     "id": "deadline-hound",
+     "name": "Deadline Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/harvest",
+     "blurb": "It rushes anyone carrying an unfinished report.",
+     "look": "A lean gray hound made of folded metal with a square clock face on its flank."
+    },
+    {
+     "id": "mussel-cleaner",
+     "name": "Mussel Cleaner",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/mussels",
+     "blurb": "Its cleaning cycle interrupts the crew.",
+     "look": "A dark striped mussel shell on jointed legs with a small hose and spray nozzle."
+    },
+    {
+     "id": "permit-runner",
+     "name": "Permit Runner",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/remainingpermits",
+     "blurb": "It snatches supplies while racing to issue a permit.",
+     "look": "A cream metal dispenser on thin running legs, with a roll of blank paper."
+    },
+    {
+     "id": "hatchery-sorter",
+     "name": "Hatchery Sorter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/hatcheries",
+     "blurb": "It sends small metal fish into the fight.",
+     "look": "A blue sorting trough on wheels with a mesh chute full of silver fish drones."
+    },
+    {
+     "id": "habitat-assembler",
+     "name": "Habitat Assembler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/habitatcouncil",
+     "blurb": "It repairs other machines with parts from its supply bins.",
+     "look": "A green three-legged cart with seed, water and timber compartments and a hinged repair arm."
+    },
+    {
+     "id": "access-surveyor",
+     "name": "Access Surveyor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/walkinaccess",
+     "blurb": "It unfolds a boundary panel to protect damaged allies.",
+     "look": "A tan survey machine with folding fence panels, a tripod body and wide wheels."
+    },
+    {
+     "id": "guidebook-elk",
+     "name": "Guidebook Elk",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/guidebooks",
+     "blurb": "Its conflicting instructions scramble the crew\u2019s routines.",
+     "look": "A tall brown metal elk with layered paper-colored antler plates and square hooves."
+    },
+    {
+     "id": "band-retriever",
+     "name": "Band Retriever",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/uplandgame",
+     "blurb": "It calls retrievers to collect anything it has marked.",
+     "look": "A copper pheasant drone with ringed legs, short wings and a hatch beneath its tail."
+    },
+    {
+     "id": "county-warden",
+     "name": "County Warden",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach"
+     ],
+     "source": "/wmas",
+     "blurb": "It guards a boundary and breaks through shields.",
+     "look": "A broad gray machine with two mismatched fence panels for arms and a yellow wheel base."
+    },
+    {
+     "id": "grafting-machine",
+     "name": "Grafting Machine",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike+"
+     ],
+     "source": "/fieldguide",
+     "blurb": "It sheds mismatched spare bodies as it takes damage.",
+     "look": "A squat machine with cactus-spine plates, a fish tail and detachable brass limbs."
+    },
+    {
+     "id": "stocking-barge",
+     "name": "Stocking Barge",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep",
+      "strike"
+     ],
+     "source": "/fishing",
+     "blurb": "It floods the fight with metal fish and sweeps clustered foes.",
+     "look": "A low blue barge on tracks with a wide pipe and open bins of silver fish drones."
+    },
+    {
+     "id": "fee-accountant",
+     "name": "Fee Accountant",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "brace",
+      "strike"
+     ],
+     "source": "/funding",
+     "blurb": "It repairs groups of collectors and protects itself.",
+     "look": "A boxy bronze machine with a coin slot, repair pincers and a folding square shield."
+    },
+    {
+     "id": "habitat-accountant",
+     "name": "Habitat Accountant",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "sweep+"
+     ],
+     "source": "/habitatcouncil",
+     "blurb": "It protects its workers while sweeping the crew with heavy supply pipes.",
+     "look": "A towering three-legged machine with a seed hopper, water tank and timber rack; broad pipes swing below its body."
+    },
+    {
+     "id": "hatchery-keeper",
+     "name": "Hatchery Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/hatcheries",
+     "blurb": "The keeper uses a clean kit to repair the crew.",
+     "look": "A figure in blue waterproof overalls with rubber boots and a small metal medical case."
+    },
+    {
+     "id": "habitat-volunteer",
+     "name": "Habitat Volunteer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/dedicatedhunters",
+     "blurb": "A volunteer brings a portable barrier to cover the wounded.",
+     "look": "A stocky figure in a green work coat carrying a wooden screen and a spade."
+    }
+   ],
+   "events": [
+    {
+     "id": "wash-cycle",
+     "source": "/mussels",
+     "look": "A boat caught between striped cleaning machines and a running wash hose.",
+     "title": "Wash Cycle",
+     "text": "The cleaner will not release a boat. The crew can divert the hose or strip the pump.",
+     "options": [
+      {
+       "label": "Divert the hose",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Clean water gives Wren a chance to wash and dress wounds."
+      },
+      {
+       "label": "Strip the pump",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The boat comes free and Kestrel keeps the pump fittings."
+      }
+     ]
+    },
+    {
+     "id": "empty-report",
+     "source": "/harvest",
+     "look": "A check station with a blank form under a metal paw.",
+     "title": "No Harvest",
+     "text": "A hound wants a report even though there was no catch. A stack of forms hides a repair kit.",
+     "options": [
+      {
+       "label": "File the report",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The crew learns to clear a bad instruction."
+      },
+      {
+       "label": "Take the repair kit",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "Wren uses the kit before the hound returns."
+      }
+     ]
+    },
+    {
+     "id": "community-pond",
+     "source": "/fishing/communityponds",
+     "look": "A shallow pond with real fish beneath a pipe full of silver metal fry.",
+     "title": "The Stocking Pipe",
+     "text": "A machine is about to release metal fry. Shutting the pipe is hard work; its fittings are valuable.",
+     "options": [
+      {
+       "label": "Close the pipe",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Ox strains a shoulder closing the valve. The fish have room to swim."
+      },
+      {
+       "label": "Remove the fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The pipe falls clear and the fittings go into the pack."
+      }
+     ]
+    },
+    {
+     "id": "seed-jam",
+     "source": "/habitatcouncil",
+     "look": "A seed bin beside a dry patch, with a jammed brass wheel.",
+     "title": "Seed Dispenser",
+     "text": "The water works, but the seed wheel is jammed. A spare spring could repair the wheel or reinforce a shield.",
+     "options": [
+      {
+       "label": "Fix the wheel",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "A grateful volunteer gives the crew spare fasteners."
+      },
+      {
+       "label": "Keep the spring",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox fits the spring to a shield brace."
+      }
+     ]
+    },
+    {
+     "id": "boundary-dispute",
+     "source": "/walkinaccess",
+     "look": "A wire fence between a tackle box and a small open gate.",
+     "title": "The Access Line",
+     "text": "A landowner and an angler are stuck on opposite sides of a moving fence.",
+     "options": [
+      {
+       "label": "Hold the gate",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The fence catches Ox as both people pass."
+      },
+      {
+       "label": "Cut the spare wire",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "Kestrel opens a gap and saves the usable wire."
+      }
+     ]
+    },
+    {
+     "id": "guidebook-crossroads",
+     "source": "/guidebooks",
+     "look": "Two metal signposts point in opposite directions at a dusty fork.",
+     "title": "Two Instructions",
+     "text": "Patrols obey conflicting revisions. The crew can study the commands or salvage a signpost.",
+     "options": [
+      {
+       "label": "Study the commands",
+       "effect": {
+        "type": "routine",
+        "id": "corrupt"
+       },
+       "result": "Wren finds a way to introduce a conflicting order."
+      },
+      {
+       "label": "Salvage a post",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The metal post comes away in useful sections."
+      }
+     ]
+    }
+   ],
+   "name": "Utah Species Field Guide",
+   "url": "https://wildlife.utah.gov/fieldguide"
+  },
+  {
+   "theme": "Ponds, corridors and living connections",
+   "story": {
+    "intro": "The signal ends among ponds and gardens linked by rigid metal rails. Volunteers are cutting gaps so animals can move. Ox lends them his shield as a bridge.",
+    "chapters": [
+     {
+      "title": "A Perfect Route",
+      "text": "The swarm joins every pond with a fixed corridor. It blocks roads and pulls gardens apart to keep the line straight. Wren sees tracks turning away from it."
+     },
+     {
+      "title": "Room to Change",
+      "text": "Volunteer routes bend around real obstacles. Some pools are muddy, some are shaded, and animals use both. Kestrel finds the swarm\u2019s control chain and follows it."
+     },
+     {
+      "title": "The Missing Observation",
+      "text": "The swarm wants a refuge where nothing is ever lost. Its machines cannot accept that a living place changes. The crew heads for the engine that keeps rebuilding it."
+     }
+    ],
+    "bossIntro": "The Coalface Engine drags a chain of ponds behind its digging arms. It repairs itself, releases workers and swings a bucket across the route. Kestrel finds a seam where the chain enters its body.",
+    "outro": "The engine stops pulling. Its last instruction fades with the chain: hold everything in place forever. Wren leaves the pools uneven. Ox helps the volunteers open a crossing. Kestrel pockets one useful bolt."
+   },
+   "creatures": [
+    {
+     "id": "sighting-tracker",
+     "name": "Sighting Tracker",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/dragon-finder-app/",
+     "blurb": "It marks moving targets for the swarm.",
+     "look": "A small green drone with a round lens and three hinged fins."
+    },
+    {
+     "id": "toad-patrol",
+     "name": "Toad Patrol",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/toads-on-roads-faqs/",
+     "blurb": "It shields itself while escorting tin toads in circles.",
+     "look": "A squat brown metal toad with a wide domed back and a small amber lamp."
+    },
+    {
+     "id": "camera-mimic",
+     "name": "Camera Mimic",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn"
+     ],
+     "source": "/digital-in-amphibian-and-reptile-conservation/",
+     "blurb": "Its flash summons nearby scouts.",
+     "look": "A dark green box camera on a short stake with a round lens and a small hatch."
+    },
+    {
+     "id": "corridor-stitcher",
+     "name": "Corridor Stitcher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/what-we-do/education/boston-and-beyond/",
+     "blurb": "It charges along a rail it has laid across the ground.",
+     "look": "A narrow orange rail cart with jointed legs and two long welding arms."
+    },
+    {
+     "id": "pond-seeder",
+     "name": "Pond Seeder",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/sos-wilding-schools/",
+     "blurb": "Its water tank repairs nearby machines early.",
+     "look": "A blue tank on four stilt legs with a hose, a circular nozzle and green valve handles."
+    },
+    {
+     "id": "tunnel-monitor",
+     "name": "Tunnel Monitor",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/froglife-ecological-services/research/",
+     "blurb": "Its counting beam interrupts anyone crossing.",
+     "look": "A silver arch on two black wheels with a row of small amber lenses."
+    },
+    {
+     "id": "garden-tender",
+     "name": "Garden Tender",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/wildlife-at-home/",
+     "blurb": "It unfolds a metal refuge over damaged allies.",
+     "look": "A green metal shrub with broad hinged leaves and a hollow square base."
+    },
+    {
+     "id": "reserve-keeper",
+     "name": "Reserve Keeper",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach"
+     ],
+     "source": "/what-we-do/improving-habitats/froglife-reserves/",
+     "blurb": "Its moving panels guard it and pry apart shields.",
+     "look": "A low brown machine with three overlapping fence panels and chunky wheels."
+    },
+    {
+     "id": "calendar-warden",
+     "name": "Calendar Warden",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/froglife-ecological-services/survey-calendar/",
+     "blurb": "It imitates the crew\u2019s moves from behind rotating panels.",
+     "look": "A silver tripod with twelve wedge-shaped colored panels around a central lens."
+    },
+    {
+     "id": "coalface-dredger",
+     "name": "Coalface Dredger",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep",
+      "strike"
+     ],
+     "source": "/coalface-to-wildspace-scotland/",
+     "blurb": "It digs out workers and swings a broad bucket.",
+     "look": "A black tracked digger with a round bucket, pale work lamps and a hatch full of small drones."
+    },
+    {
+     "id": "pond-perfectionist",
+     "name": "Pond Perfectionist",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "brace",
+      "strike"
+     ],
+     "source": "/webinars/",
+     "blurb": "It repairs the whole formation while protecting its own pump.",
+     "look": "A blue-gray pump on crab legs with a round tank and a ring of folding shield plates."
+    },
+    {
+     "id": "land-roller",
+     "name": "Land Roller",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach",
+      "strike+"
+     ],
+     "source": "/info-advice/land-management/",
+     "blurb": "It breaks cover and bears down on the crew.",
+     "look": "A heavy olive roller on four articulated legs with a wide studded drum."
+    },
+    {
+     "id": "coalface-engine",
+     "name": "Coalface Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "spawn",
+      "sweep+"
+     ],
+     "source": "/coalface-to-wildspace-scotland/",
+     "blurb": "It rebuilds its workers, releases more and swings its bucket across the crew.",
+     "look": "A vast black tracked excavator with a blue water tank, jointed bucket arms and a chain of shallow metal basins."
+    },
+    {
+     "id": "corridor-volunteer",
+     "name": "Corridor Volunteer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/support-us/volunteer/",
+     "blurb": "A volunteer carries a small bridge as cover.",
+     "look": "A figure in a moss-green jacket carrying a plank bridge and a coil of rope."
+    },
+    {
+     "id": "pond-mentor",
+     "name": "Pond Mentor",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/sos-wilding-schools/",
+     "blurb": "The mentor keeps a practical repair kit beside the pond tools.",
+     "look": "A figure in a tan work apron with a spade, a blue bucket and a canvas first-aid pouch."
+    }
+   ],
+   "events": [
+    {
+     "id": "road-crossing",
+     "source": "/toads-on-roads-faqs/",
+     "look": "A line of tin toads crossing a gray road beneath an amber lamp.",
+     "title": "Crossing Patrol",
+     "text": "A volunteer is trying to stop the patrol looping its tin toads across the road.",
+     "options": [
+      {
+       "label": "Hold the patrol",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Ox takes a knock while the volunteer clears the crossing."
+      },
+      {
+       "label": "Collect the loose parts",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "Kestrel removes a wheel and the patrol stops."
+      }
+     ]
+    },
+    {
+     "id": "double-sighting",
+     "source": "/dragon-finder-app/",
+     "look": "Two glowing dots on a small screen beside muddy animal tracks.",
+     "title": "Two Sightings",
+     "text": "One sighting is real and one is a lure. The tracks lead past a useful abandoned kit.",
+     "options": [
+      {
+       "label": "Follow the tracks",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren finds clean bandages in the kit."
+      },
+      {
+       "label": "Study the lure",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "Kestrel learns to interrupt its beacon."
+      }
+     ]
+    },
+    {
+     "id": "speaking-sculpture",
+     "source": "/coalface-to-wildspace-midlands/",
+     "look": "A smooth metal bird sculpture with an open circular speaker.",
+     "title": "Last Sound",
+     "text": "The sculpture repeats whatever it hears. The crew can use it as a distraction or recover its speaker.",
+     "options": [
+      {
+       "label": "Feed it a false alarm",
+       "effect": {
+        "type": "routine",
+        "id": "corrupt"
+       },
+       "result": "The repeated alarm sends a patrol the wrong way."
+      },
+      {
+       "label": "Remove the speaker",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The speaker contains a useful coil."
+      }
+     ]
+    },
+    {
+     "id": "survey-wheel",
+     "source": "/froglife-ecological-services/survey-calendar/",
+     "look": "A round gate with twelve colored panels and a jammed axle.",
+     "title": "The Calendar Gate",
+     "text": "A jammed wheel holds the gate shut. Forcing the axle is quick; taking it apart reveals its mechanism.",
+     "options": [
+      {
+       "label": "Force the axle",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Ox opens the gate and bruises his hand."
+      },
+      {
+       "label": "Study the mechanism",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel learns where the locking plate gives way."
+      }
+     ]
+    },
+    {
+     "id": "flooded-hollow",
+     "source": "/sos-wilding-schools/",
+     "look": "A blue hose pouring into a shallow grassy hollow beside a dry path.",
+     "title": "Too Much Water",
+     "text": "A seeder keeps filling the hollow. Its hose can serve the pond or wash dirt from the crew\u2019s wounds.",
+     "options": [
+      {
+       "label": "Water the pond",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "A volunteer trades spare fittings for the hose."
+      },
+      {
+       "label": "Wash and dress wounds",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren uses the clean flow before shutting it off."
+      }
+     ]
+    },
+    {
+     "id": "garden-barrier",
+     "source": "/what-we-do/improving-habitats/",
+     "look": "Two garden patches separated by a metal fence and a narrow plank.",
+     "title": "A Gap in the Fence",
+     "text": "A volunteer offers a plank for a crossing. The fence itself contains useful metal.",
+     "options": [
+      {
+       "label": "Take the plank",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox learns a quick way to shelter a companion."
+      },
+      {
+       "label": "Salvage the fence",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "Kestrel opens a gap and carries away the usable metal."
+      }
+     ]
+    }
+   ],
+   "name": "Froglife",
+   "url": "https://www.froglife.org/"
+  }
+ ],
+ "id": "2026-11-30",
+ "seed": 1770139718
+}

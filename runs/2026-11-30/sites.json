@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "californiaherps.com",
+   "name": "California Herps",
+   "url": "https://californiaherps.com/index.html",
+   "file": "runs/2026-11-30/sites/californiaherps.com.json"
+  },
+  {
+   "host": "wildlife.utah.gov",
+   "name": "Utah Species Field Guide",
+   "url": "https://wildlife.utah.gov/fieldguide",
+   "file": "runs/2026-11-30/sites/wildlife.utah.gov.json"
+  },
+  {
+   "host": "www.froglife.org",
+   "name": "Froglife",
+   "url": "https://www.froglife.org/",
+   "file": "runs/2026-11-30/sites/www.froglife.org.json"
+  }
+ ]
+}
