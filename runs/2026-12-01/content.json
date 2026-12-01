@@ -1,0 +1,1139 @@
+{
+ "title": "The Shape of a Message",
+ "swarm": {
+  "name": "The Equalizers",
+  "blurb": "A moving swarm of collectors and linked machines. It takes differences apart and feeds them toward a single common signal."
+ },
+ "arc": "The Equalizers move through sound inventories, structural patterns, and dictionaries. At first the crew thinks they are collecting sounds. In the atlas, a severed link reveals that the swarm is forcing independent patterns to agree. At the dictionaries, Wren traces the captured material to a machine meant to turn every shared meaning into one compulsory form. Wren repairs separate relays, Ox protects the lines, and Kestrel breaks the central clamp. The swarm loses its common signal and the shelters can exchange distinct messages again.",
+ "acts": [
+  {
+   "theme": "Sounds under pressure",
+   "story": {
+    "intro": "The swarm has reached a store of sound inventories. Its machines seize marks and carry them deeper inside. Wren hears several different calls coming from the same crate. Ox holds the door while Kestrel finds the seam.",
+    "chapters": [
+     {
+      "title": "A single count",
+      "text": "The collectors keep one tally and crush anything that does not fit. Wren finds intact records in the discarded parts. The swarm seems to be gathering sounds."
+     },
+     {
+      "title": "Different descriptions",
+      "text": "Two records can describe a language differently without either being scrap. Kestrel pries open a collector and finds both packed inside. The swarm is keeping what it takes, but pressing the differences flat."
+     },
+     {
+      "title": "The chosen shape",
+      "text": "The machines feed their captured parts toward a four-headed reconciler. Ox sees separate tracks converge at its feet. Each head demands one answer from a different kind of record."
+     }
+    ],
+    "bossIntro": "The Grand Reconciler clamps its four heads around a bundle of records. Wren holds up two different descriptions. Both heads turn toward her. Kestrel moves for the joint.",
+    "outro": "The heads come apart and the records spill free. Among them is a route marked by linked patterns rather than sounds. The swarm has already followed it."
+   },
+   "creatures": [
+    {
+     "id": "a1-fan",
+     "name": "Fricative Fan",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "strike"
+     ],
+     "source": "/parameters/86E80A7DA80F7F58CA76F85BACA48F86",
+     "blurb": "Its narrow jet keeps the crew away from the intake.",
+     "look": "A squat brass fan with a slit nozzle, three stubby legs, and pale blue air vanes."
+    },
+    {
+     "id": "a1-pin",
+     "name": "Coordinate Pin",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/languages",
+     "blurb": "It marks a position, then charges where the target stood.",
+     "look": "A long steel pin on two wheel feet, with a yellow glass sight and a pointed nose."
+    },
+    {
+     "id": "a1-gap",
+     "name": "Gap Detector",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/languages/nucl1302",
+     "blurb": "It steals loose parts to fill a gap in its count.",
+     "look": "A grey mechanical hound with one empty socket in its square back and a hooked muzzle."
+    },
+    {
+     "id": "a1-sentry",
+     "name": "Voicing Sentry",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/inventories/view/391",
+     "blurb": "Its rumble calls more machines. Stop it before the line fills.",
+     "look": "A round copper drum on jointed legs, with a vibrating throat and a black grille."
+    },
+    {
+     "id": "a1-miser",
+     "name": "Feature Miser",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/sources/mccloy_etal2013",
+     "blurb": "It stacks stolen parts into cover for damaged machines.",
+     "look": "A squat iron collector with a tower of blue plates and two broad gripping claws."
+    },
+    {
+     "id": "a1-blender",
+     "name": "Doculect Blender",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/faq",
+     "blurb": "Its mouths give conflicting instructions and corrupt the crew.",
+     "look": "A teal barrel with three crooked brass mouths, a turning crank, and mismatched feet."
+    },
+    {
+     "id": "a1-tie",
+     "name": "Tie-Bar Splitter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/conventions",
+     "blurb": "When damaged, its joined halves pull apart and keep fighting.",
+     "look": "Two small steel beetles joined by a thick arched bar, each with a single amber eye."
+    },
+    {
+     "id": "a1-tracer",
+     "name": "Citation Hound",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/sources",
+     "blurb": "It follows the trail of a record with its nose to the floor.",
+     "look": "A long black metal hound trailing a chain of small blank cream plates."
+    },
+    {
+     "id": "a1-roller",
+     "name": "Version Roller",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/download",
+     "blurb": "It guards itself while rolling old machines back into the fight.",
+     "look": "A heavy blue cylinder with a brass axle, clawed treads, and nested rings inside its open ends."
+    },
+    {
+     "id": "a1-valve",
+     "name": "Larynx Engine",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "cover",
+      "strike"
+     ],
+     "source": "/sources/MoisikEsling2011",
+     "blurb": "Its linked valves repair and shelter nearby machines.",
+     "look": "A bronze bellows with four rubber tubes, green valve wheels, and a wide open throat."
+    },
+    {
+     "id": "a1-auditor",
+     "name": "Inventory Auditor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "brace",
+      "strike"
+     ],
+     "source": "/languages/kore1280",
+     "blurb": "Its changing plates reflect the crew\u2019s approach.",
+     "look": "A tall slate machine with two concentric rings of square plates and a single white lens."
+    },
+    {
+     "id": "a1-reconciler",
+     "name": "Grand Reconciler",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/faq",
+     "blurb": "Four heads defend a single count. Break through its guard while it protects the other machines.",
+     "look": "A towering iron frame with four different rectangular heads, a central clamp, and layered blue shields."
+    },
+    {
+     "id": "a1-keeper",
+     "name": "Distinction Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/conventions",
+     "blurb": "It restores pieces the collectors forced together.",
+     "look": "A small ochre figure in a canvas apron carrying a tray of differently shaped metal parts."
+    },
+    {
+     "id": "a1-advocate",
+     "name": "Record Advocate",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/faq",
+     "blurb": "It shelters separate records side by side.",
+     "look": "A green walking cabinet with two open compartments and a broad folding door used as a shield."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-sample",
+     "source": "/faq",
+     "look": "A brass press above two bundles; a loose lever and a small purse lie nearby.",
+     "title": "The discard press",
+     "text": "A press will crush one bundle. A merchant offers supplies for its spare lever.",
+     "options": [
+      {
+       "label": "Save the bundle",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren uses the clean bindings to dress the crew\u2019s wounds."
+      },
+      {
+       "label": "Sell the lever",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The merchant pays for the lever. The press keeps its bundle."
+      }
+     ]
+    },
+    {
+     "id": "a1-valves",
+     "source": "/sources/MoisikEsling2011",
+     "look": "A bronze bellows with two valves, one leaking white steam.",
+     "title": "Pressure",
+     "text": "A damaged engine whistles. One valve opens a medical locker; the other vents salvage into reach.",
+     "options": [
+      {
+       "label": "Open the locker",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The locker yields dressings. The salvage drops away."
+      },
+      {
+       "label": "Catch the salvage",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew catches the brass fittings. The locker stays shut."
+      }
+     ]
+    },
+    {
+     "id": "a1-count",
+     "source": "/languages/kore1280",
+     "look": "A slate counter with two rings of square slots and loose metal pieces.",
+     "title": "Two counts",
+     "text": "A counter keeps switching between two inventories. Its loose pieces can fund repairs, or be used to learn its guard pattern.",
+     "options": [
+      {
+       "label": "Take the pieces",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The crew pockets the loose metal."
+      },
+      {
+       "label": "Study the pattern",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox learns when to brace. The loose metal disappears into the counter."
+      }
+     ]
+    },
+    {
+     "id": "a1-alarm",
+     "source": "/parameters",
+     "look": "A three-way brass gate beside a vibrating horn.",
+     "title": "The alarm",
+     "text": "A sorter cannot place the sustained alarm. One gate leads to a cache; another has a quiet place to rest.",
+     "options": [
+      {
+       "label": "Open the cache",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The cache contains a pouch of coins."
+      },
+      {
+       "label": "Open the rest gate",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren gets time to mend the crew. The cache gate closes."
+      }
+     ]
+    },
+    {
+     "id": "a1-citations",
+     "source": "/sources",
+     "look": "A small figure beneath a heap of blank plates linked by chains.",
+     "title": "Circular trail",
+     "text": "A tracer is pinned under its own trail. Pull it out quickly and the falling plates will hurt. Take the safe route and leave its payment behind.",
+     "options": [
+      {
+       "label": "Pull now",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The tracer escapes. A falling plate catches the crew."
+      },
+      {
+       "label": "Take the payment",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The crew takes the offered purse and clears a safe route slowly."
+      }
+     ]
+    },
+    {
+     "id": "a1-modifier",
+     "source": "/conventions",
+     "look": "A tray of metal hooks and dots beside a sealed blue cabinet.",
+     "title": "The extra piece",
+     "text": "A trapped keeper needs a small modifier. The same metal would fetch a price.",
+     "options": [
+      {
+       "label": "Return the piece",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The keeper shows Wren how to clear a corrupted mechanism."
+      },
+      {
+       "label": "Sell the metal",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "A trader pays for the piece. The cabinet remains sealed."
+      }
+     ]
+    }
+   ],
+   "name": "PHOIBLE",
+   "url": "https://phoible.org/"
+  },
+  {
+   "theme": "Patterns that bind",
+   "story": {
+    "intro": "The trail enters an atlas of patterns. Machines here arrange cargo, people and actions into rigid lines. Ox takes the front. Kestrel watches the joints between the lines.",
+    "chapters": [
+     {
+      "title": "Order of work",
+      "text": "Marshals put each thing in a fixed place before they let it move. The crew first takes this for another collection. Wren finds the same signal running through several unrelated machines."
+     },
+     {
+      "title": "The turn",
+      "text": "Kestrel cuts a link between two machines. Both continue working on their own. The swarm is not merely collecting patterns. It is forcing them to agree, even when they need not."
+     },
+     {
+      "title": "A false pairing",
+      "text": "The signal leads toward a machine that couples whole sets of movements. Ox holds one line still while Wren traces the other. Separate controls can interrupt its grip."
+     }
+    ],
+    "bossIntro": "The Grand Correlator joins two turning frames. Each pulls the other out of reach. Kestrel drives her crowbar into the coupling while Ox braces against the sweep.",
+    "outro": "The coupling breaks. The two frames keep turning at their own speeds. In the wreckage, Wren finds a route to a place where different forms share meanings. The swarm has taken that route too."
+   },
+   "creatures": [
+    {
+     "id": "a2-tuner",
+     "name": "Tone Tuner",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/chapter/13",
+     "blurb": "Its pulse interrupts the crew at regular intervals.",
+     "look": "A copper tuning fork on three wheels, with a blue resonator and a swinging striker."
+    },
+    {
+     "id": "a2-leech",
+     "name": "Affix Leech",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/feature/51A",
+     "blurb": "It clings to equipment and pulls away useful scrap.",
+     "look": "A flexible black metal ribbon with suction cups, a gold jaw, and a curled tail."
+    },
+    {
+     "id": "a2-hook",
+     "name": "Oblique Hook",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/chapter/123",
+     "blurb": "It swings in from the side on a wound cable.",
+     "look": "A long grey crane arm on a single wheel, tipped with a broad orange hook."
+    },
+    {
+     "id": "a2-marshal",
+     "name": "Order Marshal",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/chapter/82",
+     "blurb": "It protects wounded machines while arranging them in line.",
+     "look": "A tall blue tin figure with a rectangular shield, three jointed arms, and a square helmet."
+    },
+    {
+     "id": "a2-splicer",
+     "name": "Plurality Splicer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/feature/33A",
+     "blurb": "It makes copies until the crew interrupts it.",
+     "look": "A green box on six thin legs, feeding blank metal plates through a toothed slot."
+    },
+    {
+     "id": "a2-pruner",
+     "name": "Genealogy Pruner",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/languoid/genealogy",
+     "blurb": "It cuts intermediate joints and leaves the crew entangled.",
+     "look": "A leafless black metal tree with shears at its branch tips and copper roots."
+    },
+    {
+     "id": "a2-hound",
+     "name": "Alias Hound",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/languoid",
+     "blurb": "It splits its pursuit when damaged.",
+     "look": "A lean steel dog with two hinged heads, a blue collar, and four narrow wheel feet."
+    },
+    {
+     "id": "a2-chaser",
+     "name": "Reference Chaser",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/refdb",
+     "blurb": "Its chain trails behind as it winds up a charge.",
+     "look": "A brass wheel with a forward spike and a chain of blank ivory plates."
+    },
+    {
+     "id": "a2-collector",
+     "name": "Sample Collector",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "strike"
+     ],
+     "source": "/languoid/samples/100",
+     "blurb": "It calls replacements and shields a damaged ally.",
+     "look": "A broad wheeled cart with a circular cage, a counting arm, and stacked yellow discs."
+    },
+    {
+     "id": "a2-coupler",
+     "name": "Clause Coupler",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/chapter/96",
+     "blurb": "It coils around a wounded ally while guarding itself.",
+     "look": "Two long green metal coils joined by a central square clasp and tipped with flat shields."
+    },
+    {
+     "id": "a2-roller",
+     "name": "Rollback Roller",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "brace",
+      "strike"
+     ],
+     "source": "/download",
+     "blurb": "It restores damaged machines while protecting its own casing.",
+     "look": "A wide iron roller with blue nested rings, two repair claws, and a squat treaded base."
+    },
+    {
+     "id": "a2-correlator",
+     "name": "Grand Correlator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "brace"
+     ],
+     "source": "/chapter/95",
+     "blurb": "Its linked frames summon support and sweep the crew. Break its guard and deal with the machines it calls.",
+     "look": "A towering twin-wheel engine with a thick central coupling, four sweeping arms, and dark green armor."
+    },
+    {
+     "id": "a2-steward",
+     "name": "Sample Steward",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/languoid/samples/100",
+     "blurb": "It carries decoys and shelters wounded companions.",
+     "look": "A short figure in a tan coat holding a round shield and a bundle of blank wooden discs."
+    },
+    {
+     "id": "a2-tender",
+     "name": "Branch Tender",
+     "tier": "ally",
+     "bodyPlan": "plant",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/languoid/genealogy",
+     "blurb": "It saves discarded joints and repairs the crew.",
+     "look": "A small bronze sapling with flexible jointed branches, green cloth wraps, and a tool pouch."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-quota",
+     "source": "/languoid/samples/100",
+     "look": "A cage of yellow discs beside a small tool and an empty slot.",
+     "title": "The hundredth piece",
+     "text": "A collector wants the crew\u2019s tool to complete its count. A decoy will satisfy it, but a trader wants that decoy too.",
+     "options": [
+      {
+       "label": "Give the decoy",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The steward teaches Ox a better way to cover an ally."
+      },
+      {
+       "label": "Sell the decoy",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The trader pays. The collector takes the tool and rolls away."
+      }
+     ]
+    },
+    {
+     "id": "a2-cart",
+     "source": "/chapter/82",
+     "look": "A small cart, a driver-shaped machine, and three loose wooden blocks.",
+     "title": "Out of order",
+     "text": "A stalled cart blocks a supply route. Move the heavy cart for its cargo, or rearrange the blocks and let its driver through.",
+     "options": [
+      {
+       "label": "Move the cart",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew clears the route, but strains under the weight."
+      },
+      {
+       "label": "Help the driver",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The driver pays for the help and takes the cart through."
+      }
+     ]
+    },
+    {
+     "id": "a2-crates",
+     "source": "/feature/33A",
+     "look": "A storeroom packed with identical grey crates and one brass key.",
+     "title": "One original",
+     "text": "A multiplying tag has filled the room with empty crates. The crew can use the time to find the key or salvage the copies.",
+     "options": [
+      {
+       "label": "Find the key",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The original holds medical supplies. The copies vanish."
+      },
+      {
+       "label": "Salvage copies",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew sells the copied metal before it vanishes."
+      }
+     ]
+    },
+    {
+     "id": "a2-lift",
+     "source": "/chapter/95",
+     "look": "Two linked wheels turn in opposite directions beside a suspended lift.",
+     "title": "Opposing wheels",
+     "text": "A lift is stuck between floors. One wheel releases a supply crate; the other gives access to its control mechanism.",
+     "options": [
+      {
+       "label": "Release the crate",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "A trader buys the crate\u2019s spare fittings."
+      },
+      {
+       "label": "Study the control",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "Kestrel learns how to interrupt a mechanism. The crate drops out of reach."
+      }
+     ]
+    },
+    {
+     "id": "a2-branch",
+     "source": "/languoid/genealogy",
+     "look": "A narrow bridge made from a jointed branch spans a dark gap.",
+     "title": "The discarded joint",
+     "text": "A pruner is returning for the branch that makes a bridge. Cross now through its blades, or pay a steward to hold them.",
+     "options": [
+      {
+       "label": "Cross now",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew makes it over, with cuts from the shears."
+      },
+      {
+       "label": "Pay the steward",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The steward holds the blades until everyone is across."
+      }
+     ]
+    },
+    {
+     "id": "a2-version",
+     "source": "/download",
+     "look": "A blue cylinder beside two routes through a dark machine room.",
+     "title": "Old release",
+     "text": "An older mechanism can open a route to a rest station or a store of useful parts. It has power for one trip.",
+     "options": [
+      {
+       "label": "Choose the rest station",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren repairs the crew in the quiet room."
+      },
+      {
+       "label": "Choose the parts store",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The crew gathers saleable fittings. The rest station stays closed."
+      }
+     ]
+    }
+   ],
+   "name": "World Atlas of Language Structures",
+   "url": "https://wals.info/"
+  },
+  {
+   "theme": "Shared meaning, separate voices",
+   "story": {
+    "intro": "The swarm reaches a network of dictionaries. Shelters can no longer send warnings without their messages being replaced. Wren repairs a relay. Ox keeps its exposed cables safe.",
+    "chapters": [
+     {
+      "title": "Messages crossed",
+      "text": "Different forms can point to a shared meaning. The swarm treats that as a reason to replace one with another. Kestrel finds warnings arriving at the wrong shelters."
+     },
+     {
+      "title": "The intended silence",
+      "text": "The captured sounds and coupled patterns feed a machine at the center. Wren traces its output: one compulsory form for every shared meaning. The swarm wants every message to come out the same."
+     },
+     {
+      "title": "Keep both",
+      "text": "The crew separates the relay lines and sends both warnings along their own routes. The shelters answer in their own ways. Ox carries the spare cable toward the central machine."
+     }
+    ],
+    "bossIntro": "The Universal Counterpart reaches for the separate relay lines. Its armored limbs call more machines and sweep the floor. Kestrel goes for the connections. Wren keeps the lines apart, and Ox holds the opening.",
+    "outro": "The central clamp breaks. The swarm loses its common signal, and the relays carry different messages again. Wren checks the replies. Ox gathers the cable. Kestrel keeps one broken clamp; it may be useful later."
+   },
+   "creatures": [
+    {
+     "id": "a3-mite",
+     "name": "Supplement Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/sources/toller1921",
+     "blurb": "It divides into smaller attachments when damaged.",
+     "look": "A cluster of tiny bronze beetles with square shells and pale blue gripping legs."
+    },
+    {
+     "id": "a3-leech",
+     "name": "Citation Leech",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/sources",
+     "blurb": "It fastens to tools and steals loose fittings.",
+     "look": "A narrow black segmented ribbon with a circular brass mouth and tiny hooked feet."
+    },
+    {
+     "id": "a3-hound",
+     "name": "Counterpart Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/values",
+     "blurb": "It charges anything it takes for the same target.",
+     "look": "A low grey metal hound with a wide forked nose and mismatched round ears."
+    },
+    {
+     "id": "a3-tagger",
+     "name": "Identity Tagger",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/contributions",
+     "blurb": "It calls reinforcements when its tags do not hold.",
+     "look": "A squat yellow stamping machine with four legs, a heavy square jaw, and a stack of blank discs."
+    },
+    {
+     "id": "a3-warden",
+     "name": "Chapter Warden",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/chapters",
+     "blurb": "It shelters wounded machines at the boundary.",
+     "look": "A tall dark teal figure with a hinged rectangular shield and three square compartments across its chest."
+    },
+    {
+     "id": "a3-auditor",
+     "name": "Role Auditor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/contributors",
+     "blurb": "Its linked approval drones separate under pressure.",
+     "look": "Three small cream cubes linked by bronze rods, each with a single circular eye and thin legs."
+    },
+    {
+     "id": "a3-graft",
+     "name": "Dataset Graft",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/providers",
+     "blurb": "It repairs nearby machines through its branching arms.",
+     "look": "A dark green mechanical vine with copper joints, four clamp leaves, and a round repair nozzle."
+    },
+    {
+     "id": "a3-echo",
+     "name": "Echo Engine",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/contributions/168",
+     "blurb": "It repeats the crew\u2019s actions through a replacement signal.",
+     "look": "A blue horn on a wheeled drum, with a silver diaphragm and two swiveling listening dishes."
+    },
+    {
+     "id": "a3-spider",
+     "name": "Concordance Spider",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "brace",
+      "strike"
+     ],
+     "source": "/contributions/188",
+     "blurb": "It repairs its group and braces behind its anchor lines.",
+     "look": "A large iron spider with four taut cable anchors, a cream oval body, and a cluster of repair claws."
+    },
+    {
+     "id": "a3-bridge",
+     "name": "Bridge Maker",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "strike"
+     ],
+     "source": "/contributions/180",
+     "blurb": "It sends scouts across its bridge and shields damaged allies.",
+     "look": "A long bronze centipede carrying folded green bridge sections on its segmented back."
+    },
+    {
+     "id": "a3-ram",
+     "name": "Dictionary Ram",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach",
+      "strike"
+     ],
+     "source": "/contributions/185",
+     "blurb": "Its charge punishes exposed targets and its horns break shields.",
+     "look": "A massive slate ram with curled brass horns, square armor compartments, and heavy wheel hooves."
+    },
+    {
+     "id": "a3-counterpart",
+     "name": "Universal Counterpart",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "breach"
+     ],
+     "source": "/values",
+     "blurb": "It calls borrowed limbs, sweeps the crew, and breaks shields. Its clamp joins the separate relay lines into one signal.",
+     "look": "A vast black and gold clamp on six jointed legs, with mismatched mechanical arms and two broad sweeping blades."
+    },
+    {
+     "id": "a3-keeper",
+     "name": "Counterpart Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/values",
+     "blurb": "It joins routes without forcing their cargo to match.",
+     "look": "A small ochre figure with two differently shaped shields joined by a flexible blue cable."
+    },
+    {
+     "id": "a3-gardener",
+     "name": "Chapter Gardener",
+     "tier": "ally",
+     "bodyPlan": "plant",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/parameters",
+     "blurb": "It tends a mixed refuge and shares its supplies.",
+     "look": "A green walking shrub in a canvas apron, carrying a basket of bandages and round fruit."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-cache",
+     "source": "/parameters",
+     "look": "A basket of food caught between two tall blue metal gates.",
+     "title": "Shared cache",
+     "text": "Wardens have seized a cache that fits two categories. A trader offers to buy it; a shelter needs its food.",
+     "options": [
+      {
+       "label": "Feed the shelter",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "The shelter shares a meal and dressings with the crew."
+      },
+      {
+       "label": "Sell the cache",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The trader pays. The shelter must find another meal."
+      }
+     ]
+    },
+    {
+     "id": "a3-relay",
+     "source": "/values",
+     "look": "Two small shelters joined by a damaged forked cable and a brass switch.",
+     "title": "Two warnings",
+     "text": "A relay sends each shelter\u2019s warning to the wrong place. Repair it for the keeper, or salvage its spare parts.",
+     "options": [
+      {
+       "label": "Repair the relay",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The keeper teaches Wren how to clear a bad signal."
+      },
+      {
+       "label": "Salvage the spares",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew sells the spares. The keeper starts a slower repair."
+      }
+     ]
+    },
+    {
+     "id": "a3-bundle",
+     "source": "/sources",
+     "look": "A bundle of blank cream plates rolls down a sloping tunnel.",
+     "title": "Runaway bundle",
+     "text": "A conservator\u2019s source bundle is rolling toward a drop. Catching it now means a hard fall; a longer route costs a toll.",
+     "options": [
+      {
+       "label": "Catch it now",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The bundle is saved, but the crew tumbles after it."
+      },
+      {
+       "label": "Pay for the lift",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The lift reaches the bundle before it falls."
+      }
+     ]
+    },
+    {
+     "id": "a3-loop",
+     "source": "/contributors",
+     "look": "Three small metal figures surround a desk with a single lever.",
+     "title": "Approval loop",
+     "text": "Two drones keep asking each other to approve a repair. A third offers either its emergency medical kit or its purse to end the loop.",
+     "options": [
+      {
+       "label": "Take the kit",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew pulls the lever and uses the kit."
+      },
+      {
+       "label": "Take the purse",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew pulls the lever and pockets the payment."
+      }
+     ]
+    },
+    {
+     "id": "a3-crossing",
+     "source": "/sources/magnien1985",
+     "look": "Two paired doorways and two wooden supply crates on a tiled floor.",
+     "title": "Crossed crates",
+     "text": "Each crossing swaps the crates. One contains bandages; the other has spare fittings. There is time to recover one.",
+     "options": [
+      {
+       "label": "Recover bandages",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren uses the bandages. The other crate passes out of reach."
+      },
+      {
+       "label": "Recover fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The fittings sell well. The bandage crate passes out of reach."
+      }
+     ]
+    },
+    {
+     "id": "a3-route",
+     "source": "/sources/toller1921",
+     "look": "A winding path of blue tiles with extra bronze tiles laid over it.",
+     "title": "Added turns",
+     "text": "A mite has added turns to a safe route. Study its changes for a useful technique, or sell the loose metal.",
+     "options": [
+      {
+       "label": "Study the route",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel learns where to break a guard. The mite reclaims the metal."
+      },
+      {
+       "label": "Sell the metal",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew lifts the loose tiles and sells them."
+      }
+     ]
+    }
+   ],
+   "name": "Intercontinental Dictionary Series",
+   "url": "https://ids.clld.org/"
+  }
+ ],
+ "id": "2026-12-01",
+ "seed": 1344808498
+}

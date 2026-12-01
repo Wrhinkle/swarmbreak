@@ -1,0 +1,50 @@
+{
+  "thread": "Follow language from the sounds and gestures that shape it, through the patterns that arrange words, to the many languages and communities that carry them. The swarm can become a click consonant, a curling handshape, or a sentence assembled in an unfamiliar order.",
+  "candidates": [
+    {
+      "name": "PHOIBLE",
+      "url": "https://phoible.org/",
+      "why": "Thousands of language sound inventories, from clicks and ejectives to vowels, offer a menagerie of contrasting shapes and articulations."
+    },
+    {
+      "name": "World Atlas of Language Structures",
+      "url": "https://wals.info/",
+      "why": "Chapters on sound systems, word order, grammar and sign languages turn the patterns that hold language together into creatures with surprising rules."
+    },
+    {
+      "name": "Atlas of Pidgin and Creole Language Structures",
+      "url": "https://apics-online.info/",
+      "why": "Language surveys, example sentences and features reveal inventive combinations of sounds, words and grammatical patterns across the world."
+    },
+    {
+      "name": "Sign Language Dictionary",
+      "url": "https://www.sldictionary.org/",
+      "why": "Handshapes, body locations, movements and ways to write signed languages suggest expressive creatures made from gesture."
+    },
+    {
+      "name": "Intercontinental Dictionary Series",
+      "url": "https://ids.clld.org/",
+      "why": "Themed wordlists and cross-language entries let creatures take on many different names for animals, landscapes, actions and everyday things."
+    },
+    {
+      "name": "Documentation of Endangered Languages",
+      "url": "https://dobes.mpi.nl/",
+      "why": "Language documentation projects from many regions contain stories, vocabulary and accounts of how communities speak and pass on knowledge."
+    },
+    {
+      "name": "Glottolog",
+      "url": "https://glottolog.org/",
+      "why": "Languages, dialects and branching language families offer a sprawling family tree of names and connections for the swarm to explore."
+    },
+    {
+      "name": "Endangered Language Alliance",
+      "url": "https://www.elalliance.org/",
+      "why": "Community language projects, recordings and profiles introduce voices and traditions from many language communities in New York and beyond."
+    },
+    {
+      "name": "Lexibank",
+      "url": "https://lexibank.clld.org/",
+      "why": "Millions of words grouped by language and concept invite the swarm to compare the many shapes a single idea can take."
+    }
+  ]
+}

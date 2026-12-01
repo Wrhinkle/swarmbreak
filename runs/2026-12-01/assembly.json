@@ -1,0 +1,31 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [["a1-fan"], ["a1-pin"], ["a1-gap"], ["a1-fan", "a1-gap"], ["a1-pin", "a1-gap"], ["a1-fan", "a1-pin"]],
+        "mid": [["a1-sentry"], ["a1-miser", "a1-gap"], ["a1-blender", "a1-fan"], ["a1-tie"], ["a1-tracer"], ["a1-pin", "a1-fan"]],
+        "late": [["a1-miser", "a1-pin", "a1-gap"], ["a1-sentry", "a1-fan"], ["a1-blender", "a1-pin"], ["a1-tie", "a1-gap"], ["a1-tracer", "a1-fan"], ["a1-miser", "a1-tracer"]]
+      },
+      "elites": [{"id": "a1-roller", "reward": "a1-keeper"}, {"id": "a1-valve", "reward": "a1-advocate"}, {"id": "a1-auditor", "reward": "a1-keeper"}, {"id": "a1-auditor", "reward": "a1-keeper"}],
+      "shop": ["breach", "sweep", "patch", "brace", "purge", "jam", "finish", "strike+"]
+    },
+    {
+      "packs": {
+        "early": [["a2-tuner"], ["a2-leech"], ["a2-hook"], ["a2-tuner", "a2-leech"], ["a2-hook", "a2-leech"], ["a2-tuner", "a2-hook"]],
+        "mid": [["a2-marshal", "a2-leech"], ["a2-splicer"], ["a2-pruner", "a2-hook"], ["a2-hound"], ["a2-chaser"], ["a2-tuner", "a2-hook"]],
+        "late": [["a2-marshal", "a2-hook", "a2-leech"], ["a2-splicer", "a2-tuner"], ["a2-pruner", "a2-leech"], ["a2-hound", "a2-hook"], ["a2-chaser", "a2-tuner"], ["a2-marshal", "a2-chaser"]]
+      },
+      "elites": [{"id": "a2-collector", "reward": "a2-tender"}, {"id": "a2-coupler", "reward": "a2-steward"}, {"id": "a2-roller", "reward": "a2-tender"}, {"id": "a2-coupler", "reward": "a2-steward"}],
+      "shop": ["breach", "sweep", "patch+", "cover", "purge", "jam", "finish", "strike+"]
+    },
+    {
+      "packs": {
+        "early": [["a3-mite"], ["a3-leech"], ["a3-hound"], ["a3-mite", "a3-leech"], ["a3-hound", "a3-leech"], ["a3-mite", "a3-hound"]],
+        "mid": [["a3-tagger"], ["a3-warden", "a3-leech"], ["a3-auditor"], ["a3-graft", "a3-hound"], ["a3-echo"], ["a3-hound", "a3-leech"]],
+        "late": [["a3-warden", "a3-hound", "a3-leech"], ["a3-tagger", "a3-mite"], ["a3-auditor", "a3-leech"], ["a3-graft", "a3-hound"], ["a3-echo", "a3-mite"], ["a3-warden", "a3-echo"]]
+      },
+      "elites": [{"id": "a3-spider", "reward": "a3-gardener"}, {"id": "a3-bridge", "reward": "a3-keeper"}, {"id": "a3-ram", "reward": "a3-gardener"}, {"id": "a3-spider", "reward": "a3-gardener"}],
+      "shop": ["breach", "sweep", "patch+", "triage", "jam", "finish", "corrupt", "strike+"]
+    }
+  ]
+}

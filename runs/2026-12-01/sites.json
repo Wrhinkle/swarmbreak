@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "phoible.org",
+   "name": "PHOIBLE",
+   "url": "https://phoible.org/",
+   "file": "runs/2026-12-01/sites/phoible.org.json"
+  },
+  {
+   "host": "wals.info",
+   "name": "World Atlas of Language Structures",
+   "url": "https://wals.info/",
+   "file": "runs/2026-12-01/sites/wals.info.json"
+  },
+  {
+   "host": "ids.clld.org",
+   "name": "Intercontinental Dictionary Series",
+   "url": "https://ids.clld.org/",
+   "file": "runs/2026-12-01/sites/ids.clld.org.json"
+  }
+ ]
+}

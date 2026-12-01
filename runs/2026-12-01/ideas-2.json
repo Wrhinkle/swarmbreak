@@ -1,0 +1,236 @@
+{
+  "reading": "The World Atlas of Language Structures is a comparative linguistic atlas: it gathers descriptions of languages into mapped phonological, grammatical and lexical features, supported by chapters and references. It cares about cross-linguistic diversity, geographical distribution, genealogy, careful definitions, sources and sampling; its classifications and maps are representations rather than the languages themselves. Its vocabulary includes feature values, languoids, families, genera, samples, tone, case, word order and relativization. What makes it distinctive is the way a single structural question can be compared across many languages and then cross-referenced with another feature, a location and the descriptive work behind a datapoint. The crawl also shows a finished publication with separately curated data and released versions.",
+  "enemies": [
+    {
+      "idea": "Value Sorters paint everything they catch one of a feature’s allowed colours, then herd matching objects together regardless of what they are.",
+      "source": "/feature",
+      "why": "A crew can trick them with a colour swap or weaponize their sorting instinct."
+    },
+    {
+      "idea": "A Tone Tuner patrols on a rising pitch; a falling note reverses its route, while a steady note makes it clamp onto the nearest sound source.",
+      "source": "/chapter/13",
+      "why": "Movement becomes a musical puzzle that the crew can hear before seeing it."
+    },
+    {
+      "idea": "Subject-Verb Marshals arrest whoever acts before being designated the subject, rearranging combatants into a compulsory queue.",
+      "source": "/chapter/82",
+      "why": "The crew can interrupt the imposed order to free an ally or misdirect a charge."
+    },
+    {
+      "idea": "Object-Verb Grabbers seize the target first and only then wind up an action, leaving a brief chance to swap what they are holding.",
+      "source": "/feature/83A",
+      "why": "Their grammar telegraphs attacks and invites improvised bait."
+    },
+    {
+      "idea": "Triple-Order Looms drag a subject, object and action into three marked positions; once all are occupied, the action fires whether intended or not.",
+      "source": "/feature/81A",
+      "why": "A moving spatial puzzle turns an enemy attack into a tool."
+    },
+    {
+      "idea": "Plurality Splicers attach a multiplying tag to a single loose object, spawning clattering duplicates until the tag is removed.",
+      "source": "/feature/33A",
+      "why": "Harmless clutter can become cover, a hazard or a swarm of decoys."
+    },
+    {
+      "idea": "Case Counters assign every intruder a numbered role and change their restraints when that role changes.",
+      "source": "/feature/49A",
+      "why": "Changing jobs mid-fight can break a restraint or give it to a machine."
+    },
+    {
+      "idea": "Affix Leeches clamp onto the front or back of equipment; the end they occupy determines which way the equipment pulls its carrier.",
+      "source": "/feature/51A",
+      "why": "Position matters more than brute force and tools can be repurposed."
+    },
+    {
+      "idea": "Relative-Clause Tethers latch onto a noun-marked target and trail a dependent machine behind it, pulling both around corners.",
+      "source": "/valuesets/90C-abu",
+      "why": "Cutting or redirecting the trailing clause changes the fight’s geometry."
+    },
+    {
+      "idea": "Negation Twins refuse to stop a mechanism with just one denial; two must signal together to cancel an action.",
+      "source": "/valuesets/144K-abu",
+      "why": "A pair-based timing challenge lets a crew turn cancellation against the swarm."
+    },
+    {
+      "idea": "Genealogy Pruners compress a branching classification into a few hard joints and cut away anything that will not fit their abbreviated tree.",
+      "source": "/languoid/genealogy",
+      "why": "The omitted intermediate branches become unexpected escape routes."
+    },
+    {
+      "idea": "Sample Collectors sweep a territory for exactly one hundred specimens, replacing captured items whenever the quota is disturbed.",
+      "source": "/languoid/samples/100",
+      "why": "Adding an extra decoy forces a collector to release something else."
+    },
+    {
+      "idea": "The Two-Hundred Surveyor shadows the smaller collector and insists its larger sample is the only complete patrol.",
+      "source": "/languoid/samples/200",
+      "why": "Rival quotas can be played against each other."
+    },
+    {
+      "idea": "Reference Chasers will only seize a target if they can drag a cited source along behind it; severing the chain makes them halt to reconnect it.",
+      "source": "/refdb",
+      "why": "A trailing evidence chain gives the crew a clear tactical weak point."
+    },
+    {
+      "idea": "The Version Roller stamps everything it crosses with an old release and rolls back recent repairs to match its archived pattern.",
+      "source": "/download",
+      "why": "A moving rollback zone creates a race to protect repaired equipment."
+    },
+    {
+      "idea": "The Correlation Engine pairs object-verb order with adposition-noun order and forces nearby mechanisms to move in coupled directions.",
+      "source": "/chapter/95",
+      "why": "A crew can move one mechanism to manipulate another at a distance."
+    },
+    {
+      "idea": "The Clause Coupler ties the order of an object and action to the position of a noun and its relative clause, binding two unrelated machines into one rhythm.",
+      "source": "/chapter/96",
+      "why": "Breaking the rhythm frees one machine but may accelerate the other."
+    },
+    {
+      "idea": "Oblique Hooks fish for anything standing beside rather than in the path of a machine, attaching it as an extra dependent.",
+      "source": "/chapter/123",
+      "why": "Safe-looking flanks become dangerous and provide a way to snag enemy machinery."
+    },
+    {
+      "idea": "A Location Pincher grabs a coordinate and drags the surrounding floor toward that point, leaving the actual survey marker exposed.",
+      "source": "/languoid/lect/wals_code_abu",
+      "why": "The crew can use shifting terrain while separating a map point from what it represents."
+    },
+    {
+      "idea": "Alternative-Name Hounds track every label attached to a target and split into pursuit packs when given several aliases.",
+      "source": "/languoid",
+      "why": "Aliases become tactical distractions rather than a simple password."
+    },
+    {
+      "idea": "The Subordinator coils around a clause-shaped gate and moves the gate only after its leading condition has been satisfied.",
+      "source": "/valuesets/94A-abu",
+      "why": "A fight doubles as a sequence puzzle with a visible prerequisite."
+    },
+    {
+      "idea": "The Classification Crate stacks smaller containers into ever larger families and refuses to release cargo until its nesting is undone.",
+      "source": "/refdb/record/Ruhlen-1987",
+      "why": "A rescue becomes a rapid unstacking puzzle under pressure."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A source-keeper carries descriptive records in a shielded satchel and can trace a suspect value back to its evidence.",
+      "source": "/",
+      "why": "It helps the crew distinguish a swarm invention from documented material."
+    },
+    {
+      "idea": "A sample steward hides spare markers outside the collectors’ quota and can lure them away by offering replacements.",
+      "source": "/languoid/samples/100",
+      "why": "Its decoys exploit the enemies’ own counting rules."
+    },
+    {
+      "idea": "A version custodian preserves several released snapshots and can restore a damaged mechanism to a chosen earlier state.",
+      "source": "/download",
+      "why": "Recovery offers a meaningful choice because each snapshot can lack later repairs."
+    },
+    {
+      "idea": "An alias guide remembers alternative names and can lead the crew around a hound by changing which label it follows.",
+      "source": "/languoid",
+      "why": "A site-specific knowledge ally creates a nonviolent route through pursuit."
+    },
+    {
+      "idea": "A branch tender keeps the intermediate joints that the genealogy pruners discard, building flexible bridges from them.",
+      "source": "/languoid/genealogy",
+      "why": "What the rigid classification left out becomes a route to safety."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Atlas Compiler is a many-armed survey machine that combines feature values, coordinates and family branches into a single compulsory classification; its armour falls away when the crew breaks the links between its conflicting measurements.",
+      "source": "/chapter/s1",
+      "why": "The final battle brings the atlas’s maps, samples, sources and categories together as interacting systems."
+    },
+    {
+      "idea": "The Grand Correlator joins two feature maps at a time and makes the entire arena obey their supposed relationship; exposing an independent mechanism makes its coupled attacks desynchronize.",
+      "source": "/chapter/95",
+      "why": "The site’s comparative method becomes a changing arena with a discoverable counterplay."
+    },
+    {
+      "idea": "The Finished Edition freezes everything in the shape of its last release, while loose corrections circle outside its armour; the crew must bring those corrections to the core without letting the rollback field erase them.",
+      "source": "/contact",
+      "why": "The tension between a finished publication and continuing data curation becomes a multi-stage encounter."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A collector has 99 marked objects and mistakes the crew’s spare tool for the last one; trading a decoy saves it.",
+      "source": "/languoid/samples/100",
+      "why": "A small negotiation uses the quota as a predictable rule."
+    },
+    {
+      "idea": "Two sample machines dispute whether a shared object belongs in the smaller or larger survey, blocking a passage while they recount.",
+      "source": "/languoid/samples/200",
+      "why": "The crew can settle the count or slip past during a recount."
+    },
+    {
+      "idea": "A pitch-sensitive gate alternates between opening on a rise and closing on a fall while a damaged tuner hums nearby.",
+      "source": "/chapter/13",
+      "why": "The crew can change the tune or move the tuner."
+    },
+    {
+      "idea": "A marshal has queued a cart, its driver and its motion in the wrong order; the cart will not move until the crew rearranges the tokens.",
+      "source": "/chapter/82",
+      "why": "A compact word-order problem has an immediate practical reward."
+    },
+    {
+      "idea": "A loose plurality tag has filled a storeroom with copies of one empty crate; the original contains the key to shutting the tag down.",
+      "source": "/feature/33A",
+      "why": "The crew must find the original among useful but obstructive duplicates."
+    },
+    {
+      "idea": "Two linked mechanisms operate in opposite orders, trapping a supply lift between floors; turning either one affects the other.",
+      "source": "/chapter/95",
+      "why": "A relationship between features becomes a cooperative repair."
+    },
+    {
+      "idea": "A source chain leads to a crate containing two volumes; the second volume holds a counterweight needed to open the first.",
+      "source": "/refdb/record/Grimes-2000",
+      "why": "The reference’s two-volume detail makes a physical puzzle."
+    },
+    {
+      "idea": "A pruner has discarded a small intermediate branch that now bridges a gap; it is returning to reclaim the piece.",
+      "source": "/languoid/genealogy",
+      "why": "The crew must cross or protect the bridge before it is cut."
+    },
+    {
+      "idea": "A frozen mechanism accepts an older release, but the restored version routes power through a different corridor.",
+      "source": "/download",
+      "why": "The crew chooses when and where to restore power."
+    },
+    {
+      "idea": "A name hound is circling three signs for the same destination; moving one sign draws a pursuit pack away.",
+      "source": "/languoid",
+      "why": "Alternative names offer a concrete stealth trick."
+    },
+    {
+      "idea": "An affix leech has attached to the rear of a supply sled, pulling it backwards toward a sorter.",
+      "source": "/feature/51A",
+      "why": "Moving the leech to the other end changes the rescue problem."
+    },
+    {
+      "idea": "Two negation twins are trying to halt a lift in unison; separating their signals lets the lift complete one trip.",
+      "source": "/valuesets/144K-abu",
+      "why": "A short timing challenge rewards observation."
+    },
+    {
+      "idea": "A map marker has drifted away from its coordinate and a location pincher is tugging the floor after it.",
+      "source": "/languoid/lect/wals_code_abu",
+      "why": "Returning the marker stabilizes a path without treating the marker as the place itself."
+    },
+    {
+      "idea": "A source-keeper asks the crew to retrieve a description of complex sentences from a machine that has knotted its own transport cables into dependencies.",
+      "source": "/refdb/record/Berry-1995a",
+      "why": "The subject of the source suggests a tactile rescue puzzle."
+    },
+    {
+      "idea": "A relative-clause tether has attached a trailing cart to a supply crate; the cart swings into the doorway whenever the crate moves.",
+      "source": "/valuesets/90A-abu",
+      "why": "The crew can use or sever the dependency to clear the route."
+    }
+  ]
+}

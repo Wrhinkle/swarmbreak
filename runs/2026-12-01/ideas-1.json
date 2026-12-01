@@ -1,0 +1,256 @@
+{
+  "reading": "PHOIBLE gathers cross-linguistic phonological inventories from documents and databases into a searchable sample. It cares about preserving distinctions, tracing each inventory to its sources and contributors, and making different descriptions comparable without pretending they are identical. Its vocabulary includes segments, consonants, vowels, tones, features, doculects, inventories, glottocodes, macroareas, diacritics and phonetic notation. What distinguishes it is the tension between a shared notation and many locally specific analyses: a single language can have several inventories with different counts, and the conventions make room for sounds and distinctions beyond the standard IPA. The crawl spans individual segments and inventories, geographic and bibliographic records, contributing databases, editorial decisions and downloadable versions.",
+  "enemies": [
+    {
+      "idea": "The Impossible Articulator patrols the shaded parts of an inventory, folding corridors into shapes its own chart declares impossible. Its safe route changes when it switches from pulmonic to non-pulmonic machinery.",
+      "source": "/inventories/view/4",
+      "why": "A map of impossible positions becomes an adversary with readable safe spaces."
+    },
+    {
+      "idea": "Twin voicing sentries travel in pairs; the right-hand machine broadcasts a rumbling call that wakes dormant units, while its silent partner blocks anyone trying to reach it.",
+      "source": "/inventories/view/391",
+      "why": "The chart’s paired consonants create a small positional puzzle."
+    },
+    {
+      "idea": "The Splitter clamps tie bars onto two unrelated machines and makes them attack as a single double articulation; breaking the bar releases two weaker opponents.",
+      "source": "/conventions",
+      "why": "A notational device becomes a visible, breakable tactical bond."
+    },
+    {
+      "idea": "A diacritic mill sticks modifiers onto passing drones in the wrong order, giving each a different attack until a crew reverses the sequence.",
+      "source": "/conventions",
+      "why": "Ordering matters mechanically, and the machines telegraph their combinations."
+    },
+    {
+      "idea": "The Margin Keeper hunts sounds labeled marginal and pushes them to the edge of the room, taking anything nearby along with them.",
+      "source": "/conventions",
+      "why": "A scholarly qualification turns into a literal moving boundary."
+    },
+    {
+      "idea": "A random-sampling harvester insists on keeping one inventory per code, compressing every other local description into an armored discard cube.",
+      "source": "/faq",
+      "why": "A useful sampling choice becomes a ruthless sorting machine with rescuable cargo."
+    },
+    {
+      "idea": "The Doculect Blender fuses descriptions from different varieties into a many-mouthed drone; each mouth gives a conflicting direction until separated.",
+      "source": "/faq",
+      "why": "The complication of combined doculects drives a disorienting encounter."
+    },
+    {
+      "idea": "A coordinate surveyor drops pins on moving crew members, then fires at the locations they occupied when it first measured them.",
+      "source": "/languages",
+      "why": "Latitude and longitude create a fair, movement-based threat."
+    },
+    {
+      "idea": "The Segment Sorter classifies footsteps as consonant, vowel or tone and shuts a different gate for each; a misclassification brings down its grabbing arms.",
+      "source": "/parameters",
+      "why": "An abstract three-way classification turns movement and sound into a puzzle."
+    },
+    {
+      "idea": "The Citation Hound follows chains of source records and binds anything it catches into an endlessly growing bibliography of its own actions.",
+      "source": "/sources",
+      "why": "Source tracing becomes a pursuit that can be redirected through a false trail."
+    },
+    {
+      "idea": "A whole-larynx engine opens several linked valves at once, changing its resonance and attack as the crew jams individual parts.",
+      "source": "/sources/MoisikEsling2011",
+      "why": "The whole-larynx approach suggests a boss-like enemy with interdependent components."
+    },
+    {
+      "idea": "An alphabet calibrator forces every sound into a fixed chart cell; unfamiliar noises make it swivel and expose the machinery behind its grid.",
+      "source": "/sources/IPA2005",
+      "why": "The shared alphabet becomes a rigid system vulnerable to variation."
+    },
+    {
+      "idea": "A counter of population and inventory size inflates when it hears a crowd and shrinks when the crew splits, mistaking bodies for phonemes.",
+      "source": "/sources/Moran_etal2012",
+      "why": "A research comparison becomes a manipulable measuring mistake."
+    },
+    {
+      "idea": "The Feature Miser strips features from captured drones and stacks them into shields, leaving their owners unable to make their usual calls.",
+      "source": "/sources/mccloy_etal2013",
+      "why": "Features become removable equipment that changes both sides of a fight."
+    },
+    {
+      "idea": "The Version Roller deploys older snapshots of the swarm; machines knocked out in the current wave return with different configurations from an earlier release.",
+      "source": "/download",
+      "why": "Earlier data versions make repeat encounters change rather than simply respawn."
+    },
+    {
+      "idea": "Two 56-segment collectors from separate Kabardian inventories compete for the same scrap, counting to the same total while guarding different routes.",
+      "source": "/languages/kaba1278",
+      "why": "Matching totals invite the crew to exploit two competing collectors."
+    },
+    {
+      "idea": "A Biri inventory broker bundles several named descriptions together and demands exactly eighteen tokens from anyone passing its scale.",
+      "source": "/languages/biri1256",
+      "why": "Shared inventory counts become a toll with several ways to satisfy or fool it."
+    },
+    {
+      "idea": "A Korean inventory auditor alternates between forty-slot and thirty-two-slot armor, exposing whichever slots its current count does not cover.",
+      "source": "/languages/kore1280",
+      "why": "Different counts make an observable shifting weak-point pattern."
+    },
+    {
+      "idea": "A Ket tally drone cannot reconcile its thirty-two and twenty-five counts and repeatedly sheds seven loose components that try to reattach.",
+      "source": "/languages/kett1243",
+      "why": "The discrepancy becomes a recurring window of opportunity."
+    },
+    {
+      "idea": "A Georgian gap detector is obsessed with the difference between thirty-five and thirty-four; it chases the one loose part it thinks is missing, regardless of whose equipment it steals.",
+      "source": "/languages/nucl1302",
+      "why": "A one-item discrepancy gives the crew a precise lure."
+    },
+    {
+      "idea": "The Coronal Placer rearranges stop-series drones by where their mechanical tongues touch, creating new formations when a crew moves its metal palate plates.",
+      "source": "/contributors/ER",
+      "why": "The contributor’s articulation categories become terrain controls for a formation fight."
+    },
+    {
+      "idea": "The Glottal Stopper slams a pressure gate shut on each interrupted burst, trapping anyone who follows its pulse too closely.",
+      "source": "/parameters/0844E3AEAF1C8E3837465942B92FE4C5",
+      "why": "The stop’s interruption gives the trap a learnable rhythm."
+    },
+    {
+      "idea": "A fricative fan models its attack on the segment f: a narrow continuous jet pins loose equipment until the crew closes its intake.",
+      "source": "/parameters/86E80A7DA80F7F58CA76F85BACA48F86",
+      "why": "A sustained airflow attack has a visible mechanical counter."
+    },
+    {
+      "idea": "The Archive Reconciler compares inventories from the Stanford collection and seals any passage whose two copies do not agree, even when both describe valid variants.",
+      "source": "/contributors/SPA",
+      "why": "A source collection becomes an overzealous consistency check that can be argued around."
+    },
+    {
+      "idea": "A Eurasian indexer pulls every nearby drone into a single geographic formation and leaves its rear exposed as it tries to maintain the map.",
+      "source": "/contributors/EA",
+      "why": "A regional collection becomes a spatial formation the crew can disrupt."
+    },
+    {
+      "idea": "A segment database scavenger sorts fallen machine parts into inventory trays before rebuilding them as unexpected combinations.",
+      "source": "/contributors/UPSID",
+      "why": "A segment inventory becomes a battlefield recycling system with interruptible work."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Distinction Keeper carries spare modifiers and restores a captured drone’s original configuration, making it resistant to the swarm’s forced mergers.",
+      "source": "/conventions",
+      "why": "Preserving distinctions directly counters the Splitter and Blender."
+    },
+    {
+      "idea": "An independent source tracer follows citations back through conflicting records and reveals which machine is generating a false count.",
+      "source": "/sources",
+      "why": "Provenance becomes a practical way to locate a hidden controller."
+    },
+    {
+      "idea": "A doculect advocate shelters different descriptions side by side and can open a sampling gate without discarding either.",
+      "source": "/faq",
+      "why": "The site’s tolerance for multiple analyses becomes an ally’s power."
+    },
+    {
+      "idea": "A repair collective records observed machine faults and shares a field fix that jams a recurring sensor error.",
+      "source": "/contact",
+      "why": "Bug reporting becomes a useful resistance network."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Convenience Sample is a colossal collector built from many source inventories. It attempts to make every sound fit one orderly pattern; crews can free its individual source modules, causing its attacks to diversify and its central grip to weaken.",
+      "source": "/",
+      "why": "The site’s central act of compilation becomes a multi-stage fight about freeing constituent records."
+    },
+    {
+      "idea": "The Grand Reconciler has separate heads for codes, sources, doculects and features. Each insists on a single answer, so feeding it two documented alternatives makes the heads dispute control and expose the core.",
+      "source": "/faq",
+      "why": "The whole editorial problem becomes a boss whose contradictions are its weakness."
+    },
+    {
+      "idea": "The Notation Engine wears a shifting shell of clicks, tie bars and modifiers. It rewrites its own attacks by reordering marks, but its shell opens whenever a crew restores a distinction it tried to erase.",
+      "source": "/conventions",
+      "why": "The site’s distinctive notation supplies both spectacle and a consistent counterplay."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A sampling harvester has chosen one of several inventories and is about to crush the rest; the crew can rescue the discarded descriptions or trick it into accepting a larger sample.",
+      "source": "/faq",
+      "why": "A quick choice turns an editorial constraint into a rescue."
+    },
+    {
+      "idea": "Two collectors each claim the same fifty-six-slot tally; one has dropped a segment behind a locked pressure gate. Returning it earns safe passage from both.",
+      "source": "/languages/kaba1278",
+      "why": "Matching counts conceal a small cooperative repair."
+    },
+    {
+      "idea": "A machine trying to count a Korean inventory keeps switching between forty and thirty-two slots, scattering parts every time; a crew can collect parts during either pause.",
+      "source": "/languages/kore1280",
+      "why": "Different descriptions set a predictable rhythm for scavenging."
+    },
+    {
+      "idea": "A broken whole-larynx engine whistles through several valves at once, attracting patrols. Closing one valve quiets it but increases pressure at another.",
+      "source": "/sources/MoisikEsling2011",
+      "why": "A physical adjustment has an immediate tradeoff."
+    },
+    {
+      "idea": "A cache contains a current inventory and an older version with a different machine route marked on each; following either route reveals a different obstacle.",
+      "source": "/download",
+      "why": "Version history becomes a meaningful navigation choice."
+    },
+    {
+      "idea": "A pair of voicing sentries argue silently and noisily across a corridor; the crew can slip through when the voiced one masks their movement.",
+      "source": "/inventories/view/4",
+      "why": "The paired chart convention creates a sound-timed crossing."
+    },
+    {
+      "idea": "A sorting machine cannot decide whether a sustained alarm is a tone or a vowel; imitating one classification opens its corresponding gate for a moment.",
+      "source": "/parameters",
+      "why": "Segment classes provide a short interactive sound puzzle."
+    },
+    {
+      "idea": "A source tracer is pinned under a stack of circular citations. Freeing it reveals the location of the machine that started the loop.",
+      "source": "/sources",
+      "why": "A bibliography becomes a compact rescue with a useful reward."
+    },
+    {
+      "idea": "An alphabet calibrator has marked a sound as unrepresentable; finding the extra modifier in a nearby notation kit lets a trapped ally identify itself.",
+      "source": "/conventions",
+      "why": "The extension of notation solves a communication problem."
+    },
+    {
+      "idea": "A map surveyor keeps planting a coordinate pin where a moving cart was a moment ago; following the mislaid pins leads to a forgotten cache.",
+      "source": "/languages",
+      "why": "A flawed geographic measurement leaves a trail."
+    },
+    {
+      "idea": "A stop-series formation has lost its palate plates and blocks the only exit. Replacing the plates rearranges the machines into a passable line.",
+      "source": "/contributors/ER",
+      "why": "A small articulation puzzle changes the physical route."
+    },
+    {
+      "idea": "A counter cannot choose between the two Ket inventory totals; placing seven loose pieces on its scale lets the crew cross while it recounts.",
+      "source": "/languages/kett1243",
+      "why": "The difference between two counts gives a concrete solution."
+    },
+    {
+      "idea": "Two inventory machines agree on the Lak count of sixty-nine but have jammed while comparing their cargo; clearing the jam wins a temporary escort.",
+      "source": "/languages/lakk1252",
+      "why": "Agreement can be an encounter hook as well as disagreement."
+    },
+    {
+      "idea": "A Burushaski counter has a ten-slot gap between two tallies and is scooping up unrelated equipment to fill it; the crew can distract it with ten pieces of scrap.",
+      "source": "/languages/buru1296",
+      "why": "The difference between recorded counts supplies a simple lure."
+    },
+    {
+      "idea": "A glottal-stop gate opens only between pressure pulses; a stranded cart must be pushed through in stages without letting the gate catch it.",
+      "source": "/parameters/0844E3AEAF1C8E3837465942B92FE4C5",
+      "why": "A sound’s interruption becomes a timing challenge."
+    },
+    {
+      "idea": "A feature-stripping drone has left a pile of mismatched parts beside a silent machine. Reuniting matching pieces restores an ally’s warning call before the next patrol arrives.",
+      "source": "/sources/mccloy_etal2013",
+      "why": "Features make a quick, tactile restoration puzzle."
+    }
+  ]
+}

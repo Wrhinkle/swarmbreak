@@ -1,0 +1,422 @@
+{
+  "host": "apics-online.info",
+  "url": "https://apics-online.info/",
+  "crawledAt": "2026-11-30T23:35:17.931Z",
+  "pages": [
+    {
+      "path": "/",
+      "title": "APiCS Online -",
+      "section": "home",
+      "excerpt": "The Atlas of Pidgin and Creole Language Structures (APiCS) provides expert-based information on 130 grammatical and lexical features of 76 pidgin and creole languages from around the world. It was edi",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Welcome to APiCS Online"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/about",
+        "/credits",
+        "/legal",
+        "/download",
+        "/contact",
+        "/help",
+        "/None"
+      ]
+    },
+    {
+      "path": "/contributions",
+      "title": "APiCS Online -",
+      "section": "contributions",
+      "excerpt": "Atlas of Pidgin and Creole Language Structures Online Home Languages Features WALS–APiCS Surveys Examples Sources Authors Map List Languages Legend English-based Dutch-based Portuguese-based Spanish-b",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Languages"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/None",
+        "/legal"
+      ]
+    },
+    {
+      "path": "/parameters",
+      "title": "APiCS Online - Features",
+      "section": "parameters",
+      "excerpt": "Atlas of Pidgin and Creole Language Structures Online Home Languages Features WALS–APiCS Surveys Examples Sources Authors Features No. Feature information Chapter Feature type Area WALS–APiCS Cite --a",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Features"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/None",
+        "/legal"
+      ]
+    },
+    {
+      "path": "/wals",
+      "title": "APiCS Online - WALS–APiCS",
+      "section": "wals",
+      "excerpt": "Atlas of Pidgin and Creole Language Structures Online Home Languages Features WALS–APiCS Surveys Examples Sources Authors WALS–APiCS No. Feature name Area APiCS total WALS total WALS feature --any-- W",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "WALS–APiCS"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/None",
+        "/legal"
+      ]
+    },
+    {
+      "path": "/surveys",
+      "title": "APiCS Online - Surveys",
+      "section": "surveys",
+      "excerpt": "Atlas of Pidgin and Creole Language Structures Online Home Languages Features WALS–APiCS Surveys Examples Sources Authors Surveys No. Language survey Authors of survey Lexifier Region Cite Datasets --",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Surveys"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/None",
+        "/legal"
+      ]
+    },
+    {
+      "path": "/sentences",
+      "title": "APiCS Online -",
+      "section": "sentences",
+      "excerpt": "Atlas of Pidgin and Creole Language Structures Online Home Languages Features WALS–APiCS Surveys Examples Sources Authors Examples Id Primary text Analyzed text Gloss Translation Type Language Audio D",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Examples"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/None",
+        "/legal"
+      ]
+    },
+    {
+      "path": "/sources",
+      "title": "APiCS Online - Sources",
+      "section": "sources",
+      "excerpt": "Atlas of Pidgin and Creole Language Structures Online Home Languages Features WALS–APiCS Surveys Examples Sources Authors Sources Details Name Title Year Author BibTeX type --any-- article book bookle",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Sources"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/None",
+        "/legal"
+      ]
+    },
+    {
+      "path": "/contributors",
+      "title": "APiCS Online -",
+      "section": "contributors",
+      "excerpt": "Atlas of Pidgin and Creole Language Structures Online Home Languages Features WALS–APiCS Surveys Examples Sources Authors Authors Name Structure datasets Surveys Affiliation Homepage ×",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Authors"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/None",
+        "/legal"
+      ]
+    },
+    {
+      "path": "/about",
+      "title": "APiCS Online -",
+      "section": "about",
+      "excerpt": "The Atlas of Pidgin and Creole Language Structures ( APiCS ) brings together the expertise of 88 language experts to provide a systematic comparison of key structural features of 76 creoles, pidgins a",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Introduction",
+        "1. The nature of this atlas",
+        "2. The APiCS Consortium",
+        "3. The languages of APiCS",
+        "4. Classification by lexifier",
+        "5. The structural features",
+        "6. Relationship between APiCS features and features in Holm & Patrick (2007) and in WALS",
+        "7. Multiple-choice features",
+        "8. The chapter texts",
+        "9. The maps",
+        "10. The APiCS project 2006–2012",
+        "References"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/about",
+        "/credits",
+        "/legal",
+        "/download",
+        "/contact",
+        "/help",
+        "/None"
+      ]
+    },
+    {
+      "path": "/credits",
+      "title": "APiCS Online -",
+      "section": "credits",
+      "excerpt": "The editors of APiCS Online would like to express their gratitude to a number of institutions and people without whose help and collaboration this enterprise (consisting of the present online publicat",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Credits"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/about",
+        "/credits",
+        "/legal",
+        "/download",
+        "/contact",
+        "/help",
+        "/None"
+      ]
+    },
+    {
+      "path": "/legal",
+      "title": "APiCS Online -",
+      "section": "legal",
+      "excerpt": "This website is part of the online presence of the Max Planck Institute for Evolutionary Anthropology. Please refer to the corresponding imprint for provider information. This Website includes links t",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Imprint",
+        "Links to Websites of Third Parties"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/about",
+        "/credits",
+        "/legal",
+        "/download",
+        "/contact",
+        "/help",
+        "/None"
+      ]
+    },
+    {
+      "path": "/download",
+      "title": "APiCS Online -",
+      "section": "download",
+      "excerpt": "APiCS Online serves the latest released version of data curated at cldf-datasets/apics . All released versions are accessible via on Zenodo as well.",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Downloads"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/about",
+        "/credits",
+        "/legal",
+        "/download",
+        "/contact",
+        "/help",
+        "/None"
+      ]
+    },
+    {
+      "path": "/contact",
+      "title": "APiCS Online -",
+      "section": "contact",
+      "excerpt": "We keep a list of errata as issues of the APiCS data repository on github . If you encounter an erratum you don't see listed yet, feel free to create a new issue . Issues with the APiCS software are k",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Contact",
+        "Errata",
+        "Bugs or Technical Comments",
+        "APiCS Logo"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/about",
+        "/credits",
+        "/legal",
+        "/download",
+        "/contact",
+        "/help",
+        "/None"
+      ]
+    },
+    {
+      "path": "/help",
+      "title": "APiCS Online -",
+      "section": "help",
+      "excerpt": "APiCS Online contains information on 76 languages and 130 structural features , which was contributed by 88 contributors . There are 18525 examples illustrating the features and feature values. In add",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Help",
+        "1. APiCS Online",
+        "2. Languages",
+        "No.",
+        "Lexifier",
+        "Region",
+        "Cite",
+        "Individual language pages",
+        "Value",
+        "Percentage (%)",
+        "Lect",
+        "Details",
+        "Source",
+        "3. Features",
+        "Feature type",
+        "Area",
+        "WALS-APiCS",
+        "Cite",
+        "Individual feature pages",
+        "Values",
+        "Map",
+        "Value",
+        "Percentage (%)",
+        "Details",
+        "4. WALS-APiCS",
+        "APiCS total",
+        "WALS total",
+        "5. Examples",
+        "Id",
+        "Primary text",
+        "Analyzed text",
+        "Gloss",
+        "Translation",
+        "Details"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/about",
+        "/credits",
+        "/legal",
+        "/download",
+        "/contact",
+        "/help",
+        "/languages",
+        "/None"
+      ]
+    },
+    {
+      "path": "/languages",
+      "title": "APiCS Online - Languages",
+      "section": "languages",
+      "excerpt": "Atlas of Pidgin and Creole Language Structures Online Home Languages Features WALS–APiCS Surveys Examples Sources Authors Languages Icon size GeoJSON Languages Show/hide Labels Id Name Latitude Longit",
+      "headings": [
+        "Atlas of Pidgin and Creole Language Structures Online",
+        "Languages"
+      ],
+      "links": [
+        "/",
+        "/contributions",
+        "/parameters",
+        "/wals",
+        "/surveys",
+        "/sentences",
+        "/sources",
+        "/contributors",
+        "/languages",
+        "/None",
+        "/legal"
+      ]
+    }
+  ]
+}
