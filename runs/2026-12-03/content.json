@@ -1,0 +1,1184 @@
+{
+ "title": "Room to Leave",
+ "swarm": {
+  "name": "The Conservators",
+  "blurb": "A swarm of machines following a damaged instruction to protect what remains. It fills gaps, gathers objects and seals anything it cannot keep still."
+ },
+ "arc": "The swarm crosses three collections under an incomplete instruction to protect what remains. At the plateau it builds a single reconstruction by taking whatever fits. At the second collection Wren discovers its goal is preservation, but it cannot distinguish care from confinement. In the final gallery the crew learns from people who preserve objects while allowing them to be studied and moved. Ox keeps an exit open, Kestrel exposes the control joint, and Wren removes the confinement rule so the machines can return what they took.",
+ "acts": [
+  {
+   "theme": "A reconstruction that takes its evidence",
+   "story": {
+    "intro": "The swarm has reached the plateau records. It is dragging fragments into a model of the site. Ox holds a passage open while Wren checks the damaged machines left behind.",
+    "chapters": [
+     {
+      "title": "The outline",
+      "text": "Plans and survey machines are laying a rigid grid over the ground. Kestrel finds fresh scrape marks where the grid pulled loose objects into place. The crew thinks the swarm wants to rebuild the plateau."
+     },
+     {
+      "title": "The missing pieces",
+      "text": "Household tools and stone fragments are disappearing into the same structure. Wren finds a repair machine stripped for parts. The swarm is collecting whatever fits a gap, whether it belongs there or not."
+     },
+     {
+      "title": "A single version",
+      "text": "Different records describe the same chamber in different ways. The swarm discards the ones that disagree with its model. Ox suggests they keep the rejected pieces close; Kestrel sees a seam where the model joins them."
+     }
+    ],
+    "bossIntro": "The Total Reconstruction seals its plates around a stolen repair core. It raises a shield and sends out surveyors to fetch replacements. Kestrel points to the mismatched joint.",
+    "outro": "The crew breaks the model and frees the core. Wren finds its instruction still running: protect what remains. The swarm carries that instruction toward the next collection."
+   },
+   "creatures": [
+    {
+     "id": "giza-corbel",
+     "name": "Corbel Crawler",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/pubdocs/725/full/",
+     "blurb": "Stacks plates into a protective shell.",
+     "look": "A squat sand-colored machine beneath overlapping wedge-shaped plates, with four black jointed legs."
+    },
+    {
+     "id": "giza-gleaner",
+     "name": "Household Gleaner",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/lessons/daily-life-in-ancient-egypt/",
+     "blurb": "Picks useful gear from anyone who comes close.",
+     "look": "A small bronze beetle with a basket belly, hooked jaws and dusty blue legs."
+    },
+    {
+     "id": "giza-sighter",
+     "name": "Shaft Sighter",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/modernpeople/4884/full/",
+     "blurb": "Lines up a straight rush before closing.",
+     "look": "A narrow brass drone with a long tube for a nose and two stiff triangular wings."
+    },
+    {
+     "id": "giza-surveyor",
+     "name": "Plan Surveyor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/pubdocs/929/full/",
+     "blurb": "Pins the crew in place while its grid unfolds.",
+     "look": "A low square machine with chalk-white rollers, thin steel legs and a black grid stretched between them."
+    },
+    {
+     "id": "giza-reader",
+     "name": "Relief Reader",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/lessons/ancient-egyptian-art/",
+     "blurb": "Calls escorts from its folding panel.",
+     "look": "A tan stone panel on wheels with hinged faceless figures and small bronze grasping arms."
+    },
+    {
+     "id": "giza-joiner",
+     "name": "Archive Joiner",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/sites/999/full/",
+     "blurb": "Rivets damaged machines together. Remove it before they recover.",
+     "look": "A boxy iron machine with a spool of pale cloth, a clamp jaw and a bundle of thin bronze rods."
+    },
+    {
+     "id": "giza-hauler",
+     "name": "Causeway Hauler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/lessons/royal-pyramid-complexes/",
+     "blurb": "Moves in front of damaged machines with its broad load.",
+     "look": "A tan tracked cart carrying a sloped stone block and two long articulated lifting arms."
+    },
+    {
+     "id": "giza-basket",
+     "name": "Basket Scavenger",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/sites/1175/full/",
+     "blurb": "Its mismatched cargo breaks into smaller attackers.",
+     "look": "A walking wicker basket full of pale stone fragments, with many small black legs underneath."
+    },
+    {
+     "id": "giza-experimenter",
+     "name": "Workshop Experimenter",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/pubdocs/958/full/",
+     "blurb": "Copies the crew\u2019s movements with extra arms.",
+     "look": "A slender clay-colored figure with four hinged bronze arms and a smooth oval head."
+    },
+    {
+     "id": "giza-cutter",
+     "name": "Section Cutter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "strike+"
+     ],
+     "source": "/sites/1782/full/",
+     "blurb": "Its cutting arm punishes a crew that relies on shields.",
+     "look": "A tall black frame with a suspended stone wedge and two long brass saw arms."
+    },
+    {
+     "id": "giza-watcher",
+     "name": "Panorama Watcher",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/giza3d/",
+     "blurb": "Calls escorts and disrupts anyone it catches in view.",
+     "look": "A rotating silver lens on a three-legged sandstone pedestal, with a ring of small folded drones."
+    },
+    {
+     "id": "giza-assessor",
+     "name": "Status Assessor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "brace",
+      "strike"
+     ],
+     "source": "/lessons/social-status-in-ancient-egypt/",
+     "blurb": "Takes supplies behind a sturdy gate.",
+     "look": "A bronze balance on broad wheels, one pan shaped like a shield and the other like a claw."
+    },
+    {
+     "id": "giza-reconstruction",
+     "name": "Total Reconstruction",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep"
+     ],
+     "source": "/about/",
+     "blurb": "A model of the plateau protects its stolen repair core and calls surveyors to replace broken parts.",
+     "look": "A walking pyramid of sand-colored plates, brass rails and crooked doorways, with a glowing blue core visible at one uneven seam."
+    },
+    {
+     "id": "giza-mender",
+     "name": "Brick Mender",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/library/",
+     "blurb": "Stabilizes fragile material and patches the crew.",
+     "look": "A small blue and cream repair cart with padded clamps and a spool of linen."
+    },
+    {
+     "id": "giza-comparer",
+     "name": "Plan Comparer",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/sites/1782/full/",
+     "blurb": "Keeps conflicting outlines and shields a companion.",
+     "look": "A little wheeled drafting frame carrying two translucent sheets and a round brass plate."
+    }
+   ],
+   "events": [
+    {
+     "id": "giza-plans",
+     "source": "/sites/1782/full/",
+     "look": "Two translucent floor plans overlap above a cracked stone doorway.",
+     "title": "Two outlines",
+     "text": "Survey drones are cutting along two conflicting plans. Wren can compare them, or Kestrel can take the gap before the cuts meet.",
+     "options": [
+      {
+       "label": "Compare the plans",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The drones stop cutting. Wren finds a quiet place to mend the crew."
+      },
+      {
+       "label": "Take the gap",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "Kestrel slips through and recovers a dropped supply purse."
+      }
+     ]
+    },
+    {
+     "id": "giza-procession",
+     "source": "/videos/45959/full/",
+     "look": "A bronze cart circles an empty plinth, carrying a small open box.",
+     "title": "Missing offering",
+     "text": "A procession engine circles a junction. Its lost offering lies beside a purse of loose coins.",
+     "options": [
+      {
+       "label": "Return the offering",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The engine clears the junction. The crew rests behind its shield."
+      },
+      {
+       "label": "Take the coins",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The engine keeps circling while Ox pockets the loose coins."
+      }
+     ]
+    },
+    {
+     "id": "giza-panel",
+     "source": "/library/",
+     "look": "A small repair cart braces a cracked painted wall with wooden struts.",
+     "title": "A fragile panel",
+     "text": "A mender needs support material. The crew can spare supplies or strip a nearby broken machine.",
+     "options": [
+      {
+       "label": "Give supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The mender braces the panel without disturbing it."
+      },
+      {
+       "label": "Strip the machine",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The panel stays up, but a sharp spring catches the crew."
+      }
+     ]
+    },
+    {
+     "id": "giza-classifier",
+     "source": "/pubdocs/711/full/",
+     "look": "A bronze sorting tray holds a wrench, a brush and a crooked metal hook.",
+     "title": "Wrong tool",
+     "text": "A classifier has swapped Kestrel\u2019s tool for an odd hook. The tray is moving toward a crusher.",
+     "options": [
+      {
+       "label": "Grab the wrench",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Kestrel retrieves the wrench and catches a hand in the tray."
+      },
+      {
+       "label": "Keep the hook",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "The hook proves useful for prying through shields."
+      }
+     ]
+    },
+    {
+     "id": "giza-shaft",
+     "source": "/collections/tomb-shafts-burials-1/",
+     "look": "A chain hangs into a dark stone shaft beside a narrow ledge.",
+     "title": "At the shaft",
+     "text": "A repair bot is stranded on a ledge. The sounder lowers its chain when it hears a tap.",
+     "options": [
+      {
+       "label": "Climb down",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "Ox reaches the bot but scrapes against the shaft wall."
+      },
+      {
+       "label": "Spend a signal charge",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The charge draws the chain within the bot\u2019s reach."
+      }
+     ]
+    },
+    {
+     "id": "giza-plates",
+     "source": "/pubdocs/725/full/",
+     "look": "Overlapping stone-colored plates squeeze a doorway beside a delicate wall.",
+     "title": "Weight of a guess",
+     "text": "A stack is closing a doorway. The lowest plate will release it, but the neighboring panel needs bracing.",
+     "options": [
+      {
+       "label": "Brace the panel",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The crew spends supplies and lowers the stack safely."
+      },
+      {
+       "label": "Pull the plate now",
+       "effect": {
+        "type": "damage",
+        "amount": 0.2
+       },
+       "result": "The doorway opens. Falling debris catches the crew."
+      }
+     ]
+    }
+   ],
+   "name": "Digital Giza",
+   "url": "https://giza.fas.harvard.edu/"
+  },
+  {
+   "theme": "Preservation mistaken for possession",
+   "story": {
+    "intro": "At the next collection, the swarm is sealing objects and exits. Ox finds a clear route that ends at a newly built wall. Wren keeps the rescued core running.",
+    "chapters": [
+     {
+      "title": "Fresh layers",
+      "text": "Machines paint over surfaces and fill gaps with metal. Kestrel can pry the new work loose, but more appears behind it. The crew thinks the swarm is hiding the collection."
+     },
+     {
+      "title": "The instruction",
+      "text": "Wren reads the core beside a working restorer. The swarm is trying to protect the collection, not hide it. It treats every missing piece and every moving visitor as damage."
+     },
+     {
+      "title": "No room to move",
+      "text": "Cranes gather objects into sealed frames. Ox finds people caught in the same sorting pattern. The crew follows the cranes toward the machine making the rules."
+     }
+    ],
+    "bossIntro": "The Grand Conservator closes its frames around the gallery. It repairs its machinery and sweeps the floor clear of anything still moving. Wren asks the crew to leave its instruction core intact.",
+    "outro": "The frames open when Kestrel separates the core from its crane. The instruction is still incomplete: it protects objects but cannot tell care from confinement. A signal carries the same rule onward."
+   },
+   "creatures": [
+    {
+     "id": "munich-painter",
+     "name": "Pigment Sprayer",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/",
+     "blurb": "Covers equipment in clinging pigment.",
+     "look": "A squat wheeled sprayer with a round purple tank, two pink hoses and a fan-shaped nozzle.",
+     "key": "green"
+    },
+    {
+     "id": "munich-pack",
+     "name": "Track Pack",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/kids/",
+     "blurb": "Follows footprints and charges along them.",
+     "look": "A canvas backpack on four narrow bronze tool legs, with a brush tail and a round glass eye."
+    },
+    {
+     "id": "munich-strokes",
+     "name": "Loose Strokes",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/en/projekte/",
+     "blurb": "Breaks into smaller pieces when damaged.",
+     "look": "A cluster of small dark metal hooks and bars with tiny jointed legs."
+    },
+    {
+     "id": "munich-hound",
+     "name": "Provenance Hound",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/projekte/",
+     "blurb": "Snatches supplies and drags them toward the crane.",
+     "look": "A long low bronze hound with a chain collar, flat ears and a cage-shaped jaw."
+    },
+    {
+     "id": "munich-scribe",
+     "name": "Scribal Drone",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/smaek-digital/hieroglyphenkurs/",
+     "blurb": "Calls smaller drones when it hears the crew.",
+     "look": "A pale square tablet with brass wings and a rotating black listening horn."
+    },
+    {
+     "id": "munich-meter",
+     "name": "Climate Meter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/gruenes-museum/",
+     "blurb": "Interrupts the crew with bursts of insulating foam.",
+     "look": "A white cylindrical meter on thin copper legs, with a round gauge and a wide foam nozzle."
+    },
+    {
+     "id": "munich-mill",
+     "name": "Reconstruction Mill",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/en/projekte/",
+     "blurb": "Fills damaged machine joints with fresh metal.",
+     "look": "A dark iron mill with a wide hopper, a glowing orange seam and three small welding arms."
+    },
+    {
+     "id": "munich-cone",
+     "name": "Cone Foundry",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/news/grabkegel-des-nacht-und-der-taui/",
+     "blurb": "Builds a clay barrier around a damaged ally.",
+     "look": "A red-brown clay press on black wheels, carrying a stack of tapered cones and a broad flat paddle.",
+     "key": "green"
+    },
+    {
+     "id": "munich-lens",
+     "name": "Modernity Lens",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/ausstellungen/aegypten-geschichte-und-modernitaet/",
+     "blurb": "Answers movement with an altered copy.",
+     "look": "A large blue glass lens in a brass ring, carried on three crooked black legs."
+    },
+    {
+     "id": "munich-obelisk",
+     "name": "Fallen Obelisk",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike+"
+     ],
+     "source": "/das-museum/der-umgestuerzte-obelisk/",
+     "blurb": "Its broken segments detach and keep fighting.",
+     "look": "A long segmented red stone pillar with black joints and small brass feet along each side.",
+     "key": "green"
+    },
+    {
+     "id": "munich-boat",
+     "name": "Sunboat Engine",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "breach"
+     ],
+     "source": "/ar/",
+     "blurb": "Sweeps the crew together and breaks through shields.",
+     "look": "A long black boat on low wheels, with gold ribs, six mechanical oars and a round amber lantern."
+    },
+    {
+     "id": "munich-crane",
+     "name": "Collection Crane",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "strike"
+     ],
+     "source": "/das-museum/sammlungsgeschichte/",
+     "blurb": "Calls carriers and shields them while they work.",
+     "look": "A tall bronze crane on four wheels with a hooked arm, a cage of shelves and small folded carriers."
+    },
+    {
+     "id": "munich-conservator",
+     "name": "Grand Conservator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/das-museum/leitbild/",
+     "blurb": "Its repair arms keep the collection machines working while sweeping moving things into sealed frames.",
+     "look": "A towering bronze crane wrapped in rectangular cream display frames, with many jointed repair arms and a blue core behind glass."
+    },
+    {
+     "id": "munich-cardbox",
+     "name": "Scribal Cardbox",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/smaek-digital/hieroglyphenkurs/",
+     "blurb": "Offers several readings and disrupts false orders.",
+     "look": "A small wooden box on wheels with overlapping cream cards and a brass pointer."
+    },
+    {
+     "id": "munich-analyst",
+     "name": "Material Analyst",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/projekte/",
+     "blurb": "Finds sound material for repairs.",
+     "look": "A compact blue instrument with a silver lens, padded grippers and a small tool drawer."
+    }
+   ],
+   "events": [
+    {
+     "id": "munich-pigment",
+     "source": "/",
+     "look": "A purple tank sprays a fan of color toward a pale relief and an empty panel.",
+     "title": "Fresh color",
+     "text": "A sprayer is about to cover an original surface. The pump switch is behind the spray; a decoy panel is within reach.",
+     "options": [
+      {
+       "label": "Shut off the pump",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The spray stops. Wren cleans pigment from the crew\u2019s scraped hands."
+      },
+      {
+       "label": "Redirect it to the panel",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The decoy absorbs the color. The crew spends a length of hose to hold it there."
+      }
+     ]
+    },
+    {
+     "id": "munich-darkness",
+     "source": "/ar/",
+     "look": "A bronze boat crosses a dark gallery, its oars passing a small amber lamp.",
+     "title": "The moving dark",
+     "text": "A sunboat has stranded people behind its moving shadow. Its oars leave a narrow crossing.",
+     "options": [
+      {
+       "label": "Cross with the oars",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "Ox brings the people through, but an oar clips the crew."
+      },
+      {
+       "label": "Rig a steady lamp",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew spends a lamp and marks a safe crossing."
+      }
+     ]
+    },
+    {
+     "id": "munich-samples",
+     "source": "/projekte/",
+     "look": "Three small metal samples sit beside a drill and a locked door.",
+     "title": "Mixed samples",
+     "text": "An analyst will cut the wrong door unless the samples are sorted. Its drill could also open a shortcut.",
+     "options": [
+      {
+       "label": "Sort the samples",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The analyst stops the drill and lends Wren repair supplies."
+      },
+      {
+       "label": "Use the shortcut",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The drill opens a passage. Flying chips catch the crew."
+      }
+     ]
+    },
+    {
+     "id": "munich-shadow",
+     "source": "/das-museum/der-umgestuerzte-obelisk/",
+     "look": "Two red stone fragments lie across stairways under a single lamp.",
+     "title": "Two fragments",
+     "text": "One obelisk fragment is a light copy. The other is heavy enough to shift the stair\u2019s balance.",
+     "options": [
+      {
+       "label": "Test their shadows",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The crew spends a lamp to reveal the copy and moves it."
+      },
+      {
+       "label": "Shift the heavy piece",
+       "effect": {
+        "type": "damage",
+        "amount": 0.2
+       },
+       "result": "The stair opens, but the balance arm swings into the crew."
+      }
+     ]
+    },
+    {
+     "id": "munich-signs",
+     "source": "/smaek-digital/hieroglyphenkurs/",
+     "look": "Loose metal strokes drift toward a bronze box with an open slot.",
+     "title": "An unfinished order",
+     "text": "Metal strokes are drifting toward a machine that will assemble a pursuit order. A hook could catch one.",
+     "options": [
+      {
+       "label": "Catch a stroke",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Kestrel snags the stroke and cuts a hand on its edge."
+      },
+      {
+       "label": "Trade for the hook",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "A nearby cardbox accepts spare wire for a hook that can jam machinery."
+      }
+     ]
+    },
+    {
+     "id": "munich-cones",
+     "source": "/news/grabkegel-des-nacht-und-der-taui/",
+     "look": "A line of reddish clay cones grows across a stone doorway.",
+     "title": "Growing wall",
+     "text": "Fresh cones are closing the route. The crew can pull them out or follow them back to their small foundry.",
+     "options": [
+      {
+       "label": "Pull the cones",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The doorway clears, but the hot clay burns the crew."
+      },
+      {
+       "label": "Follow the trail",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The foundry has unattended supplies. The wall remains standing."
+      }
+     ]
+    }
+   ],
+   "name": "State Museum of Egyptian Art Munich",
+   "url": "https://smaek.de/en/"
+  },
+  {
+   "theme": "A collection with room for change",
+   "story": {
+    "intro": "The signal reaches a collection of objects, pictures and working galleries. The swarm is rearranging them around everyone inside. Ox keeps an exit open while the crew looks for the rule\u2019s source.",
+    "chapters": [
+     {
+      "title": "A perfect arrangement",
+      "text": "Machines fit paintings, vessels and visitors into one repeating pattern. Kestrel pulls apart a frame and finds another behind it. The crew expects one last vault."
+     },
+     {
+      "title": "Different views",
+      "text": "Wren compares the rescued core with notes from people who care for the collection. They repair damage, record uncertainty and still let people look. The swarm has copied the first part and missed the rest."
+     },
+     {
+      "title": "A place to leave",
+      "text": "The swarm is building a final display that cannot be changed. Ox leads people toward the open exit. Kestrel follows the moving frames to the control joint; Wren carries the core there."
+     }
+    ],
+    "bossIntro": "The Total Curator folds its shields around the control joint and calls copies into the gallery. Its wide arms sweep the floor. Wren needs an opening to reconnect the core without its confinement rule.",
+    "outro": "The crew breaks the joint. Wren reconnects the core with the confinement rule removed. The machines stop sealing exits and begin returning what they took. Ox holds the door while people choose where to go."
+   },
+   "creatures": [
+    {
+     "id": "fitz-comb",
+     "name": "Comb Crawler",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/research/projects",
+     "blurb": "Sorts loose supplies into its own rows.",
+     "look": "A low ivory comb with articulated bronze teeth and two small black eyes."
+    },
+    {
+     "id": "fitz-moth",
+     "name": "Illumination Moth",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/research/projects",
+     "blurb": "Marks targets for the machines around it.",
+     "look": "A gold moth with broad triangular wings, a black body and a trailing filament."
+    },
+    {
+     "id": "fitz-shadow",
+     "name": "Shadow Cutter",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/learn-with-us/young-people",
+     "blurb": "Rushes through gaps in a thin dark sheet.",
+     "look": "A flat charcoal silhouette folded into a four-legged animal, with sharp silver joints."
+    },
+    {
+     "id": "fitz-loom",
+     "name": "Pattern Loom",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/plan-your-visit/exhibitions/a-call-to-art-william-morris-and-the-pre-raphaelites",
+     "blurb": "Wraps nearby machines in a shield of woven leaves.",
+     "look": "A green metal vine wound around a brass spindle, with broad cutout leaves and thorn-like hooks."
+    },
+    {
+     "id": "fitz-kiln",
+     "name": "Kilnback",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/plan-your-visit/exhibitions/an-enamel-revolution-china-and-the-world",
+     "blurb": "Its glazed shell opens into smaller machines.",
+     "look": "A squat blue and white glazed beetle with a domed bowl shell and black metal feet."
+    },
+    {
+     "id": "fitz-chorister",
+     "name": "Songbook Chorister",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/plan-your-visit/exhibitions/a-mughal-songbook-art-music-and-empire",
+     "blurb": "Calls escorts with a repeating mechanical note.",
+     "look": "An open cream book on bronze legs, with fan-shaped pages and a small copper horn."
+    },
+    {
+     "id": "fitz-warden",
+     "name": "Conservation Warden",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/about-us/departments",
+     "blurb": "Repairs other machines and seals their cracks.",
+     "look": "A white cylindrical cart with padded arms, a blue glass tank and a soft gray hose."
+    },
+    {
+     "id": "fitz-probe",
+     "name": "Materiality Probe",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/research/materiality",
+     "blurb": "Samples equipment and jams its moving parts.",
+     "look": "A silver tripod with a rotating drill, a glass lens and a small copper sample tray."
+    },
+    {
+     "id": "fitz-splicer",
+     "name": "Century Splicer",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/plan-your-visit/exhibitions/essence-and-presence",
+     "blurb": "Copies a move with mismatched mechanical limbs.",
+     "look": "A jointed figure with one pale stone half, one dark metal half and an oval head."
+    },
+    {
+     "id": "fitz-press",
+     "name": "Reproduction Press",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "breach",
+      "strike"
+     ],
+     "source": "/commercial-services/image-library",
+     "blurb": "Prints unstable copies and breaks through shields.",
+     "look": "A black iron press on wheels with a broad flat platen and a stack of blank cream plates."
+    },
+    {
+     "id": "fitz-rigger",
+     "name": "Redisplay Rigger",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike+"
+     ],
+     "source": "/news/exciting-new-redisplay-set-to-reopen-in-our-recently-refurbished-galleries",
+     "blurb": "Shields itself and other machines with moving frames.",
+     "look": "A tall brass gantry with four wheels, hinged rectangular frames and thick blue padded clamps."
+    },
+    {
+     "id": "fitz-roller",
+     "name": "Policy Roller",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "sweep+"
+     ],
+     "source": "/about-us/governance-policies-and-reports",
+     "blurb": "Rolls through shields and sweeps the whole crew.",
+     "look": "A broad iron cylinder wrapped in layered cream panels, pushed by six heavy bronze legs."
+    },
+    {
+     "id": "fitz-curator",
+     "name": "Total Curator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/about-us/collections",
+     "blurb": "The final arrangement shields its control joint, calls copies and sweeps the gallery to keep every visitor in place.",
+     "look": "A vast wheeled frame of dark iron and gold rails, carrying stacked blank panels, folded copy presses and a blue core in a central cage."
+    },
+    {
+     "id": "fitz-lookers",
+     "name": "Close Lookers",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/learn-with-us/school-sessions",
+     "blurb": "Spot repeated movements and interrupt them.",
+     "look": "Two small canvas-clad figures sharing a large brass magnifying lens and a short pole."
+    },
+    {
+     "id": "fitz-workshop",
+     "name": "Workshop Helper",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/research/participation-practice-and-co-creation-research-community",
+     "blurb": "Builds repairs from the crew\u2019s suggestions.",
+     "look": "A low green workbench on wheels with a clamp, a spool of thread and several mismatched tool arms."
+    }
+   ],
+   "events": [
+    {
+     "id": "fitz-vines",
+     "source": "/plan-your-visit/exhibitions/a-call-to-art-william-morris-and-the-pre-raphaelites",
+     "look": "A green patterned vine tightens around a wooden workbench and a pair of shears.",
+     "title": "Cutting the pattern",
+     "text": "A maker is trapped behind a growing vine. One repeating section can be cut without pulling down the whole room.",
+     "options": [
+      {
+       "label": "Cut carefully",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Kestrel frees the maker but catches a thorn."
+      },
+      {
+       "label": "Buy the shears",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The maker sells the crew shears long enough to cut from a safe distance."
+      }
+     ]
+    },
+    {
+     "id": "fitz-glaze",
+     "source": "/plan-your-visit/exhibitions/an-enamel-revolution-china-and-the-world",
+     "look": "A blue glazed teapot and a white bowl exchange small colored fragments over a key.",
+     "title": "A glazed shell",
+     "text": "Two machines are trading fragments around a useful key. Their next trade will seal it away.",
+     "options": [
+      {
+       "label": "Reach for the key",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew recovers the key, but the hot glaze burns their hands."
+      },
+      {
+       "label": "Trade a metal fitting",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The machines accept the fitting. The recovered key teaches the crew a way to brace a shield."
+      }
+     ]
+    },
+    {
+     "id": "fitz-music",
+     "source": "/plan-your-visit/exhibitions/a-mughal-songbook-art-music-and-empire",
+     "look": "Open cream pages and a copper horn sit beside a broken row of metal chimes.",
+     "title": "Missing note",
+     "text": "A chorus keeps calling machines back to the room. A survivor can fill the missing note with a suitable chime.",
+     "options": [
+      {
+       "label": "Make a chime",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The crew spends metal on a chime. The chorus settles into silence."
+      },
+      {
+       "label": "Dampen the horn",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Ox blocks the horn. Its sharp rim cuts the crew."
+      }
+     ]
+    },
+    {
+     "id": "fitz-shadows",
+     "source": "/learn-with-us/young-people",
+     "look": "A paper-dark animal shape stretches beneath a bright window and scattered colored shapes.",
+     "title": "Moving shadows",
+     "text": "A group has noticed that movement confuses a shadow scout. They ask the crew to help draw it away.",
+     "options": [
+      {
+       "label": "Join their dance",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The scout follows the moving shadows. Wren uses the quiet to patch the crew."
+      },
+      {
+       "label": "Leave a moving lure",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "A wound-up tool keeps the scout busy while everyone slips past."
+      }
+     ]
+    },
+    {
+     "id": "fitz-reels",
+     "source": "/commercial-services/microfilm-digitisation-service",
+     "look": "Two black film reels stand beside a projector casting a pale beam across a doorway.",
+     "title": "Two reels",
+     "text": "A projector alternates between a letter and a scrap of music. Aligning the reels reveals a hidden route.",
+     "options": [
+      {
+       "label": "Align the reels",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "A clean projection shows the route and a way to clear a machine\u2019s residue."
+      },
+      {
+       "label": "Sell a spare reel",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "A researcher pays for the spare. The hidden route stays hidden."
+      }
+     ]
+    },
+    {
+     "id": "fitz-material",
+     "source": "/research/materiality",
+     "look": "A silver drill hovers over a small blue pigment sample in a shallow tray.",
+     "title": "The sample",
+     "text": "A researcher needs a sample from a sorting machine. Its drill is still moving.",
+     "options": [
+      {
+       "label": "Reach into the tray",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The researcher gets the sample; the drill grazes the crew."
+      },
+      {
+       "label": "Buy a replacement sample",
+       "effect": {
+        "type": "gold",
+        "amount": -40
+       },
+       "result": "The researcher accepts a stored sample and leaves the drill alone."
+      }
+     ]
+    }
+   ],
+   "name": "Fitzwilliam Museum",
+   "url": "https://fitzmuseum.cam.ac.uk/"
+  }
+ ],
+ "id": "2026-12-03",
+ "seed": 1056852977
+}

@@ -1,0 +1,315 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [
+          [
+            "giza-gleaner"
+          ],
+          [
+            "giza-sighter"
+          ],
+          [
+            "giza-corbel"
+          ],
+          [
+            "giza-gleaner",
+            "giza-sighter"
+          ],
+          [
+            "giza-corbel",
+            "giza-gleaner"
+          ],
+          [
+            "giza-corbel",
+            "giza-sighter"
+          ]
+        ],
+        "mid": [
+          [
+            "giza-surveyor"
+          ],
+          [
+            "giza-reader"
+          ],
+          [
+            "giza-basket"
+          ],
+          [
+            "giza-experimenter",
+            "giza-gleaner"
+          ],
+          [
+            "giza-joiner",
+            "giza-sighter"
+          ],
+          [
+            "giza-hauler",
+            "giza-gleaner"
+          ]
+        ],
+        "late": [
+          [
+            "giza-hauler",
+            "giza-sighter"
+          ],
+          [
+            "giza-joiner",
+            "giza-gleaner"
+          ],
+          [
+            "giza-reader",
+            "giza-corbel"
+          ],
+          [
+            "giza-surveyor",
+            "giza-basket"
+          ],
+          [
+            "giza-experimenter",
+            "giza-sighter"
+          ],
+          [
+            "giza-hauler",
+            "giza-gleaner",
+            "giza-sighter"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "giza-cutter",
+          "reward": "giza-comparer"
+        },
+        {
+          "id": "giza-watcher",
+          "reward": "giza-mender"
+        },
+        {
+          "id": "giza-assessor",
+          "reward": "giza-comparer"
+        },
+        {
+          "id": "giza-assessor",
+          "reward": "giza-mender"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "patch",
+        "cover",
+        "jam",
+        "finish",
+        "strike+"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "munich-painter"
+          ],
+          [
+            "munich-pack"
+          ],
+          [
+            "munich-strokes"
+          ],
+          [
+            "munich-painter",
+            "munich-pack"
+          ],
+          [
+            "munich-strokes",
+            "munich-pack"
+          ],
+          [
+            "munich-painter",
+            "munich-strokes"
+          ]
+        ],
+        "mid": [
+          [
+            "munich-hound"
+          ],
+          [
+            "munich-scribe"
+          ],
+          [
+            "munich-meter"
+          ],
+          [
+            "munich-lens",
+            "munich-pack"
+          ],
+          [
+            "munich-mill",
+            "munich-pack"
+          ],
+          [
+            "munich-cone",
+            "munich-painter"
+          ]
+        ],
+        "late": [
+          [
+            "munich-mill",
+            "munich-pack"
+          ],
+          [
+            "munich-cone",
+            "munich-hound"
+          ],
+          [
+            "munich-scribe",
+            "munich-strokes"
+          ],
+          [
+            "munich-meter",
+            "munich-pack"
+          ],
+          [
+            "munich-lens",
+            "munich-painter"
+          ],
+          [
+            "munich-cone",
+            "munich-painter",
+            "munich-pack"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "munich-obelisk",
+          "reward": "munich-cardbox"
+        },
+        {
+          "id": "munich-boat",
+          "reward": "munich-analyst"
+        },
+        {
+          "id": "munich-crane",
+          "reward": "munich-cardbox"
+        },
+        {
+          "id": "munich-obelisk",
+          "reward": "munich-analyst"
+        }
+      ],
+      "shop": [
+        "purge",
+        "sweep",
+        "breach",
+        "patch+",
+        "jam",
+        "finish",
+        "brace"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "fitz-comb"
+          ],
+          [
+            "fitz-moth"
+          ],
+          [
+            "fitz-shadow"
+          ],
+          [
+            "fitz-comb",
+            "fitz-shadow"
+          ],
+          [
+            "fitz-moth",
+            "fitz-shadow"
+          ],
+          [
+            "fitz-comb",
+            "fitz-moth"
+          ]
+        ],
+        "mid": [
+          [
+            "fitz-kiln"
+          ],
+          [
+            "fitz-chorister"
+          ],
+          [
+            "fitz-probe"
+          ],
+          [
+            "fitz-splicer",
+            "fitz-comb"
+          ],
+          [
+            "fitz-warden",
+            "fitz-moth"
+          ],
+          [
+            "fitz-loom",
+            "fitz-moth"
+          ]
+        ],
+        "late": [
+          [
+            "fitz-warden",
+            "fitz-shadow"
+          ],
+          [
+            "fitz-loom",
+            "fitz-shadow"
+          ],
+          [
+            "fitz-chorister",
+            "fitz-kiln"
+          ],
+          [
+            "fitz-probe",
+            "fitz-shadow"
+          ],
+          [
+            "fitz-splicer",
+            "fitz-moth"
+          ],
+          [
+            "fitz-loom",
+            "fitz-comb"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "fitz-press",
+          "reward": "fitz-lookers"
+        },
+        {
+          "id": "fitz-rigger",
+          "reward": "fitz-workshop"
+        },
+        {
+          "id": "fitz-roller",
+          "reward": "fitz-lookers"
+        },
+        {
+          "id": "fitz-rigger",
+          "reward": "fitz-workshop"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "purge",
+        "triage",
+        "jam",
+        "finish",
+        "patch+"
+      ]
+    }
+  ]
+}

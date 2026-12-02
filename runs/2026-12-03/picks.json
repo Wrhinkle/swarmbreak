@@ -1,0 +1,50 @@
+{
+  "thread": "Travel through ancient Egypt from the objects of everyday life to the gods and symbols that surrounded them, then follow archaeologists as they uncover the traces of that world. The swarm can become a comb, an amulet, a jackal-headed deity, or a fragment emerging from the sand.",
+  "candidates": [
+    {
+      "name": "3D Petrie Museum",
+      "url": "https://www.ucl.ac.uk/3dpetriemuseum/",
+      "why": "A comb, sickle blade, cosmetic palette, camel figurine and eye amulet give everyday objects and small sculptures distinctive shapes to inhabit. Object records and stories follow them from ancient use through excavation and rediscovery."
+    },
+    {
+      "name": "Rosicrucian Egyptian Museum",
+      "url": "https://egyptianmuseum.org/",
+      "why": "Individual pages introduce deities such as cat-headed Bastet, crocodile-associated Sobek and ibis-headed Thoth; the collection and exhibits add amulets, statues and other ancient objects."
+    },
+    {
+      "name": "Digital Giza",
+      "url": "https://giza.fas.harvard.edu/",
+      "why": "Excavation records, artifacts, tombs, settlements and reconstructions let the swarm explore how a real ancient landscape is pieced together from surviving traces."
+    },
+    {
+      "name": "Bibliotheca Alexandrina Antiquities Museum",
+      "url": "https://antiquities.bibalex.org/",
+      "why": "Collection highlights and tours span ancient Egyptian, Greco-Roman, Byzantine and Islamic objects, offering carved figures, jewelry and everyday artifacts across many eras."
+    },
+    {
+      "name": "State Museum of Egyptian Art Munich",
+      "url": "https://smaek.de/en/",
+      "why": "Egyptian sculptures and artifacts, exhibition themes and an online collection offer the swarm stone figures, animal forms and ancient decorative details."
+    },
+    {
+      "name": "Johns Hopkins Archaeological Museum",
+      "url": "https://archaeologicalmuseum.jhu.edu/",
+      "why": "Online exhibitions examine Egyptian objects and the archaeology of daily life, inviting creatures made from small ancient artifacts and the tools used to study them."
+    },
+    {
+      "name": "The Global Egyptian Museum",
+      "url": "https://globalegyptianmuseum.org/",
+      "why": "A virtual collection draws together Egyptian objects from many museums, with highlighted artifacts that offer varied figures, amulets and decorated objects."
+    },
+    {
+      "name": "Fitzwilliam Museum",
+      "url": "https://fitzmuseum.cam.ac.uk/",
+      "why": "Its Virtual Kemet Gallery presents objects about ancient Egyptian and Nubian people, daily life and religion, from small personal belongings to sculpted figures."
+    },
+    {
+      "name": "Kelsey Museum of Archaeology",
+      "url": "https://lsa.umich.edu/kelsey/",
+      "why": "Archaeological collections and online exhibitions include ancient Egypt and Nubia, protective objects and the work of interpreting material found at ancient sites."
+    }
+  ]
+}

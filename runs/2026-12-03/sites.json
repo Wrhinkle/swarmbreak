@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "giza.fas.harvard.edu",
+   "name": "Digital Giza",
+   "url": "https://giza.fas.harvard.edu/",
+   "file": "runs/2026-12-03/sites/giza.fas.harvard.edu.json"
+  },
+  {
+   "host": "smaek.de",
+   "name": "State Museum of Egyptian Art Munich",
+   "url": "https://smaek.de/en/",
+   "file": "runs/2026-12-03/sites/smaek.de.json"
+  },
+  {
+   "host": "fitzmuseum.cam.ac.uk",
+   "name": "Fitzwilliam Museum",
+   "url": "https://fitzmuseum.cam.ac.uk/",
+   "file": "runs/2026-12-03/sites/fitzmuseum.cam.ac.uk.json"
+  }
+ ]
+}
