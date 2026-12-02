@@ -12,5 +12,7 @@ describe('fight walkthrough', () => {
   });
   it('tells a new player how to give a manual order', () => {
     expect(orderExplanation).toMatch(/choose a crew member and a routine.*Queue order/i);
+    expect(orderExplanation).toMatch(/tap or activate.*crew member.*routine/i);
+    expect(orderExplanation).toMatch(/beside.*Queue order.*Shared cooldown recharging.*Order ready/i);
   });
 });
