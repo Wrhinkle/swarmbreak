@@ -5,7 +5,7 @@
       "policy": "novice",
       "winRate": 0,
       "avgFloor": 47,
-      "fightSeconds": 38.61293156125878,
+      "fightSeconds": 37.28396730827987,
       "killers": {
         "unstable-association": 800
       }
@@ -13,20 +13,17 @@
     {
       "policy": "typical, random route",
       "winRate": 0,
-      "avgFloor": 46.9425,
-      "fightSeconds": 37.198701794578085,
+      "avgFloor": 47,
+      "fightSeconds": 38.67102497715504,
       "killers": {
-        "unstable-association": 797,
-        "monad-crawler": 1,
-        "outcrop-decoy+parasite-drone": 1,
-        "mistletoe-clamp+loan-cabinet+image-stalker": 1
+        "unstable-association": 800
       }
     },
     {
       "policy": "typical, no routine edits",
       "winRate": 0,
       "avgFloor": 47,
-      "fightSeconds": 39.3193680362117,
+      "fightSeconds": 38.15830258302583,
       "killers": {
         "unstable-association": 800
       }
@@ -34,16 +31,13 @@
     {
       "policy": "typical",
       "winRate": 0,
-      "avgFloor": 46.8,
-      "fightSeconds": 39.674943429068755,
+      "avgFloor": 46.88375,
+      "fightSeconds": 40.54261563545868,
       "killers": {
-        "unstable-association": 790,
+        "unstable-association": 794,
         "underworld-colony": 3,
-        "outcrop-decoy": 1,
-        "bottlebrush-sweeper+fern-link": 2,
-        "crust-mender+outcrop-decoy": 1,
-        "root-mender+garden-spore-sentry": 1,
-        "mistletoe-clamp+loan-cabinet+image-stalker": 1,
+        "mistletoe-clamp+loan-cabinet": 1,
+        "monad-crawler": 1,
         "habitat-switcher": 1
       }
     },
@@ -51,7 +45,7 @@
       "policy": "expert",
       "winRate": 0,
       "avgFloor": 47,
-      "fightSeconds": 40.01325227963526,
+      "fightSeconds": 39.93824228028504,
       "killers": {
         "unstable-association": 60
       }
