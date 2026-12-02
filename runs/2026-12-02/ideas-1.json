@@ -1,0 +1,221 @@
+{
+  "reading": "MushroomExpert.Com is a field guide to identifying and studying mushrooms, especially North American fungi, with species accounts, identification keys, tree associations, microscopy, taxonomy, and references. It cares about close observation, habitat, distinguishing similar species, and revising classifications as evidence changes. Its vocabulary moves between everyday field language—little brown mushrooms, pine spikes, shrimp russulas, swamp beacon—and precise terms such as gills, spore print, mycorrhizal, bolete, and genus. The crawl is distinctive for its huge index, detailed cross-links among fungi and host trees, first-person field observations, regional specificity, and willingness to leave a possible species unnamed or admit uncertainty. The crawl contains short excerpts rather than full species descriptions.",
+  "enemies": [
+    {
+      "idea": "Pine Spike Bailiffs march under conifers, pressing black spore-print seals onto anything they classify as forest property and dragging it toward their roots.",
+      "source": "/chroogomphus.html",
+      "why": "A recognizable identification mark becomes a territorial tag that crews can intercept or forge."
+    },
+    {
+      "idea": "The Vinicolor Conveyor grows descending gill tracks down its stem; captured objects roll from its purplish cap into a black-print sorting mill.",
+      "source": "/chroogomphus_vinicolor.html",
+      "why": "Its anatomy dictates a moving capture mechanism with an obvious route to disrupt."
+    },
+    {
+      "idea": "Jack-pine Vaults carry incurved cone pods that stay shut for years, then burst open to release a long-hoarded reserve of tiny machines.",
+      "source": "/trees/pinus_banksiana.html",
+      "why": "A delayed ambush turns an unusually persistent cone into a tactical timer."
+    },
+    {
+      "idea": "The Mosaic Bolete assembles a scaber-dotted stem and cracked cap from mismatched machine parts, changing its silhouette whenever someone identifies it.",
+      "source": "/boletellus_chrysenteroides.html",
+      "why": "Its resemblance to several different groups creates a tricky but readable shape-changing fight."
+    },
+    {
+      "idea": "Bluewood Borers stain beams blue while their tiny fruiting scouts hide in the timber; the blue spreads long before the swarm emerges.",
+      "source": "/chlorociboria_aeruginascens.html",
+      "why": "The conspicuous stain gives crews a visible warning of an otherwise hidden threat."
+    },
+    {
+      "idea": "Saddle Ferrymen offer a ride across broken ground, then tilt their gray-black saddle caps to slide passengers into waiting machinery.",
+      "source": "/helvella_fallax.html",
+      "why": "An inviting silhouette becomes a traversal puzzle and a betrayal the crew can anticipate."
+    },
+    {
+      "idea": "The Wetwood Cylinders squeeze through soaked rotten logs as gelatinous mechanical slugs, joining end to end to seal escape routes.",
+      "source": "/helicogloea_compressa.html",
+      "why": "Tiny, drab cylinders become a modular obstacle that responds to the environment."
+    },
+    {
+      "idea": "False Swamp Beacons blink enticing signals through spring wetlands, drawing searchers toward machines hidden below the water.",
+      "source": "/mitrula_elegans.html",
+      "why": "A collector’s landmark becomes an ambush whose signals can be decoded."
+    },
+    {
+      "idea": "Striation Rakers extend long radial cap grooves into grappling rails that pull loose gear toward their center.",
+      "source": "/pluteus_longistriatus.html",
+      "why": "The distinctive cap pattern gives the attack a clear direction and a safe angle of approach."
+    },
+    {
+      "idea": "Hollow-Stem Sentinels snap at the base when struck, leaving the cap rolling independently while its brittle stem spills scouting machines.",
+      "source": "/gyroporus.html",
+      "why": "Breaking the enemy changes the encounter instead of ending it."
+    },
+    {
+      "idea": "Blue-Bruise Alarms turn bright blue under the lightest gust and relay the disturbance through a patrol network.",
+      "source": "/gyroporus_cyanescens.html",
+      "why": "A famously sensitive reaction rewards careful movement and creative misdirection."
+    },
+    {
+      "idea": "Confusion Mites wear the tiny scaly bodies of Flammulaster carpophilus and continually swap identification tags on nearby machines.",
+      "source": "/flammulaster_carpophilus.html",
+      "why": "A history of identification confusion becomes a battlefield of unreliable labels."
+    },
+    {
+      "idea": "Sheath-Ring Arresters flare a persistent ring into a collar that clamps around tools and pulls their wielders close.",
+      "source": "/cystoderma_carcharias.html",
+      "why": "A single anatomical feature produces a physical, escapable grapple."
+    },
+    {
+      "idea": "Hypomyces Overcoaters smother yellow basal mycelium with pale machine growth, hijacking root connections and redirecting their signals.",
+      "source": "/phylloporus.html",
+      "why": "A parasite covering a fungus becomes a second layer of infestation that crews can peel away."
+    },
+    {
+      "idea": "Oak-Check Wardens use the presence of oak roots as their identification test and attack any traveler carrying oak-marked equipment.",
+      "source": "/phylloporus_leucomycelinus.html",
+      "why": "A host association becomes a narrow rule the crew can exploit or accidentally trigger."
+    },
+    {
+      "idea": "Hard-Pine Tollkeepers attach themselves to southeastern pine roots and close their gilled gates whenever a traveler crosses the root network.",
+      "source": "/phylloporopsis_boletinoides.html",
+      "why": "The specific host relationship turns terrain into a navigable network of gates."
+    },
+    {
+      "idea": "Shrimp Russula Lures vent a fishy odor that draws scavenger machines in from all directions; their purple caps and brown stains mark the trap.",
+      "source": "/russula_atropurpurea.html",
+      "why": "An odd smell creates a countdown as reinforcements follow it in."
+    },
+    {
+      "idea": "Saw-Gill Gangs recruit unrelated machines solely because their cutting edges look alike, then saw through barriers in coordinated rows.",
+      "source": "/sawgilled.html",
+      "why": "A practical visual grouping becomes a swarm coalition with a shared, interruptible tactic."
+    },
+    {
+      "idea": "Stump Crushers imitate the enormous tough Neolentinus and use decayed ponderosa stumps as armored launch platforms.",
+      "source": "/neolentinus_ponderosus.html",
+      "why": "The crew can disable the platform or lure the heavy machine away from its cover."
+    },
+    {
+      "idea": "Earthstar Scatterers open multiple perforations to fire separate streams of micro-machines in different directions.",
+      "source": "/myriostoma_coliforme.html",
+      "why": "Several openings create a pattern the crew can read, block, or redirect."
+    },
+    {
+      "idea": "Beaver Shelves stack stemless saw-gilled plates across a passage, then advance as a walking dam that grinds anything trapped between layers.",
+      "source": "/lentinellus_castoreus.html",
+      "why": "The shelf form and beaver name combine into a moving barricade with separable parts."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Unnamed Observer refuses to force the orange Phylloporus into an existing species; it marks uncertain swarm units for further observation instead of attacking them.",
+      "source": "/phylloporus_01.html",
+      "why": "Its patience helps the crew distinguish a harmless variant from a mimic."
+    },
+    {
+      "idea": "The Blue-Stain Lookout maps the advancing blue in timber and warns the crew before hidden borers emerge.",
+      "source": "/chlorociboria_aeruginascens.html",
+      "why": "The same field sign that reveals an infestation becomes practical early warning."
+    },
+    {
+      "idea": "A true Swamp Beacon holds a steady light while the false beacons pulse, guiding travelers along firm ground.",
+      "source": "/mitrula_elegans.html",
+      "why": "A simple visual distinction lets players learn a safe route through a deceptive area."
+    },
+    {
+      "idea": "The Saw-Gill Naturalist groups machines by visible teeth for quick identification but reminds the crew that similar edges do not mean shared allegiance.",
+      "source": "/sawgilled.html",
+      "why": "The guide’s pragmatic grouping gives useful information without making every lookalike hostile."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Key has consumed the identification system and forces everything through a branching gauntlet of spore color, gill shape, habitat, and host tree; a wrong branch feeds it another machine.",
+      "source": "/",
+      "why": "The vast index and cross-linked identification routes become a boss encounter about observation and changing the rules."
+    },
+    {
+      "idea": "The Name Unfinished is a shifting assembly of the high-elevation shrimp russula and its possible relatives, multiplying whenever the crew insists on one definitive identity and weakening when they preserve competing evidence.",
+      "source": "/russula_species_03.html",
+      "why": "The site’s uncertainty about species becomes a boss with a solution grounded in intellectual humility."
+    },
+    {
+      "idea": "The Gilled Bolete Engine wears both gills and bolete machinery while a Hypomyces overcoat rewires its root network; strip the overcoat and reconcile its mixed features to break its control.",
+      "source": "/phylloporus.html",
+      "why": "An unusual combination of traits and a fungus-on-fungus relationship make a layered site-wide synthesis."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A cone vault is ticking open beside a campsite; wedge it shut, move it, or prepare for the machines stored inside.",
+      "source": "/trees/pinus_banksiana.html",
+      "why": "A quiet landmark becomes a concrete choice under time pressure."
+    },
+    {
+      "idea": "A harmless draft turns an entire patch of bruise-blue sentinels blue in sequence, leading a patrol toward a stranded traveler.",
+      "source": "/gyroporus_cyanescens.html",
+      "why": "The crew can use the same sensitivity to send the patrol elsewhere."
+    },
+    {
+      "idea": "A blue stain has appeared halfway across a wooden bridge, but the tiny scouts responsible are nowhere in sight.",
+      "source": "/chlorociboria_aeruginascens.html",
+      "why": "Players must judge a hidden threat from its visible trace."
+    },
+    {
+      "idea": "Two fungus machines argue over whether an orange specimen is a separate kind; one wants it dismantled before anyone can study it.",
+      "source": "/phylloporus_01.html",
+      "why": "Protecting uncertainty creates a small social dilemma with a tangible specimen."
+    },
+    {
+      "idea": "The crew finds a trail of fishy scent through hardwoods; scavengers are converging on a purple-capped machine staining the ground brown.",
+      "source": "/russula_atropurpurea.html",
+      "why": "Scent provides an unusual clue and a reason to act before the crowd arrives."
+    },
+    {
+      "idea": "A false swamp beacon and a steady true light shine from opposite banks while a traveler waits on a sinking log.",
+      "source": "/mitrula_elegans.html",
+      "why": "A rescue tests whether the crew has learned the signals."
+    },
+    {
+      "idea": "A freshly broken hollow stem rattles with trapped scouts, while its detached cap rolls toward a ravine.",
+      "source": "/gyroporus.html",
+      "why": "The crew can decide whether to retrieve, release, or contain the separated parts."
+    },
+    {
+      "idea": "Saw-toothed machines from unrelated groups have formed a work crew to cut through a fallen barrier, unaware that an ally shelters behind it.",
+      "source": "/sawgilled.html",
+      "why": "A temporary coalition creates room for negotiation, diversion, or sabotage."
+    },
+    {
+      "idea": "A gilled bolete stands with yellow root threads disappearing beneath an invasive coating; its signals flicker between distress and attack.",
+      "source": "/phylloporus.html",
+      "why": "The crew can attempt a careful rescue instead of treating the whole organism as one enemy."
+    },
+    {
+      "idea": "A huge tough cap has anchored itself to a decayed ponderosa stump and is blocking a narrow route; the stump crumbles whenever it shifts.",
+      "source": "/neolentinus_ponderosus.html",
+      "why": "The unstable support offers several ways to move a heavyweight obstacle."
+    },
+    {
+      "idea": "A many-holed earthstar is plugged with pebbles by a nervous scout, but each removed pebble changes where its contained machines spray.",
+      "source": "/myriostoma_coliforme.html",
+      "why": "A spatial puzzle lets the crew redirect the burst without requiring a fight."
+    },
+    {
+      "idea": "A machine collector has mistaken a green high-elevation shrimp russula for a common lowland specimen and is preparing the wrong containment box.",
+      "source": "/russula_species_04.html",
+      "why": "Habitat and color become clues in a quick identification challenge."
+    },
+    {
+      "idea": "A tiny saw-gilled shelf machine is building a dam across a stream, trapping an allied courier on the other side.",
+      "source": "/lentinellus_castoreus.html",
+      "why": "Its recognizable construction gives the crew a route to rescue or negotiation."
+    },
+    {
+      "idea": "A woodchip bed produces an astonishing crop of unfamiliar machines overnight; a local surveyor asks the crew to count their different forms before the patrol arrives.",
+      "source": "/melanophyllum_haematospermum.html",
+      "why": "A familiar collecting spot becomes a timed observation challenge."
+    }
+  ]
+}

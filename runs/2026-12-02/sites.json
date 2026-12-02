@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.mushroomexpert.com",
+   "name": "MushroomExpert.Com",
+   "url": "https://www.mushroomexpert.com/",
+   "file": "runs/2026-12-02/sites/www.mushroomexpert.com.json"
+  },
+  {
+   "host": "www.anbg.gov.au",
+   "name": "Australian National Botanic Gardens: Fungi",
+   "url": "https://www.anbg.gov.au/fungi/",
+   "file": "runs/2026-12-02/sites/www.anbg.gov.au.json"
+  },
+  {
+   "host": "britishlichensociety.org.uk",
+   "name": "British Lichen Society",
+   "url": "https://britishlichensociety.org.uk/",
+   "file": "runs/2026-12-02/sites/britishlichensociety.org.uk.json"
+  }
+ ]
+}

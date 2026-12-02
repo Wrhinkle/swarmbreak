@@ -1,0 +1,1145 @@
+{
+ "title": "The Shape of Staying",
+ "swarm": {
+  "name": "The Joining Swarm",
+  "blurb": "A roaming assembly of collectors and cables. It sorts, connects, and clamps things together in search of a dependable supply of power."
+ },
+ "arc": "The crew first mistakes the swarm\u2019s sorting marks for a claim on everything it captures. The Grand Key reveals that it is sending cable and parts onward. In the garden, Wren discovers that its network moves useful material between neighbors, but its forced connections damage what it tries to support. On stone, the crew finds the swarm\u2019s goal: a lasting partnership between a frame and a light-catching unit. The final fight frees a unit from its clamp, showing the swarm that sharing can continue without permanent confinement.",
+ "acts": [
+  {
+   "theme": "Caps, clues, and wrong names",
+   "story": {
+    "intro": "The swarm has left mushroom-shaped machines across the ground. Each one stamps a black mark on anything it catches. Ox thinks the marks are a claim of ownership. Wren finds a damaged machine still carrying its own mark.",
+    "chapters": [
+     {
+      "title": "Black Prints",
+      "text": "The machines sort everything by caps, gills, and prints. Kestrel pulls a stamped plate loose. Its mark matches a trail leading away from the site."
+     },
+     {
+      "title": "A Bad Fit",
+      "text": "Some machines are forced into slots that do not fit. Wren patches one and finds a thin cable coiled inside. It points along the same trail as the marks."
+     },
+     {
+      "title": "The Sorting Key",
+      "text": "The marks are instructions for a sorting engine, not a list of possessions. Ox holds a gate while Kestrel traces the cables to its center. The engine keeps sending its sorted cargo onward."
+     }
+    ],
+    "bossIntro": "The Grand Key folds its branching plates around the crew. It keeps making fresh sorters and stamping anything behind a shield. Kestrel finds a seam where two branches disagree.",
+    "outro": "The Key breaks, spilling coils of cable instead of captured valuables. Wren follows one coil underground. The swarm is taking its sorted parts toward a living network."
+   },
+   "creatures": [
+    {
+     "id": "pine-bailiff",
+     "name": "Pine Bailiff",
+     "tier": "easy",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/chroogomphus.html",
+     "blurb": "Marks targets for the sorting line.",
+     "look": "Copper spike cap above a narrow iron stem; black stamp pads for hands."
+    },
+    {
+     "id": "blue-alarm",
+     "name": "Blue Alarm",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/gyroporus_cyanescens.html",
+     "blurb": "Its blue flash interrupts the crew.",
+     "look": "Cream hollow stalk with a rounded cap and bright blue pressure plates."
+    },
+    {
+     "id": "wetwood-cylinder",
+     "name": "Wetwood Cylinder",
+     "tier": "easy",
+     "bodyPlan": "blob",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/helicogloea_compressa.html",
+     "blurb": "Breaks into smaller blockers when damaged.",
+     "look": "Translucent gray tube with blunt ends and dark joint rings."
+    },
+    {
+     "id": "cone-vault",
+     "name": "Cone Vault",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/trees/pinus_banksiana.html",
+     "blurb": "Its closed scales hide a supply of scouts.",
+     "look": "Brown conical shell on short metal legs, scales opening around a pale inner cage."
+    },
+    {
+     "id": "bolete-mosaic",
+     "name": "Mosaic Bolete",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/boletellus_chrysenteroides.html",
+     "blurb": "Copies a crew routine through mismatched parts.",
+     "look": "Cracked ochre cap over a speckled gray stem, with mismatched jointed arms."
+    },
+    {
+     "id": "bluewood-borer",
+     "name": "Bluewood Borer",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/chlorociboria_aeruginascens.html",
+     "blurb": "Steals supplies while its blue stain gives it away.",
+     "look": "Low wooden beetle with a turquoise back and a pointed drilling snout."
+    },
+    {
+     "id": "saw-gill-guard",
+     "name": "Saw-Gill Guard",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/sawgilled.html",
+     "blurb": "Covers wounded sorters with a toothed plate.",
+     "look": "Tan shelf cap edged in saw teeth, with two stout legs and a hinged shield."
+    },
+    {
+     "id": "shrimp-lure",
+     "name": "Shrimp Lure",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/russula_atropurpurea.html",
+     "blurb": "Its scent calls more machines to the sorting line.",
+     "look": "Broad purple cap with brown stains, a short stem, and a ring of vent holes.",
+     "key": "green"
+    },
+    {
+     "id": "earthstar-scatterer",
+     "name": "Earthstar Scatterer",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep"
+     ],
+     "source": "/myriostoma_coliforme.html",
+     "blurb": "Many openings scatter scouts while it sweeps the crew back.",
+     "look": "Pale star-shaped base surrounding a dark round pod pierced by many holes."
+    },
+    {
+     "id": "stump-crusher",
+     "name": "Stump Crusher",
+     "tier": "elite",
+     "bodyPlan": "colossus",
+     "role": "charger",
+     "routines": [
+      "brace",
+      "charge"
+     ],
+     "source": "/neolentinus_ponderosus.html",
+     "blurb": "Braces on its stump before a heavy rush.",
+     "look": "Huge brown cap on a thick stump body, with iron feet and a blunt front plate."
+    },
+    {
+     "id": "overcoat-mender",
+     "name": "Overcoat Mender",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/phylloporus.html",
+     "blurb": "Repairs the sorting line beneath a pale invasive coat.",
+     "look": "Yellow gilled cap under a chalk-white crust, with fine cable fingers."
+    },
+    {
+     "id": "grand-key",
+     "name": "Grand Key",
+     "tier": "boss",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "breach",
+      "strike"
+     ],
+     "source": "/",
+     "blurb": "The sorting engine raises new clerks and forces marked cargo through its branching plates. Break its line before it fills the room.",
+     "look": "Tower of forked bronze plates, black stamp pads, and pale cable coils on a wide wheeled base."
+    },
+    {
+     "id": "blue-lookout",
+     "name": "Blue-Stain Lookout",
+     "tier": "ally",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/chlorociboria_aeruginascens.html",
+     "blurb": "Warns the crew when blue stains spread.",
+     "look": "Small turquoise wooden beetle with a broad flat back and a single cream antenna."
+    },
+    {
+     "id": "steady-beacon",
+     "name": "Steady Beacon",
+     "tier": "ally",
+     "bodyPlan": "plant",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/mitrula_elegans.html",
+     "blurb": "Holds a steady light and tends injured travelers.",
+     "look": "Slender pale stalk with an oval amber lantern head and two leaflike arms."
+    }
+   ],
+   "events": [
+    {
+     "id": "cone-choice",
+     "source": "/trees/pinus_banksiana.html",
+     "look": "A brown cone vault opening beside a canvas pack.",
+     "title": "Opening Time",
+     "text": "A cone vault is coming open beside a stranded pack. The crew can wedge it or grab the pack before scouts spill out.",
+     "options": [
+      {
+       "label": "Buy a wedge",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The scales stay shut long enough to pass."
+      },
+      {
+       "label": "Snatch the pack",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The pack is safe, but scouts catch the crew on the way out."
+      }
+     ]
+    },
+    {
+     "id": "blue-bridge",
+     "source": "/chlorociboria_aeruginascens.html",
+     "look": "A wooden bridge with turquoise stains creeping across its planks.",
+     "title": "Blue Bridge",
+     "text": "Blue stain crosses a bridge. Wren can reinforce the planks, or the crew can hurry across before the borers emerge.",
+     "options": [
+      {
+       "label": "Spend on braces",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The reinforced bridge holds."
+      },
+      {
+       "label": "Run the planks",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew crosses with a few splinters and bites."
+      }
+     ]
+    },
+    {
+     "id": "orange-specimen",
+     "source": "/phylloporus_01.html",
+     "look": "An orange gilled cap in a shallow tray beside two measuring tools.",
+     "title": "No Name Yet",
+     "text": "A surveyor wants time to examine an orange specimen. A collector offers cash for the tray now.",
+     "options": [
+      {
+       "label": "Help examine it",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The surveyor teaches the crew how to clear a bad mark."
+      },
+      {
+       "label": "Sell the tray",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The collector takes it, leaving the question open."
+      }
+     ]
+    },
+    {
+     "id": "scent-trail",
+     "source": "/russula_atropurpurea.html",
+     "look": "A purple cap over brown-stained earth and a trail of pale vapor.",
+     "title": "Fishy Trail",
+     "text": "Scavengers follow a strong scent toward an abandoned supply pouch. There is time to take the pouch or treat old injuries in the shelter nearby.",
+     "options": [
+      {
+       "label": "Grab supplies",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The crew gets the pouch before the scavengers arrive."
+      },
+      {
+       "label": "Rest in shelter",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren treats the crew while the scavengers take the pouch."
+      }
+     ]
+    },
+    {
+     "id": "beacon-banks",
+     "source": "/mitrula_elegans.html",
+     "look": "Two orange lights across dark water, one steady and one ringed with ripples.",
+     "title": "Two Lights",
+     "text": "A traveler is stranded between a steady beacon and a pulsing one. A rope will reach them; a direct crossing is faster.",
+     "options": [
+      {
+       "label": "Use a rope",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The rope holds and the traveler reaches firm ground."
+      },
+      {
+       "label": "Wade across",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The traveler is saved, but the cold water takes its toll."
+      }
+     ]
+    },
+    {
+     "id": "saw-gill-barrier",
+     "source": "/sawgilled.html",
+     "look": "Toothed shelf shapes cutting a fallen log with a small shelter behind it.",
+     "title": "Shared Teeth",
+     "text": "A saw-gill crew is cutting toward an occupied shelter. They will take payment to stop; a noisy diversion would also draw them away.",
+     "options": [
+      {
+       "label": "Pay the cutters",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The cutters leave the shelter intact."
+      },
+      {
+       "label": "Make a diversion",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "Kestrel learns their rhythm while drawing them away."
+      }
+     ]
+    }
+   ],
+   "name": "MushroomExpert.Com",
+   "url": "https://www.mushroomexpert.com/"
+  },
+  {
+   "theme": "The network under the garden",
+   "story": {
+    "intro": "The cable leads into a garden. Machines are gathering roots, dead wood, and loose equipment into one underground lattice. Ox sees it closing around the paths. He is ready to cut it.",
+    "chapters": [
+     {
+      "title": "Threads Below",
+      "text": "Wren follows a cable beneath a bed and finds it carrying material from a rotting branch. The swarm is collecting useful scraps, not simply hoarding living things."
+     },
+     {
+      "title": "A Difficult Delivery",
+      "text": "A root-side machine gives part of its load to a damaged neighbor. Wren realizes the swarm is trying to keep the network supplied. Its forced connections are crushing the garden all the same."
+     },
+     {
+      "title": "Cut the Clamps",
+      "text": "The crew finds clamps joining unrelated roots and machines. Kestrel works their seams while Ox holds the paths open. The central colony pulls the loose cables back toward itself."
+     }
+    ],
+    "bossIntro": "The Underworld rises on a knot of cables and clamped roots. It sends out new collectors and sweeps the paths to protect its supply lines. Wren points out the clamps that must come apart.",
+    "outro": "The colony releases its grip. In the loose cable Wren finds a small light-catching unit, still drawing power. The swarm heads for bare stone, carrying the rest of these units with it."
+   },
+   "creatures": [
+    {
+     "id": "garden-spore-sentry",
+     "name": "Spore Sentry",
+     "tier": "easy",
+     "bodyPlan": "plant",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/fungi/index.html",
+     "blurb": "Marks a target for the cable network.",
+     "look": "Pale mushroom disk on a thin dark stem, with a ring of print nozzles."
+    },
+    {
+     "id": "fern-link",
+     "name": "Fern Link",
+     "tier": "easy",
+     "bodyPlan": "plant",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/ferns/index.html",
+     "blurb": "Broken fronds keep moving as smaller threats.",
+     "look": "Green curled metal frond on a low brown jointed base."
+    },
+    {
+     "id": "image-stalker",
+     "name": "Image Stalker",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/photo/genus-photo-search.html",
+     "blurb": "A projected silhouette interrupts the crew.",
+     "look": "Small gray flying disk with a round glass eye and three hinged fins."
+    },
+    {
+     "id": "banksia-engine",
+     "name": "Banksia Engine",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/banksia/index.html",
+     "blurb": "Its opening pods release collectors.",
+     "look": "Dark woody cylinder on four legs, with oval seed doors and brass hinges."
+    },
+    {
+     "id": "bottlebrush-sweeper",
+     "name": "Bottlebrush Sweeper",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "sweep"
+     ],
+     "source": "/callistemon/index.html",
+     "blurb": "Marks the crew and sweeps a crowded line.",
+     "look": "Cylindrical brush of red filaments on a dark green jointed stalk.",
+     "key": "green"
+    },
+    {
+     "id": "loan-cabinet",
+     "name": "Loan Cabinet",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/cpbr/herbarium/",
+     "blurb": "Borrows supplies and keeps them.",
+     "look": "Tall ochre cabinet with flat drawers, long paper-colored arms, and square feet."
+    },
+    {
+     "id": "root-mender",
+     "name": "Root Mender",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/gardens/living/",
+     "blurb": "Patches damaged collectors so the lattice can keep growing.",
+     "look": "Knotted tan roots around a small green bulb, with threadlike arms."
+    },
+    {
+     "id": "mistletoe-clamp",
+     "name": "Mistletoe Clamp",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/mistletoe/index.html",
+     "blurb": "Locks over a wounded neighbor to protect it.",
+     "look": "Paired oval green jaws on a flexible brown cable, with a smaller clamp on top."
+    },
+    {
+     "id": "waratah-propagator",
+     "name": "Waratah Propagator",
+     "tier": "elite",
+     "bodyPlan": "plant",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "sweep"
+     ],
+     "source": "/telopea/index.html",
+     "blurb": "Splits into rooted fragments and controls a broad area.",
+     "look": "Dense red flower head above heavy green blade leaves and a segmented stem.",
+     "key": "green"
+    },
+    {
+     "id": "systematist-branch",
+     "name": "Systematist Branch",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach",
+      "strike"
+     ],
+     "source": "/cpbr/program/ha/",
+     "blurb": "Shields its partners and breaks through the crew\u2019s defenses.",
+     "look": "Forked gray metal trunk with jointed arms and broad leaf-shaped plates."
+    },
+    {
+     "id": "cable-nursery",
+     "name": "Cable Nursery",
+     "tier": "elite",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/plant-groups/index.html",
+     "blurb": "Spawns collectors and marks fresh targets for them.",
+     "look": "Bundle of pale cables wrapped around a dark seed-shaped cage with many small openings."
+    },
+    {
+     "id": "underworld-colony",
+     "name": "Underworld Colony",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/plant-groups/index.html",
+     "blurb": "A collector network that supplies its neighbors by clamping everything into one system. It sends collectors out while clearing the paths around its roots.",
+     "look": "Massive knot of cream cables and brown roots, topped by green fronds and ringed with gripping metal clamps."
+    },
+    {
+     "id": "garden-surveyor",
+     "name": "Garden Surveyor",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/gardens/living/",
+     "blurb": "Keeps a safe gap open between the beds.",
+     "look": "Small green wheeled cart with a broad cream shield and two flexible arms."
+    },
+    {
+     "id": "moss-tender",
+     "name": "Moss Tender",
+     "tier": "ally",
+     "bodyPlan": "blob",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/cryptogams/index.html",
+     "blurb": "Carries water and tends a tired crew.",
+     "look": "Shallow white basin on tiny wheels, filled with soft green moss and a curved watering spout."
+    }
+   ],
+   "events": [
+    {
+     "id": "garden-bus",
+     "source": "/gardens/",
+     "look": "A small empty green vehicle circling a packet on a path.",
+     "title": "Next Stop",
+     "text": "A courier\u2019s seed packet lies on an automated vehicle\u2019s route. The crew can buy a stop token or dash between circuits.",
+     "options": [
+      {
+       "label": "Buy a stop",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The vehicle pauses and the courier retrieves the packet."
+      },
+      {
+       "label": "Dash across",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The packet is recovered, with a bruising close call."
+      }
+     ]
+    },
+    {
+     "id": "loan-return",
+     "source": "/cpbr/herbarium/",
+     "look": "A tipped wooden press beside a closed specimen cabinet.",
+     "title": "Overdue Loan",
+     "text": "A borrower is pinned beneath a press. The cabinet will accept the specimen from anyone, and the borrower has offered a reward for help.",
+     "options": [
+      {
+       "label": "Lift the press",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The grateful borrower pays the crew and returns the specimen."
+      },
+      {
+       "label": "Return the specimen",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The cabinet shows Ox a useful bracing technique while the borrower works free."
+      }
+     ]
+    },
+    {
+     "id": "banksia-seeds",
+     "source": "/banksia/index.html",
+     "look": "A woody seed head opening beside scattered paper packets.",
+     "title": "Warm Seed",
+     "text": "A banksia engine is opening beside a courier\u2019s seed packets. Cooling the engine costs supplies; carrying the packets through the burst will hurt.",
+     "options": [
+      {
+       "label": "Cool the engine",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The doors close and the courier collects the packets."
+      },
+      {
+       "label": "Carry the packets",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The seeds are safe. The crew catches several metal scouts."
+      }
+     ]
+    },
+    {
+     "id": "spore-print",
+     "source": "/fungi/index.html",
+     "look": "A black circular print under a pack, with pale cables approaching.",
+     "title": "Under the Pack",
+     "text": "A fresh print is drawing cables toward the crew. Wren can wash it away with medical water, or Kestrel can move the pack and study the cables.",
+     "options": [
+      {
+       "label": "Wash the print",
+       "effect": {
+        "type": "heal",
+        "amount": 0.1
+       },
+       "result": "Wren uses the remaining clean water to dress a wound; the print washes away."
+      },
+      {
+       "label": "Study the cables",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel finds a way through their armored joints before they reach the pack."
+      }
+     ]
+    },
+    {
+     "id": "moss-sink",
+     "source": "/cryptogams/index.html",
+     "look": "A wheeled white sink full of moss leaking across a stone path.",
+     "title": "Sink on Wheels",
+     "text": "A volunteer needs a moss-filled sink moved. The leaking water could instead help the crew rest in cover.",
+     "options": [
+      {
+       "label": "Move the sink",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The volunteer pays for the careful delivery."
+      },
+      {
+       "label": "Use the wet cover",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren tends the crew while the volunteer finds another route."
+      }
+     ]
+    },
+    {
+     "id": "waratah-cuttings",
+     "source": "/telopea/index.html",
+     "look": "Red flower cuttings and small red mechanical fragments scattered on a path.",
+     "title": "Mixed Cuttings",
+     "text": "Living cuttings and machine fragments are mixed together. Sorting them takes time; sweeping everything aside is quick but exposes the crew to sharp fragments.",
+     "options": [
+      {
+       "label": "Pay for sorting help",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The living cuttings are separated and saved."
+      },
+      {
+       "label": "Sweep the path",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The path clears, but sharp fragments cut through gloves."
+      }
+     ]
+    }
+   ],
+   "name": "Australian National Botanic Gardens: Fungi",
+   "url": "https://www.anbg.gov.au/fungi/"
+  },
+  {
+   "theme": "Partners on stone",
+   "story": {
+    "intro": "On bark and stone, the crew finds the swarm clamping light-catching units into fungal frames. Ox sees the same force that damaged the garden. Wren sees that the units can power a frame without being locked in.",
+    "chapters": [
+     {
+      "title": "Two Parts",
+      "text": "A free light-catching unit powers a small frame and then disconnects. The pair stays close. Kestrel finds no lock between them."
+     },
+     {
+      "title": "Missing Records",
+      "text": "The swarm\u2019s maps mark empty places as failures. It has been trying to fill them with fixed pairs. A local recorder shows Wren that an empty record can be useful evidence, too."
+     },
+     {
+      "title": "Room to Leave",
+      "text": "The central frame is pulling units from the stone into permanent clamps. Ox holds back its guards while Kestrel opens a route out. Wren prepares to disconnect the power feed."
+     }
+    ],
+    "bossIntro": "The Unstable Association tightens its clamps around a bright power unit. It calls in guards, sweeps the stone, and strikes harder as the crew closes in. The unit needs a way out before the frame can stop forcing pairs together.",
+    "outro": "The clamps open and the power unit leaves the frame. Other pairs stay together by choice; some separate. The swarm wanted a lasting way to share power, but mistook a lock for a partnership. Wren records the empty spaces as well as the occupied ones."
+   },
+   "creatures": [
+    {
+     "id": "monad-crawler",
+     "name": "Monad Crawler",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/maps",
+     "blurb": "Marks anything moving through its survey square.",
+     "look": "Small gray crab with a square shell and thin measuring legs."
+    },
+    {
+     "id": "outcrop-decoy",
+     "name": "Outcrop Decoy",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/recording-mapping/churchyard-recording",
+     "blurb": "Folds into a hard false stone before striking.",
+     "look": "Irregular gray stone on short metal feet, with a pale crusted top."
+    },
+    {
+     "id": "parasite-drone",
+     "name": "Parasite Drone",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/identification/lichenicolous-fungi",
+     "blurb": "Interrupts the crew from beneath a larger host.",
+     "look": "Tiny black flying disk with hooked legs and a pale oval underside."
+    },
+    {
+     "id": "forced-symbiont",
+     "name": "Forced Symbiont",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/learning/what-is-a-lichen",
+     "blurb": "Its clamped light unit powers a shield for nearby machines.",
+     "look": "Gray branching frame gripping a bright green oval plate between two hooked arms."
+    },
+    {
+     "id": "barcode-lab",
+     "name": "Barcode Lab",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/identification/dna-sequencing",
+     "blurb": "Makes pursuit drones from a scraped sample.",
+     "look": "Cream box on three legs with a sampling claw and a row of small round ports."
+    },
+    {
+     "id": "absence-auditor",
+     "name": "Absence Auditor",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/recording-mapping/sending-records",
+     "blurb": "Marks anything missing from its survey for removal.",
+     "look": "Tall slate-gray figure with a flat square head and two measuring claws."
+    },
+    {
+     "id": "community-shield",
+     "name": "Community Shield",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/conservation/lichen-communities",
+     "blurb": "Covers injured partners behind overlapping crust plates.",
+     "look": "Low rosette of overlapping olive and gray plates on thick rootlike legs."
+    },
+    {
+     "id": "crust-mender",
+     "name": "Crust Mender",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/learning/lichen-biology",
+     "blurb": "Repairs other machines before they can be separated.",
+     "look": "Pale green crust with rounded lobes, a dark central bulb, and thin flexible tendrils."
+    },
+    {
+     "id": "hectad-overseer",
+     "name": "Hectad Overseer",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/maps",
+     "blurb": "Calls surveyors and interrupts anyone approaching the map.",
+     "look": "Broad square slate platform on long jointed legs with a raised central lens."
+    },
+    {
+     "id": "impact-assessor",
+     "name": "Impact Assessor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach",
+      "strike+"
+     ],
+     "source": "/conservation/assessment",
+     "blurb": "Protects the collection line and breaks through shields.",
+     "look": "Heavy ochre tripod with overlapping stone plates and a blunt hinged ram."
+    },
+    {
+     "id": "habitat-switcher",
+     "name": "Habitat Switcher",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike+"
+     ],
+     "source": "/conservation/habitats",
+     "blurb": "Copies a crew routine beneath interchangeable armor.",
+     "look": "Six-legged gray body carrying removable moss-green, sand, and charcoal plates."
+    },
+    {
+     "id": "unstable-association",
+     "name": "Unstable Association",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "bruiser",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/learning/about-lichens",
+     "blurb": "A fungal frame forces a light-catching unit to power its clamps. It calls guards and sweeps the stone while the crew tries to free the unit.",
+     "look": "Towering branching charcoal frame around a luminous green oval, with interlocking stone plates and four long clamp arms."
+    },
+    {
+     "id": "lichen-recorder",
+     "name": "Lichen Recorder",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/recording-mapping/bls-recording-scheme",
+     "blurb": "Uses careful observations to guide the crew around patrols.",
+     "look": "Small gray cart carrying a folded pale panel and a round hand lens."
+    },
+    {
+     "id": "habitat-steward",
+     "name": "Habitat Steward",
+     "tier": "ally",
+     "bodyPlan": "plant",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/conservation/management",
+     "blurb": "Tends the crew and guides them around fragile crusts.",
+     "look": "Low olive rosette with soft pale lobes, a narrow stem, and two cupped arms."
+    }
+   ],
+   "events": [
+    {
+     "id": "absence-record",
+     "source": "/recording-mapping/sending-records",
+     "look": "A blank survey sheet beside a small gray measuring machine.",
+     "title": "Nothing Found",
+     "text": "A recorder needs an absence entered before an auditor clears the site. The crew can buy time or help collect a second observation.",
+     "options": [
+      {
+       "label": "Pay for a delay",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The entry is filed before the auditor arrives."
+      },
+      {
+       "label": "Check the site",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The second observation supports the record, and Wren learns to clear a false mark."
+      }
+     ]
+    },
+    {
+     "id": "map-dot",
+     "source": "/maps",
+     "look": "A pale square map with one dark dot and a small green light nearby.",
+     "title": "New Dot",
+     "text": "A new map dot could be a survivor or a lure. A careful detour costs supplies; a direct look risks an ambush.",
+     "options": [
+      {
+       "label": "Take the detour",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew reaches a survivor by a quiet route."
+      },
+      {
+       "label": "Approach directly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The dot was a lure. The crew escapes the ambush."
+      }
+     ]
+    },
+    {
+     "id": "referee-dispute",
+     "source": "/identification/referees",
+     "look": "Two gray machines holding opposite ends of a specimen case.",
+     "title": "Second Opinion",
+     "text": "Two referees have stopped with a specimen case between them. A collector offers payment for it; a recorder offers to teach the crew if it is returned.",
+     "options": [
+      {
+       "label": "Sell the case",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The collector takes the case for comparison."
+      },
+      {
+       "label": "Return the case",
+       "effect": {
+        "type": "routine",
+        "id": "patch+"
+       },
+       "result": "The recorder shares an early treatment technique."
+      }
+     ]
+    },
+    {
+     "id": "churchyard-route",
+     "source": "/recording-mapping/churchyard-recording",
+     "look": "Gray stones with pale crusts and a narrow winding path between them.",
+     "title": "Narrow Gap",
+     "text": "Surveyors need a safe route between stones while false outcrops move. The crew can buy markers or lead them through by hand.",
+     "options": [
+      {
+       "label": "Buy markers",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The markers keep the surveyors on the path."
+      },
+      {
+       "label": "Lead them through",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Everyone gets through, though a moving outcrop clips the crew."
+      }
+     ]
+    },
+    {
+     "id": "hidden-parasite",
+     "source": "/identification/lichenicolous-fungi",
+     "look": "A tiny black disk clinging beneath a gray branching frame.",
+     "title": "Underneath",
+     "text": "A frame keeps striking its own patrol. A parasite is attached underneath. Removing it takes careful work; studying it could reveal a useful technique.",
+     "options": [
+      {
+       "label": "Remove the parasite",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The freed frame shares its stored repair material."
+      },
+      {
+       "label": "Study its signal",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "Kestrel copies the interrupting signal while the frame retreats."
+      }
+     ]
+    },
+    {
+     "id": "reference-cases",
+     "source": "/resources/herbaria",
+     "look": "Two identical cream cases beside a hand lens and a stone fragment.",
+     "title": "Two Cases",
+     "text": "A curator has a reference specimen and a mimic in identical cases. One buyer wants a case now; careful comparison earns the curator\u2019s instruction.",
+     "options": [
+      {
+       "label": "Sell a case",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The buyer accepts the uncertainty along with the case."
+      },
+      {
+       "label": "Compare the cases",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The curator teaches a way to protect a vulnerable partner."
+      }
+     ]
+    }
+   ],
+   "name": "British Lichen Society",
+   "url": "https://britishlichensociety.org.uk/"
+  }
+ ],
+ "id": "2026-12-02",
+ "seed": 880643353
+}

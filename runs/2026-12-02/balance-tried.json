@@ -1,0 +1,72 @@
+{
+  "scale": 0.6,
+  "rates": [
+    {
+      "policy": "novice",
+      "winRate": 0,
+      "avgFloor": 47,
+      "fightSeconds": 38.61293156125878,
+      "killers": {
+        "unstable-association": 800
+      }
+    },
+    {
+      "policy": "typical, random route",
+      "winRate": 0,
+      "avgFloor": 46.9425,
+      "fightSeconds": 37.198701794578085,
+      "killers": {
+        "unstable-association": 797,
+        "monad-crawler": 1,
+        "outcrop-decoy+parasite-drone": 1,
+        "mistletoe-clamp+loan-cabinet+image-stalker": 1
+      }
+    },
+    {
+      "policy": "typical, no routine edits",
+      "winRate": 0,
+      "avgFloor": 47,
+      "fightSeconds": 39.3193680362117,
+      "killers": {
+        "unstable-association": 800
+      }
+    },
+    {
+      "policy": "typical",
+      "winRate": 0,
+      "avgFloor": 46.8,
+      "fightSeconds": 39.674943429068755,
+      "killers": {
+        "unstable-association": 790,
+        "underworld-colony": 3,
+        "outcrop-decoy": 1,
+        "bottlebrush-sweeper+fern-link": 2,
+        "crust-mender+outcrop-decoy": 1,
+        "root-mender+garden-spore-sentry": 1,
+        "mistletoe-clamp+loan-cabinet+image-stalker": 1,
+        "habitat-switcher": 1
+      }
+    },
+    {
+      "policy": "expert",
+      "winRate": 0,
+      "avgFloor": 47,
+      "fightSeconds": 40.01325227963526,
+      "killers": {
+        "unstable-association": 60
+      }
+    }
+  ],
+  "witnesses": [],
+  "problems": [
+    "No winning game found starting from first-floor column 0: the run may be impossible from there",
+    "No winning game found starting from first-floor column 1: the run may be impossible from there",
+    "No winning game found starting from first-floor column 2: the run may be impossible from there",
+    "Typical player clears 0%; the target is 40%-60%",
+    "Expert 0% is too close to typical 0%: playing well doesn't pay enough",
+    "Novice 0% is too close to typical 0%: decisions don't matter enough",
+    "Route choice changes the clear rate by only 0%",
+    "Routine edits change the clear rate by only 0%",
+    "unstable-association causes 99% of typical losses"
+  ]
+}

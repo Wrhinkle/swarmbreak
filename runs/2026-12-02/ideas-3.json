@@ -1,0 +1,251 @@
+{
+  "reading": "The British Lichen Society brings beginners, amateurs and specialists together to learn, identify, record and conserve lichens across Britain and Ireland. It treats a lichen as a partnership of fungus and algae or cyanobacteria, and makes the small world visible through hand lenses, field meetings, microscopy, keys, DNA barcoding and specimen collections. Its language moves comfortably between friendly 'Next Steps' and technical terms such as photobiont, lichenicolous fungi, substrate, monad, hectad and taxon. It values careful verification, records of common species and absences as well as rarities, local knowledge, habitats and conservation evidence. The unusual texture is a patient, collaborative scientific society whose maps, referees, churchyard surveys, teaching groups and archives connect tiny organisms to whole landscapes.",
+  "enemies": [
+    {
+      "idea": "The Forced Symbiont: a fungal chassis clamps a solar photobiont drone to anything that moves, siphoning its energy until the two can be pried apart.",
+      "source": "/learning/what-is-a-lichen",
+      "why": "Its two halves have different vulnerabilities and separating them changes the fight."
+    },
+    {
+      "idea": "Extremophile crusts lie dormant on hot, dry machinery, then absorb moisture and erupt into mobile plating when a crew cools the area.",
+      "source": "/learning/lichen-biology",
+      "why": "A sensible environmental solution wakes the ambush."
+    },
+    {
+      "idea": "A parasite drone rides a larger lichen machine and quietly redirects its attacks; when the host falls, the parasite leaps to another.",
+      "source": "/identification/lichenicolous-fungi",
+      "why": "The crew must spot a threat hidden on a threat."
+    },
+    {
+      "idea": "First-stage referee machines pin a target for inspection; second-stage referees arrive to stamp it as a specimen and haul it away.",
+      "source": "/identification/referees",
+      "why": "Interrupting the handoff breaks a two-part capture ritual."
+    },
+    {
+      "idea": "Difficulty raters mark crew from one to five; the harder someone is to identify, the more specialized hunters they summon.",
+      "source": "/identification/tips/general",
+      "why": "Disguises can buy time but attract more dangerous attention."
+    },
+    {
+      "idea": "Portable barcode labs take a shaving from gear and print pursuit drones keyed to that material.",
+      "source": "/identification/dna-sequencing",
+      "why": "Changing or abandoning sampled equipment disrupts the chase."
+    },
+    {
+      "idea": "Monad crawlers patrol one-kilometre squares; hectad overseers coordinate them, shifting patrols wherever a new dot appears.",
+      "source": "/maps",
+      "why": "The mapping scale creates two visible layers of tactics."
+    },
+    {
+      "idea": "Synonym mimics answer to several names and swap armour whenever called by an old one.",
+      "source": "/resources/lichen-taxon-database",
+      "why": "Reconnaissance becomes a puzzle about identity rather than a simple health bar."
+    },
+    {
+      "idea": "Absence auditors erase anything they cannot find on a survey, returning to the last recorded location with measuring claws.",
+      "source": "/recording-mapping/sending-records",
+      "why": "A blank record becomes a dangerous warrant for removal."
+    },
+    {
+      "idea": "Rock-outcrop substitutes assemble from scrap into false gravestones, then unfold survey arms when approached.",
+      "source": "/recording-mapping/churchyard-recording",
+      "why": "A quiet stone habitat becomes a readable ambush without disturbing real graves."
+    },
+    {
+      "idea": "Phytosociology swarms arrange themselves in recurring communities: shield crusts protect spore throwers until their formation is broken.",
+      "source": "/conservation/lichen-communities",
+      "why": "The formation itself is the enemy, inviting clever disruption."
+    },
+    {
+      "idea": "Impact assessors weigh the crew as a threat to a site and deploy heavier barriers each time the crew damages the habitat.",
+      "source": "/conservation/assessment",
+      "why": "The machines punish careless attacks and reward precise movement."
+    },
+    {
+      "idea": "Positioning machines relocate every object to their ideal habitat, including occupied vehicles, stacking them into impossible microclimates.",
+      "source": "/conservation/management",
+      "why": "The danger is unwanted rearrangement rather than a conventional attack."
+    },
+    {
+      "idea": "Herbarium pressers flatten loose drones and equipment into reference sheets, storing each by its collected location.",
+      "source": "/resources/herbaria",
+      "why": "Rescuing a captured tool becomes a physical sorting challenge."
+    },
+    {
+      "idea": "Hand-lens sentries magnify a tiny patch of swarm until its projected terrain becomes a maze of towering ridges.",
+      "source": "/learning/curriculum",
+      "why": "A miniature landscape suddenly demands navigation at another scale."
+    },
+    {
+      "idea": "Twenty common decoys look almost identical at a distance; only the marked one calls the rest to surround a recorder.",
+      "source": "/identification/twenty-common-lichens",
+      "why": "Close observation reveals the dangerous individual among ordinary shapes."
+    },
+    {
+      "idea": "Difficulty-score clerks assign each crew member a number, then lock exits until a higher-scored machine has inspected them.",
+      "source": "/recording/downloads",
+      "why": "The score creates a visible escalation the crew can interrupt."
+    },
+    {
+      "idea": "Habitat switchers carry interchangeable woodland, coastal and montane camouflage, changing the surface around them to match their current armour.",
+      "source": "/conservation/habitats",
+      "why": "Their surroundings telegraph which defenses are active."
+    },
+    {
+      "idea": "Intensive surveyors converge on one conservation target, triangulating any movement within it instead of roaming widely.",
+      "source": "/conservation/survey-meeting-reports",
+      "why": "A narrow, predictable search pattern can be exploited."
+    },
+    {
+      "idea": "A committee of little machines refuses to attack until its separate data, finance and conservation heads agree, then executes all three decisions at once.",
+      "source": "/the-society/council-and-committees",
+      "why": "Disrupting one deliberating head prevents a coordinated barrage."
+    },
+    {
+      "idea": "Field-to-lab collectors tag gear outdoors, then summon microscope drones to dissect it whenever the crew stops.",
+      "source": "/learning/studying-lichens",
+      "why": "A small field encounter follows the crew into a later safe-looking rest."
+    },
+    {
+      "idea": "Name disputants shout competing common and scientific labels, confusing allied machines into attacking whatever most recently answered.",
+      "source": "/recording/english-language-names-lichens",
+      "why": "The crew can redirect a quarrel by carefully choosing a name."
+    },
+    {
+      "idea": "Trail custodians move habitat markers ahead of walkers, coaxing them in circles while their crusted scouts close the loop.",
+      "source": "/learning/self-guided-lichen-walks",
+      "why": "Observant crews can notice the trail changing and turn it against its keepers."
+    },
+    {
+      "idea": "Grey-literature scavengers hide in unpublished survey bundles and assemble partial accounts into misleading patrol routes.",
+      "source": "/resources/lichen-survey-reports-and-grey-literature",
+      "why": "Incomplete evidence makes a mystery that can be corrected by finding another fragment."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A beginner teaching circle shares simple visual clues over improvised radio, helping crews recognize common swarm disguises.",
+      "source": "/online-zoom/lichens-absolute-beginners-labs",
+      "why": "Its welcoming step-by-step instruction turns newcomers into capable spotters."
+    },
+    {
+      "idea": "Local identification volunteers know their own vice counties and can distinguish a genuine lichen patch from a machine imitation.",
+      "source": "/get-touch/local-contacts",
+      "why": "Local knowledge gives each region a useful human-scale guide."
+    },
+    {
+      "idea": "A surviving recording team maintains a hand-checked map of sightings and absences, marking routes the swarm has overlooked.",
+      "source": "/recording-mapping/bls-recording-scheme",
+      "why": "Their evidence gives the crew a way to plan without promising perfect safety."
+    },
+    {
+      "idea": "Habitat stewards shelter intact lichen communities and show crews routes that avoid trampling them.",
+      "source": "/conservation/management",
+      "why": "Protection becomes an active route-finding advantage."
+    },
+    {
+      "idea": "A reference collection keeps verified specimens safe for comparison, helping expose a mimic before it can infiltrate a camp.",
+      "source": "/resources/herbaria",
+      "why": "A quiet archive becomes a practical defensive tool."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Unstable Association: a vast fungal machine and a captured photobiont engine share one body; each protects and powers the other while forcing new machines into the partnership.",
+      "source": "/learning/about-lichens",
+      "why": "A site-wide theme becomes a multi-stage fight in which freeing one partner changes the whole arena."
+    },
+    {
+      "idea": "The Total Recorder rolls across the landscape with mapping, verification and collection arms, trying to make the world match its complete database by capturing everything unrecorded.",
+      "source": "/recording-mapping/bls-recording-scheme",
+      "why": "The society’s connected practices combine into an obsession with controlling the living landscape."
+    },
+    {
+      "idea": "The False Community is a mobile habitat made of interlocking specialist machines; removing one member leaves a gap another tries to fill.",
+      "source": "/conservation/lichen-communities",
+      "why": "The entire community is the boss, so dismantling relationships matters more than hitting a central target."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A recorder has found nothing at a site and needs an absence noted before an auditor declares the entire area empty.",
+      "source": "/recording-mapping/sending-records",
+      "why": "A supposedly uneventful observation becomes a race with clear stakes."
+    },
+    {
+      "idea": "A new dot appears in a supposedly unrecorded monad; a crew can investigate whether it is a survivor, a genuine find or a planted lure.",
+      "source": "/maps",
+      "why": "A single map mark gives the crew a compact mystery."
+    },
+    {
+      "idea": "Two referee machines disagree over a specimen and have frozen their transport between them.",
+      "source": "/identification/referees",
+      "why": "The stalemate offers a chance to retrieve the specimen or settle the dispute."
+    },
+    {
+      "idea": "A churchyard survey team needs a route between stone surfaces while false outcrop machines slowly rearrange the gaps.",
+      "source": "/recording-mapping/churchyard-recording",
+      "why": "Careful navigation protects both people and the habitat."
+    },
+    {
+      "idea": "A dropped hand lens reveals tiny swarm tracks across a doorstep; following them leads to a concealed workshop.",
+      "source": "/learning/curriculum",
+      "why": "A tiny clue opens into an unexpected miniature expedition."
+    },
+    {
+      "idea": "A harmless-looking lichen machine keeps turning on its patrol partners because a parasite drone is attached underneath.",
+      "source": "/identification/lichenicolous-fungi",
+      "why": "Observing the relationship reveals a way to neutralize two threats."
+    },
+    {
+      "idea": "A cluster of shield machines is guarding an actual lichen community from a bigger swarm, but will attack anyone who enters.",
+      "source": "/conservation/lichen-communities",
+      "why": "The crew can exploit a temporary alignment without damaging the lichens."
+    },
+    {
+      "idea": "A safe route is filed under an outdated synonym, and two surviving recorders cannot agree which name to search for.",
+      "source": "/resources/lichen-taxon-database",
+      "why": "Reconciling names unlocks useful information without combat."
+    },
+    {
+      "idea": "A boxed barcoding lab is halfway through a sample when raiders arrive; carrying it away risks losing the identification.",
+      "source": "/identification/dna-sequencing",
+      "why": "The crew must choose between holding a position and moving fast."
+    },
+    {
+      "idea": "A walk through several habitats has become a loop: one marker is being carried by a disguised scout.",
+      "source": "/learning/self-guided-lichen-walks",
+      "why": "Following the clues backward exposes the moving waypoint."
+    },
+    {
+      "idea": "A focused survey is nearly finished, but one vital habitat patch lies inside a machine patrol’s narrow sweep.",
+      "source": "/conservation/survey-meeting-reports",
+      "why": "Timing a short excursion is more useful than clearing the entire area."
+    },
+    {
+      "idea": "A reference specimen and a mimic have been packed in identical cases; a curator asks the crew to compare their collection details.",
+      "source": "/resources/herbaria",
+      "why": "Attention to provenance prevents the wrong case reaching safety."
+    },
+    {
+      "idea": "A peer microscopy group is broadcasting descriptions of a new swarm disguise, but each observer has only one part of the image.",
+      "source": "/online-zoom",
+      "why": "Combining partial observations gives the crew a shared discovery."
+    },
+    {
+      "idea": "An assessor is about to classify a refuge as expendable because its baseline survey is missing; fragments of evidence lie nearby.",
+      "source": "/conservation/assessment",
+      "why": "A short evidence-gathering mission can save a place without a battle."
+    },
+    {
+      "idea": "Apprentices carrying field notes need an escort across a woodland where the swarm is hunting experienced identifiers.",
+      "source": "/the-society/partnerships",
+      "why": "Protecting a skills handoff makes survival about passing knowledge on."
+    },
+    {
+      "idea": "A photograph makes a machine look like a known harmless crust, but field inspection may reveal a different texture.",
+      "source": "/identification/tips",
+      "why": "The encounter rewards checking a second kind of evidence."
+    }
+  ]
+}

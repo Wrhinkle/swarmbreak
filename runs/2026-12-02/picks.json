@@ -1,0 +1,45 @@
+{
+  "thread": "Follow the swarm from the many shapes of mushrooms into the hidden fungal threads that connect and recycle a forest, then out onto bark and stone among lichens. Along the way it can become a spore, a branching mycelium, or a tiny partnership with a bright, sculpted body.",
+  "candidates": [
+    {
+      "name": "MushroomExpert.Com",
+      "url": "https://www.mushroomexpert.com/",
+      "why": "A vast illustrated field guide to North American fungi, with gilled mushrooms, boletes, jellies, cups and identification keys: a menagerie of caps, pores, teeth and spores."
+    },
+    {
+      "name": "Australian National Botanic Gardens: Fungi",
+      "url": "https://www.anbg.gov.au/fungi/",
+      "why": "Follow spores into mycelium, decomposers and partnerships with roots; case studies introduce truffle-like fungi, spore dispersal and other ingenious fungal lives."
+    },
+    {
+      "name": "The World of Lichens",
+      "url": "https://worldoflichens.com/",
+      "why": "An illustrated guide to lichen biology, ecology and dozens of species, from scarlet-tipped British soldiers to branching reindeer lichen and crusts that grow on rock."
+    },
+    {
+      "name": "British Lichen Society",
+      "url": "https://britishlichensociety.org.uk/",
+      "why": "Lichen forms, habitats, identification and conservation reveal leafy, crusty and branching organisms, with species accounts and field-study resources to explore."
+    },
+    {
+      "name": "North American Mycological Association",
+      "url": "https://namyco.org/",
+      "why": "Education, cultivation, conservation and fungal arts offer mushrooms, lichens, growing substrates and the tools and practices of mycology."
+    },
+    {
+      "name": "New Jersey Mycological Association",
+      "url": "https://www.njmyco.org/",
+      "why": "Regional mushroom lists, lichens, slime molds, foray records and fungal crafts introduce a varied community of forest-floor shapes and the people who study them."
+    },
+    {
+      "name": "Woodland Trust",
+      "url": "https://www.woodlandtrust.org.uk/",
+      "why": "Woodland habitats, trees, fungi and lichens provide the living and fallen wood around the swarm, with species guides and real woods to explore."
+    },
+    {
+      "name": "Royal Botanic Gardens, Kew",
+      "url": "https://www.kew.org/",
+      "why": "Kew's fungarium, research and plant collections open a cabinet of preserved mushrooms, fungal diversity and relationships between fungi and plants."
+    }
+  ]
+}
