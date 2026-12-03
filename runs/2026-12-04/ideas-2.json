@@ -1,0 +1,236 @@
+{
+  "reading": "MathWorld is a free, community-contributed mathematics reference: it organizes a huge range of subjects for exploration and classroom study, from foundations and proofs through applied mathematics and recreational puzzles. It cares about precise definitions, the conditions under which statements hold, citations, cross-connections, and the distinction between conjecture and proof. Its vocabulary is that of invariants, operators, graphs, curves, bounds, permutations, ratios, and classifications. Unlike a general encyclopedia, its dense web connects abstract results to physical systems, games, visual geometry, sequences, historical terminology, and even errors in the literature; a single recent collection ranges from cake cutting to finite groups.",
+  "enemies": [
+    {
+      "idea": "Binary search hounds split a sorted corridor at its midpoint and seal the half they decide cannot contain their quarry. They must re-sort the corridor if the crew swaps two labels.",
+      "source": "/BinarySearch.html",
+      "why": "The pursuit is predictable enough to manipulate, and rearranging the environment becomes a weapon."
+    },
+    {
+      "idea": "Pebble splitters vacate one grid cell to produce two machines on its neighboring cells, but only when both destinations are empty.",
+      "source": "/ChessboardPebbling.html",
+      "why": "Blocking a single square can stop a spreading formation without shooting it."
+    },
+    {
+      "idea": "Chordal stitchers fire a shortcut across any unbroken patrol loop of four or more junctions, turning a safe circuit into a mesh of ambushes.",
+      "source": "/ChordalGraph.html",
+      "why": "Crews can anticipate where a new chord will appear and bait it into a trap."
+    },
+    {
+      "idea": "Capstan constrictors wrap their rope around pillars, multiplying their grip with each turn; a tiny tug on the free end can pin a vehicle.",
+      "source": "/CapstanEquation.html",
+      "why": "Cutting, unwinding, or changing the wrap gives several physical ways out."
+    },
+    {
+      "idea": "Beat drones fly in pairs at nearly matching tones. Their combined sound pulses between quiet and crushing loudness, and separating the pair changes the rhythm.",
+      "source": "/AcousticBeats.html",
+      "why": "The audible beat telegraphs windows for movement and rewards disrupting a pair."
+    },
+    {
+      "idea": "The fairness slicer makes vertical cuts in supplies until each claimant thinks the others have no better share, even if it must keep cutting the crew’s equipment.",
+      "source": "/CakeCutting.html",
+      "why": "Its warped pursuit of envy-free division creates a negotiation puzzle with absurd consequences."
+    },
+    {
+      "idea": "Choice-number wardens assign each junction a short list of colors, then repaint neighboring rooms until no adjacent rooms match; anyone wearing a forbidden color is chased.",
+      "source": "/ChoiceNumber.html",
+      "why": "The crew can exploit overlapping color lists and change disguises to cross the network."
+    },
+    {
+      "idea": "Asteroidal triplets hunt as three nodes: each pair connects by a route avoiding the third node’s closed neighborhood, so cornering one leaves a hidden escape for the others.",
+      "source": "/AsteroidalTriple.html",
+      "why": "Their unusual formation makes the shape of the pursuit itself the puzzle."
+    },
+    {
+      "idea": "Alternating-sign ranks march as grids of positive, zero, and negative machines. In each row and column the nonzero members alternate, and the total is one; break the sequence and the formation pauses to repair it.",
+      "source": "/AlternatingSignMatrix.html",
+      "why": "Players can read a lawful formation and disrupt a particular position."
+    },
+    {
+      "idea": "Base-excitation rigs shake the floor supporting a parked machine, making the machine above swing violently while the rig itself stays out of reach.",
+      "source": "/BaseExcitation.html",
+      "why": "The threat comes through the support, inviting crews to isolate or brace the base."
+    },
+    {
+      "idea": "Breadth-first collectors sweep outward from a starting junction one graph-distance layer at a time, tagging everything reachable before moving to the next layer.",
+      "source": "/Breadth-FirstTraversal.html",
+      "why": "A visible advancing frontier creates a timed escape with opportunities to sever routes."
+    },
+    {
+      "idea": "Canonical polyhedron cages reshape their edges until every edge touches an inner sphere; anything caught near a contact point is pressed toward the center.",
+      "source": "/CanonicalPolyhedron.html",
+      "why": "A geometric constraint gives the cage moving gaps and a vulnerable central sphere."
+    },
+    {
+      "idea": "Ceva tripods plant a cable from each triangle corner to the opposite side, then concentrate their attack where all three cables meet.",
+      "source": "/CevasTheorem.html",
+      "why": "Moving an anchor changes the intersection and lets the crew redirect the strike."
+    },
+    {
+      "idea": "The evolute stalker follows a spiral while a second machine rides its changing center of curvature; a rigid tether between them sweeps the intervening space.",
+      "source": "/CatalanCurve.html",
+      "why": "Two linked paths create a readable moving hazard rather than a generic spiral monster."
+    },
+    {
+      "idea": "The projection surveyor preserves distances from its chosen center while stretching distant neighborhoods, luring crews with a map that becomes misleading away from the hub.",
+      "source": "/AzimuthalEquidistantProjection.html",
+      "why": "Navigation is reliable in one specific respect and treacherous in others."
+    },
+    {
+      "idea": "An orbit counter rotates and permutes a cluster of captured objects, insisting that equivalent arrangements are one object; it tries to merge crew members it considers interchangeable.",
+      "source": "/Cauchy-FrobeniusLemma.html",
+      "why": "Breaking the symmetry gives the crew a concrete way to make each member count."
+    },
+    {
+      "idea": "The partial-sum pickpocket arranges stolen tokens so every running total is distinct; a repeated total jams its sorter and makes it spill the haul.",
+      "source": "/Alspach-LiversidgeConjecture.html",
+      "why": "A visible numerical rule gives the crew a small, satisfying sabotage puzzle."
+    },
+    {
+      "idea": "The arbelos skimmer nests three semicircular arcs into a blade-shaped body and squeezes through narrow gaps by changing the sizes of its inner arcs.",
+      "source": "/Arbelos.html",
+      "why": "Its silhouette and changing gaps turn a classical figure into an encounter with cover."
+    },
+    {
+      "idea": "Bertrand samplers fire chords across a circular chamber and declare a different safe zone depending on how they chose the chord.",
+      "source": "/BertrandsProblem.html",
+      "why": "Observing the sampling method matters more than trusting a single probability claim."
+    },
+    {
+      "idea": "The bounded operator clamps every incoming push to a fixed amplification limit, but draws power from a visible supply that establishes that limit.",
+      "source": "/BoundedOperator.html",
+      "why": "Its consistent bound makes it possible to plan a push and then change the conditions."
+    },
+    {
+      "idea": "The Brocard seeker triangulates a target using three equal angles from a triangle’s corners, swiveling its beams together as the target moves.",
+      "source": "/BrocardPoints.html",
+      "why": "The equal-angle tell lets players spot and disturb its geometry."
+    },
+    {
+      "idea": "The acceleration scavenger ignores steady motion and pounces on changes in velocity, including braking and turning.",
+      "source": "/Acceleration.html",
+      "why": "Crews can slip past by moving smoothly or lure it with a sudden decoy."
+    },
+    {
+      "idea": "The conjecture enforcer treats an unproved claim as settled and rearranges nearby simplex faces until their images intersect in the prescribed dimensions.",
+      "source": "/Admissible-PrescribableConjecture.html",
+      "why": "Exposing the gap between a rule and its proof can interrupt a bossy machine."
+    },
+    {
+      "idea": "The candle separator picks a random straight cut through a circular platform, trying to put two beacons on opposite sides regardless of who is standing between them.",
+      "source": "/CandleSeparationProblem.html",
+      "why": "Beacon placement changes the hazard and lets crews influence the next cut."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "An invariant keeper marks a quantity that splitting machines cannot change, helping a crew recognize an impossible clearing plan before it wastes its tools.",
+      "source": "/BacteriaGridPuzzle.html",
+      "why": "It turns a mathematical obstruction into practical tactical advice."
+    },
+    {
+      "idea": "A counterexample scout finds one arrangement that breaks a swarm claim and projects it for nearby machines to inspect, briefly halting their faulty enforcement.",
+      "source": "/ChoiceNumber.html",
+      "why": "One carefully constructed exception can beat an apparently universal rule."
+    },
+    {
+      "idea": "A classroom guide assembles a route through prerequisite ideas, lending the crew simple demonstrations that reveal how a local machine operates.",
+      "source": "/classroom/",
+      "why": "Learning the enemy’s rule becomes a useful in-world relationship."
+    },
+    {
+      "idea": "An error-correction archivist compares competing notations and recorded mistakes, returning a corrupted instruction to a form the crew can safely test.",
+      "source": "/topics/HistoryandTerminology.html",
+      "why": "The site’s attention to terminology and errors becomes a source of resilience."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Classifier is a many-limbed engine of algebra, geometry, probability, topology, and recreational puzzles. It locks every object into a subject and attacks anything that fits more than one, until the crew uses cross-disciplinary examples to overload its boundaries.",
+      "source": "/",
+      "why": "The whole reference becomes a fight about the connections between its domains."
+    },
+    {
+      "idea": "The Axiom Mill starts with a handful of rules and manufactures a city of proof-machines, but has mistaken its chosen assumptions for laws of the world. The crew must expose which conclusions depend on which assumptions and disable the right foundations.",
+      "source": "/topics/FoundationsofMathematics.html",
+      "why": "A staged encounter turns the relationship between axioms and theorems into a physical vulnerability."
+    },
+    {
+      "idea": "The Universal Optimizer has absorbed control theory, data visualization, game theory, and population dynamics; it sacrifices every local concern to maximize one arbitrary score. Its competing subsystems can be made to disagree about what counts as success.",
+      "source": "/topics/AppliedMathematics.html",
+      "why": "A boss built from the site’s applied breadth gives each phase a distinct objective."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A small fair-division machine offers the crew a cake and refuses to open the passage until everyone accepts a slice they do not envy.",
+      "source": "/CakeCutting.html",
+      "why": "Different preferences make a peaceful puzzle possible without equal-sized portions."
+    },
+    {
+      "idea": "Two quiet drones approach from opposite halls; their combined beat grows louder and softer, warning that a dangerous pulse is coming.",
+      "source": "/AcousticBeats.html",
+      "why": "The crew can listen, time a crossing, or interfere with one source."
+    },
+    {
+      "idea": "A corridor of sorted lockers is being searched from the middle outward by a mechanical hound, one halved interval at a time.",
+      "source": "/BinarySearch.html",
+      "why": "The crew can predict its next inspection and hide a needed item outside the remaining interval."
+    },
+    {
+      "idea": "A grid of occupied squares looks nearly empty, but a split can happen only if both destination squares are vacant. A trapped courier asks the crew to make a path.",
+      "source": "/ChessboardPebbling.html",
+      "why": "A few small moves create a spatial puzzle with a clear constraint."
+    },
+    {
+      "idea": "Three cables stretch from triangle corners toward opposite walls; a supply crate sits where they meet as the anchors slowly slide.",
+      "source": "/CevasTheorem.html",
+      "why": "The crew can move an anchor to bring the convergence point within reach."
+    },
+    {
+      "idea": "A survey map accurately reports distance from its central beacon, yet the shapes of outlying rooms do not match the paper.",
+      "source": "/AzimuthalEquidistantProjection.html",
+      "why": "A useful but limited map encourages careful navigation."
+    },
+    {
+      "idea": "A rope wound around a drum holds a heavy gate with surprisingly little force at its free end; a stray machine is adding turns.",
+      "source": "/CapstanEquation.html",
+      "why": "The crew can rescue the gate mechanism by changing the wrap rather than overpowering it."
+    },
+    {
+      "idea": "A circular arena has been marked with many chords; two rival samplers disagree about how a random chord should be chosen.",
+      "source": "/BertrandsProblem.html",
+      "why": "The crew can investigate why plausible procedures produce different outcomes."
+    },
+    {
+      "idea": "A rotating display keeps showing the same arrangement under different orientations while an orbit counter counts each as a separate prize.",
+      "source": "/Cauchy-FrobeniusLemma.html",
+      "why": "Recognizing symmetry lets the crew correct the count and claim the actual cache."
+    },
+    {
+      "idea": "A floor vibrates only when its support platform moves; a delicate instrument above it is drifting toward the edge.",
+      "source": "/BaseExcitation.html",
+      "why": "Stopping the support motion or securing the instrument solves an environmental rescue."
+    },
+    {
+      "idea": "A polyhedral frame rolls around a stationary sphere, every edge grazing its surface; a small parcel is lodged between two faces.",
+      "source": "/CanonicalPolyhedron.html",
+      "why": "The moving contact points create a timing puzzle with a strong visual hook."
+    },
+    {
+      "idea": "A set of colored junctions has conflicting allowed lists, and a repair machine cannot find a proper coloring. It offers passage in exchange for one extra color.",
+      "source": "/ChoiceNumber.html",
+      "why": "A resource choice changes the options for solving a graph-coloring problem."
+    },
+    {
+      "idea": "An incomplete proof machine demands that the crew certify a conjecture before it releases a bridge, although its own evidence is only a collection of examples.",
+      "source": "/Admissible-PrescribableConjecture.html",
+      "why": "The crew can distinguish evidence from proof and find another way to operate the bridge."
+    },
+    {
+      "idea": "A scavenger has laid out tokens in an order with distinct running totals; a loose token would make two totals coincide if inserted at the right place.",
+      "source": "/Alspach-LiversidgeConjecture.html",
+      "why": "The crew gets a compact sequence puzzle with a visible payoff."
+    }
+  ]
+}

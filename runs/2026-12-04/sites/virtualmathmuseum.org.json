@@ -1,0 +1,1053 @@
+{
+  "host": "virtualmathmuseum.org",
+  "url": "https://virtualmathmuseum.org/",
+  "crawledAt": "2026-12-03T22:12:35.153Z",
+  "pages": [
+    {
+      "path": "/",
+      "title": "3DXM Virtual Math Museum",
+      "section": "home",
+      "excerpt": "The image at the top of this page was created by Luc Benard using 3D-XplorMath and Bryce. It was entered into the 2006 NSF/Science Magazine Visualization Challenge where it won First Prize in the Illu",
+      "headings": [
+        "3DXM Virtual Math Museum"
+      ],
+      "links": [
+        "/VMMtoc.html"
+      ]
+    },
+    {
+      "path": "/VMMtoc.html",
+      "title": "3DXM Virtual Math Museum",
+      "section": "VMMtoc.html",
+      "excerpt": "Table of Contents Minimal Surfaces Famous Surfaces Conformal Maps Plane Curve Programs Space Curves, Programs Fractals Polyhedra, Program Math Art Hyperlinked explanations of all objects in 3D-XplorMa",
+      "headings": [
+        "Table of Contents"
+      ],
+      "links": [
+        "/3dxmTovmmTransition.html",
+        "/Surface/gallery_m.html",
+        "/Surface/gallery_o.html",
+        "/ConformalMaps/index.html",
+        "/Curves/index.html",
+        "/SpaceCurves/index.html",
+        "/Fractal/index.html",
+        "/Polyhedra/index.html",
+        "/mathart/index.html"
+      ]
+    },
+    {
+      "path": "/3dxmTovmmTransition.html",
+      "title": "3DXM Virtual Math Museum",
+      "section": "3dxmTovmmTransition.html",
+      "excerpt": "The image at the top of this page was created by Luc Benard using 3D-XplorMath and Bryce. It was entered into the 2006 NSF/Science Magazine Visualization Challenge where it won First Prize in the Illu",
+      "headings": [
+        "3DXM Virtual Math Museum"
+      ],
+      "links": [
+        "/VMMtoc.html"
+      ]
+    },
+    {
+      "path": "/Surface/gallery_m.html",
+      "title": "3DXM Minimal Surface Gallery",
+      "section": "Surface",
+      "excerpt": "Classical Minimal Surfaces in Euclidean Space by Examples, 2001, by Matthias Weber Construction of Triply Periodic Minimal Surfaces, 1996, by Hermann Karcher, Konrad Polthier Construction of Minimal S",
+      "headings": [
+        "3DXM Minimal Surface Gallery",
+        "Classic",
+        "Punctured Sphere",
+        "Punctured Torus",
+        "Triply Periodic Minimal Surfaces",
+        "Construction of Minimal Surfaces",
+        "About Minimal Surfaces"
+      ],
+      "links": [
+        "/Surface/catenoid/catenoid.html",
+        "/Surface/helicoid-catenoid/helicoid-catenoid.html",
+        "/Surface/scherk/scherk.html",
+        "/Surface/henneberg/henneberg.html",
+        "/Surface/catalan/catalan.html",
+        "/Surface/enneper/enneper.html",
+        "/Surface/riemann/riemann.html",
+        "/Surface/double_enneper/double_enneper.html",
+        "/Surface/wavy_enneper/wavy_enneper.html",
+        "/Surface/planar-enneper/planar-enneper.html",
+        "/Surface/catenoid-enneper/catenoid-enneper.html",
+        "/Surface/symmetric_4noid/symmetric_4noid.html",
+        "/Surface/skew_4noid/skew_4noid.html",
+        "/Surface/saddle_tower/saddle_tower.html",
+        "/Surface/twisted_scherk/twisted_scherk.html",
+        "/Surface/lopez-ros/lopez-ros.html",
+        "/Surface/catenoid_chain/index.html",
+        "/Surface/inverted_boy/inverted_boy.html",
+        "/Surface/kusner_ds/kusner_ds.html",
+        "/Surface/chen_gackstatter/chen_gackstatter.html",
+        "/Surface/costa/costa.html",
+        "/Surface/catenoid_fence/catenoid_fence.html",
+        "/Surface/schoen_no-go_thm/schoen_no-go_thm.html",
+        "/Surface/catenoid_field/index.html",
+        "/Surface/karcher_je_st/karcher_je_st.html",
+        "/Surface/karcher_jd_st/karcher_jd_st.html",
+        "/Surface/scherk_w_handle/scherk_w_handle.html",
+        "/Surface/costa-h-m/costa-h-m.html",
+        "/Surface/schwarz_h_family/schwarz_h_family.html",
+        "/Surface/lidinoid/lidinoid.html",
+        "/Surface/schwarz_pd_family/schwarz_pd_family.html",
+        "/Surface/gyroid/gyroid.html",
+        "/Surface/neovius/neovius.html",
+        "/Surface/schoen_ss/schoen_ss.html",
+        "/Surface/schoen_ht_hex/schoen_ht_hex.html",
+        "/Surface/schoen_tw/schoen_tw.html",
+        "/Surface/fujimori_weber/fujimori_weber.html",
+        "/Surface/minimal_surface__matthias_weber.html",
+        "/Surface/Triply_Periodic_Minimal_Surfaces_1996__Karcher__Polthier.html",
+        "/Surface/minimal_surface_construction_karcher.html",
+        "/index.html"
+      ]
+    },
+    {
+      "path": "/Surface/gallery_o.html",
+      "title": "3DXM Surface Gallery",
+      "section": "Surface",
+      "excerpt": "Lecture Note on Curves and Surfaces, 2005, Chuu-Lian Terng A Modern Course on Curves and Surfaces, 2003, by Richard S Palais",
+      "headings": [
+        "3DXM Surface Gallery",
+        "Non-Orientable Surfaces",
+        "Pseudospherical Surfaces (K = -1)",
+        "Spherical Surfaces (K = 1)",
+        "Constant Mean Curvature Surfaces (H = 1)",
+        "Quadratic Surfaces",
+        "Torus",
+        "Miscellaneous",
+        "Implicit Algebraic Surfaces",
+        "Non-Compact with Singularities",
+        "Compact with larger Genus",
+        "Differential Geometry on Curves and Surfaces",
+        "3DXM Documentation on Surfaces"
+      ],
+      "links": [
+        "/Surface/moebius_strip/moebius_strip.html",
+        "/Surface/klein_bottle/klein_bottle.html",
+        "/Surface/cross-cap/cross-cap.html",
+        "/Surface/boys_apery/boys_apery.html",
+        "/Surface/boys_bryant-kusner/boys_bryant-kusner.html",
+        "/Surface/steiner/steiner.html",
+        "/Surface/pseudosphere/pseudosphere.html",
+        "/Surface/conic_k-1_sor/conic_k-1_sor.html",
+        "/Surface/hyperbolic_k1_sor/hyperbolic_k1_sor.html",
+        "/Surface/dini/dini.html",
+        "/Surface/breather/breather.html",
+        "/Surface/kuen/kuen.html",
+        "/Surface/two-soliton/two-soliton.html",
+        "/Surface/BreatherPlusSoliton/BreatherPlusSoliton.html",
+        "/Surface/three-soliton/three-soliton.html",
+        "/Surface/four-soliton/four-soliton.html",
+        "/Surface/k1-sor/k1-sor.html",
+        "/Surface/sievert-enneper/sievert-enneper.html",
+        "/Surface/spherical_helicoid/spherical_helicoid.html",
+        "/Surface/unduloid/unduloid.html",
+        "/Surface/ellipsoid/ellipsoid.html",
+        "/Surface/paraboloid/paraboloid.html",
+        "/Surface/hyperbolic-paraboloid/hyperbolic-paraboloid.html",
+        "/Surface/hyperboloid1/hyperboloid1.html",
+        "/Surface/hyperboloid2/hyperboloid2.html",
+        "/Surface/sphere/sphere.html",
+        "/Surface/torus/torus.html",
+        "/Surface/cyclide/cyclide.html",
+        "/Surface/bianchi-pinkall_tori/bianchi-pinkall_tori.html",
+        "/Surface/clifford_torus/clifford_torus.html",
+        "/Surface/hopf_fibered/hopf_fibered.html",
+        "/Surface/snailshell/snailshell.html",
+        "/Surface/constant_width_surface/index.html",
+        "/Surface/whitney_umbrella/whitney_umbrella.html",
+        "/Surface/right_conoid/right_conoid.html",
+        "/Surface/dirac-belt/DiracBelt.html",
+        "/Surface/monkey_saddle/monkey_saddle.html",
+        "/Surface/norm_one_family/norm_one_family.html",
+        "/Surface/cayley_cubic/cayley_cubic.html",
+        "/Surface/clebsch_cubic/clebsch_cubic.html",
+        "/Surface/kummer/kummer.html",
+        "/Surface/barth_sextic/barth_sextic.html",
+        "/Surface/pretzel/pretzel.html",
+        "/Surface/pilz/pilz.html",
+        "/Surface/bretzel2/bretzel2.html",
+        "/Surface/bretzel5/bretzel5.html",
+        "/Surface/orthocircles/orthocircles.html",
+        "/Surface/decocube/decocube.html",
+        "/Surface/deco_tetahedron/deco_tetahedron.html",
+        "/Surface/join_2_tori/join_2_tori.html",
+        "/Surface/curves_and_surfaces__tern.html",
+        "/Surface/curves_and_surfaces__palais.html",
+        "/index.html"
+      ]
+    },
+    {
+      "path": "/ConformalMaps/index.html",
+      "title": "3DXM Conformal Maps",
+      "section": "ConformalMaps",
+      "excerpt": "(Polynomials, Rationals, and their inverses)",
+      "headings": [
+        "3DXM Conformal Maps",
+        "Mobius Transformations",
+        "Algebraic Functions",
+        "Elementary Transcendental Functions",
+        "Elliptic Functions",
+        "Non-Conformal Example"
+      ],
+      "links": [
+        "/ConformalMaps/inv/index.html",
+        "/ConformalMaps/mobius/index.html",
+        "/ConformalMaps/m33/index.html",
+        "/ConformalMaps/square/index.html",
+        "/ConformalMaps/sqrt/index.html",
+        "/ConformalMaps/square2/index.html",
+        "/ConformalMaps/ellip/index.html",
+        "/ConformalMaps/exp/index.html",
+        "/ConformalMaps/log/index.html",
+        "/ConformalMaps/sin/index.html",
+        "/ConformalMaps/tan/index.html",
+        "/ConformalMaps/sn/index.html",
+        "/ConformalMaps/el_wp/index.html",
+        "/ConformalMaps/el_jd/index.html",
+        "/ConformalMaps/el_je/index.html",
+        "/ConformalMaps/el_jf/index.html",
+        "/ConformalMaps/non_conf/index.html",
+        "/index.html"
+      ]
+    },
+    {
+      "path": "/Curves/index.html",
+      "title": "3DXM Plane Curve Gallery",
+      "section": "Curves",
+      "excerpt": "Construct Ellipses in the Plane and on the Sphere",
+      "headings": [
+        "3DXM Plane Curve Gallery",
+        "Ancient Curves",
+        "Classical Curves",
+        "Cycloidal Curves",
+        "Modern Curves",
+        "Spirals Misc",
+        "About Plane Curves"
+      ],
+      "links": [
+        "/Curves/circle/circle.html",
+        "/Curves/conics/conics.html",
+        "/Curves/parabola/parabola.html",
+        "/Curves/ellipse/ellipse.html",
+        "/Curves/hyperbola/hyperbola.html",
+        "/Curves/conchoid/conchoid.html",
+        "/Curves/cissoid/cissoid.html",
+        "/Curves/cubic/cubic.html",
+        "/Curves/folium_of_descartes/folium_of_descartes.html",
+        "/Curves/tractrix/tractrix.html",
+        "/Curves/cassinian_oval/cassinian_oval.html",
+        "/Curves/lemniscate/lemniscate.html",
+        "/Curves/nephroid_of_freeth/nephroid_of_freeth.html",
+        "/Curves/cycloid/cycloid.html",
+        "/Curves/cardioid/cardioid.html",
+        "/Curves/nephroid/nephroid.html",
+        "/Curves/epi_hypocycloid/epicycles.html",
+        "/Curves/deltoid/deltoid.html",
+        "/Curves/astroid/astroid.html",
+        "/Curves/hypotrochoid/hypotrochoid.html",
+        "/Curves/sine/sine.html",
+        "/Curves/lissajous/lissajous.html",
+        "/Curves/catenary/catenary.html",
+        "/Curves/clothoid/kappaCurve.html",
+        "/Curves/tacnodal_quartic/tacnodal_quartic.html",
+        "/Curves/archimedean_spiral/archimedean_spiral.html",
+        "/Curves/log_spiral/log_spiral.html",
+        "/Curves/convex_curve/convex_curve.html",
+        "/Curves/curvature_f/kappaCurve.html",
+        "/index.html"
+      ]
+    },
+    {
+      "path": "/SpaceCurves/index.html",
+      "title": "3DXM Space Curve Gallery",
+      "section": "SpaceCurves",
+      "excerpt": "How to construct closed constant curvature space curves",
+      "headings": [
+        "3DXM Space Curve Gallery",
+        "Classic Space Curves",
+        "Knots",
+        "Curves on Sphere",
+        "Differential Geometry"
+      ],
+      "links": [
+        "/SpaceCurves/helix/helixN.html",
+        "/SpaceCurves/lissajous3d/lissajous3dN.html",
+        "/SpaceCurves/2cylinders/2cylinders.html",
+        "/SpaceCurves/torus_knot/torus_knotN.html",
+        "/SpaceCurves/genus2_knot/genus2_knot.html",
+        "/SpaceCurves/cinquefoil_knot/cinquefoil_knotN.html",
+        "/SpaceCurves/trefoil_knot/trefoil_knotN.html",
+        "/SpaceCurves/figure8_knot/figure8_knotN.html",
+        "/SpaceCurves/granny_knot/granny_knotN.html",
+        "/SpaceCurves/square_knot/square_knotN.html",
+        "/SpaceCurves/prime_knot/prime_knotN.html",
+        "/SpaceCurves/braids/braids.html",
+        "/SpaceCurves/loxodrome/loxodrome.html",
+        "/SpaceCurves/viviani/viviani.html",
+        "/SpaceCurves/spherical_ellipse/spherical_ellipse.html",
+        "/SpaceCurves/spherical_cycloid/spherical_cycloid.html",
+        "/SpaceCurves/spherical_lemniscate/spherical_lemniscate.html",
+        "/SpaceCurves/constant_curvature/constant_curvatureN.html",
+        "/SpaceCurves/constant_torsion/constant_torsionN.html",
+        "/SpaceCurves/autoevolute/autoevoluteN.html",
+        "/SpaceCurves/EulerPolhode/EulerPolhodeN.html",
+        "/index.html"
+      ]
+    },
+    {
+      "path": "/Fractal/index.html",
+      "title": "3DXM Fractal Gallery",
+      "section": "Fractal",
+      "excerpt": "How to access and manipulate the 3D-XplorMath Fractals",
+      "headings": [
+        "3DXM Fractal Gallery",
+        "Fractal Curves",
+        "Basin Boundaries of Complex Maps",
+        "Dynamical Systems",
+        "About Fractals"
+      ],
+      "links": [
+        "/Fractal/koch_snowflake/index.html",
+        "/Fractal/Sierpinski_triangle/Sierpinski_triangle.html",
+        "/Fractal/dragon_curve/index.html",
+        "/Fractal/hilbert_square/index.html",
+        "/Fractal/hilbert_cube/index.html",
+        "/Fractal/julia/index.html",
+        "/Fractal/mandelbrot/index.html",
+        "/Fractal/feigenbaum_tree/index.html",
+        "/Fractal/henon_map/index.html",
+        "/Fractal/henon_ap/index.html",
+        "/Fractal/Muller_Iteration/indexME.html",
+        "/Fractal/Muller_Iteration/indexMD.html",
+        "/index.html"
+      ]
+    },
+    {
+      "path": "/Polyhedra/index.html",
+      "title": "3DXM Polyhedra Gallery",
+      "section": "Polyhedra",
+      "excerpt": "3DXM Polyhedra Gallery Regular or Platonic Polyhedra (With Truncations) Tetrahedron Cube Octahedron Dodecahedron Icosahedron PolyhedraProgram Other CubeOctahedron IcosiDodecahedron Rhombic Dodecahedro",
+      "headings": [
+        "3DXM Polyhedra Gallery",
+        "Regular or Platonic Polyhedra (With Truncations)",
+        "Other",
+        "About Polyhedra"
+      ],
+      "links": [
+        "/Polyhedra/Tetrahedron/index.html",
+        "/Polyhedra/Cube/index.html",
+        "/Polyhedra/Octahedron/index.html",
+        "/Polyhedra/Dodecahedron/index.html",
+        "/Polyhedra/Icosahedron/index.html",
+        "/Polyhedra/Program/truncated4.html",
+        "/Polyhedra/CubeOctahedron/index.html",
+        "/Polyhedra/IcosiDodecahedron/index.html",
+        "/Polyhedra/RhombicDodecahedron/index.html",
+        "/Polyhedra/RhombicTriacontaeder/index.html",
+        "/Polyhedra/Rhombohedron/index.html",
+        "/index.html"
+      ]
+    },
+    {
+      "path": "/mathart/index.html",
+      "title": "Mathematical Art",
+      "section": "mathart",
+      "excerpt": "Mathematics and the graphic arts have had important relationships and interactions from the earliest of times, for example through a common interest in concepts such as symmetry and perspective that p",
+      "headings": [],
+      "links": [
+        "/mathart/ArtGalleryNylander/Nylanderindex.html",
+        "/mathart/ArtGalleryGeorge/GeorgeIndex.html",
+        "/mathart/ArtGalleryluc/lucindex.html",
+        "/mathart/ArtGallerytitia/titiaindex.html",
+        "/mathart/ArtGalleryBrian/brianindex.html",
+        "/mathart/ArtGalleryBathsheba/Bathshebaindex.html",
+        "/mathart/ArtGalleryLeys/leysindex.html",
+        "/mathart/ArtGalleryBourke/BourkeIndex.html",
+        "/mathart/ArtGalleryConstant/jconstant.html",
+        "/mathart/ArtGalleryBradford/Bradfordindex.html",
+        "/mathart/ArtGalleryAnatoly/Anatolyindex.html",
+        "/gallery4.html"
+      ]
+    },
+    {
+      "path": "/Surface/catenoid/catenoid.html",
+      "title": "Catenoid",
+      "section": "Surface",
+      "excerpt": "Catenoid catenoid, plotted with larger domain, viewed from increasing distance Catenoid, with principle curvature circles at 2 points. catenoid st catenoid sw Related Surface of Catenoid Catenoid Heli",
+      "headings": [
+        "Catenoid",
+        "Related Surface of Catenoid"
+      ],
+      "links": [
+        "/Surface/catenoid/catenoid.html",
+        "/Surface/helicoid-catenoid/helicoid-catenoid.html",
+        "/Surface/catenoid-enneper/catenoid-enneper.html",
+        "/Surface/catenoid_fence/catenoid_fence.html",
+        "/Surface/gallery_m.html"
+      ]
+    },
+    {
+      "path": "/Surface/helicoid-catenoid/helicoid-catenoid.html",
+      "title": "Helicoid-Catenoid",
+      "section": "Surface",
+      "excerpt": "The helicoid and catenoid are a family of minimal surfaces. Each surface in the family is isometric to any other, meaning, the length between any two points A and B of any curve on a surface, remain u",
+      "headings": [
+        "Helicoid-Catenoid",
+        "Related Surface of Catenoid"
+      ],
+      "links": [
+        "/Surface/helicoid-catenoid/helicoid-catenoid.html",
+        "/Surface/catenoid/catenoid.html",
+        "/Surface/catenoid-enneper/catenoid-enneper.html",
+        "/Surface/catenoid_fence/catenoid_fence.html",
+        "/Surface/gallery_m.html"
+      ]
+    },
+    {
+      "path": "/Surface/scherk/scherk.html",
+      "title": "Scherk Surface",
+      "section": "Surface",
+      "excerpt": "It was a sensation when Heinrich Scherk discovered in 1834 new minimal surfaces since during the previous 50 years only the Catenoid and the Helicoid where known. (The plane is a minimal surface, but ",
+      "headings": [
+        "Scherk Surface",
+        "Scherk's Doubly Periodic",
+        "Scherk's Singly Periodic",
+        "Related Surface"
+      ],
+      "links": [
+        "/Surface/catenoid/catenoid.html",
+        "/Surface/helicoid-catenoid/helicoid-catenoid.html",
+        "/Surface/saddle_tower/saddle_tower.html",
+        "/Surface/catalan/catalan.html",
+        "/Surface/henneberg/henneberg.html",
+        "/Surface/scherk/scherk.html",
+        "/Surface/gallery_m.html"
+      ]
+    },
+    {
+      "path": "/Surface/henneberg/henneberg.html",
+      "title": "Henneberg Surface",
+      "section": "Surface",
+      "excerpt": "The Henneberg surface was the first known non-orientable minimal surface, first discovered by 1875, by Lebrecht Henneberg. Until the 1981 it was the only known non-orientable minimal surface. The Henn",
+      "headings": [
+        "Henneberg Surface",
+        "Related Surface"
+      ],
+      "links": [
+        "/Surface/cross-cap/cross-cap.html",
+        "/Surface/enneper/enneper.html",
+        "/Surface/catalan/catalan.html",
+        "/Surface/henneberg/henneberg.html",
+        "/Surface/scherk/scherk.html",
+        "/Surface/saddle_tower/saddle_tower.html",
+        "/Surface/gallery_m.html"
+      ]
+    },
+    {
+      "path": "/Surface/catalan/catalan.html",
+      "title": "Catalan Surface",
+      "section": "Surface",
+      "excerpt": "Catalan Surface The Catalan surface is a 1-periodic minimal surface with branch points. The parameter lines which grow in the animation are parabolas. Catalan wire anaglyph catalan patch anaglyph Cata",
+      "headings": [
+        "Catalan Surface",
+        "Related Surface"
+      ],
+      "links": [
+        "/Surface/catalan/catalan.html",
+        "/Surface/henneberg/henneberg.html",
+        "/Surface/scherk/scherk.html",
+        "/Surface/saddle_tower/saddle_tower.html",
+        "/Surface/gallery_m.html"
+      ]
+    },
+    {
+      "path": "/Surface/enneper/enneper.html",
+      "title": "Enneper Surface",
+      "section": "Surface",
+      "excerpt": "Here's how to visualize Enneper Surface looks like from far away. Generalizations to Ennerper with higher symmetry were found 100 years later. Enneper Surface is one of the finite total curvature imme",
+      "headings": [
+        "Enneper Surface",
+        "Far Away View",
+        "Enneper Surface with Higher Order Symmetry",
+        "Related Surface of Enneper"
+      ],
+      "links": [
+        "/Surface/enneper/enneper.html",
+        "/Surface/wavy_enneper/wavy_enneper.html",
+        "/Surface/catenoid-enneper/catenoid-enneper.html",
+        "/Surface/planar-enneper/planar-enneper.html",
+        "/Surface/double_enneper/double_enneper.html",
+        "/Surface/minimal_surface_construction_karcher.html",
+        "/Surface/gallery_m.html"
+      ]
+    },
+    {
+      "path": "/index.html",
+      "title": "3DXM Virtual Math Museum",
+      "section": "index.html",
+      "excerpt": "The image at the top of this page was created by Luc Benard using 3D-XplorMath and Bryce. It was entered into the 2006 NSF/Science Magazine Visualization Challenge where it won First Prize in the Illu",
+      "headings": [
+        "3DXM Virtual Math Museum"
+      ],
+      "links": [
+        "/VMMtoc.html"
+      ]
+    },
+    {
+      "path": "/ConformalMaps/inv/index.html",
+      "title": "Complex Inversion",
+      "section": "ConformalMaps",
+      "excerpt": "Observe that all parameter circles are tangential to the coordinate axes at 0. Since we use the inverse map to visualize what happens near infinity, we translate this tangential property of the circle",
+      "headings": [
+        "Complex Inversion",
+        "Complex Inversion on Polar Grid",
+        "Complex Inversion on Rectangle Grid"
+      ],
+      "links": [
+        "/ConformalMaps/index.html"
+      ]
+    },
+    {
+      "path": "/ConformalMaps/mobius/index.html",
+      "title": "Mobius Transformation",
+      "section": "ConformalMaps",
+      "excerpt": "A Mobius Transformation (aka fractional linear functions) is this function: They differ from the inverse function 1/z [see Complex Inversion ] by adding translation, rotation and scaling. (az+b)/(cz+d",
+      "headings": [
+        "Mobius Transformation",
+        "Loxodromic"
+      ],
+      "links": [
+        "/ConformalMaps/inv/index.html",
+        "/ConformalMaps/index.html"
+      ]
+    },
+    {
+      "path": "/ConformalMaps/m33/index.html",
+      "title": "Hyperbolic Geometry Chart",
+      "section": "ConformalMaps",
+      "excerpt": "In the same way as we can get an impression of the earth by studying charts, we can understand hyperbolic geometry by viewing the unit disk as a chart. An essential information for charts is their sca",
+      "headings": [
+        "Hyperbolic Geometry Chart"
+      ],
+      "links": [
+        "/ConformalMaps/index.html"
+      ]
+    },
+    {
+      "path": "/ConformalMaps/square/index.html",
+      "title": "Complex Square Function",
+      "section": "ConformalMaps",
+      "excerpt": "Complex Square Function z → z^e with the e varying from 0.5 (square root) to 2 (square), on rectangular grid. The images of the parameter lines are parabolas for e = 2, and hyperbolas for e = 0.5 and ",
+      "headings": [
+        "Complex Square Function"
+      ],
+      "links": [
+        "/ConformalMaps/index.html"
+      ]
+    },
+    {
+      "path": "/ConformalMaps/sqrt/index.html",
+      "title": "Complex Square Root",
+      "section": "ConformalMaps",
+      "excerpt": "Complex Square Root square root gauss 001 Every complex number except 0 has two square roots (theese have opposite signs). Therefore one cannot define the square root as a function on the whole comple",
+      "headings": [
+        "Complex Square Root"
+      ],
+      "links": [
+        "/ConformalMaps/index.html"
+      ]
+    },
+    {
+      "path": "/ConformalMaps/square2/index.html",
+      "title": "Polynomial Example",
+      "section": "ConformalMaps",
+      "excerpt": "Note that the circles t → exp(i*t) in the domain are mapped to exp(i*t) + c*exp(4i*t) in the range. We recognize them as cycloidal curves. (that is, curve traced by rolling a circle on another circle.",
+      "headings": [
+        "Polynomial Example"
+      ],
+      "links": [
+        "/Curves/nephroid/nephroid.html",
+        "/ConformalMaps/non_conf/index.html",
+        "/ConformalMaps/index.html"
+      ]
+    },
+    {
+      "path": "/ConformalMaps/ellip/index.html",
+      "title": "Confocal Ellipse Map",
+      "section": "ConformalMaps",
+      "excerpt": "Confocal Ellipse Map map: z ⟶ f(z) = z + 1/z , domain: a ≺ |z| ≺ 4 , morph: 1 ≺ a ≺ 2 . The radial parameter lines r ⟶ r*exp(i*t) , t = constant , are mapped to Hyperbolas r ⟶ r*exp(i*t) + 1/r*exp(-i*",
+      "headings": [
+        "Confocal Ellipse Map"
+      ],
+      "links": [
+        "/Curves/hyperbola/hyperbola.html",
+        "/Curves/ellipse/ellipse.html",
+        "/ConformalMaps/index.html"
+      ]
+    },
+    {
+      "path": "/Curves/circle/circle.html",
+      "title": "Circle",
+      "section": "Curves",
+      "excerpt": "Circle And Involutes If one unreavels a thread from a wheel, then the endpoint of the thread moves on the involute of a circle. Modify Image: Unreavel One Thread Move/Stop Osculating Circles Add/Remov",
+      "headings": [
+        "Circle And Involutes",
+        "If one unreavels a thread from a wheel, then the endpoint of the thread moves on the involute of a circle.",
+        "Modify Image:"
+      ],
+      "links": [
+        "/Curves/index.html"
+      ]
+    },
+    {
+      "path": "/Curves/conics/conics.html",
+      "title": "Conics",
+      "section": "Curves",
+      "excerpt": "Conic Sections Interprete the circles as level lines of a cone and the lines as level lines of a plane intersecting the cone Modify Image Distance Ratio: 0.8 ... 2.0 Show Constant Ratio Distances Move",
+      "headings": [
+        "Conic Sections",
+        "Interprete the circles as level lines of a cone and the lines as level lines of a plane intersecting the cone",
+        "Modify Image"
+      ],
+      "links": [
+        "/Curves/index.html"
+      ]
+    },
+    {
+      "path": "/Curves/parabola/parabola.html",
+      "title": "Parabola",
+      "section": "Curves",
+      "excerpt": "Parabola And Its Normals Modify the curve param, 2 ... 20: Move/Stop Osculating Circles Add Construction Normals Up To Caustic Intersection Pattern Of Normals B/W Background The parabola is defined by",
+      "headings": [
+        "Parabola And Its Normals",
+        "Modify the curve"
+      ],
+      "links": [
+        "/Curves/index.html"
+      ]
+    },
+    {
+      "path": "/Curves/ellipse/ellipse.html",
+      "title": "Ellipse",
+      "section": "Curves",
+      "excerpt": "Four Ellipse Constructions Modify the curve ratio of axes, 1 ... 4: Circular Directrix Construction Affine Construction Rolling Construction Ladder Construction Whispering Room Move/Stop Osculating Ci",
+      "headings": [
+        "Four Ellipse Constructions",
+        "Modify the curve"
+      ],
+      "links": [
+        "/Curves/conics/conics.html",
+        "/Curves/index.html"
+      ]
+    },
+    {
+      "path": "/Curves/hyperbola/hyperbola.html",
+      "title": "Hyperbola",
+      "section": "Curves",
+      "excerpt": "Hyperbolas with their Inversions Modify the curve ratio b/a of axes, 0.2 ... 2: Move/Stop Osculating Circles Add/Remove Normals Show Construction y/n B/W Background Invert Curve in Circle The hyperbol",
+      "headings": [
+        "Hyperbolas with their Inversions",
+        "Modify the curve"
+      ],
+      "links": [
+        "/Curves/index.html"
+      ]
+    },
+    {
+      "path": "/Curves/conchoid/conchoid.html",
+      "title": "Conchoid",
+      "section": "Curves",
+      "excerpt": "Conchoids of Nicomedes Draw different conchoids with different pens on the same moving plane Modify Image select curve: -7 ... 7: Add Mechanical Construction Add More Curves Add Random Dots Move/Stop ",
+      "headings": [
+        "Conchoids of Nicomedes Draw different conchoids with different pens on the same moving plane",
+        "Modify Image"
+      ],
+      "links": [
+        "/Curves/index.html"
+      ]
+    },
+    {
+      "path": "/Curves/cissoid/cissoid.html",
+      "title": "Cissoid",
+      "section": "Curves",
+      "excerpt": "Cissoid and Strophoid drawn by different pens on the same moving plane Modify Image select curve: -7 ... 7: Add Mechanical Construction Add More Curves Add Random Dots Move/Stop Osculating Circles Add",
+      "headings": [
+        "Cissoid and Strophoid drawn by different pens on the same moving plane",
+        "Modify Image"
+      ],
+      "links": [
+        "/Curves/index.html"
+      ]
+    },
+    {
+      "path": "/SpaceCurves/helix/helixN.html",
+      "title": "helix",
+      "section": "SpaceCurves",
+      "excerpt": "Helix and Evolute For space curves of constant curvature the evolute has the same constant curvature Modify the curve tube thickness, 1 ... 16: Radius, 0.1 ... 6: slope, 0.02 ... 2: log(Scaling factor",
+      "headings": [
+        "Helix and Evolute",
+        "For space curves of constant curvature the evolute has the same constant curvature",
+        "Modify the curve"
+      ],
+      "links": [
+        "/SpaceCurves/helix/helix.html",
+        "/SpaceCurves/index.html"
+      ]
+    },
+    {
+      "path": "/SpaceCurves/lissajous3d/lissajous3dN.html",
+      "title": "Lissajous3d",
+      "section": "SpaceCurves",
+      "excerpt": "Lissajous Curves Modify the curve x-frequency, 1 ... 10: y-frequency, 1 ... 10: z-frequency, 0 ... 23: Try also frequencies 2,5,13 and 4,3,23 for alternating knots Move/Stop/Remove Osculating Circles ",
+      "headings": [
+        "Lissajous Curves",
+        "Modify the curve"
+      ],
+      "links": [
+        "/SpaceCurves/index.html"
+      ]
+    },
+    {
+      "path": "/SpaceCurves/2cylinders/2cylinders.html",
+      "title": "Intersection Of Two Cylinders",
+      "section": "SpaceCurves",
+      "excerpt": "Intersection Of Two Cylinders Intersection of two cylinders. The radii remain constant during the animation, distance and angle between their axes change. When the cylinders touch each other, a double",
+      "headings": [
+        "Intersection Of Two Cylinders"
+      ],
+      "links": [
+        "/SpaceCurves/index.html"
+      ]
+    },
+    {
+      "path": "/SpaceCurves/torus_knot/torus_knotN.html",
+      "title": "torus_knot",
+      "section": "SpaceCurves",
+      "excerpt": "Torus Knots Modify the curve soul-radius, 50 ... 100: meridian-radius, 10 ... 60: soul-frequency, 1 ... 10: meridian-frequency, 1 ... 23: Move/Stop/Remove Osculating Circles Add/Remove Normals Render ",
+      "headings": [
+        "Torus Knots",
+        "Modify the curve"
+      ],
+      "links": [
+        "/SpaceCurves/index.html"
+      ]
+    },
+    {
+      "path": "/SpaceCurves/genus2_knot/genus2_knot.html",
+      "title": "Genus 2 Knot",
+      "section": "SpaceCurves",
+      "excerpt": "Genus 2 Knot These knots are “knot sums” of pairs of mirror symmetric torus knots. Every knot can be realized as a knot sum of “prime knots”. Prime knots cannot be realized as sums of simpler knots. T",
+      "headings": [
+        "Genus 2 Knot"
+      ],
+      "links": [
+        "/SpaceCurves/square_knot/square_knot.html",
+        "/SpaceCurves/granny_knot/granny_knot.html",
+        "/SpaceCurves/index.html"
+      ]
+    },
+    {
+      "path": "/SpaceCurves/cinquefoil_knot/cinquefoil_knotN.html",
+      "title": "cinquefoil_knot",
+      "section": "SpaceCurves",
+      "excerpt": "Conformal \"inside-out\" transformations of torus knots Modify the curve tube thickness, 0.25 ... 3: soul frequency, 1 ... 9: meridian frequency, 1 ... 9: conformal rotation parameter, 0 ... 2: Move/Sto",
+      "headings": [
+        "Conformal \"inside-out\" transformations of torus knots",
+        "Modify the curve"
+      ],
+      "links": [
+        "/SpaceCurves/index.html"
+      ]
+    },
+    {
+      "path": "/SpaceCurves/trefoil_knot/trefoil_knotN.html",
+      "title": "trefoil_knot",
+      "section": "SpaceCurves",
+      "excerpt": "Trefoil Knot Modify the tube tube thickness, 1 ... 15: Move/Stop/Remove Osculating Circles Add/Remove Normals Render as Tube B/W Background Rotate automatically. Mouse rotation works. Render anaglyph ",
+      "headings": [
+        "Trefoil Knot",
+        "Modify the tube"
+      ],
+      "links": [
+        "/SpaceCurves/index.html"
+      ]
+    },
+    {
+      "path": "/Fractal/koch_snowflake/index.html",
+      "title": "Koch Snowflake Curve",
+      "section": "Fractal",
+      "excerpt": "Koch Snowflake Curve “snowflake_iterate_001” In each iteration step every segment is replaced by four segments of equal length, the new length is one third of the previous segment length. The animatio",
+      "headings": [
+        "Koch Snowflake Curve",
+        "Escher Snowflake"
+      ],
+      "links": [
+        "/Fractal/index.html"
+      ]
+    },
+    {
+      "path": "/Fractal/Sierpinski_triangle/Sierpinski_triangle.html",
+      "title": "Sierpinski Triangle",
+      "section": "Fractal",
+      "excerpt": "Sierpinski Triangle The Sierpinski Triangle is usually described just as a set: Remove from the initial triangle its \"middle\", namely the open triangle whose vertices are the edge midpoints of the ini",
+      "headings": [
+        "Sierpinski Triangle"
+      ],
+      "links": [
+        "/Fractal/index.html"
+      ]
+    },
+    {
+      "path": "/Fractal/dragon_curve/index.html",
+      "title": "Dragon Curve",
+      "section": "Fractal",
+      "excerpt": "Dragon Curve Dragon curve construction The dragon is a fractal curve of Hausdorff dimension 2. One starts with one segment. In each iteration the number of segments is doubled by taking each segment a",
+      "headings": [
+        "Dragon Curve"
+      ],
+      "links": [
+        "/Fractal/koch_snowflake/index.html",
+        "/Fractal/index.html"
+      ]
+    },
+    {
+      "path": "/Fractal/hilbert_square/index.html",
+      "title": "Hilbert's Square-Filling Curve",
+      "section": "Fractal",
+      "excerpt": "In 1890, for the first meeting of the German Math Society, Hilbert had constructed a continuous curve whose image is a filled square. Although the double points of that curve were known to be dense, H",
+      "headings": [
+        "Hilbert's Square-Filling Curve"
+      ],
+      "links": [
+        "/Fractal/index.html"
+      ]
+    },
+    {
+      "path": "/Fractal/hilbert_cube/index.html",
+      "title": "Hilbert's Cube-Filling Curve",
+      "section": "Fractal",
+      "excerpt": "Hilbert's Cube-Filling Curve hilbert cubefill Hilbert's square filling continuous curve can easily be generalized to 3 (and more) dimensions. Begin with some curve, inside a cube, from the front-left-",
+      "headings": [
+        "Hilbert's Cube-Filling Curve"
+      ],
+      "links": [
+        "/Fractal/index.html"
+      ]
+    },
+    {
+      "path": "/Fractal/julia/index.html",
+      "title": "Julia Set",
+      "section": "Fractal",
+      "excerpt": "Mathematicians want to study the iteration behaviour of complex differentiable maps f : ℂ → ℂ A good idea is to do this for a simple family of map z → z^2 - c where c is a constant. For any p in the c",
+      "headings": [
+        "Julia Set"
+      ],
+      "links": [
+        "/Fractal/index.html"
+      ]
+    },
+    {
+      "path": "/Fractal/mandelbrot/index.html",
+      "title": "Mandelbrot Set",
+      "section": "Fractal",
+      "excerpt": "Mathematician Mandelbrot defined this set in order to study the iteration behavior of the family of quadratic complex functions z ⟶ f(z) := z*z - c . Here c is a complex constant, the so called family",
+      "headings": [
+        "Mandelbrot Set"
+      ],
+      "links": [
+        "/Fractal/julia/index.html",
+        "/Fractal/index.html"
+      ]
+    },
+    {
+      "path": "/Polyhedra/Tetrahedron/index.html",
+      "title": "Tetrahedron",
+      "section": "Polyhedra",
+      "excerpt": "Tetrahedron Tetrahedron Vertex Truncation Tetrahedron Vertex Truncation becomes Octahedron Tetrahedron Edge Truncation Tetrahedron Edge Truncation transforms it into cuboctahedron and then ends up as ",
+      "headings": [
+        "Tetrahedron",
+        "Tetrahedron Vertex Truncation",
+        "Tetrahedron Edge Truncation",
+        "Tetrahedron Snub Truncation",
+        "Tetrahedron and Cube Relation"
+      ],
+      "links": [
+        "/Polyhedra/Octahedron/index.html",
+        "/Polyhedra/Icosahedron/index.html",
+        "/Polyhedra/index.html"
+      ]
+    },
+    {
+      "path": "/Polyhedra/Cube/index.html",
+      "title": "Cube",
+      "section": "Polyhedra",
+      "excerpt": "Observe that the snub-polyhedron inside the cube is the mirror image of the snub-polyhedron inside the octahedron. One may be called left-handed, the other right-handed.",
+      "headings": [
+        "Cube",
+        "Cube Edge Truncation",
+        "Vertex Truncation",
+        "Cube Octahedron Snub Truncation",
+        "Vertex Truncation Cross-Eyes Stereo"
+      ],
+      "links": [
+        "/Polyhedra/index.html"
+      ]
+    },
+    {
+      "path": "/Polyhedra/Octahedron/index.html",
+      "title": "Octahedron",
+      "section": "Polyhedra",
+      "excerpt": "Octahedron Vertex Truncation Octahedron Vertex Truncation, becomes cuboctahedron Edge Truncation Octahedron Edge Truncation Snub Truncation Octahedron Snub Truncation",
+      "headings": [
+        "Octahedron",
+        "Vertex Truncation",
+        "Edge Truncation",
+        "Snub Truncation"
+      ],
+      "links": [
+        "/Polyhedra/index.html"
+      ]
+    },
+    {
+      "path": "/Polyhedra/Dodecahedron/index.html",
+      "title": "Dodecahedron",
+      "section": "Polyhedra",
+      "excerpt": "The Dodecahedron vertex truncation passes through one Archimedean solid and ends at the Archimedean Icosidodecahedron. The Dodecahedron snub truncation ends at a fascinating Archimedean solid. Observe",
+      "headings": [
+        "Dodecahedron",
+        "Vertex Truncation",
+        "Dodecahedron Edge Truncation",
+        "Snub Truncation",
+        "Dodecahedron Construction"
+      ],
+      "links": [
+        "/Polyhedra/index.html"
+      ]
+    },
+    {
+      "path": "/Polyhedra/Icosahedron/index.html",
+      "title": "Icosahedron",
+      "section": "Polyhedra",
+      "excerpt": "“ Expansion ” on polyhedra is the process of moving all faces outward from the center of polyhedron, and fill the gaps with new faces. An expanded polyhedron has all the faces of the original polyhedr",
+      "headings": [
+        "Icosahedron",
+        "Icosahedron Construction",
+        "Expansion",
+        "Truncation",
+        "Archimedean solid",
+        "Snub Truncation",
+        "Icosahedron Construction from Octahedron"
+      ],
+      "links": [
+        "/Polyhedra/Icosahedron/index.html",
+        "/Polyhedra/Dodecahedron/index.html",
+        "/Polyhedra/Octahedron/index.html",
+        "/Polyhedra/index.html"
+      ]
+    },
+    {
+      "path": "/Polyhedra/Program/truncated4.html",
+      "title": "Polyhedron",
+      "section": "Polyhedra",
+      "excerpt": "Platonic Polyhedra and their Archimedean Truncations Gallery Index Cube Polyhedron: icosahedron dodecahedron octahedron cube tetrahedron Truncation Mode: no truncation vertex truncation edge truncatio",
+      "headings": [
+        "Platonic Polyhedra and their Archimedean Truncations",
+        "Gallery Index",
+        "Cube"
+      ],
+      "links": [
+        "/Polyhedra/index.html"
+      ]
+    },
+    {
+      "path": "/Polyhedra/CubeOctahedron/index.html",
+      "title": "CubeOctahedron",
+      "section": "Polyhedra",
+      "excerpt": "CubeOctahedron, an Archimedean Solid A CubeOctahedron is the intersection of a cube and an octahedron if these two are scaled so that their corresponding edges intersect at their midpoints. See the fo",
+      "headings": [
+        "CubeOctahedron, an Archimedean Solid"
+      ],
+      "links": [
+        "/Polyhedra/index.html"
+      ]
+    },
+    {
+      "path": "/mathart/ArtGalleryNylander/Nylanderindex.html",
+      "title": "Paul Nylander",
+      "section": "mathart",
+      "excerpt": "I have always enjoyed science and art as a hobby. Most of my education is in mechanical engineering but I also do a lot of computer programming. When I was in high school, I had some aptitude for math",
+      "headings": [],
+      "links": [
+        "/mathart/MathematicalArt.html"
+      ]
+    },
+    {
+      "path": "/mathart/ArtGalleryGeorge/GeorgeIndex.html",
+      "title": "George Hart",
+      "section": "mathart",
+      "excerpt": "I am a sculptor and a research professor in the computer science department at Stony Brook University, NY. My work involves developing innovative ways to use computer technology in the design and fabr",
+      "headings": [],
+      "links": [
+        "/mathart/MathematicalArt.html"
+      ]
+    },
+    {
+      "path": "/mathart/ArtGalleryluc/lucindex.html",
+      "title": "Luc Benard",
+      "section": "mathart",
+      "excerpt": "I was born in Montreal in 1954 and have lived all my life in that beautiful city. Circumstances forced me to leave school after twelve years, but because I have always been interested in science and a",
+      "headings": [],
+      "links": [
+        "/mathart/ArtGalleryluc/Still%20Life.html",
+        "/mathart/ArtGalleryluc/Kuen%20Surface.html",
+        "/",
+        "/mathart/MathematicalArt.html"
+      ]
+    },
+    {
+      "path": "/mathart/ArtGallerytitia/titiaindex.html",
+      "title": "Titia van Beugen",
+      "section": "mathart",
+      "excerpt": "Child. Often lost in dreams. Young woman. Art Academy, Illustrator. 26, I became pregnant....and ill. I gave birth to a beautiful healthy girl. Soon after her birth the unknown illness paralized me. S",
+      "headings": [],
+      "links": [
+        "/mathart/MathematicalArt.html"
+      ]
+    },
+    {
+      "path": "/mathart/ArtGalleryBrian/brianindex.html",
+      "title": "Brian Johnston",
+      "section": "mathart",
+      "excerpt": "Toronto has been my home for the last thirty nine years. After graduating from the University of Waterloo in the late 60’s, I began teaching chemistry for what was then called the Etobicoke Board of E",
+      "headings": [],
+      "links": [
+        "/mathart/MathematicalArt.html"
+      ]
+    },
+    {
+      "path": "/mathart/ArtGalleryBathsheba/Bathshebaindex.html",
+      "title": "/mathart/ArtGalleryBathsheba/Bathshebaindex.html",
+      "section": "mathart",
+      "excerpt": "I'm an artist exploring the region between art and mathematics. My work is about life in three dimensions: working with symmetry and balance, getting from a zero point to infinity, and always finding ",
+      "headings": [],
+      "links": [
+        "/mathart/MathematicalArt.html"
+      ]
+    },
+    {
+      "path": "/mathart/ArtGalleryLeys/leysindex.html",
+      "title": "Jos Leys",
+      "section": "mathart",
+      "excerpt": "I am 55 years old and live near Antwerp, Belgium with my wife Gilberte and our three cats. In the picture I am the one with the beard, the other is Louis, my grandson. I am a mechanical engineer and h",
+      "headings": [],
+      "links": [
+        "/mathart/MathematicalArt.html"
+      ]
+    }
+  ]
+}

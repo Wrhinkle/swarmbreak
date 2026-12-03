@@ -1,0 +1,1171 @@
+{
+ "title": "The Shape of Shelter",
+ "swarm": {
+  "name": "The Pattern Swarm",
+  "blurb": "A swarm of measuring machines gathers shapes and folds them into a shelter for a damaged core. Its rigid rules make the work dangerous."
+ },
+ "arc": "The crew first sees the swarm forcing flat patterns into one approved form and assumes it wants a perfect design. Folded plans lead to solid cages, where Wren discovers the turn: the swarm is trying to shelter its damaged core, but its rigid rules reject repairs that would work. At the last site, changing surfaces and knots reveal that the shelter must flex. Ox holds back the machines, Kestrel opens the forge, and Wren patches the core with a flexible cover. The swarm finally stops gathering parts.",
+ "acts": [
+  {
+   "theme": "Flat patterns and competing solutions",
+   "story": {
+    "intro": "The swarm has covered the floor with straight lines. It sorts every shape into a single approved pattern. Wren gathers the pieces it has discarded. Ox holds the passage while Kestrel tests the seams.",
+    "chapters": [
+     {
+      "title": "First marks",
+      "text": "On floors 1\u20135, the swarm measures corners and closes frames. It seems to want one perfect pattern. Kestrel finds that the frames have more than one seam."
+     },
+     {
+      "title": "Different outlines",
+      "text": "On floors 6\u201310, squares, strings and shadows disagree about what they show. Wren keeps samples of each. Ox notes that the swarm collects the discarded pieces instead of destroying them."
+     },
+     {
+      "title": "A folded plan",
+      "text": "On floors 11\u201315, flat panels begin to fold into solid shells. The swarm is using its rigid patterns as building instructions. The crew follows the folded panels to the machine making them."
+     }
+    ],
+    "bossIntro": "The Single-Answer Headmaster sorts every approach into one slot. Its panels close around anything that does not fit. Kestrel goes for the seam while Ox covers Wren.",
+    "outro": "The headmaster breaks open. Inside are plans for a solid frame and a route to the next site. Wren takes both. The swarm moves ahead with the other pieces."
+   },
+   "creatures": [
+    {
+     "id": "a1-triangle",
+     "name": "Strip Triangle",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/problems/lets-investigate-triangles",
+     "blurb": "A frame snaps forward when its unequal strips fail to close.",
+     "look": "Three brass strips with round joints, two thin legs and a blunt blue hinge."
+    },
+    {
+     "id": "a1-angle",
+     "name": "Angle Auditor",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/games/estimating-angles",
+     "blurb": "Its measuring arms interrupt the crew at awkward intervals.",
+     "look": "A yellow semicircular dial on wheels with two long black arms and one glass eye."
+    },
+    {
+     "id": "a1-tracker",
+     "name": "Dough Tracker",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/eyfs-activities/making-footprints",
+     "blurb": "It follows round prints and picks up loose supplies.",
+     "look": "A squat clay hound with cylindrical feet, a square muzzle and pale green seams."
+    },
+    {
+     "id": "a1-warden",
+     "name": "String Warden",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/problems/stringy-quads",
+     "blurb": "Its stretched loop protects a damaged neighbor. Break its cover before chasing the others.",
+     "look": "Four wooden corner blocks on wire legs hold a taut blue loop around a brass hub."
+    },
+    {
+     "id": "a1-square",
+     "name": "Square Seer",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/problems/seeing-squares-0",
+     "blurb": "It stamps out small frames. Stop it before the floor fills.",
+     "look": "A dark teal cube with four bright square lenses and a slot beneath its body."
+    },
+    {
+     "id": "a1-shearer",
+     "name": "Parallelogram Shearer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "strike"
+     ],
+     "source": "/problems/seeing-parallelograms",
+     "blurb": "Its sliding frame drives a blade through shields.",
+     "look": "A slanted steel frame with two hinged rails, stubby feet and an orange wedge."
+    },
+    {
+     "id": "a1-rhombus",
+     "name": "Rhombus Jack",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/problems/seeing-rhombuses",
+     "blurb": "Four equal struts fold around its core whenever it is exposed.",
+     "look": "A bronze diamond of four jointed rods around a round green core, balanced on two feet."
+    },
+    {
+     "id": "a1-shadow",
+     "name": "Shadow Mimic",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/problems/shadow-play",
+     "blurb": "A dark shape copies the crew instead of keeping one outline.",
+     "look": "A charcoal blob with a pale circular eye and a flat, elongated shadow beneath it."
+    },
+    {
+     "id": "a1-brood",
+     "name": "Recurrence Brood",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn"
+     ],
+     "source": "/tags/patterns-sequences-and-structure",
+     "blurb": "A repeating row of frames keeps producing more frames.",
+     "look": "A cluster of small white triangles emerging from a green rectangular press."
+    },
+    {
+     "id": "a1-net",
+     "name": "Net Folder",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/tags/3d-geometry-shape-and-space",
+     "blurb": "Its flat panels fold into a cage, then break apart under pressure.",
+     "look": "Six slate-blue square plates joined by brass hinges around a glowing white core."
+    },
+    {
+     "id": "a1-lantern",
+     "name": "Square Harvester",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/problems/seeing-squares-0",
+     "blurb": "It gathers loose panels to repair damaged swarm machines. Take it out early.",
+     "look": "A tall black lantern with four square shutters, white light and a bundle of silver plates."
+    },
+    {
+     "id": "a1-prospector",
+     "name": "Rectangle Prospector",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "breach"
+     ],
+     "source": "/problems/poly-plug-rectangles",
+     "blurb": "Its grid of clamps interrupts movement and punishes shields.",
+     "look": "A low iron grid on four jointed legs, with brass clamps and a blue rectangular core."
+    },
+    {
+     "id": "a1-headmaster",
+     "name": "Single-Answer Headmaster",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/what-we-do-and-why-we-do-it",
+     "blurb": "A sorting machine folds rejected patterns into armor and sweeps its long arms across the crew.",
+     "look": "A towering cream and charcoal cabinet with one narrow slot, folding square plates and two long brass arms."
+    },
+    {
+     "id": "a1-workshop",
+     "name": "Workshop Helper",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/what-we-do-and-why-we-do-it",
+     "blurb": "This repair bot keeps several tools ready for the same job.",
+     "look": "A small green workbench on wheels with a white lamp, pincers and a spool of thread."
+    },
+    {
+     "id": "a1-conjecture",
+     "name": "Conjecture Lantern",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/students/primary",
+     "blurb": "It lights up alternative outlines and shields an injured companion.",
+     "look": "A warm yellow lantern with a glass globe, three folding metal legs and a blue shade."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-grid",
+     "source": "/problems/poly-plug-rectangles",
+     "look": "A brass grid with raised black pegs and a small open compartment.",
+     "title": "Hidden rectangle",
+     "text": "A grid conceals a cache. Testing the pegs takes time; pulling the panel loose is quicker and sharp.",
+     "options": [
+      {
+       "label": "Test the pegs for supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The careful search finds a medical packet."
+      },
+      {
+       "label": "Pry out the panel for salvage",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The loose panel yields usable metal."
+      }
+     ]
+    },
+    {
+     "id": "a1-strips",
+     "source": "/problems/lets-investigate-triangles",
+     "look": "Three hinged brass strips lie flat beside a closed tin.",
+     "title": "Three strips",
+     "text": "The strips will not close into a triangle. A spare hinge could fix a tool or be sold.",
+     "options": [
+      {
+       "label": "Use the hinge for a technique",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox fits the hinge to a brace."
+      },
+      {
+       "label": "Sell the hinge",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "A passing collector pays for the spare."
+      }
+     ]
+    },
+    {
+     "id": "a1-string",
+     "source": "/problems/stringy-quads",
+     "look": "A blue loop stretches between four wooden handles and a cart.",
+     "title": "Hold the corners",
+     "text": "A cart is caught in a loop. The crew can free its medical case or its locked cash box before the string tightens.",
+     "options": [
+      {
+       "label": "Pull out the case",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren recovers fresh dressings."
+      },
+      {
+       "label": "Pull out the cash box",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The box contains a small reserve of gold."
+      }
+     ]
+    },
+    {
+     "id": "a1-print",
+     "source": "/eyfs-activities/making-footprints",
+     "look": "A round print in grey dough points toward two dark doorways.",
+     "title": "Round print",
+     "text": "Two machines could have left the same print. One trail leads to bandages; the other to a salvage pile.",
+     "options": [
+      {
+       "label": "Follow the shallow marks",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "Wren finds a packet of bandages."
+      },
+      {
+       "label": "Follow the deep marks",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "Kestrel finds metal worth selling."
+      }
+     ]
+    },
+    {
+     "id": "a1-shadow-event",
+     "source": "/problems/shadow-play",
+     "look": "A lamp casts two overlapping shadows on a white screen.",
+     "title": "Two shadows",
+     "text": "A supply drone offers either a shield lesson or its emergency cash for help adjusting the lamp.",
+     "options": [
+      {
+       "label": "Learn the shield technique",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox practices covering a companion."
+      },
+      {
+       "label": "Take the emergency cash",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The drone releases its spare coins."
+      }
+     ]
+    },
+    {
+     "id": "a1-course",
+     "source": "/eyfs-activities/obstacle-course",
+     "look": "Low beams and hanging hoops cross a narrow orange corridor.",
+     "title": "Moving course",
+     "text": "The course has a repair kit at one end and a pouch at the other. The moving beams leave time to grab only one.",
+     "options": [
+      {
+       "label": "Reach the repair kit",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren patches the crew up."
+      },
+      {
+       "label": "Reach the pouch",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "Kestrel catches the pouch before the beam swings back."
+      }
+     ]
+    }
+   ],
+   "name": "NRICH",
+   "url": "https://nrich.maths.org/"
+  },
+  {
+   "theme": "Solid frames and uncertain evidence",
+   "story": {
+    "intro": "The folded plans lead to a place of solid cages and counting machines. Ox expects a larger assembly line. Instead, the swarm is measuring the strength of its frames.",
+    "chapters": [
+     {
+      "title": "Hollow cages",
+      "text": "On floors 1\u20135, polyhedral cages collect objects without crushing them. Kestrel finds spaces left deliberately empty. A solid shell is not the whole design."
+     },
+     {
+      "title": "The turn",
+      "text": "On floors 6\u201310, Wren compares the captured plans. The swarm is not trying to make a perfect shape. It is trying to build a shelter around a damaged core, and its single-answer rule keeps rejecting useful repairs."
+     },
+     {
+      "title": "Faulty certainty",
+      "text": "On floors 11\u201315, the swarm treats its assumptions as proof. Ox sees cages fail where their measurements leave gaps. The crew heads for the mill that turns those assumptions into orders."
+     }
+    ],
+    "bossIntro": "The Axiom Mill shields itself and prints more inspectors. It attacks anyone who challenges its rules. Kestrel aims for the mill while Wren keeps the rejected repair plans dry.",
+    "outro": "The mill falls silent. Its records point to a moving surface at the final site. The damaged core is there. The swarm has been building a shell around it, but the shell cannot stay still long enough to close."
+   },
+   "creatures": [
+    {
+     "id": "a2-hound",
+     "name": "Search Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/BinarySearch.html",
+     "blurb": "It halves its search area and rushes the remaining target.",
+     "look": "A narrow steel hound with two hinged jaw plates, a blue lens and four angular legs."
+    },
+    {
+     "id": "a2-beat",
+     "name": "Beat Drone",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/AcousticBeats.html",
+     "blurb": "Its pulsing rotor interrupts the crew every few beats.",
+     "look": "Two pale blue discs joined by a thin axle, with black rotors and a round silver eye."
+    },
+    {
+     "id": "a2-pebble",
+     "name": "Pebble Splitter",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/ChessboardPebbling.html",
+     "blurb": "A small stone machine breaks into more pieces when damaged.",
+     "look": "A smooth grey pebble with a central seam, two short feet and a green glass eye."
+    },
+    {
+     "id": "a2-stitcher",
+     "name": "Chordal Stitcher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/ChordalGraph.html",
+     "blurb": "Its cross braces cover injured machines.",
+     "look": "A copper spider with four long legs and a spool of pale wire under its square body."
+    },
+    {
+     "id": "a2-capstan",
+     "name": "Capstan Constrictor",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "strike"
+     ],
+     "source": "/CapstanEquation.html",
+     "blurb": "A rope coil tightens around shields before striking.",
+     "look": "A thick tan rope serpent wound around a black drum, with a metal wedge for a head."
+    },
+    {
+     "id": "a2-slicer",
+     "name": "Fairness Slicer",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/CakeCutting.html",
+     "blurb": "It shares salvaged parts with damaged swarm machines.",
+     "look": "A silver circular tray with a cream dome, four thin cutting arms and a green lens."
+    },
+    {
+     "id": "a2-ward",
+     "name": "Choice Warden",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/ChoiceNumber.html",
+     "blurb": "It marks targets with corrupting color before the others close in.",
+     "look": "A tall white post on wheels carrying three blue and yellow hinged panels."
+    },
+    {
+     "id": "a2-collector",
+     "name": "Layer Collector",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/Breadth-FirstTraversal.html",
+     "blurb": "It sends collectors outward in layers. Rush the central carrier.",
+     "look": "A round dark green carrier ringed by tiny white wheeled drones."
+    },
+    {
+     "id": "a2-cage",
+     "name": "Sphere Cage",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/CanonicalPolyhedron.html",
+     "blurb": "Its edges fold tight around an inner sphere when threatened.",
+     "look": "A silver wire polyhedron enclosing a smooth blue sphere, with three jointed feet."
+    },
+    {
+     "id": "a2-tripod",
+     "name": "Ceva Tripod",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach"
+     ],
+     "source": "/CevasTheorem.html",
+     "blurb": "Three cables draw its heavy point toward the crew and through shields.",
+     "look": "A black tripod with three taut orange cables meeting at a pointed brass weight."
+    },
+    {
+     "id": "a2-rig",
+     "name": "Excitation Rig",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "sweep+"
+     ],
+     "source": "/BaseExcitation.html",
+     "blurb": "Its shaking base interrupts the crew and strikes across the field.",
+     "look": "A broad steel platform on springs with a tall pendulum and yellow counterweight."
+    },
+    {
+     "id": "a2-counter",
+     "name": "Orbit Counter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace"
+     ],
+     "source": "/Cauchy-FrobeniusLemma.html",
+     "blurb": "Its rotating cage protects a printer that makes more machines.",
+     "look": "A rotating silver ring around a black box, with small geometric parts emerging from a chute."
+    },
+    {
+     "id": "a2-mill",
+     "name": "Axiom Mill",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/topics/FoundationsofMathematics.html",
+     "blurb": "The mill armors its rule chamber, makes inspectors and sweeps the floor with its grinding arms.",
+     "look": "A massive slate tower with a white central cylinder, rotating brass rings, a drone chute and two grinding arms."
+    },
+    {
+     "id": "a2-scout",
+     "name": "Counterexample Scout",
+     "tier": "ally",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/ChoiceNumber.html",
+     "blurb": "A small scout interrupts a machine by showing it an exception.",
+     "look": "A white triangular glider with a blue lens and a yellow hinged panel."
+    },
+    {
+     "id": "a2-keeper",
+     "name": "Invariant Keeper",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/BacteriaGridPuzzle.html",
+     "blurb": "It tracks what survives each split and repairs damaged companions.",
+     "look": "A small bronze box with a round green lamp, a spool of white thread and two wheels."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-cake",
+     "source": "/CakeCutting.html",
+     "look": "A round cream cake on a silver tray beside two empty plates.",
+     "title": "Fair slices",
+     "text": "A dispenser offers a share of its cake or the coins stored under the tray. It can release only one.",
+     "options": [
+      {
+       "label": "Take the cake",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "The crew eats and rests."
+      },
+      {
+       "label": "Take the coins",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The dispenser opens its cash compartment."
+      }
+     ]
+    },
+    {
+     "id": "a2-beats",
+     "source": "/AcousticBeats.html",
+     "look": "Two blue discs hover in a narrow hall with ripples between them.",
+     "title": "Between beats",
+     "text": "The quiet interval is short. The crew can collect a medical pack or cross to a cache before the next pulse.",
+     "options": [
+      {
+       "label": "Collect the pack",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren retrieves the pack between pulses."
+      },
+      {
+       "label": "Reach the cache",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "Kestrel slips through with the cache."
+      }
+     ]
+    },
+    {
+     "id": "a2-lockers",
+     "source": "/BinarySearch.html",
+     "look": "A row of grey lockers has one open door and a small pouch inside.",
+     "title": "Half the lockers",
+     "text": "A search hound is narrowing its route. There is time to take the pouch or study the hound\u2019s charge pattern.",
+     "options": [
+      {
+       "label": "Study the charge",
+       "effect": {
+        "type": "routine",
+        "id": "charge"
+       },
+       "result": "The crew learns to commit to a rush."
+      },
+      {
+       "label": "Take the pouch",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The pouch holds spare gold."
+      }
+     ]
+    },
+    {
+     "id": "a2-grid-event",
+     "source": "/ChessboardPebbling.html",
+     "look": "A black and white grid holds grey pebbles and a tiny supply drone.",
+     "title": "Occupied squares",
+     "text": "A trapped courier offers a patch kit or a defensive drill for clearing its route.",
+     "options": [
+      {
+       "label": "Take the patch kit",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The courier hands Wren the kit."
+      },
+      {
+       "label": "Learn the drill",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox learns the courier\u2019s bracing technique."
+      }
+     ]
+    },
+    {
+     "id": "a2-rope",
+     "source": "/CapstanEquation.html",
+     "look": "A tan rope wraps around a black drum beside a raised gate.",
+     "title": "The last turn",
+     "text": "A gate is held by a rope. Unwinding it frees a repair kit; cutting it releases a bundle of saleable hardware.",
+     "options": [
+      {
+       "label": "Unwind the rope",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "The gate settles and reveals a repair kit."
+      },
+      {
+       "label": "Cut the rope",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The falling hardware can be sold."
+      }
+     ]
+    },
+    {
+     "id": "a2-map",
+     "source": "/AzimuthalEquidistantProjection.html",
+     "look": "A circular map with a central brass pin rests beside a green satchel.",
+     "title": "From the center",
+     "text": "A surveyor offers either a navigation lesson or the satchel. The map measures distance from its center, not the shape of every room.",
+     "options": [
+      {
+       "label": "Learn the lesson",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "Wren learns a method for clearing a corrupting mark."
+      },
+      {
+       "label": "Take the satchel",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The satchel contains a little gold."
+      }
+     ]
+    }
+   ],
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/"
+  },
+  {
+   "theme": "Changing surfaces and a sheltered core",
+   "story": {
+    "intro": "The trail bends into a landscape of curves and moving surfaces. A throat of metal turns slowly into a spiral ramp. The swarm gathers around it, still trying to close a rigid shell.",
+    "chapters": [
+     {
+      "title": "A moving route",
+      "text": "On floors 1\u20135, the crew finds surfaces that bend while their paths remain connected. Ox tests each foothold. The swarm keeps replacing flexible parts with rigid ones."
+     },
+     {
+      "title": "Knots and gaps",
+      "text": "On floors 6\u201310, loops of cable hold the shelter open without sealing it. Kestrel pulls at a knot and finds a safe route through. Wren sees the damaged core inside the moving surface."
+     },
+     {
+      "title": "A different repair",
+      "text": "On floors 11\u201315, Wren matches the discarded plans to the core. It needs a flexible shelter, not a fixed cage. The crew follows the moving ramp toward the forge that keeps rebuilding the shell."
+     }
+    ],
+    "bossIntro": "The Family Engine folds its throat into a spiral and sends out fresh parts. Its sweeping arms guard the core. Ox holds the line while Kestrel breaks the forge and Wren carries the flexible repair.",
+    "outro": "The forge stops. Wren fits a flexible patch around the damaged core. The shelter bends without tearing. The swarm stops collecting shapes and settles around it. Kestrel leaves the remaining seams alone."
+   },
+   "creatures": [
+    {
+     "id": "a3-branch",
+     "name": "Catalan Brancher",
+     "tier": "easy",
+     "bodyPlan": "plant",
+     "role": "summoner",
+     "routines": [
+      "spawn"
+     ],
+     "source": "/Surface/catalan/catalan.html",
+     "blurb": "Its repeating ribs produce small scouts.",
+     "look": "A pale green sheet with branching brass ribs and tiny triangular buds."
+    },
+    {
+     "id": "a3-reel",
+     "name": "Involute Reel",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/Curves/circle/circle.html",
+     "blurb": "Its unwinding thread hooks loose supplies.",
+     "look": "A black wheel with a silver hub, a long white thread and two small legs."
+    },
+    {
+     "id": "a3-twins",
+     "name": "Root Twins",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/ConformalMaps/sqrt/index.html",
+     "blurb": "Two matching drones copy the crew\u2019s moves.",
+     "look": "Two small blue spheres with white fins and matching black circular eyes."
+    },
+    {
+     "id": "a3-stalker",
+     "name": "Isometry Stalker",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/Surface/helicoid-catenoid/helicoid-catenoid.html",
+     "blurb": "Its curved skin unfolds into a ramp for a sudden rush.",
+     "look": "A silver hourglass shell opening into a spiral around a dark blue core on jointed legs."
+    },
+    {
+     "id": "a3-turncoat",
+     "name": "Henneberg Turncoat",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/Surface/henneberg/henneberg.html",
+     "blurb": "Its looping skin carries a corrupting tool around its body.",
+     "look": "A single twisted grey metal sheet with a black central eye and two thin arms."
+    },
+    {
+     "id": "a3-loom",
+     "name": "Scherk Loom",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/Surface/scherk/scherk.html",
+     "blurb": "Crossing fins close around an injured machine.",
+     "look": "A steel loom with alternating blue curved fins and four square feet."
+    },
+    {
+     "id": "a3-lookout",
+     "name": "Enneper Lookout",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/Surface/enneper/enneper.html",
+     "blurb": "Its folded lobes open to release scouts.",
+     "look": "A cream folded saddle with four rounded lobes, black lenses and a central opening."
+    },
+    {
+     "id": "a3-ellipse",
+     "name": "Whispering Ellipse",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/Curves/ellipse/ellipse.html",
+     "blurb": "It coordinates repairs across the swarm. Silence it before damage is undone.",
+     "look": "A long oval silver frame with two green globes and delicate wire arms."
+    },
+    {
+     "id": "a3-knotter",
+     "name": "Frequency Knotter",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/SpaceCurves/lissajous3d/lissajous3dN.html",
+     "blurb": "Its pulsing cable tangles the crew at intervals.",
+     "look": "A looping blue cable with three brass oscillating wheels and a pointed black head."
+    },
+    {
+     "id": "a3-binder",
+     "name": "Mirror-Sum Binder",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/SpaceCurves/genus2_knot/genus2_knot.html",
+     "blurb": "Two linked loops separate into threats when the binder is damaged.",
+     "look": "Two interlocked silver cable knots, each with a green core and a flattened head."
+    },
+    {
+     "id": "a3-fencer",
+     "name": "Koch Fencer",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach"
+     ],
+     "source": "/Fractal/koch_snowflake/index.html",
+     "blurb": "Its jagged shell guards a wedge that breaks shields.",
+     "look": "A white triangular frame with repeated sharp teeth, a dark blue core and a steel wedge."
+    },
+    {
+     "id": "a3-extractor",
+     "name": "Sierpinski Extractor",
+     "tier": "elite",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+"
+     ],
+     "source": "/Fractal/Sierpinski_triangle/Sierpinski_triangle.html",
+     "blurb": "It produces smaller triangular machines and sweeps the ground around them.",
+     "look": "A broad black triangular lattice with empty triangular holes and small gold drones."
+    },
+    {
+     "id": "a3-engine",
+     "name": "Family Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "bruiser",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/Surface/helicoid-catenoid/helicoid-catenoid.html",
+     "blurb": "The forge shields its damaged core, prints replacement parts and sweeps the crew as its throat turns into a spiral.",
+     "look": "A towering silver hourglass surface twisting into a spiral ramp around a cracked blue core, with broad black arms and a drone chute."
+    },
+    {
+     "id": "a3-guide",
+     "name": "Involute Guide",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/Curves/circle/circle.html",
+     "blurb": "Its thread marks a route and shields a companion in danger.",
+     "look": "A small green wheel with a brass hub, white thread and two articulated feet."
+    },
+    {
+     "id": "a3-listener",
+     "name": "Ellipse Listener",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/Curves/ellipse/ellipse.html",
+     "blurb": "It carries quiet signals between its two globes and helps repair the crew.",
+     "look": "A silver oval frame with two warm yellow globes, a small tool pouch and slender legs."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-bridge",
+     "source": "/Surface/helicoid-catenoid/helicoid-catenoid.html",
+     "look": "A silver hourglass bridge twists into a spiral beneath a small cart.",
+     "title": "Bending bridge",
+     "text": "A cart is crossing a bridge that is turning into a ramp. Its driver offers a medical case or a bag of gold for help.",
+     "options": [
+      {
+       "label": "Secure the medical case",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren secures the case and tends the crew."
+      },
+      {
+       "label": "Secure the gold",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "Ox pulls the bag clear."
+      }
+     ]
+    },
+    {
+     "id": "a3-thread",
+     "source": "/Curves/circle/circle.html",
+     "look": "A black wheel unwinds white thread around a wooden crate.",
+     "title": "Unwinding thread",
+     "text": "A crate holds a repair kit and a saleable wheel bearing. The thread is tightening; there is time to take one.",
+     "options": [
+      {
+       "label": "Take the repair kit",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren gets the kit out."
+      },
+      {
+       "label": "Take the bearing",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "Kestrel pulls the bearing free."
+      }
+     ]
+    },
+    {
+     "id": "a3-voice",
+     "source": "/Curves/ellipse/ellipse.html",
+     "look": "An oval room has a yellow lamp at each end and a small receiver.",
+     "title": "Quiet message",
+     "text": "A listener offers a communication drill or its emergency fund for carrying a warning across the room.",
+     "options": [
+      {
+       "label": "Learn the drill",
+       "effect": {
+        "type": "routine",
+        "id": "triage"
+       },
+       "result": "Wren learns to coordinate care for the whole crew."
+      },
+      {
+       "label": "Take the emergency fund",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The listener releases its reserve."
+      }
+     ]
+    },
+    {
+     "id": "a3-floor",
+     "source": "/Fractal/Sierpinski_triangle/Sierpinski_triangle.html",
+     "look": "A triangular platform has smaller triangular holes and a stranded drone.",
+     "title": "Missing middle",
+     "text": "The drone offers a first-aid pack or a shield drill for a path across the broken floor.",
+     "options": [
+      {
+       "label": "Take the first-aid pack",
+       "effect": {
+        "type": "heal",
+        "amount": 0.3
+       },
+       "result": "The drone hands Wren the pack."
+      },
+      {
+       "label": "Learn the shield drill",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox learns how the drone protects a companion."
+      }
+     ]
+    },
+    {
+     "id": "a3-cable",
+     "source": "/Fractal/hilbert_square/index.html",
+     "look": "A continuous blue cable winds across the benches of a dim workshop.",
+     "title": "One long cable",
+     "text": "The cable leads to a working source. The crew can salvage a medical cell or a valuable coil before pulling it loose.",
+     "options": [
+      {
+       "label": "Salvage the medical cell",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The cell powers Wren\u2019s repair tools."
+      },
+      {
+       "label": "Salvage the coil",
+       "effect": {
+        "type": "gold",
+        "amount": 50
+       },
+       "result": "The coil is intact and saleable."
+      }
+     ]
+    },
+    {
+     "id": "a3-knot",
+     "source": "/SpaceCurves/lissajous3d/lissajous3dN.html",
+     "look": "Three brass wheels pull a blue cable into a loop around a canister.",
+     "title": "Changing rhythm",
+     "text": "A canister is caught in an oscillating knot. The crew can study the rhythm or take the canister when the loop opens.",
+     "options": [
+      {
+       "label": "Study the rhythm",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "Kestrel learns how to interrupt a moving mechanism."
+      },
+      {
+       "label": "Take the canister",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The canister contains valuable fuel."
+      }
+     ]
+    }
+   ],
+   "name": "3DXM Virtual Math Museum",
+   "url": "https://virtualmathmuseum.org/"
+  }
+ ],
+ "id": "2026-12-04",
+ "seed": 1909907426
+}

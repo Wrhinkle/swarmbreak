@@ -1,0 +1,13 @@
+{
+  "thread": "Follow the swarm from flat patterns into solid shapes, then stretch and twist those shapes into surfaces and knots. Triangles become polyhedra, curved models sprout unexpected holes, and familiar space opens into strange geometric worlds.",
+  "candidates": [
+    {"name": "NRICH", "url": "https://nrich.maths.org/", "why": "Cambridge's mathematical activities bring tessellations, polygons, symmetry and three-dimensional shapes to life as patterns the swarm can assemble and transform."},
+    {"name": "Wolfram MathWorld", "url": "https://mathworld.wolfram.com/", "why": "Its geometry and topology entries offer a vast menagerie of polyhedra, curves, knots and surfaces, from spiky stellations to shapes with surprising holes."},
+    {"name": "3DXM Virtual Math Museum", "url": "https://virtualmathmuseum.org/", "why": "Galleries of plane and space curves, surfaces, polyhedra and fractals turn abstract geometry into looping, branching and twisting forms."},
+    {"name": "National Museum of Mathematics", "url": "https://momath.org/", "why": "Hands-on exhibits and galleries explore symmetry, perspective and mathematical patterns through objects and playful constructions."},
+    {"name": "University of Stuttgart Mathematics and Physics", "url": "https://www.f08.uni-stuttgart.de/en/", "why": "Its mathematics collection includes wire and thread models, plaster surfaces, polyhedra and 3D-printed shapes, alongside mathematical instruments."},
+    {"name": "TU Dresden", "url": "https://tu-dresden.de/", "why": "The university's mathematical model collection contains hundreds of objects, including string models of surfaces and a polyhedral Boy's surface."},
+    {"name": "Karazin University Geometry Section", "url": "https://geometry.karazin.ua/", "why": "Its historical collection of geometric models includes intricate algebraic surfaces, including the Clebsch and Kummer surfaces."},
+    {"name": "Museum of Science, Boston", "url": "https://www.mos.org/", "why": "Its Mathematica exhibition explores geometry and topology with tangible models, including soap films stretched across wire frames."}
+  ]
+}

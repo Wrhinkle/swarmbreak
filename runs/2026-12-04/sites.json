@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "nrich.maths.org",
+   "name": "NRICH",
+   "url": "https://nrich.maths.org/",
+   "file": "runs/2026-12-04/sites/nrich.maths.org.json"
+  },
+  {
+   "host": "mathworld.wolfram.com",
+   "name": "Wolfram MathWorld",
+   "url": "https://mathworld.wolfram.com/",
+   "file": "runs/2026-12-04/sites/mathworld.wolfram.com.json"
+  },
+  {
+   "host": "virtualmathmuseum.org",
+   "name": "3DXM Virtual Math Museum",
+   "url": "https://virtualmathmuseum.org/",
+   "file": "runs/2026-12-04/sites/virtualmathmuseum.org.json"
+  }
+ ]
+}
