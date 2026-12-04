@@ -1,0 +1,206 @@
+{
+  "reading": "The Royal Ontario Museum and Parks Canada present the Burgess Shale as both a scientific record and a protected place in Yoho National Park. The exhibit cares about early animal evolution, unusually preserved soft bodies, careful field and laboratory work, changing interpretations, and helping people encounter fossils without damaging the beds. Its vocabulary moves between the tree of life, microbes, Ediacarans, the Cambrian explosion, swimmers and filterers, specimens and collections, and guided hikes. What makes it distinctive is the collision of a 500-million-year-old marine ecosystem with a high mountain ridge, a railway and park history, and the practical work of turning flattened fossils into evidence and reconstructions. The English and French material and virtual and in-person experiences make it both an exhibit and a route into an actual protected landscape.",
+  "enemies": [
+    {
+      "idea": "The Branch Graft: a machine tree of life clasps creatures to whichever branch it can reach, forcing mismatched limbs to cooperate until the graft is severed.",
+      "source": "/science/origin-of-animals-and-the-cambrian-explosion/the-tree-of-life/",
+      "why": "Its shifting family tree makes each encounter a puzzle of borrowed abilities."
+    },
+    {
+      "idea": "Microbial Mat: countless tiny machines form a living carpet that coats equipment and shares every vibration with the rest of the colony.",
+      "source": "/science/origin-of-animals-and-the-cambrian-explosion/the-microbial-world/",
+      "why": "A nearly invisible scout becomes a terrain-wide alarm."
+    },
+    {
+      "idea": "Ediacaran Quilt: a soft-bodied segmented machine spreads flat across a passage, then folds up around anything that steps on the wrong segment.",
+      "source": "/science/origin-of-animals-and-the-cambrian-explosion/enigmatic-ediacarans/",
+      "why": "Its unfamiliar body plan doubles as an ambush and a navigable surface."
+    },
+    {
+      "idea": "The Explosion Factory rapidly assembles incompatible new body plans; each defeated prototype leaves a useful part for the next.",
+      "source": "/science/origin-of-animals-and-the-cambrian-explosion/the-cambrian-explosion/",
+      "why": "A fight evolves visibly as the swarm experiments."
+    },
+    {
+      "idea": "Soft-Body Pressers flatten intruders into detailed shale impressions, preserving their outlines while stealing their movement.",
+      "source": "/science/the-burgess-shale/overview/",
+      "why": "Rescuing a flattened companion becomes a time-sensitive excavation."
+    },
+    {
+      "idea": "Filterer drones sieve the water for metal and tools, weaving whatever they catch into a moving cage.",
+      "source": "/virtual-sea-odyssey/",
+      "why": "The crew can bait the filters with scrap or lose gear to them."
+    },
+    {
+      "idea": "Scavenger machines follow other encounters and reassemble abandoned parts into opportunistic pursuers.",
+      "source": "/virtual-sea-odyssey/",
+      "why": "The aftermath of one fight changes the next."
+    },
+    {
+      "idea": "A replica maker casts every tool it sees in brittle mineral resin, then floods the area with convincing but unreliable duplicates.",
+      "source": "/making-copies/",
+      "why": "Players must distinguish useful originals from tempting copies."
+    },
+    {
+      "idea": "The Type Keeper treats the first machine it meets as the perfect specimen and cuts later creatures apart to make them match.",
+      "source": "/type-specimens/",
+      "why": "Its rigid standard creates both danger and a way to mislead it."
+    },
+    {
+      "idea": "Catalogue crawlers tag people as misplaced specimens and carry them toward numbered storage slots.",
+      "source": "/storing-fossils/",
+      "why": "A tidy retrieval system becomes a chase through a maze of drawers."
+    },
+    {
+      "idea": "A computer catalogue machine overwrites tracks and identities with wrong specimen records, sending its collectors after the wrong targets.",
+      "source": "/computer-catalogue/",
+      "why": "A false entry can be turned against the swarm."
+    },
+    {
+      "idea": "Reconstruction rigs inflate flat impressions into three-dimensional predators, filling missing anatomy with whatever machinery is nearby.",
+      "source": "/re-creations/",
+      "why": "Each silhouette hints at a creature whose missing parts change between encounters."
+    },
+    {
+      "idea": "Camera lucida stalkers project a target onto a drawing surface; the line they trace becomes a wire snare around the real target.",
+      "source": "/drawing-specimens/",
+      "why": "Breaking the projection interrupts a precise, telegraphed attack."
+    },
+    {
+      "idea": "Reflective-slab photographers sweep harsh lights over the ground and send blade-thin reflections after anything that moves.",
+      "source": "/photographing-fossils/",
+      "why": "Changing the angle of a slab can redirect their attack."
+    },
+    {
+      "idea": "Fossil preparators chip away at protective cover with delicate tools, exposing the crew to whatever lies beneath.",
+      "source": "/preparing-fossils/",
+      "why": "Their careful work is dangerous but can also uncover a route."
+    },
+    {
+      "idea": "Rail surveyors lay track toward anything they classify as a mineral resource, pinning obstacles in place with expanding rails.",
+      "source": "/history/historical-context/context/the-late-decision-and-the-first-fossil-discoveries/",
+      "why": "The crew can lure the route-building machines into creating a bridge."
+    },
+    {
+      "idea": "Lodge builders construct inviting mountain shelters around travellers, then close the doors and extend the buildings into a maze.",
+      "source": "/history/historical-context/context/a-burgeoning-tourism-industry/",
+      "why": "A safe-looking refuge gradually becomes the trap."
+    },
+    {
+      "idea": "Quarry guides herd all moving things along a prescribed route, marking anything that strays for retrieval.",
+      "source": "/parks-canada/visit/take-a-hike/",
+      "why": "The crew can exploit their predictable route or break formation to draw them away."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A field interpreter still knows a safe route to the fossil beds and can read fresh swarm traces without disturbing the shale.",
+      "source": "/parks-canada/visit/take-a-hike/",
+      "why": "A knowledgeable guide offers choices instead of simply clearing the path."
+    },
+    {
+      "idea": "A specimen conservator uses gentle preparation tools to free people and delicate fossils from the machines’ mineral crust.",
+      "source": "/preparing-fossils/",
+      "why": "The same patient technique that reveals fossils becomes a rescue skill."
+    },
+    {
+      "idea": "A keeper of type specimens protects reference material that lets the crew identify the swarm’s corrupted reconstructions.",
+      "source": "/type-specimens/",
+      "why": "A reliable reference gives the crew an advantage against misleading copies."
+    },
+    {
+      "idea": "A park-program interpreter teaches the crew to recognize fossil impressions and leave fragile finds where they belong.",
+      "source": "/visit/other-fossil-experiences/free-park-programs/",
+      "why": "Hands-on learning becomes a practical way to cross the site carefully."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Burial Engine recreates the ancient sea as a moving machine ecosystem, cycling through swimmers, predators, grazers and filterers before burying everything under a descending blanket of sediment.",
+      "source": "/virtual-sea-odyssey/",
+      "why": "Each ecological role changes the arena before the crew can expose the engine beneath the sediment."
+    },
+    {
+      "idea": "The Grand Reconstruction is a mountain-sized machine that rebuilds a whole early ecosystem from flattened traces, constantly replacing uncertain anatomy with swarm hardware.",
+      "source": "/re-creations/",
+      "why": "The crew can challenge its invented body plan by uncovering better evidence in the rock."
+    },
+    {
+      "idea": "The Ridge Archive turns the mountain into a vast collection, compressing living motion into exquisitely detailed specimens and filing each layer away.",
+      "source": "/science/the-burgess-shale/overview/",
+      "why": "Its preservation obsession unites the site’s mountain setting, soft bodies and scientific collections."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A flat impression on a loose slab begins to twitch; a reconstruction rig is approaching to give it a body made of nearby scrap.",
+      "source": "/re-creations/",
+      "why": "The crew can hide the slab, move the scrap or watch what emerges."
+    },
+    {
+      "idea": "A filterer has caught a useful tool in its sieve, along with a harmless little machine that keeps trying to escape.",
+      "source": "/virtual-sea-odyssey/",
+      "why": "A quick retrieval becomes a choice about how to handle the trapped creature."
+    },
+    {
+      "idea": "A storage crawler insists a crew member belongs in an empty numbered drawer, while its matching label lies on a nearby slab.",
+      "source": "/storing-fossils/",
+      "why": "The label offers a nonviolent way to redirect the collector."
+    },
+    {
+      "idea": "A field party has found a delicate fossil but a swarm preparator is chipping rapidly toward it.",
+      "source": "/preparing-fossils/",
+      "why": "The crew must interrupt the machine without breaking the specimen."
+    },
+    {
+      "idea": "A camera lucida projects a map of the path onto a slab, but a tracing machine is drawing a snare over the safest route.",
+      "source": "/drawing-specimens/",
+      "why": "The map is valuable if the crew can interrupt the drawing."
+    },
+    {
+      "idea": "A survey machine lays rails toward a glinting lump across a gap; the glint is a reflective fossil slab, not a useful mineral.",
+      "source": "/history/historical-context/context/the-late-decision-and-the-first-fossil-discoveries/",
+      "why": "Its mistake can make a temporary crossing if the slab is protected."
+    },
+    {
+      "idea": "An abandoned lodge keeps adding rooms whenever the crew tries to leave; one room contains a clear view of the real trail.",
+      "source": "/history/historical-context/context/a-burgeoning-tourism-industry/",
+      "why": "Finding a landmark turns an expanding maze into an escape challenge."
+    },
+    {
+      "idea": "A guided group waits at the edge of a closed fossil bed while a rogue guide machine marks every alternative path as forbidden.",
+      "source": "/parks-canada/visit/take-a-hike/",
+      "why": "The crew can restore a knowledgeable guide and keep the group together."
+    },
+    {
+      "idea": "Two copies of the same fossil arrive at a collection, one real and one cast, and a collector is about to file both as originals.",
+      "source": "/making-copies/",
+      "why": "A close inspection can preserve the value of the reference collection."
+    },
+    {
+      "idea": "A tree-of-life machine has grafted two incompatible branches together, leaving both sets of small machines unable to move.",
+      "source": "/science/origin-of-animals-and-the-cambrian-explosion/the-tree-of-life/",
+      "why": "Untangling them may open a passage or release new trouble."
+    },
+    {
+      "idea": "An interpreter’s outdoor learning station is surrounded by scavengers collecting the demonstration materials.",
+      "source": "/visit/other-fossil-experiences/free-park-programs/",
+      "why": "The crew can save the activity by trading scrap for the teaching objects."
+    },
+    {
+      "idea": "A reflective fossil slab flashes from a ledge, repeatedly attracting a photography drone whose lights reveal the crew.",
+      "source": "/photographing-fossils/",
+      "why": "A change in angle can create a quiet opening without taking the fossil."
+    },
+    {
+      "idea": "A catalogue record points to an empty storage drawer; the missing specimen is still safely packed beside a stalled field kit.",
+      "source": "/computer-catalogue/",
+      "why": "Reuniting evidence and record helps the defenders find it later."
+    },
+    {
+      "idea": "A microbial mat carries a vibration across the trail toward a patrol; a fallen stone offers a way to interrupt its signal.",
+      "source": "/science/origin-of-animals-and-the-cambrian-explosion/the-microbial-world/",
+      "why": "The crew can experiment with sound and spacing instead of fighting."
+    }
+  ]
+}

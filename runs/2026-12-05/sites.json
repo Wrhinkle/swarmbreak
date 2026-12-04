@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "burgess-shale.rom.on.ca",
+   "name": "The Burgess Shale",
+   "url": "https://burgess-shale.rom.on.ca/",
+   "file": "runs/2026-12-05/sites/burgess-shale.rom.on.ca.json"
+  },
+  {
+   "host": "www.prehistoric-wildlife.com",
+   "name": "Prehistoric Wildlife",
+   "url": "https://www.prehistoric-wildlife.com/",
+   "file": "runs/2026-12-05/sites/www.prehistoric-wildlife.com.json"
+  },
+  {
+   "host": "tarpits.org",
+   "name": "La Brea Tar Pits",
+   "url": "https://tarpits.org/",
+   "file": "runs/2026-12-05/sites/tarpits.org.json"
+  }
+ ]
+}

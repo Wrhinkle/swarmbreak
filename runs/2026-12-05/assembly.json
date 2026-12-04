@@ -1,0 +1,327 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [
+          [
+            "mat-listener"
+          ],
+          [
+            "quilt-folder"
+          ],
+          [
+            "sieve-fry"
+          ],
+          [
+            "mat-listener",
+            "quilt-folder"
+          ],
+          [
+            "sieve-fry",
+            "quilt-folder"
+          ],
+          [
+            "mat-listener",
+            "sieve-fry"
+          ]
+        ],
+        "mid": [
+          [
+            "cast-scuttler"
+          ],
+          [
+            "false-cataloguer",
+            "sieve-fry"
+          ],
+          [
+            "trace-stalker",
+            "quilt-folder"
+          ],
+          [
+            "drawer-crawler",
+            "mat-listener"
+          ],
+          [
+            "graft-nurse",
+            "sieve-fry"
+          ],
+          [
+            "slab-swimmer",
+            "quilt-folder"
+          ]
+        ],
+        "late": [
+          [
+            "graft-nurse",
+            "quilt-folder"
+          ],
+          [
+            "drawer-crawler",
+            "sieve-fry",
+            "slab-swimmer"
+          ],
+          [
+            "cast-scuttler",
+            "sieve-fry"
+          ],
+          [
+            "trace-stalker",
+            "slab-swimmer"
+          ],
+          [
+            "drawer-crawler",
+            "cast-scuttler"
+          ],
+          [
+            "graft-nurse",
+            "mat-listener",
+            "quilt-folder"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "copy-foundry",
+          "reward": "slab-conservator"
+        },
+        {
+          "id": "type-keeper",
+          "reward": "trail-interpreter"
+        },
+        {
+          "id": "ridge-presser",
+          "reward": "slab-conservator"
+        },
+        {
+          "id": "type-keeper",
+          "reward": "trail-interpreter"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "finish",
+        "patch",
+        "cover",
+        "purge",
+        "jam",
+        "strike+"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "egg-inspector"
+          ],
+          [
+            "neck-surveyor"
+          ],
+          [
+            "shark-pup"
+          ],
+          [
+            "egg-inspector",
+            "neck-surveyor"
+          ],
+          [
+            "egg-inspector",
+            "shark-pup"
+          ],
+          [
+            "neck-surveyor",
+            "shark-pup"
+          ]
+        ],
+        "mid": [
+          [
+            "croc-filter"
+          ],
+          [
+            "synonym-judge",
+            "egg-inspector"
+          ],
+          [
+            "swimmer-classifier",
+            "shark-pup"
+          ],
+          [
+            "selective-sloth",
+            "neck-surveyor"
+          ],
+          [
+            "census-engine",
+            "egg-inspector"
+          ],
+          [
+            "conduit-coil",
+            "neck-surveyor"
+          ]
+        ],
+        "late": [
+          [
+            "selective-sloth",
+            "conduit-coil"
+          ],
+          [
+            "swimmer-classifier",
+            "croc-filter",
+            "shark-pup"
+          ],
+          [
+            "census-engine",
+            "synonym-judge"
+          ],
+          [
+            "conduit-coil",
+            "egg-inspector"
+          ],
+          [
+            "selective-sloth",
+            "croc-filter"
+          ],
+          [
+            "swimmer-classifier",
+            "census-engine"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "moa-assembler",
+          "reward": "sloth-mender"
+        },
+        {
+          "id": "deep-sentry",
+          "reward": "latimeria-scout"
+        },
+        {
+          "id": "boundary-engine",
+          "reward": "sloth-mender"
+        },
+        {
+          "id": "boundary-engine",
+          "reward": "sloth-mender"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "finish",
+        "patch+",
+        "brace",
+        "jam",
+        "charge",
+        "strike+"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "grid-claimer"
+          ],
+          [
+            "micro-sorter"
+          ],
+          [
+            "tooth-diner"
+          ],
+          [
+            "grid-claimer",
+            "micro-sorter"
+          ],
+          [
+            "grid-claimer",
+            "tooth-diner"
+          ],
+          [
+            "micro-sorter",
+            "tooth-diner"
+          ]
+        ],
+        "mid": [
+          [
+            "tile-crawler"
+          ],
+          [
+            "fox-measurer",
+            "micro-sorter"
+          ],
+          [
+            "wolf-relay",
+            "grid-claimer"
+          ],
+          [
+            "seed-examiner",
+            "tooth-diner"
+          ],
+          [
+            "pit-bubbler",
+            "micro-sorter"
+          ],
+          [
+            "shadow-saber",
+            "grid-claimer"
+          ]
+        ],
+        "late": [
+          [
+            "shadow-saber",
+            "pit-bubbler"
+          ],
+          [
+            "fox-measurer",
+            "tooth-diner"
+          ],
+          [
+            "wolf-relay",
+            "seed-examiner"
+          ],
+          [
+            "tile-crawler",
+            "grid-claimer"
+          ],
+          [
+            "shadow-saber",
+            "micro-sorter",
+            "grid-claimer"
+          ],
+          [
+            "pit-bubbler",
+            "seed-examiner",
+            "micro-sorter"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "lab-hauler",
+          "reward": "microfossil-mender"
+        },
+        {
+          "id": "asphalt-preparator",
+          "reward": "nature-observer"
+        },
+        {
+          "id": "pit-excavator",
+          "reward": "microfossil-mender"
+        },
+        {
+          "id": "asphalt-preparator",
+          "reward": "nature-observer"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "finish",
+        "triage",
+        "cover",
+        "purge",
+        "jam",
+        "strike+"
+      ]
+    }
+  ]
+}

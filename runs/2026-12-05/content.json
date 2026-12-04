@@ -1,0 +1,1184 @@
+{
+ "title": "A Place to Keep",
+ "swarm": {
+  "name": "The Keepers",
+  "blurb": "A traveling swarm that copies extinct life and builds habitats from incomplete records. It treats living things as material to preserve."
+ },
+ "arc": "At the Cambrian ridge the crew believes the swarm is collecting specimens, including living people. Its archive is actually assembling an ancient habitat from flattened traces. In the prehistoric catalogue a living scout exposes the turn: the swarm wants to restore a lost home, but mistakes gaps in the record for empty ground and guesses at missing parts. At the asphalt pits it tries to complete that home by sealing the living city into an Ice Age reconstruction. Wren, Ox and Kestrel stop the excavator and leave the real evidence with the people who can continue to study it.",
+ "acts": [
+  {
+   "theme": "Cambrian traces",
+   "story": {
+    "intro": "The swarm is collecting impressions on a mountain ridge. Wren finds living workers boxed beside fossil slabs. Ox lifts a lid. Kestrel notices that the boxes are being sent uphill.",
+    "chapters": [
+     {
+      "title": "Floors 1\u20135: The collectors",
+      "text": "The machines file fossils and people with equal care. Ox keeps a path open while Wren frees those she can. It looks like a raid for specimens."
+     },
+     {
+      "title": "Floors 6\u201310: Missing parts",
+      "text": "The swarm casts swimmers from flat traces. Kestrel finds scrap used wherever a body is missing. The copies are being arranged together, not packed for shipment."
+     },
+     {
+      "title": "Floors 11\u201315: A place on paper",
+      "text": "Rows of impressions form a plan of an ancient sea. Wren finds spaces reserved for water, shelter and food. The archive still treats a moving person as another object to press."
+     }
+    ],
+    "bossIntro": "The Ridge Archive closes its plates around the crew. Its paddles sweep everything toward the press. Ox braces; Kestrel looks for a seam between the layers.",
+    "outro": "The archive falls open. Its plan points onward to a much larger catalogue. The swarm takes its copies and moves. Wren keeps a fragment of the plan."
+   },
+   "creatures": [
+    {
+     "id": "mat-listener",
+     "name": "Mat Listener",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/science/origin-of-animals-and-the-cambrian-explosion/the-microbial-world/",
+     "blurb": "It passes a warning through the mat and fouls exposed gear.",
+     "look": "A low carpet of blue-black beads with copper feelers and one raised pale sensor."
+    },
+    {
+     "id": "quilt-folder",
+     "name": "Quilt Folder",
+     "tier": "easy",
+     "bodyPlan": "blob",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/science/origin-of-animals-and-the-cambrian-explosion/enigmatic-ediacarans/",
+     "blurb": "It folds around its soft center before striking.",
+     "look": "A flattened ochre oval divided into padded ribs, with hinged corners and short metal legs."
+    },
+    {
+     "id": "sieve-fry",
+     "name": "Sieve Fry",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/virtual-sea-odyssey/",
+     "blurb": "Its mesh mouth snatches loose supplies.",
+     "look": "A small silver swimmer with two fan fins and a basket-shaped mouth."
+    },
+    {
+     "id": "cast-scuttler",
+     "name": "Cast Scuttler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/making-copies/",
+     "blurb": "A damaged cast breaks into more moving pieces.",
+     "look": "A chalk-white segmented crab with brittle joints and mismatched metal claws."
+    },
+    {
+     "id": "drawer-crawler",
+     "name": "Drawer Crawler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/storing-fossils/",
+     "blurb": "It protects nearby collectors while they file their catches.",
+     "look": "A squat brown drawer on six jointed legs, with a curved brass lid used as a shield."
+    },
+    {
+     "id": "false-cataloguer",
+     "name": "False Cataloguer",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/computer-catalogue/",
+     "blurb": "Its false records interrupt the crew at bad moments.",
+     "look": "A boxy slate-blue machine with a rotating disk, two wire arms and a narrow amber lens."
+    },
+    {
+     "id": "slab-swimmer",
+     "name": "Slab Swimmer",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/re-creations/",
+     "blurb": "It unfolds from a flat impression and charges.",
+     "look": "A long grey segmented swimmer with broad side flaps, jointed graspers and a flat shale plate on its back."
+    },
+    {
+     "id": "trace-stalker",
+     "name": "Trace Stalker",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/drawing-specimens/",
+     "blurb": "Its wire tracing snags anyone who stays in view.",
+     "look": "A thin black tripod with a glass lens, a spool of silver wire and hooked feet."
+    },
+    {
+     "id": "graft-nurse",
+     "name": "Graft Nurse",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/science/origin-of-animals-and-the-cambrian-explosion/the-tree-of-life/",
+     "blurb": "It repairs damaged grafts. Take it apart before its patients recover.",
+     "look": "A bronze branching frame with soft green bulb tips, jointed roots and a small repair claw."
+    },
+    {
+     "id": "copy-foundry",
+     "name": "Copy Foundry",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/making-copies/",
+     "blurb": "It produces copies behind a hardened shell. Rush it before the floor fills.",
+     "look": "A broad stone-grey press on four legs, with a circular mold and a glowing blue furnace."
+    },
+    {
+     "id": "type-keeper",
+     "name": "Type Keeper",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach",
+      "strike"
+     ],
+     "source": "/type-specimens/",
+     "blurb": "It guards its chosen specimen and pries through shields.",
+     "look": "A tall cream-colored cabinet with two articulated calipers and a heavy square shield."
+    },
+    {
+     "id": "ridge-presser",
+     "name": "Ridge Presser",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "strike+"
+     ],
+     "source": "/science/the-burgess-shale/overview/",
+     "blurb": "It compresses whatever it catches against its shale plates.",
+     "look": "Two dark stone plates held in a copper frame, with piston legs and a blunt central ram."
+    },
+    {
+     "id": "ridge-archive",
+     "name": "Ridge Archive",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "sweep",
+      "strike"
+     ],
+     "source": "/science/the-burgess-shale/overview/",
+     "blurb": "It shields its stacked impressions and sweeps the crew toward its press. The filed traces are evidence for the habitat it is assembling.",
+     "look": "A huge layered grey shale tower on jointed legs, with a circular pressing jaw and long fan-shaped metal paddles."
+    },
+    {
+     "id": "trail-interpreter",
+     "name": "Trail Interpreter",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/parks-canada/visit/take-a-hike/",
+     "blurb": "A practical guide who keeps travelers clear of fragile beds.",
+     "look": "A guide in a tan coat and sturdy boots, holding a round wooden shield and a folded plain map."
+    },
+    {
+     "id": "slab-conservator",
+     "name": "Slab Conservator",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/preparing-fossils/",
+     "blurb": "Patient hands free people from mineral crust.",
+     "look": "A conservator in a blue work coat with a padded satchel, fine chisel and small mallet."
+    }
+   ],
+   "events": [
+    {
+     "id": "slab-choice",
+     "source": "/re-creations/",
+     "look": "A flat fossil impression beside a pile of brass limbs.",
+     "title": "A body for a trace",
+     "text": "A reconstruction rig approaches a loose slab. Kestrel can hide the slab or take the usable parts.",
+     "options": [
+      {
+       "label": "Hide the slab",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The rig catches Kestrel before the slab is safe."
+      },
+      {
+       "label": "Take the parts",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew carries off the scrap; the rig makes do with stone."
+      }
+     ]
+    },
+    {
+     "id": "filter-choice",
+     "source": "/virtual-sea-odyssey/",
+     "look": "A silver sieve holds a small brass tool and a tiny blue swimmer.",
+     "title": "Caught in the sieve",
+     "text": "A tool and a harmless swimmer are caught together. Opening the mesh takes time and supplies.",
+     "options": [
+      {
+       "label": "Free the swimmer",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The crew spends supplies on a careful release."
+      },
+      {
+       "label": "Pull out the tool",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "The tool comes free. The swimmer slips deeper into the mesh."
+      }
+     ]
+    },
+    {
+     "id": "drawer-choice",
+     "source": "/storing-fossils/",
+     "look": "A wooden drawer stands open beside a blank stone tag.",
+     "title": "An empty drawer",
+     "text": "A crawler wants to file Ox. A spare tag might send it after the crew\u2019s supply case instead.",
+     "options": [
+      {
+       "label": "Offer the case",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crawler files the case and leaves Ox alone."
+      },
+      {
+       "label": "Wedge the drawer",
+       "effect": {
+        "type": "damage",
+        "amount": 0.12
+       },
+       "result": "Ox holds it shut while the others get clear."
+      }
+     ]
+    },
+    {
+     "id": "preparation-choice",
+     "source": "/preparing-fossils/",
+     "look": "Fine chisels lie beside a cracked slab on a padded table.",
+     "title": "Fine work",
+     "text": "A preparator is chipping toward a delicate fossil. Wren can stop it carefully or salvage its tools.",
+     "options": [
+      {
+       "label": "Protect the fossil",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "Wren uses up packing material securing the slab."
+      },
+      {
+       "label": "Take the tools",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "The tools are useful, though the hurried cut chips the slab."
+      }
+     ]
+    },
+    {
+     "id": "projection-choice",
+     "source": "/drawing-specimens/",
+     "look": "A glass lens projects a pale path across a dark stone slab.",
+     "title": "A drawn route",
+     "text": "A tracing machine is drawing wire over a useful projected route.",
+     "options": [
+      {
+       "label": "Cut the wire",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The wire snaps back, but the route is clear."
+      },
+      {
+       "label": "Trade the lens",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The machine accepts a spare lens and turns away."
+      }
+     ]
+    },
+    {
+     "id": "trail-choice",
+     "source": "/parks-canada/visit/take-a-hike/",
+     "look": "A narrow mountain trail runs past a closed shale bed.",
+     "title": "The long way",
+     "text": "A guide knows a safe detour. The short route crosses loose rock beside a protected bed.",
+     "options": [
+      {
+       "label": "Hire the guide",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The crew takes the careful route together."
+      },
+      {
+       "label": "Climb around",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The scramble avoids the bed but costs a few bruises."
+      }
+     ]
+    }
+   ],
+   "name": "The Burgess Shale",
+   "url": "https://burgess-shale.rom.on.ca/"
+  },
+  {
+   "theme": "A catalogue of lives",
+   "story": {
+    "intro": "The trail leads into a catalogue of ancient animals. The swarm is pulling bodies from different ages into the same place. Kestrel calls it a parts run. Wren is less sure.",
+    "chapters": [
+     {
+      "title": "Floors 1\u20135: More than dinosaurs",
+      "text": "Swimmers, dinosaurs and mammals appear side by side. Ox spots machines carrying food and shelter as well as weapons. The swarm seems to want a complete collection."
+     },
+     {
+      "title": "Floors 6\u201310: The turn",
+      "text": "A channel marked empty still has a living scout. Wren compares its signal with the ridge plan: the swarm is trying to rebuild a habitat, not simply collect bodies. It has mistaken missing records for empty places."
+     },
+     {
+      "title": "Floors 11\u201315: Bad fits",
+      "text": "Its catalogue forces unrelated animals into the same model. Kestrel pulls apart a bad joint; Ox holds off the machines protecting it. The swarm keeps filling gaps with guesses."
+     }
+    ],
+    "bossIntro": "The Index of Life raises its crested heads and calls in its copies. Each head insists on a different version of the habitat. The crew has to reach the machine through its own crowded argument.",
+    "outro": "The Index breaks apart. Its outgoing plan names a place with asphalt, seeds and a living city. Wren reads the destination aloud. Ox asks if the city knows it is on the plan."
+   },
+   "creatures": [
+    {
+     "id": "egg-inspector",
+     "name": "Egg Inspector",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/glossary/",
+     "blurb": "It seals itself in a shell before enforcing its rules.",
+     "look": "A squat ivory egg on three brass legs with a hinged cap and a blunt clamp."
+    },
+    {
+     "id": "neck-surveyor",
+     "name": "Neck Surveyor",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/list/long-neck-dinosaurs/",
+     "blurb": "Its measuring arm trips up anyone crossing its line.",
+     "look": "A small olive sauropod-shaped machine with a telescoping neck and a flat measuring paddle."
+    },
+    {
+     "id": "shark-pup",
+     "name": "Shark Pup",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/species/megalodon/",
+     "blurb": "It rushes anything that approaches its basin.",
+     "look": "A compact steel-blue shark with a wide tail, blunt jaws and riveted fins."
+    },
+    {
+     "id": "croc-filter",
+     "name": "Croc Filter",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/list/prehistoric-crocodiles/",
+     "blurb": "Its mesh jaws strip supplies from the crew.",
+     "look": "A long low green crocodilian with a broad mesh snout and short paddle feet."
+    },
+    {
+     "id": "selective-sloth",
+     "name": "Selective Sloth",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/list/giant-prehistoric-sloths/",
+     "blurb": "It repairs nearby machines with carefully selected parts.",
+     "look": "A heavy brown sloth-shaped machine with long silver claws and a pouch of spare gears."
+    },
+    {
+     "id": "conduit-coil",
+     "name": "Conduit Coil",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach"
+     ],
+     "source": "/species/titanoboa/",
+     "blurb": "It surges from a flooded conduit and breaks through cover.",
+     "look": "A thick dark teal serpent made of pipe rings, with a wedge-shaped head and pale round eyes."
+    },
+    {
+     "id": "synonym-judge",
+     "name": "Synonym Judge",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/species/tyrannosaurus/",
+     "blurb": "Its changing verdicts interrupt the crew.",
+     "look": "A rust-brown tyrannosaur machine with a deep jaw, short arms and two swiveling eye lenses."
+    },
+    {
+     "id": "swimmer-classifier",
+     "name": "Swimmer Classifier",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/list/top-12-prehistoric-marine-reptiles-often-confused-as-water-dinosaurs/",
+     "blurb": "It shields other reconstructions while fitting them with the wrong parts.",
+     "look": "A blue-grey wheeled gantry carrying a pair of hinged mechanical legs and a round shield."
+    },
+    {
+     "id": "census-engine",
+     "name": "Census Engine",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/cretaceous-dinosaurs/",
+     "blurb": "It calls a patrol every time it counts another target.",
+     "look": "A square brass counting machine with a rotating wheel, four legs and a wide funnel."
+    },
+    {
+     "id": "moa-assembler",
+     "name": "Moa Assembler",
+     "tier": "elite",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike+"
+     ],
+     "source": "/moa-birds/",
+     "blurb": "It sends mismatched copies into the fight.",
+     "look": "A large flightless bird frame of tan metal with an oversized beak, long legs and a rack of spare limbs."
+    },
+    {
+     "id": "deep-sentry",
+     "name": "Deep Sentry",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike+"
+     ],
+     "source": "/coelacanths-and-latimeria/",
+     "blurb": "It answers the crew\u2019s moves from a supposed empty channel.",
+     "look": "A dark blue lobed-finned fish machine with thick scales, a blunt tail and one pale eye."
+    },
+    {
+     "id": "boundary-engine",
+     "name": "Boundary Engine",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach",
+      "strike"
+     ],
+     "source": "/time-periods/",
+     "blurb": "It guards its timeline markers and forces a path through shields.",
+     "look": "A heavy bronze wheel on four legs with three differently shaped metal arms and a broad shield."
+    },
+    {
+     "id": "index-of-life",
+     "name": "Index of Life",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/a/",
+     "blurb": "Its many heads call conflicting reconstructions and strike across the crew. It is building a habitat, but cannot agree what belongs in it.",
+     "look": "A towering crested dinosaur-shaped machine of dark iron, with three narrow heads, a ribbed tail and hatches along its flanks."
+    },
+    {
+     "id": "latimeria-scout",
+     "name": "Latimeria Scout",
+     "tier": "ally",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/coelacanths-and-latimeria/",
+     "blurb": "It knows a refuge the catalogue marked empty.",
+     "look": "A sturdy blue fish with rounded paired fins, silver flecks and a small protective plate."
+    },
+    {
+     "id": "sloth-mender",
+     "name": "Sloth Mender",
+     "tier": "ally",
+     "bodyPlan": "beast",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/list/giant-prehistoric-sloths/",
+     "blurb": "Its careful claws remove damaged parts without hurting the patient.",
+     "look": "A broad sandy-brown mechanical sloth with padded feet and fine silver repair claws."
+    }
+   ],
+   "events": [
+    {
+     "id": "shark-basin",
+     "source": "/species/megalodon/",
+     "look": "A blue mechanical shark pup circles a part in shallow water.",
+     "title": "Nursery patrol",
+     "text": "A repair part lies inside a basin watched by shark pups. A decoy would draw them away.",
+     "options": [
+      {
+       "label": "Spend a decoy",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The pups follow the decoy and the crew crosses safely."
+      },
+      {
+       "label": "Wade for it",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The part is recovered after a sharp nip."
+      }
+     ]
+    },
+    {
+     "id": "neck-bridge",
+     "source": "/list/long-neck-dinosaurs/",
+     "look": "A long metal neck blocks a bridge over a dark channel.",
+     "title": "A useful comparison",
+     "text": "A surveyor wants a reference object before it will move its neck.",
+     "options": [
+      {
+       "label": "Offer a supply crate",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The surveyor measures the crate and clears the bridge."
+      },
+      {
+       "label": "Climb past",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through with scraped hands."
+      }
+     ]
+    },
+    {
+     "id": "coil-gates",
+     "source": "/species/titanoboa/",
+     "look": "A segmented pipe serpent coils below a flooded gate.",
+     "title": "Upstream",
+     "text": "Closing the gates exposes a route but strands a coil. The alternative is a wet crossing.",
+     "options": [
+      {
+       "label": "Work the gate",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The crew spends fittings to close it without crushing the coil."
+      },
+      {
+       "label": "Cross the water",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The coil remains free and the crew gets knocked about."
+      }
+     ]
+    },
+    {
+     "id": "sloth-shelter",
+     "source": "/list/giant-prehistoric-sloths/",
+     "look": "A broad mechanical sloth shelters a pile of tools beneath its body.",
+     "title": "Room under a sloth",
+     "text": "A repair herd offers shelter in exchange for a particular part.",
+     "options": [
+      {
+       "label": "Trade the part",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The herd makes room and keeps the rain off."
+      },
+      {
+       "label": "Keep moving",
+       "effect": {
+        "type": "heal",
+        "amount": 0.1
+       },
+       "result": "Wren uses the brief pause to dress a wound before the crew leaves."
+      }
+     ]
+    },
+    {
+     "id": "living-signal",
+     "source": "/coelacanths-and-latimeria/",
+     "look": "A pale fish-shaped signal glows in a deep blue channel.",
+     "title": "A voice from below",
+     "text": "A signal answers from a channel marked empty. The patrol will notice a longer search.",
+     "options": [
+      {
+       "label": "Follow the signal",
+       "effect": {
+        "type": "damage",
+        "amount": 0.12
+       },
+       "result": "The scout answers, but the patrol catches the crew on the way back."
+      },
+      {
+       "label": "Sell the spare receiver",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The crew keeps moving with a little more cash."
+      }
+     ]
+    },
+    {
+     "id": "wrong-legs",
+     "source": "/list/top-12-prehistoric-marine-reptiles-often-confused-as-water-dinosaurs/",
+     "look": "A sleek marine reptile lies beside two bulky mechanical legs.",
+     "title": "A poor fit",
+     "text": "A swimmer has been fitted with legs. Kestrel can remove them or keep the useful fittings.",
+     "options": [
+      {
+       "label": "Remove the legs",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A spring snaps loose, and the swimmer gets away."
+      },
+      {
+       "label": "Take the fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew takes the fittings while the swimmer works at the straps."
+      }
+     ]
+    }
+   ],
+   "name": "Prehistoric Wildlife",
+   "url": "https://www.prehistoric-wildlife.com/"
+  },
+  {
+   "theme": "The living excavation",
+   "story": {
+    "intro": "The swarm reaches the asphalt seeps. Its machines lay grids through a living city and set Ice Age copies inside them. Wren sees the same plan from the ridge, enlarged.",
+    "chapters": [
+     {
+      "title": "Floors 1\u20135: The grid",
+      "text": "The excavators treat streets and people as finds. Ox helps hold a route open. Nearby, sorters distinguish real fragments from the swarm\u2019s copies."
+     },
+     {
+      "title": "Floors 6\u201310: Seeds and shadows",
+      "text": "A genuine seed and a planted fake tell different stories. Wren checks the evidence while Kestrel examines the joints in the reconstruction. The swarm keeps changing its scene to fit each clue."
+     },
+     {
+      "title": "Floors 11\u201315: What it wants",
+      "text": "The plan is clear now. The swarm wants to preserve a lost habitat by rebuilding it and sealing everything in place, including the living city. Its evidence contains no instruction to stop."
+     }
+    ],
+    "bossIntro": "The Grand Excavator opens its hatches and sends grid machines ahead. Its great shovel sweeps toward the crew. Ox holds the line while Kestrel finds the connection between the dig and the plan.",
+    "outro": "The excavator stops. Wren puts the genuine seed beside its copy, and the crew leaves both with the researchers. The city stays alive and untidy. The swarm\u2019s plan remains a record, not a place to live."
+   },
+   "creatures": [
+    {
+     "id": "grid-claimer",
+     "name": "Grid Claimer",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/learning-resource/tar-pits-excavation-grid",
+     "blurb": "It pins targets inside its excavation squares.",
+     "look": "A low yellow survey tripod with four extending metal arms and square feet."
+    },
+    {
+     "id": "micro-sorter",
+     "name": "Micro Sorter",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/experience-tar-pits/fossil-lab",
+     "blurb": "Its vibrating screens shake loose small supplies.",
+     "look": "A cluster of tiny silver sieves on black insect legs with pale blue lenses."
+    },
+    {
+     "id": "tooth-diner",
+     "name": "Tooth Diner",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "strike"
+     ],
+     "source": "/learning-resource/ice-age-diner",
+     "blurb": "Its interchangeable jaws bite through protection.",
+     "look": "A squat cream-colored box on wheels with a wide iron jaw and three tooth-shaped attachments."
+    },
+    {
+     "id": "tile-crawler",
+     "name": "Tile Crawler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/learning-resource/ice-age-tessellations",
+     "blurb": "Its interlocking plates split into smaller attackers.",
+     "look": "A low crawler made of interlocking ochre animal-shaped plates with black jointed legs."
+    },
+    {
+     "id": "fox-measurer",
+     "name": "Fox Measurer",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/learning-resource/fox-skull-size-change",
+     "blurb": "It sends smaller copies through gaps in the crew\u2019s line.",
+     "look": "A narrow grey fox-shaped machine with a skull-like head, pointed ears and nested metal shells."
+    },
+    {
+     "id": "shadow-saber",
+     "name": "Shadow Saber",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike+"
+     ],
+     "source": "/learning-resource/make-your-own-ice-age-shadow-puppet",
+     "blurb": "Its projector stays behind while the saber-tooth shape rushes forward.",
+     "look": "A flat black saber-toothed cat silhouette attached to a small brass lamp on wheels."
+    },
+    {
+     "id": "seed-examiner",
+     "name": "Seed Examiner",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/stories/solving-juniper-seed-mystery-la-brea-tar-pits",
+     "blurb": "It plants false clues that foul the crew\u2019s equipment.",
+     "look": "A tall olive-green machine with a seed-shaped glass chamber and two narrow planting arms."
+    },
+    {
+     "id": "wolf-relay",
+     "name": "Wolf Relay",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/stories/our-evolving-understanding-dire-wolves",
+     "blurb": "Its skull drones pass a call for reinforcements along the line.",
+     "look": "Three bone-white wolf skull machines joined by flexible black cables and tiny wheeled feet."
+    },
+    {
+     "id": "pit-bubbler",
+     "name": "Pit Bubbler",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/experience-tar-pits/la-brea-tar-pits-and-hancock-park",
+     "blurb": "Its asphalt membrane hides a shielded grabber.",
+     "look": "A glossy black dome with a silver reflection, three metal gripping claws and amber bubbles."
+    },
+    {
+     "id": "lab-hauler",
+     "name": "Lab Hauler",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike+"
+     ],
+     "source": "/educational-resources/mobile-museums",
+     "blurb": "Its mobile lab repairs the swarm in groups. Stop it before it restores the line.",
+     "look": "A broad green wheeled trailer with folding walls, a lit workbench and articulated repair arms."
+    },
+    {
+     "id": "asphalt-preparator",
+     "name": "Asphalt Preparator",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach",
+      "strike+"
+     ],
+     "source": "/virtual-field-trip",
+     "blurb": "It shields the diggers and scrapes through the crew\u2019s defenses.",
+     "look": "A stocky charcoal machine with a curved metal apron, two scraping blades and heavy tank tracks."
+    },
+    {
+     "id": "pit-excavator",
+     "name": "Pit Excavator",
+     "tier": "elite",
+     "bodyPlan": "colossus",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/experience-tar-pits/excavations",
+     "blurb": "Its broad bucket threatens the whole crew as it drives into the grid.",
+     "look": "A tall ochre excavator with a shovel jaw, four piston legs and a wide toothed bucket."
+    },
+    {
+     "id": "grand-excavator",
+     "name": "Grand Excavator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/experience-tar-pits/excavations",
+     "blurb": "It summons grid machines and sweeps the crew into the dig. Its plan would seal the living city into one fixed Ice Age scene.",
+     "look": "A huge black asphalt-coated saber-toothed machine with shovel forelimbs, a ribbed excavation frame and rows of small hatches."
+    },
+    {
+     "id": "microfossil-mender",
+     "name": "Microfossil Mender",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/experience-tar-pits/fossil-lab",
+     "blurb": "A sorter finds the tiny working parts in damaged equipment.",
+     "look": "A person in a pale blue work coat with gloves, a hand lens and a tray of small metal parts."
+    },
+    {
+     "id": "nature-observer",
+     "name": "Nature Observer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/la",
+     "blurb": "Their local observations show which sightings are real.",
+     "look": "A person in a green field jacket and tan hat, carrying a plain notebook and a round protective lid."
+    }
+   ],
+   "events": [
+    {
+     "id": "pit-reflection",
+     "source": "/experience-tar-pits/la-brea-tar-pits-and-hancock-park",
+     "look": "A field kit sits among dark reflective pools and pale stones.",
+     "title": "A false path",
+     "text": "The stepping stones in the reflection do not match the real ones. A field kit is stranded between them.",
+     "options": [
+      {
+       "label": "Buy a rope",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew retrieves the kit from solid ground."
+      },
+      {
+       "label": "Step across",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The kit is recovered, but the asphalt catches a boot."
+      }
+     ]
+    },
+    {
+     "id": "small-fragment",
+     "source": "/experience-tar-pits/fossil-lab",
+     "look": "A tiny pale fragment sits among dark grit in a sorting tray.",
+     "title": "The small find",
+     "text": "A sorter needs help saving a real microfossil before a machine sweeps the tray.",
+     "options": [
+      {
+       "label": "Use a padded case",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The fragment reaches the sorter intact."
+      },
+      {
+       "label": "Grab it quickly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The machine clips a hand as the fragment is rescued."
+      }
+     ]
+    },
+    {
+     "id": "rolling-lab",
+     "source": "/educational-resources/mobile-museums",
+     "look": "An open green trailer rolls downhill with shelves of equipment inside.",
+     "title": "A moving lab",
+     "text": "A research trailer is rolling away. Stabilizing it will cost supplies; catching it on foot will hurt.",
+     "options": [
+      {
+       "label": "Chock the wheels",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The trailer stops with its shelves intact."
+      },
+      {
+       "label": "Catch the handle",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew stops it after a rough ride."
+      }
+     ]
+    },
+    {
+     "id": "shadow-lamp",
+     "source": "/learning-resource/make-your-own-ice-age-shadow-puppet",
+     "look": "A brass lamp casts a large saber-toothed shadow on a stone wall.",
+     "title": "Two shadows",
+     "text": "One puppet casts two shadows. A hidden lamp is making the second block the passage.",
+     "options": [
+      {
+       "label": "Trade for a lamp",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "A spare lamp draws the shadow away."
+      },
+      {
+       "label": "Reach the hidden switch",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The lamp goes dark after a close scrape."
+      }
+     ]
+    },
+    {
+     "id": "grid-case",
+     "source": "/learning-resource/tar-pits-excavation-grid",
+     "look": "A supply case lies across four squares marked by brass stakes.",
+     "title": "Four squares",
+     "text": "An excavator will release a case only when its grid is recorded. The crew can pay for a record or pull the case free.",
+     "options": [
+      {
+       "label": "Finish the record",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The excavator accepts the completed record."
+      },
+      {
+       "label": "Pull the case",
+       "effect": {
+        "type": "damage",
+        "amount": 0.12
+       },
+       "result": "The case comes free as the grid arms close."
+      }
+     ]
+    },
+    {
+     "id": "juniper-pair",
+     "source": "/stories/solving-juniper-seed-mystery-la-brea-tar-pits",
+     "look": "One pale seed and several dark imitation seeds lie on asphalt.",
+     "title": "Two kinds of seed",
+     "text": "A researcher needs one real seed and one fake. The fake is under an active planting machine.",
+     "options": [
+      {
+       "label": "Buy a decoy",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The decoy draws the machine aside and the seeds are compared."
+      },
+      {
+       "label": "Reach under the machine",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "Wren gets both seeds and a bruised arm."
+      }
+     ]
+    }
+   ],
+   "name": "La Brea Tar Pits",
+   "url": "https://tarpits.org/"
+  }
+ ],
+ "id": "2026-12-05",
+ "seed": 1599299034
+}

@@ -1,0 +1,13 @@
+{
+  "thread": "Travel through deep time from the strange animals of Cambrian seas to the dinosaurs and other creatures of the Mesozoic, then onward to the mammals of the Ice Age. The swarm can become a many-limbed swimmer, a crested dinosaur, or a saber-toothed cat emerging from the fossil record.",
+  "candidates": [
+    {"name": "The Burgess Shale", "url": "https://burgess-shale.rom.on.ca/", "why": "A Cambrian sea full of soft-bodied oddities: spiny Hallucigenia, grasping Anomalocaris, trilobites, and the fieldwork that uncovered them."},
+    {"name": "Prehistoric Wildlife", "url": "https://www.prehistoric-wildlife.com/", "why": "Thousands of prehistoric animal profiles span dinosaurs, marine reptiles, flying reptiles, and early mammals, with body plans and adaptations to borrow."},
+    {"name": "La Brea Tar Pits", "url": "https://tarpits.org/", "why": "Ice Age fossils bring saber-toothed cats, mammoths, dire wolves, plants, and the work of excavating and preparing specimens into the journey."},
+    {"name": "Digital Atlas of Ancient Life", "url": "https://www.digitalatlasofancientlife.org/", "why": "Fossil field guides, an encyclopedia, and specimen collections reveal coiled ammonoids, armored trilobites, ancient corals, and other long-vanished forms."},
+    {"name": "Museum of the Earth", "url": "https://www.museumoftheearth.org/", "why": "Online exhibits open up ancient New York, a hadrosaur, fossil mollusks, and the work of paleontology through varied specimens and stories."},
+    {"name": "University of California Museum of Paleontology", "url": "https://ucmp.berkeley.edu/", "why": "Collections of fossil invertebrates, vertebrates, plants, and microfossils offer many ways to reconstruct the inhabitants of ancient worlds."},
+    {"name": "Natural History Museum", "url": "https://www.nhm.ac.uk/", "why": "Fossil collections and accessible stories introduce dinosaurs, extinct marine reptiles, fossil fish, and the techniques used to prepare specimens."},
+    {"name": "American Museum of Natural History", "url": "https://www.amnh.org/", "why": "Fossil halls and paleontology resources offer dinosaur skeletons, ancient mammals, fossil tracks, and glimpses of how researchers interpret them."}
+  ]
+}

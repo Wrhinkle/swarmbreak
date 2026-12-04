@@ -1,0 +1,216 @@
+{
+  "reading": "Prehistoric Wildlife is an accessible encyclopedia of ancient life, assembled for curious readers by people interested in science, education, and storytelling. It ranges well beyond dinosaurs to marine reptiles, mammals, birds, crocodilians, snakes and surviving lineages. It cares about identifying animals through classification, diet, size, fossil evidence, geography and geological time, while comparing competing interpretations and asking what can actually be known. Its vocabulary moves between genera, species, formations, fossils, evolutionary relationships and everyday hooks like giant, predator and living fossil. Its distinctive texture is the collision of a vast alphabetical catalogue and geological chronology with lively ranked comparisons, individual animal profiles, and questions about survival, cloning and discoveries still buried beneath our feet.",
+  "enemies": [
+    {
+      "idea": "The Amniote Inspector seals every puddle it finds and packs travelers into armored eggs, convinced all vertebrates must hatch on land.",
+      "source": "/glossary/",
+      "why": "Its dry definition becomes a mobile environmental puzzle: keep water available while cracking the inspection shell."
+    },
+    {
+      "idea": "A sauropod surveyor telescopes its neck to compare everything against its own height, then compresses anything shorter into a size-chart marker.",
+      "source": "/list/long-neck-dinosaurs/",
+      "why": "The crew can exploit the long neck and its obsession with a fair comparison."
+    },
+    {
+      "idea": "Mourasuchus filter drones skim waterways for tiny fragments, but their mesh now catches tools, boats and anyone wearing metal.",
+      "source": "/list/prehistoric-crocodiles/",
+      "why": "A supposedly gentle feeding method becomes a moving salvage hazard with a jam-prone filter."
+    },
+    {
+      "idea": "Hoofed Pristichampsus couriers sprint down dry channels and deliver clamps instead of parcels, herding targets toward the water.",
+      "source": "/list/prehistoric-crocodiles/",
+      "why": "A land-running crocodilian overturns the expectation that the bank is safe."
+    },
+    {
+      "idea": "Selective-feeding Scelidotherium machines pick one component out of every vehicle with delicate claws, leaving everything else standing.",
+      "source": "/list/giant-prehistoric-sloths/",
+      "why": "A slow enemy creates urgent, specific repair problems rather than simply smashing things."
+    },
+    {
+      "idea": "Thalassocnus dredgers march from shore into the sea, dragging rooted machinery underwater to graze on it.",
+      "source": "/list/giant-prehistoric-sloths/",
+      "why": "The fight changes terrain as the sloth moves from land to sea."
+    },
+    {
+      "idea": "Titanoboa conduit coils look like inert pipe on land but surge through flooded tunnels, wrapping and rerouting water around a trapped crew.",
+      "source": "/species/titanoboa/",
+      "why": "Its speed in water makes flood control as important as avoiding the coils."
+    },
+    {
+      "idea": "Smilodon canopy ambushers hang from overhead girders and drop only when a moving shadow crosses their chosen patch.",
+      "source": "/species/smilodon/",
+      "why": "The stated hunting theory becomes a readable trap players can trick with a decoy."
+    },
+    {
+      "idea": "A Megalodon estimator builds an enormous phantom shark around a single metal tooth, making the projected body larger each time it loses sight of its prey.",
+      "source": "/species/megalodon/",
+      "why": "Uncertain size estimates become a fight against a bluff with one tangible weak point."
+    },
+    {
+      "idea": "Nursery-guarding Megalodon pups patrol a shallow basin and mistake any small submersible for an egg thief.",
+      "source": "/species/megalodon/",
+      "why": "A route through the basin can be solved by distracting guardians instead of destroying them."
+    },
+    {
+      "idea": "The Tyrannosaurus Synonym Judge alternates between hunter and scavenger modes and attacks anything that contradicts its current verdict.",
+      "source": "/species/tyrannosaurus/",
+      "why": "The profile’s naming and feeding debates become two distinct, exploitable behaviors."
+    },
+    {
+      "idea": "A woolly mammoth color-shifter changes the hue of its insulating fibers to match the terrain, leaving only its frosted breath visible.",
+      "source": "/species/mammuthus-primigenius-woolly-mammoth/",
+      "why": "Tracking breath across a cold landscape turns camouflage into a sensory challenge."
+    },
+    {
+      "idea": "A marine-reptile classifier patrols the water insisting every swimmer is a dinosaur; misclassified targets are seized and fitted with inappropriate legs.",
+      "source": "/list/top-12-prehistoric-marine-reptiles-often-confused-as-water-dinosaurs/",
+      "why": "The page’s common misconception becomes a bureaucratic hazard that can be confused with correct classifications."
+    },
+    {
+      "idea": "Triassic boundary beetles move a glowing time marker through the landscape, forcing every machine they pass into an earlier configuration.",
+      "source": "/triassic-dinosaurs/",
+      "why": "Changing the boundary also changes the tools and enemies available in the encounter."
+    },
+    {
+      "idea": "A Cretaceous census engine endlessly counts its huge dinosaur roster, stamping each traveler as another specimen and summoning a matching patrol.",
+      "source": "/cretaceous-dinosaurs/",
+      "why": "Its enormous count fuels escalating encounters until someone interrupts the tally."
+    },
+    {
+      "idea": "Coelacanth hollow-spine sentries hide in deep channels and broadcast false extinction reports while intact machines swim past unseen.",
+      "source": "/coelacanths-and-latimeria/",
+      "why": "The contrast between fossil record and living survivor makes the absence of signals unreliable."
+    },
+    {
+      "idea": "Moa reconstruction machines assemble giant flightless decoys from mismatched fragments, then pursue anyone who points out the wrong parts.",
+      "source": "/moa-birds/",
+      "why": "The uncertainty of reconstruction creates visible mistakes that the crew can use as bait."
+    },
+    {
+      "idea": "A rank-obsessed predator pack fights over numbered positions, switching tactics whenever another member overtakes it.",
+      "source": "/list/predatory-dinosaurs/",
+      "why": "The crew can manipulate the ranking to turn coordinated hunters against one another."
+    },
+    {
+      "idea": "A plant-eating Ankylosaurus harvester strips every patch of vegetation and defends its empty feeding ground with a spinning tail club.",
+      "source": "/list/herbivorous-dinosaurs-plant-eating-dinosaurs/",
+      "why": "A defensive herbivore becomes a dangerous obstacle through the swarm’s excessive appetite."
+    },
+    {
+      "idea": "A fossil-map Titanoboa projects old find locations onto the present and sends its coils to seize anything standing at a marked point.",
+      "source": "/species/titanoboa/",
+      "why": "The crew can read the projected map to anticipate attacks and lure coils into obstacles."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A Latimeria scout survives in a deep refuge the swarm marked empty, and guides crews through submerged passages it still remembers.",
+      "source": "/coelacanths-and-latimeria/",
+      "why": "A living representative of an ancient lineage makes a hopeful guide in a landscape of false extinction reports."
+    },
+    {
+      "idea": "A cautious fossil interpreter carries separate labels for evidence and guesses, revealing which reconstructed enemies have real vulnerable parts.",
+      "source": "/species/megalodon/",
+      "why": "The distinction between teeth, vertebrae and estimated size gives the crew practical intelligence."
+    },
+    {
+      "idea": "A ground-sloth herd shelters broken machines beneath its broad bodies and uses slow, selective claws to remove swarm parts without harming the patient.",
+      "source": "/list/giant-prehistoric-sloths/",
+      "why": "The site’s herd and selective-feeding themes become a memorable field repair service."
+    },
+    {
+      "idea": "A glossary keeper distributes land-safe egg cases that let small aquatic allies cross dry ground.",
+      "source": "/glossary/",
+      "why": "A biological adaptation becomes an elegant piece of cooperative equipment."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Great Reconstruction is a colossal patchwork of mammal, dinosaur and marine reptile machinery, constantly replacing missing bones with confident guesses. Expose the actual fossil fragments to make each invented limb fall away.",
+      "source": "/",
+      "why": "The encyclopedia’s breadth and the gap between evidence and reconstruction create a multi-stage fight with a legible puzzle."
+    },
+    {
+      "idea": "The Epoch Engine drags Triassic, Jurassic and Cretaceous machinery onto the same battlefield, resetting the arena whenever its timeline hand advances. Pin the hand at the correct boundary to stop the endless reshuffle.",
+      "source": "/time-periods/",
+      "why": "The entire geological framework becomes a boss whose changing eras reshape terrain and opponents."
+    },
+    {
+      "idea": "The Index of Life is a many-headed taxonomist that absorbs creatures into ever larger classifications; its heads disagree over synonyms and surviving lineages. Feed those contradictions back to split its coordination.",
+      "source": "/a/",
+      "why": "The enormous species catalogue becomes a creature of classification with a site-specific weakness."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A stranded crew finds a shallow basin guarded by mechanical shark pups; a drifting decoy could draw them away from a repair part.",
+      "source": "/species/megalodon/",
+      "why": "A tense encounter can be resolved through observation and timing."
+    },
+    {
+      "idea": "Two surveyors argue over a projected sauropod’s length while its neck blocks a bridge; offer a new reference object to get it to reposition.",
+      "source": "/list/long-neck-dinosaurs/",
+      "why": "A size comparison becomes a small navigation puzzle."
+    },
+    {
+      "idea": "A flood reveals a Titanoboa conduit moving rapidly beneath the surface; closing upstream gates exposes a dry route and strands a coil.",
+      "source": "/species/titanoboa/",
+      "why": "A changing water level makes the snake’s behavior predictable."
+    },
+    {
+      "idea": "A fossil interpreter has one tooth and three incompatible shark silhouettes; retrieve another fragment before the swarm weaponizes the largest estimate.",
+      "source": "/species/megalodon/",
+      "why": "The crew participates in inference rather than treating a reconstruction as certainty."
+    },
+    {
+      "idea": "A sloth repair herd is missing the one particular component it needs; it will trade shelter for help sorting scrap.",
+      "source": "/list/giant-prehistoric-sloths/",
+      "why": "Selective feeding becomes a low-pressure scavenger task."
+    },
+    {
+      "idea": "A supposedly extinct signal answers from a deep channel, but the route is patrolled by sentries broadcasting the opposite.",
+      "source": "/coelacanths-and-latimeria/",
+      "why": "A living survivor turns a routine transmission into a choice to investigate."
+    },
+    {
+      "idea": "An egg-carrying courier is trapped on the wrong side of a dry ravine; an intact amniote shell can carry its cargo safely across.",
+      "source": "/glossary/",
+      "why": "A definition supplies a concrete tool for an environmental rescue."
+    },
+    {
+      "idea": "A crocodilian filter feeder has swallowed the crew’s compass along with harmless debris; unclogging its mesh gets the compass back.",
+      "source": "/list/prehistoric-crocodiles/",
+      "why": "The unusual feeding apparatus creates a problem that rewards careful repair."
+    },
+    {
+      "idea": "A canopy ambusher tracks shadows rather than bodies; a swinging lantern can draw its leap away from a narrow passage.",
+      "source": "/species/smilodon/",
+      "why": "A simple decoy lets the crew turn a proposed hunting tactic to their advantage."
+    },
+    {
+      "idea": "An overzealous classifier has fitted a marine reptile with clumsy dinosaur legs; free it and it will clear a flooded route.",
+      "source": "/list/top-12-prehistoric-marine-reptiles-often-confused-as-water-dinosaurs/",
+      "why": "Correcting a common misconception creates an ally and a shortcut."
+    },
+    {
+      "idea": "A time marker stalls between Jurassic and Cretaceous, leaving two groups of machines competing for the same clearing; moving it opens one route and closes another.",
+      "source": "/jurassic-dinosaurs/",
+      "why": "A geological boundary becomes a visible, reversible choice."
+    },
+    {
+      "idea": "A moa reconstruction team has assembled a flightless bird with wings made from unrelated scrap; recovering the correct fragments calms the confused machine.",
+      "source": "/moa-birds/",
+      "why": "The crew can spot and fix an absurd reconstruction without making light of extinction."
+    },
+    {
+      "idea": "A census machine counts one vehicle repeatedly because its parts have been rearranged; convincing it to count whole vehicles opens the checkpoint.",
+      "source": "/cretaceous-dinosaurs/",
+      "why": "The site’s vast catalogue becomes a playful identity puzzle."
+    },
+    {
+      "idea": "A Tyrannosaurus judge cannot decide whether a scrap pile is prey or carrion, and blocks the passage while switching modes; either answer can be staged to move it.",
+      "source": "/species/tyrannosaurus/",
+      "why": "A scientific question becomes an encounter with multiple practical solutions."
+    }
+  ]
+}
