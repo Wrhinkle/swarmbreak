@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { fightExplanation, orderExplanation } from './walkthrough';
+import { fightExplanation, orderExplanation, outcomeExplanation } from './walkthrough';
 
 describe('fight walkthrough', () => {
   it('explains timing, automatic targeting and how manual orders work', () => {
@@ -12,5 +12,13 @@ describe('fight walkthrough', () => {
   });
   it('tells a new player how to give a manual order', () => {
     expect(orderExplanation).toMatch(/choose a crew member and a routine.*Queue order/i);
+  });
+});
+
+describe('daily outcome walkthrough', () => {
+  it('explains the reward and what a loss means for camp', () => {
+    expect(outcomeExplanation).toMatch(/win.*recruited ally.*camp/i);
+    expect(outcomeExplanation).toMatch(/lose.*no.*ally.*camp/i);
+    expect(outcomeExplanation).toMatch(/existing camp allies stay/i);
   });
 });
