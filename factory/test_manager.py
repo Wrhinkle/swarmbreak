@@ -447,6 +447,18 @@ for schedule, requested, moment in [(m5, '2026-11-07', n), (r, '2026-11-05', aft
     except ValueError:
         pass
 assert opened(m5, '2026-11-06', n) == r
+# After an outage, publish a future run as a reserve without filling past days.
+expired = datetime(2026, 11, 24, 22, 54, tzinfo=timezone.utc)
+gap = opened(m5, '2026-11-25', expired)
+assert gap['runId'] == m5['runId'] and gap['next']['runId'] == '2026-11-25'
+assert release_due(gap, m5, expired) == 'deploy'
+assert effective(gap, datetime(2026, 11, 25, 12, 59, tzinfo=timezone.utc))['runId'] == m5['runId']
+assert effective(gap, datetime(2026, 11, 25, 13, tzinfo=timezone.utc))['runId'] == '2026-11-25'
+try:
+    opened(gap, '2026-11-26', expired)
+    assert False, 'a pending reserve must not be replaced after an outage'
+except ValueError:
+    pass
 assert 'next' not in opened(m5, '2026-11-05', n)  # opening a run that is already due replaces the manifest as before
 from builder import blocked_paths
 for moment, active in [(n, '2026-11-05'), (after, '2026-11-06')]:
