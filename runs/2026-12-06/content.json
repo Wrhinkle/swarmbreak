@@ -1,0 +1,1134 @@
+{
+ "title": "The Shape of a Repair",
+ "swarm": {
+  "name": "The Keepers",
+  "blurb": "A moving collection of metal machines that gathers, copies and guards what it considers worth saving."
+ },
+ "arc": "The Keepers move from the workshops to the galleries and finally to the armouries, carrying one dented repair box. At first their raids look like a hunger for tools. In the galleries, Wren identifies the box as evidence of the swarm\u2019s first repair, and its careful copies reveal an attempt to preserve a history rather than consume it. At the armouries the crew discovers that the original repair let a trapped person leave. The Custodian has mistaken sealing people and objects away for protecting them. The crew breaks its hold and leaves the box accessible, so the Keepers can learn from the whole repair, including the release.",
+ "acts": [
+  {
+   "theme": "Work and collection",
+   "story": {
+    "intro": "The Keepers take tools from working machines. Wren finds a clean solder seam among the scrap. Ox thinks the machines are gathering material. Kestrel follows their tracks.",
+    "chapters": [
+     {
+      "title": "The teeth",
+      "text": "Grinders and saw-edged machines strip useful tools from the workshops. Ox keeps a shield between the crew and the flying metal."
+     },
+     {
+      "title": "The count",
+      "text": "The Keepers sort what they take. Wren notices that damaged things are wrapped, not melted. Kestrel finds the same neat seam on several boxes."
+     },
+     {
+      "title": "The load",
+      "text": "A large vault draws the smaller machines toward it. They shelter a dented box more carefully than their tools. Ox makes room for the crew to reach it."
+     }
+    ],
+    "bossIntro": "The Million-Object Keeper braces its vault and covers the machines around it. The dented box sits behind its shield.",
+    "outro": "The vault opens, but a courier carries the box away. Wren finds thread caught in its latch. The trail leads to the next site."
+   },
+   "creatures": [
+    {
+     "id": "a1-hull-grinder",
+     "name": "Hull Grinder",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "bruiser",
+     "routines": [
+      "strike"
+     ],
+     "source": "/visit-us/shepherd-wheel-workshop/",
+     "blurb": "A loose grinder follows the rhythm of the wheel.",
+     "look": "A low steel quadruped with a round grey grindstone belly and four narrow legs."
+    },
+    {
+     "id": "a1-accession-crab",
+     "name": "Accession Crab",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/collections-stories/about-the-collections/",
+     "blurb": "It carries loose tools toward the growing collection.",
+     "look": "A brass crab with broad cabinet-shaped claws and a stack of small blank tags."
+    },
+    {
+     "id": "a1-weather-probe",
+     "name": "Weather Probe",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/collections-stories/weston-park-weather-station/",
+     "blurb": "It interrupts anyone who disagrees with its readings.",
+     "look": "A blue-grey metal moth with a circular gauge body and thin vane wings."
+    },
+    {
+     "id": "a1-print-fragment",
+     "name": "Print Fragment",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/whats-on/new-editions/",
+     "blurb": "A torn impression makes more copies when damaged.",
+     "look": "A fluttering cluster of black and cream metal sheets with sharp folded corners."
+    },
+    {
+     "id": "a1-armour-roller",
+     "name": "Armour Roller",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/whats-on/river-don-engine/",
+     "blurb": "It rolls plates over damaged machines. Break its cover first.",
+     "look": "Two dark iron cylinders on squat legs carry a curved silver plate."
+    },
+    {
+     "id": "a1-craft-copyist",
+     "name": "Craft Copyist",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/learning/young-people/",
+     "blurb": "It copies repairs onto its neighbours. Stop it before they recover.",
+     "look": "A small copper figure with jointed tool arms and mismatched square patches."
+    },
+    {
+     "id": "a1-pulley-tutor",
+     "name": "Pulley Tutor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/learning/schools/workshops/",
+     "blurb": "It lifts and stalls the crew with a counterweight.",
+     "look": "A yellow iron frame with a hooked arm, a pulley head and a dangling black weight."
+    },
+    {
+     "id": "a1-table-setter",
+     "name": "Table Setter",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/visit-us/millennium-gallery/",
+     "blurb": "It forms a rank of utensils and charges together.",
+     "look": "A wedge of silver forks and spoons on wire legs, their handles pointing forward."
+    },
+    {
+     "id": "a1-tilt-heron",
+     "name": "Tilt Heron",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/visit-us/abbeydale-industrial-hamlet/",
+     "blurb": "Its hammer head drops after a deliberate wind-up.",
+     "look": "A tall iron bird with a long hammer head, stilt legs and a rust-red waterwheel tail."
+    },
+    {
+     "id": "a1-edition-press",
+     "name": "Edition Press",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/whats-on/new-editions/",
+     "blurb": "It keeps pressing out fragments. Rush the press.",
+     "look": "A squat black printing press on brass rollers, feeding out folded metal sheets."
+    },
+    {
+     "id": "a1-strata-borer",
+     "name": "Strata Borer",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/visit-us/weston-park-museum/",
+     "blurb": "It builds a shield from layers and drills through cover.",
+     "look": "A segmented bronze drill-worm wrapped in bands of grey and ochre stone."
+    },
+    {
+     "id": "a1-million-object-keeper",
+     "name": "Million-Object Keeper",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/collections-stories/about-the-collections/",
+     "blurb": "The Keeper gathers tools and shields its collection. Its hold contains a carefully wrapped damaged part.",
+     "look": "A towering vault on iron legs, with a round shield door, tool-shaped arms and a small dented box in its chest."
+    },
+    {
+     "id": "a1-wheel-keeper",
+     "name": "Wheel Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/support-us/museum-gift-experiences/",
+     "blurb": "A patient mechanic diverts the wheel and covers the crew.",
+     "look": "A stocky mechanic in a blue apron with a wooden paddle and a round iron shield."
+    },
+    {
+     "id": "a1-makers-lab-helper",
+     "name": "Makers Lab Helper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/learning/young-people/",
+     "blurb": "An inventive maker mends gear with mismatched parts.",
+     "look": "A small figure in a green work coat carrying a copper toolbox and crooked spanner."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-event-the-sluice",
+     "source": "/visit-us/abbeydale-industrial-hamlet/",
+     "look": "A wooden sluice with two iron gates and water splitting around a stone cottage.",
+     "title": "The Sluice",
+     "text": "A diverted channel threatens a cottage and the wheel. Which gate will you open?",
+     "options": [
+      {
+       "label": "Open the cottage gate",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The cottage is safe. Spray and loose scrap hit the crew."
+      },
+      {
+       "label": "Open the wheel gate",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The wheel slows safely, but spare fittings wash away."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-under-the-roller",
+     "source": "/whats-on/river-don-engine/",
+     "look": "A huge dark roller poised over a small brass tool.",
+     "title": "Under the Roller",
+     "text": "A tool is caught under a plate. The engine is about to turn.",
+     "options": [
+      {
+       "label": "Reach under the plate",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "You pull the tool free as the plate clips your arm."
+      },
+      {
+       "label": "Trade a spare tool",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "A keeper lends a lever in exchange for a spare."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-fading-map",
+     "source": "/whats-on/new-editions/",
+     "look": "A black press feeding pale maps onto a table beside a glowing plate.",
+     "title": "Fading Map",
+     "text": "Each print hides another street. The original plate is hot.",
+     "options": [
+      {
+       "label": "Pull the plate out",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The original survives. The metal burns your hands."
+      },
+      {
+       "label": "Buy a safe copy",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "A printer gives you the clearest remaining impression."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-false-rain",
+     "source": "/collections-stories/weston-park-weather-station/",
+     "look": "Two brass rain gauges under a glass roof with dark clouds beyond.",
+     "title": "False Rain",
+     "text": "One gauge reports rain under a clear roof. The real shower is close.",
+     "options": [
+      {
+       "label": "Compare the gauges",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "You find the faulty gauge and rest under a sound shelter."
+      },
+      {
+       "label": "Sell the spare gauge",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "A keeper buys the spare and points out the coming rain."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-counterweight",
+     "source": "/learning/schools/workshops/",
+     "look": "A crate above a round grindstone, balanced by a descending iron weight.",
+     "title": "Counterweight",
+     "text": "A supply crate hangs above a sleeping grinder. The weight is slipping.",
+     "options": [
+      {
+       "label": "Catch the weight",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crate lands safely, but the weight bruises the crew."
+      },
+      {
+       "label": "Cut the supply rope",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The grinder stays asleep. Some supplies break in the fall."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-fast-wheel",
+     "source": "/visit-us/shepherd-wheel-workshop/",
+     "look": "A wooden waterwheel turning beside a stone trough and flying silver chips.",
+     "title": "Fast Wheel",
+     "text": "Scrap flies from a wheel turning too fast. A lever can slow it.",
+     "options": [
+      {
+       "label": "Cross through the spray",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "You cross quickly, with cuts from the flying scrap."
+      },
+      {
+       "label": "Pay for replacement fittings",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "A keeper replaces the jammed lever and slows the wheel."
+      }
+     ]
+    }
+   ],
+   "name": "Sheffield Museums Trust",
+   "url": "https://sheffieldmuseums.org.uk/"
+  },
+  {
+   "theme": "Copies and histories",
+   "story": {
+    "intro": "The Keepers bring the box into a maze of collections. Kestrel expects another stockpile. Wren wants to know why the latch was sewn.",
+    "chapters": [
+     {
+      "title": "The copies",
+      "text": "Moulds and presses make copies of damaged objects. The copies keep the dents. Ox finds that the machines shield them as carefully as the originals."
+     },
+     {
+      "title": "The turn",
+      "text": "A record identifies the box as an early repair kit. Wren recognizes the thread as part of a release cord. The Keepers are preserving a history, not simply gathering metal."
+     },
+     {
+      "title": "The missing end",
+      "text": "The records describe a repair but do not show who was freed. The machines keep making copies of the incomplete account. Kestrel looks for a seam in their arrangement."
+     }
+    ],
+    "bossIntro": "The Grand Arrangement turns around the box, making guards from its collection. It will not let the crew read the remaining marks.",
+    "outro": "The crew reads a mark under the latch: a matching plate is held at the next site. The Arrangement sends the box ahead. Wren follows the cord through its clasp."
+   },
+   "creatures": [
+    {
+     "id": "a2-parcel-gripper",
+     "name": "Parcel Gripper",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/articles/what-was-inside-a-victorian-christmas-stocking",
+     "blurb": "It pockets loose things in its folded shell.",
+     "look": "A cream parcel with brass hinged corners, spindly legs and a dark clasp."
+    },
+    {
+     "id": "a2-pin-drone",
+     "name": "Pin Drone",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/exhibitions/punk-to-pop",
+     "blurb": "Its pins catch the crew at awkward moments.",
+     "look": "A silver safety-pin insect with black gauze wings and a round copper head."
+    },
+    {
+     "id": "a2-kiln-scrap",
+     "name": "Kiln Scrap",
+     "tier": "easy",
+     "bodyPlan": "blob",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/wedgwood",
+     "blurb": "A cracked mould makes more uneven pieces.",
+     "look": "A pale blue ceramic lump with a split seam and tiny brass feet."
+    },
+    {
+     "id": "a2-storehouse-porter",
+     "name": "Storehouse Porter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/east",
+     "blurb": "It shields the things it carries, including active machines.",
+     "look": "A tall wheeled brass rack with curved arms and neatly strapped grey boxes."
+    },
+    {
+     "id": "a2-provenance-hound",
+     "name": "Provenance Hound",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/collections",
+     "blurb": "It takes objects whose history it cannot trace.",
+     "look": "A lean bronze dog with a magnifying lens for a head and a chain of blank tags."
+    },
+    {
+     "id": "a2-polishing-sentry",
+     "name": "Polishing Sentry",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/east/storehouse/visit",
+     "blurb": "It rubs away marks that tell the crew where a part came from.",
+     "look": "A circular silver drone with soft cream polishing pads and three thin arms."
+    },
+    {
+     "id": "a2-mould-tender",
+     "name": "Mould Tender",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/wedgwood",
+     "blurb": "It fills cracks in nearby machines. Disable it before its repairs add up.",
+     "look": "A squat blue-and-white ceramic machine with a spoon-shaped arm and a clay-filled bowl."
+    },
+    {
+     "id": "a2-story-stitcher",
+     "name": "Story Stitcher",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/young",
+     "blurb": "It cuts spare figures from sheet metal. Rush its shears.",
+     "look": "A narrow brass puppet with scissor hands, a spool torso and folded paper-like metal tails."
+    },
+    {
+     "id": "a2-cast-double",
+     "name": "Cast Double",
+     "tier": "elite",
+     "bodyPlan": "humanoid",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/collections",
+     "blurb": "It repeats the crew\u2019s moves in a stiff copy.",
+     "look": "A pale plaster-like metal figure with a cracked surface and a hinged mirrored face."
+    },
+    {
+     "id": "a2-sanctuary-shell",
+     "name": "Sanctuary Shell",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/season/2026-27/new-work-the-stories-of-clothes",
+     "blurb": "Its shelter protects other machines as readily as people.",
+     "look": "A rounded dark blue cloak-shaped shell with overlapping plates and a small door."
+    },
+    {
+     "id": "a2-three-act-stitcher",
+     "name": "Three-Act Stitcher",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "sweep"
+     ],
+     "source": "/exhibitions/punk-to-pop",
+     "blurb": "Its turning parts interrupt the crew and strike groups.",
+     "look": "A tall rotating mannequin of black steel, copper pins and jagged blue fabric-like plates."
+    },
+    {
+     "id": "a2-grand-arrangement",
+     "name": "Grand Arrangement",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep",
+      "strike"
+     ],
+     "source": "/collections",
+     "blurb": "The Arrangement makes copies to protect a history it cannot complete. Its collection includes the same damaged part the Keeper carried.",
+     "look": "A revolving tower of silver frames, blue ceramic plates and jointed brass arms around a dented box."
+    },
+    {
+     "id": "a2-conservation-maker",
+     "name": "Conservation Maker",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/east/storehouse/visit",
+     "blurb": "A careful maker repairs the crew without polishing away useful wear.",
+     "look": "A short figure in a tan apron holding soft brushes and a small soldering iron."
+    },
+    {
+     "id": "a2-route-guide",
+     "name": "Route Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/dundee/info/accessibility",
+     "blurb": "A practical guide keeps a path open for the whole crew.",
+     "look": "A figure in a teal coat with a broad folding shield and a cane with a rounded handle."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-event-unclaimed-parcel",
+     "source": "/east",
+     "look": "A wheeled brass porter offering a small dented box.",
+     "title": "Unclaimed Parcel",
+     "text": "A porter offers a parcel with a familiar dent. Its clasp is stuck.",
+     "options": [
+      {
+       "label": "Force the clasp",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The clasp opens and nips your hand. The box holds a useful clue."
+      },
+      {
+       "label": "Exchange a spare clasp",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The porter opens it carefully and keeps your spare."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-uneven-cups",
+     "source": "/wedgwood",
+     "look": "A row of pale blue cups beside a cracked mould and glowing kiln.",
+     "title": "Uneven Cups",
+     "text": "A damaged mould keeps making different cups. A maker needs help.",
+     "options": [
+      {
+       "label": "Work beside the hot kiln",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You find the crack and the maker saves the mould."
+      },
+      {
+       "label": "Fund a replacement mould",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The maker sets the old mould aside for repair."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-missing-ending",
+     "source": "/young",
+     "look": "A tiny stage of folded cream paper and brass hinges with an empty final panel.",
+     "title": "Missing Ending",
+     "text": "A paper stage has no ending. A maker offers a lesson or payment for your help.",
+     "options": [
+      {
+       "label": "Learn the maker\u2019s repair",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "The maker teaches Patch after you help finish the scene."
+      },
+      {
+       "label": "Take the commission",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The maker pays for your work on a new ending."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-two-histories",
+     "source": "/collections",
+     "look": "A dented metal box between two open books and a tall shelf.",
+     "title": "Two Histories",
+     "text": "A researcher has two accounts of a dented box. Both need checking.",
+     "options": [
+      {
+       "label": "Search the high shelf",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The shelf shifts, but you find a record of an early repair."
+      },
+      {
+       "label": "Hire a ladder",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The researcher finds the same record safely."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-changing-view",
+     "source": "/articles/what-was-inside-a-victorian-christmas-stocking",
+     "look": "A brass kaleidoscope casting blue and gold wedges across a doorway.",
+     "title": "Changing View",
+     "text": "A kaleidoscope reveals a doorway, then shifts when turned.",
+     "options": [
+      {
+       "label": "Hold the lens and run",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You find the door, though a moving panel catches you."
+      },
+      {
+       "label": "Pay for a second lens",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "A second view lets the crew cross in step."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-shared-cue",
+     "source": "/exhibitions/punk-to-pop",
+     "look": "A black sewing machine and a copper sound horn connected by a taut cord.",
+     "title": "Shared Cue",
+     "text": "A sewing machine and sound rig wait for a cue. A maker offers training or a fee.",
+     "options": [
+      {
+       "label": "Learn to sweep",
+       "effect": {
+        "type": "routine",
+        "id": "sweep"
+       },
+       "result": "The maker teaches Sweep after you coordinate the machines."
+      },
+      {
+       "label": "Take the fee",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The maker pays you for setting a shared rhythm."
+      }
+     ]
+    }
+   ],
+   "name": "Victoria and Albert Museum",
+   "url": "https://www.vam.ac.uk/"
+  },
+  {
+   "theme": "Protection and release",
+   "story": {
+    "intro": "Armoured Keepers surround the arriving box. Ox recognizes a shield wall. Kestrel looks for the joint that lets it open.",
+    "chapters": [
+     {
+      "title": "The armour",
+      "text": "Plates move between machines to cover damaged guards. Ox holds the line while Wren watches how the joints fit."
+     },
+     {
+      "title": "The record",
+      "text": "The matching plate shows the repair in use. A trapped person was freed by pulling the cord. The Keepers kept the repair but lost the part about opening the door."
+     },
+     {
+      "title": "The closure",
+      "text": "The Custodian has sealed people and objects behind protective plates. Kestrel finds the release seam. Wren keeps the cord intact so the full repair can be shown."
+     }
+    ],
+    "bossIntro": "The Perpetual Custodian calls guards and sweeps the crew away from the box. Its plates close around the release cord.",
+    "outro": "The plates come apart and the trapped people leave. Wren sets the box where the Keepers can inspect both the repair and its release. Ox holds the door. Kestrel makes sure it swings freely."
+   },
+   "creatures": [
+    {
+     "id": "a3-mark-mite",
+     "name": "Mark Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/objects-and-stories/up-close-online-exhibition",
+     "blurb": "It calls more small machines to a marked surface.",
+     "look": "A cluster of tiny brass beetles with square stamping heads and thin black legs."
+    },
+    {
+     "id": "a3-crest-drone",
+     "name": "Crest Drone",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/collection",
+     "blurb": "Its crest distracts while other machines close in.",
+     "look": "A steel helmet with a tall orange fan crest and four small rotor wings."
+    },
+    {
+     "id": "a3-tunnel-listener",
+     "name": "Tunnel Listener",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/fort-nelson/galleries-and-displays",
+     "blurb": "It follows echoes and carries loose tools away.",
+     "look": "A low black iron hound with two wide trumpet ears and a copper jaw."
+    },
+    {
+     "id": "a3-garniture-graft",
+     "name": "Garniture Graft",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/leeds/galleries-and-displays",
+     "blurb": "It transfers plates to damaged machines.",
+     "look": "A broad articulated steel figure with overlapping silver plates and exposed brass joints."
+    },
+    {
+     "id": "a3-scar-tracker",
+     "name": "Scar Tracker",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/objects-and-stories/up-close-online-exhibition",
+     "blurb": "It charges toward the wear on repaired gear.",
+     "look": "A dark grey mechanical wolf with a narrow lens and scratched plates."
+    },
+    {
+     "id": "a3-research-probe",
+     "name": "Research Probe",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/objects-and-stories/research",
+     "blurb": "It stalls the crew while checking a confused record.",
+     "look": "A bronze hovering sphere with two lens eyes and a fan of blank metal cards."
+    },
+    {
+     "id": "a3-saddle-tender",
+     "name": "Saddle Tender",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/objects-and-stories/up-close-online-exhibition",
+     "blurb": "It holds damaged machines upright and repairs them together.",
+     "look": "A brown leather-like saddle on four brass legs, with clamps and a small repair arm."
+    },
+    {
+     "id": "a3-scanning-swarm",
+     "name": "Scanning Swarm",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/entertainment-and-ip",
+     "blurb": "Its brittle copies answer familiar moves with the same move.",
+     "look": "A cloud of silver discs with tiny lens centers and angular glass wings."
+    },
+    {
+     "id": "a3-rampart-traverser",
+     "name": "Rampart Traverser",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach",
+      "strike"
+     ],
+     "source": "/fort-nelson",
+     "blurb": "It crosses open ground fast and breaks shields.",
+     "look": "A long-legged iron tripod with a narrow cannon-shaped body and brass measuring joints."
+    },
+    {
+     "id": "a3-nomad-assembler",
+     "name": "Nomad Assembler",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/objects-and-stories/stories/the-mongols/rise-of-the-mongols",
+     "blurb": "A mobile workshop produces reinforcements. Rush it before the line grows.",
+     "look": "A low four-wheeled workshop carrying dark anvils, folded plates and jointed arms."
+    },
+    {
+     "id": "a3-layered-mimic",
+     "name": "Layered Mimic",
+     "tier": "elite",
+     "bodyPlan": "blob",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/objects-and-stories/up-close-online-exhibition",
+     "blurb": "It wraps its neighbours in layers. Break its protection to reach them.",
+     "look": "A rounded bundle of cream cane strips and blue cloth-like metal bands with brass clasps."
+    },
+    {
+     "id": "a3-perpetual-custodian",
+     "name": "Perpetual Custodian",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/about-us/vision-and-strategy",
+     "blurb": "It makes guards and sweeps the crew away from the damaged part. The part is its first repair: proof that protection once meant letting people leave.",
+     "look": "A towering steel suit with many shield plates, a rotating ring of brass arms and a dented repair box at its center."
+    },
+    {
+     "id": "a3-tunnel-guide",
+     "name": "Tunnel Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/fort-nelson/galleries-and-displays",
+     "blurb": "A steady guide taps directions and shields the crew in narrow passages.",
+     "look": "A figure in a dark green coat with a round shield and a short wooden tapping stick."
+    },
+    {
+     "id": "a3-handling-tutor",
+     "name": "Handling Tutor",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/schools",
+     "blurb": "A patient tutor knows how the plates come apart and how to mend them.",
+     "look": "A figure in a cream work apron with a small leather tool roll and jointed practice plate."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-event-unfinished-bout",
+     "source": "/leeds",
+     "look": "Two steel practice figures facing each other on a marked stone floor.",
+     "title": "Unfinished Bout",
+     "text": "A combat machine will not release its frightened practice partner.",
+     "options": [
+      {
+       "label": "Step into the bout",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The partner escapes while you take a blow."
+      },
+      {
+       "label": "Offer replacement gear",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The machine accepts the gear as a new practice target."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-clamped-scout",
+     "source": "/objects-and-stories/up-close-online-exhibition",
+     "look": "A brass scout trapped beneath a brown saddle with a tight steel clamp.",
+     "title": "Clamped Scout",
+     "text": "A saddle has pinned a scout beside a door. It wants to leave.",
+     "options": [
+      {
+       "label": "Pry open the clamp",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The scout escapes. The sprung clamp catches your hand."
+      },
+      {
+       "label": "Trade a release pin",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The scout leaves through the open door."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-three-echoes",
+     "source": "/fort-nelson/galleries-and-displays",
+     "look": "A stone tunnel wall with a small crack and a distant brass horn.",
+     "title": "Three Echoes",
+     "text": "A guide taps behind a wall while loud echoes mask the sound.",
+     "options": [
+      {
+       "label": "Break through the wall",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The guide gets out; falling stone strikes the crew."
+      },
+      {
+       "label": "Buy quiet tools",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "You open a gap without drawing the resonators."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-conflicting-records",
+     "source": "/objects-and-stories/research",
+     "look": "Two bronze lens probes facing a blade and a high shelf of blank folders.",
+     "title": "Conflicting Records",
+     "text": "Two probes dispute a blade\u2019s origin and block the passage.",
+     "options": [
+      {
+       "label": "Climb for the record",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You find the record, but a shelf gives way."
+      },
+      {
+       "label": "Pay a researcher",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The researcher locates the record and clears the dispute."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-mixed-plates",
+     "source": "/schools",
+     "look": "A wooden table with dull grey practice plates and jointed silver plates.",
+     "title": "Mixed Plates",
+     "text": "Practice plates and active plates are mixed on a table. A tutor offers instruction or payment.",
+     "options": [
+      {
+       "label": "Learn to brace",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The tutor teaches Brace as you sort the plates."
+      },
+      {
+       "label": "Take the payment",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The tutor pays you for sorting the plates."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-sealed-repair",
+     "source": "/about-us/vision-and-strategy",
+     "look": "A repaired spanner inside a clear shell held by two brass arms.",
+     "title": "Sealed Repair",
+     "text": "A conservation machine has repaired a tool and started sealing it in a case.",
+     "options": [
+      {
+       "label": "Break the case",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The tool is free. A sharp edge cuts your hand."
+      },
+      {
+       "label": "Trade for its release",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The machine accepts spare materials and opens the case."
+      }
+     ]
+    }
+   ],
+   "name": "Royal Armouries",
+   "url": "https://royalarmouries.org/"
+  }
+ ],
+ "id": "2026-12-06",
+ "seed": 57858999
+}

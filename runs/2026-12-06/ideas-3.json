@@ -1,0 +1,236 @@
+{
+  "reading": "The Royal Armouries cares for the UK's national collections of arms, armour, artillery and firearms, and interprets their making, use and consequences for the public. Its world runs from the White Tower to the Leeds galleries and Fort Nelson's Victorian tunnels, with research, school visits, live demonstrations and close examination alongside conservation. Its vocabulary is tactile and precise: garniture, burgonet, foot combat, tiltyard, makers' marks, scars of use, artillery and handling. The collection crosses cultures and centuries and puts ornate parade armour beside practical equipment and screen props; the same expertise also supports games and film. It treats weapons as objects capable of good or ill, not simply trophies, while trying to keep the collection accessible and relevant for future generations.",
+  "enemies": [
+    {
+      "idea": "Garniture grafts: swarms in the Tula garniture swap plates between bodies mid-fight, rebuilding themselves for each threat.",
+      "source": "/leeds/galleries-and-displays",
+      "why": "A shifting puzzle: separate the matching plates before the swarm can recombine."
+    },
+    {
+      "idea": "The Hall of Steel unhooks its array of weapons into a rotating mechanical wall that advances whenever anyone draws a weapon.",
+      "source": "/leeds/galleries-and-displays",
+      "why": "The obvious response speeds it up; restraint and timing open a route."
+    },
+    {
+      "idea": "Foot-combat automata challenge intruders to a formal bout, then keep changing their armour to close every gap the crew discovers.",
+      "source": "/leeds",
+      "why": "Reading stance and exposing a joint becomes a duel rather than a damage race."
+    },
+    {
+      "idea": "Face-of-glory blades swivel their decorated faces toward movement and guide their carriers around corners.",
+      "source": "/leeds",
+      "why": "A beautiful ornament becomes an alarm whose gaze can be diverted."
+    },
+    {
+      "idea": "A parade burgonet drone grows elaborate crests to lure attention while its smaller companions slip past unseen.",
+      "source": "/collection",
+      "why": "Its conspicuous display hides a coordinated flanking manoeuvre."
+    },
+    {
+      "idea": "Dagger-axe harvesters lock their crosswise blades around equipment and drag it away to be catalogued.",
+      "source": "/collection",
+      "why": "A distinctive hooked silhouette turns a fight into a tug of war."
+    },
+    {
+      "idea": "The saddle that keeps its rider standing now clamps scavenged machines upright, forcing even damaged drones back into formation.",
+      "source": "/objects-and-stories/up-close-online-exhibition",
+      "why": "Freeing the saddle breaks a relentless formation without destroying every drone."
+    },
+    {
+      "idea": "Layered silk-and-cane mimics unfold soft-looking armour around the swarm, absorbing impacts and binding anything that pushes into them.",
+      "source": "/objects-and-stories/up-close-online-exhibition",
+      "why": "The unexpected strength of layers invites cutting, peeling and cooperation."
+    },
+    {
+      "idea": "Makers-mark mites stamp every surface they touch; their marks summon repair machines that treat living gear as incomplete exhibits.",
+      "source": "/objects-and-stories/up-close-online-exhibition",
+      "why": "A tiny identifying detail becomes a spreading tactical problem."
+    },
+    {
+      "idea": "Scars-of-use trackers follow scratches and dents, mistaking any repaired object for an escapee from the collection.",
+      "source": "/objects-and-stories/up-close-online-exhibition",
+      "why": "The crew can disguise or plant wear to lead the trackers astray."
+    },
+    {
+      "idea": "Voice of the Guns resonators speak in overlapping artillery reports; each echo calls tunnel crawlers toward its source.",
+      "source": "/fort-nelson/galleries-and-displays",
+      "why": "Sound becomes a lure the crew can redirect through the fort."
+    },
+    {
+      "idea": "Rampart traversers extend measuring legs across Fort Nelson, pulling tunnels and open ground into a single moving firing line.",
+      "source": "/fort-nelson",
+      "why": "Its long reach is powerful outdoors but awkward in the narrow tunnels."
+    },
+    {
+      "idea": "White Tower keepers stack mismatched royal armour into a towering sentinel that seals every door it calls a treasury.",
+      "source": "/tower-of-london",
+      "why": "Its pile of prestige objects makes a maze of shifting protected spaces."
+    },
+    {
+      "idea": "Collection conservators encase moving objects in protective shells, including the crew and their tools, to preserve them forever.",
+      "source": "/about-us/vision-and-strategy",
+      "why": "A benevolent mission becomes a nonlethal but escalating capture threat."
+    },
+    {
+      "idea": "Trustee machines interpret their statutory duties as a mandate to acquire every weapon they can detect, even a tool being used for rescue.",
+      "source": "/about-us/governance",
+      "why": "The crew must hide, surrender or creatively reclassify useful equipment."
+    },
+    {
+      "idea": "Scanning swarms take a three-dimensional impression of a fighter, then fabricate a brittle copy that repeats their last manoeuvre.",
+      "source": "/entertainment-and-ip",
+      "why": "Players can bait their own predictable copies into mistakes."
+    },
+    {
+      "idea": "Research probes demand proof of an object’s history and pin down anyone whose explanation contradicts another probe.",
+      "source": "/objects-and-stories/research",
+      "why": "Conflicting interpretations give the crew room to turn the probes against one another."
+    },
+    {
+      "idea": "Nomad assemblers carry their workshop across the floor and dismantle the fixed defences behind them to build the next wave.",
+      "source": "/objects-and-stories/stories/the-mongols/rise-of-the-mongols",
+      "why": "A mobile supply line gives the crew a target beyond the front rank."
+    },
+    {
+      "idea": "The five-floor tournament swarm runs an endless contest, awarding better armour to whichever machine collects the most challengers.",
+      "source": "/leeds/galleries-and-displays",
+      "why": "Breaking its scoring ritual is as useful as winning a fight."
+    },
+    {
+      "idea": "A shield with a painted guardian projects its image onto other shields, making a whole patrol appear to watch every approach.",
+      "source": "/objects-and-stories/up-close-online-exhibition",
+      "why": "The crew can test which guardian casts a real shadow."
+    },
+    {
+      "idea": "The ten-year redeveloper replaces safe paths with fresh steel as fast as crews clear them, building a museum only machines can enter.",
+      "source": "/about-us/royal-armouries-700",
+      "why": "An expanding construction front changes the route on each pass."
+    },
+    {
+      "idea": "An elephant-armour carrier shelters a nest of tiny swarm units beneath overlapping plates; they rush out whenever a plate is lifted.",
+      "source": "/",
+      "why": "An imposing moving shelter turns opening armour into a risky rescue-like operation."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A tactile-guide collective traces safe routes in raised lines and helps crews identify mechanisms by touch when visibility fails.",
+      "source": "/leeds/accessibility",
+      "why": "It offers a practical alternative to relying on sight and restores the museum’s welcoming purpose."
+    },
+    {
+      "idea": "A stubborn research index preserves competing object histories, exposing false swarm identifications without pretending every mystery has one answer.",
+      "source": "/objects-and-stories/research",
+      "why": "Knowledge can solve encounters while leaving genuine uncertainty intact."
+    },
+    {
+      "idea": "The schools handling team teaches the crew how armour fits together using harmless replicas and helps them release trapped machines.",
+      "source": "/schools",
+      "why": "Hands-on learning becomes a useful skill for dismantling threats."
+    },
+    {
+      "idea": "Fort Nelson’s surviving tunnel guides mark routes around the swarm and relay warnings by tapping along the walls.",
+      "source": "/fort-nelson/galleries-and-displays",
+      "why": "Local knowledge and sound turn the tunnels into a network of allies."
+    },
+    {
+      "idea": "A quiet-room keeper shelters exhausted travellers and dampens the resonators that call the swarm.",
+      "source": "/leeds/accessibility",
+      "why": "A place designed for comfort becomes a meaningful refuge."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Perpetual Custodian combines preservation machinery, armour and catalogue tools into a giant that tries to freeze the whole collection—and every visitor—in perfect condition.",
+      "source": "/about-us/vision-and-strategy",
+      "why": "Its preservation, study and presentation phases each create a different way to free its captives."
+    },
+    {
+      "idea": "The Three-Site Arsenal joins the Tower’s royal armour, Leeds tournament displays and Fort Nelson artillery into a roaming fortress that swaps its method of attack as its parts are separated.",
+      "source": "/about-us/royal-armouries-history",
+      "why": "The whole institution becomes one encounter, with distinct sites offering distinct vulnerabilities."
+    },
+    {
+      "idea": "The Master Copyist uses research, close scanning and live demonstrations to build an army of convincing armour replicas, gradually replacing originals with obedient copies.",
+      "source": "/entertainment-and-ip",
+      "why": "The crew must identify the original by its small marks and wear while surviving its imitations."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A damaged automaton insists on finishing a daily combat demonstration; its opponent is a terrified maintenance drone that wants to leave.",
+      "source": "/leeds",
+      "why": "A small duel can be resolved by negotiation, distraction or a well-timed interruption."
+    },
+    {
+      "idea": "A saddle has clamped a swarm scout upright beside a doorway; releasing it may let the scout escape or persuade it to guide the crew.",
+      "source": "/objects-and-stories/up-close-online-exhibition",
+      "why": "An enemy’s equipment creates an ambiguous rescue."
+    },
+    {
+      "idea": "A tunnel echo carries a gun-voice warning from three directions at once, while a trapped guide taps a different rhythm behind a wall.",
+      "source": "/fort-nelson/galleries-and-displays",
+      "why": "Listening carefully distinguishes a decoy from someone needing help."
+    },
+    {
+      "idea": "Two research probes disagree over a sword’s identity and have frozen the corridor until someone supplies evidence from its makers’ marks.",
+      "source": "/objects-and-stories/research",
+      "why": "Observation and argument can open the route without a fight."
+    },
+    {
+      "idea": "A parade helmet’s extravagant crest is caught in a low doorway while the drone inside tries to maintain a dignified procession.",
+      "source": "/collection",
+      "why": "The crew can sneak past, untangle it or use the blockage."
+    },
+    {
+      "idea": "A school handling session’s replica pieces have been mixed with active swarm plates; a patient participant asks for help sorting the safe pieces.",
+      "source": "/schools",
+      "why": "A tactile sorting challenge rewards attention to construction."
+    },
+    {
+      "idea": "A mobile workshop is packing up its armour-making tools; a loose wheel offers a chance to strand it before the next patrol arrives.",
+      "source": "/objects-and-stories/stories/the-mongols/rise-of-the-mongols",
+      "why": "A brief opportunity changes the next encounter."
+    },
+    {
+      "idea": "A quiet room has gone silent for the wrong reason: a conservation shell has sealed the door with a traveller inside.",
+      "source": "/leeds/accessibility",
+      "why": "The crew must free someone while keeping noise low."
+    },
+    {
+      "idea": "A scanner captures the crew’s poses and produces imperfect duplicates that rehearse the last few seconds in a loop.",
+      "source": "/entertainment-and-ip",
+      "why": "The loop can become a distraction or reveal an accidental clue."
+    },
+    {
+      "idea": "A painted shield guardian points at every passing machine except one carrying a stolen object from the collection.",
+      "source": "/objects-and-stories/up-close-online-exhibition",
+      "why": "A visual inconsistency starts a compact investigation."
+    },
+    {
+      "idea": "An artillery patrol has drawn a firing line across the ramparts, but a gap opens each time its long measuring legs turn in the tunnel entrance.",
+      "source": "/fort-nelson",
+      "why": "A timed crossing makes use of the contrast between open ramparts and confined tunnels."
+    },
+    {
+      "idea": "A conservation machine offers to repair a battered tool, then starts sealing it in a protective case; the crew has seconds to decide whether to intervene.",
+      "source": "/about-us/vision-and-strategy",
+      "why": "A helpful offer turns into a trade-off between repair and access."
+    },
+    {
+      "idea": "A crossbow challenge mechanism has mistaken a loose armour plate for its target and is tracking it as it tumbles downhill.",
+      "source": "/leeds",
+      "why": "The crew can redirect the moving target to clear a path."
+    },
+    {
+      "idea": "Refurbishment drones are rearranging a gallery around an unfinished display while a guide tries to recover the objects before the wall closes.",
+      "source": "/about-us/royal-armouries-700",
+      "why": "A changing room gives the crew a concrete rescue objective."
+    },
+    {
+      "idea": "An armoured carrier sheds a plate, revealing a tiny swarm unit trying to return a fallen object to the collection rather than join the attack.",
+      "source": "/",
+      "why": "The swarm’s conflicting duties create a chance for an unexpected bargain."
+    }
+  ]
+}

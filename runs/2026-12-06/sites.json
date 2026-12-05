@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "sheffieldmuseums.org.uk",
+   "name": "Sheffield Museums Trust",
+   "url": "https://sheffieldmuseums.org.uk/",
+   "file": "runs/2026-12-06/sites/sheffieldmuseums.org.uk.json"
+  },
+  {
+   "host": "www.vam.ac.uk",
+   "name": "Victoria and Albert Museum",
+   "url": "https://www.vam.ac.uk/",
+   "file": "runs/2026-12-06/sites/www.vam.ac.uk.json"
+  },
+  {
+   "host": "royalarmouries.org",
+   "name": "Royal Armouries",
+   "url": "https://royalarmouries.org/",
+   "file": "runs/2026-12-06/sites/royalarmouries.org.json"
+  }
+ ]
+}

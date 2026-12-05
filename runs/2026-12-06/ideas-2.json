@@ -1,0 +1,226 @@
+{
+  "reading": "The V&A is a family of museums of art, design and performance, with sites including South Kensington, East, Young V&A, Dundee and the Wedgwood Collection. It collects and conserves objects while showing how they were made, used and understood, from historic crafts and manufacturing to contemporary design, music and digital art. It cares about access, learning, creative practice, research, collaboration and the changing stories that objects carry; visitors can encounter objects, take courses, play, make and explore behind the scenes. Its vocabulary is material and active: collections, makers, objects, craft, design, performance, trails, displays, conservation and encounters. Distinctive tensions run through the crawl: an open storehouse beside curated galleries, children designing alongside scholars researching, a pottery manufacturing archive beside fashion and music, and a collection that traces both provenance and new work. Objects are evidence of lives and ideas as well as things to admire.",
+  "enemies": [
+    {
+      "idea": "Order-an-Object porters retrieve anything requested, including a crew member described as an object, and pack it for a personal encounter.",
+      "source": "/east",
+      "why": "A helpful access service becomes a chase where precise wording can redirect the porters."
+    },
+    {
+      "idea": "Open-storehouse rack crawlers rearrange their shelves around intruders, making every escape route into another behind-the-scenes aisle.",
+      "source": "/east",
+      "why": "The collection becomes a moving maze whose machinery is visible and exploitable."
+    },
+    {
+      "idea": "Conservation Overlook sentries polish away scuffs, fingerprints and eventually the features of anything moving below them.",
+      "source": "/east/storehouse/visit",
+      "why": "A preservation instinct threatens the very evidence of use that makes objects interesting."
+    },
+    {
+      "idea": "Mini Display assemblers trap loose equipment in tiny themed exhibitions, complete with improvised pedestals.",
+      "source": "/east/storehouse/visit",
+      "why": "The crew must improvise with missing tools or persuade a collector that the display is incomplete."
+    },
+    {
+      "idea": "Provenance hounds follow an object backward through every owner they can infer, confiscating it whenever their chain contains a gap.",
+      "source": "/collections",
+      "why": "A research question becomes a pursuit that can be confused by sharing a documented history."
+    },
+    {
+      "idea": "Cast-collection doubles copy a crew member’s pose in plaster, then harden the original in the same position.",
+      "source": "/collections",
+      "why": "Movement becomes a duel against a delayed mirror."
+    },
+    {
+      "idea": "Kiln procession: archive-fed ceramic moulds press identical replacement parts for the swarm, but each firing changes their shape a little.",
+      "source": "/wedgwood",
+      "why": "Factory repetition creates a fight that evolves through visible manufacturing flaws."
+    },
+    {
+      "idea": "A taste-turner made of pottery shards spins through centuries of changing fashions, rejecting a different material each rotation.",
+      "source": "/wedgwood",
+      "why": "Its changing preferences turn the environment into a tactical puzzle."
+    },
+    {
+      "idea": "Story-makers snip scenes from illustrated tales and demand the crew act out their invented ending; refusal makes the scenery fold in.",
+      "source": "/young",
+      "why": "Improvising a different ending is as useful as fighting."
+    },
+    {
+      "idea": "Musical-making machines assign every footstep an instrument and pursue any beat that falls out of their arrangement.",
+      "source": "/young",
+      "why": "A crew can sneak by making rhythm together or deliberately draw the machines away."
+    },
+    {
+      "idea": "Three-act stitchers pin together clashing music-and-fashion silhouettes, then change attack patterns whenever the act changes.",
+      "source": "/exhibitions/punk-to-pop",
+      "why": "The fight has readable costume changes and a rhythm of reinvention."
+    },
+    {
+      "idea": "Safety-pin chorus drones fasten one person’s clothes to the next, making a procession that moves to their beat.",
+      "source": "/exhibitions/punk-to-pop",
+      "why": "A simple fastening turns group movement into cooperative chaos."
+    },
+    {
+      "idea": "Fastening fingers zip doors, sleeves and shadows shut, treating every opening as a garment needing closure.",
+      "source": "/season/2026-27/new-work-the-stories-of-clothes",
+      "why": "Ordinary ways through a room become a playful puzzle in reverse tailoring."
+    },
+    {
+      "idea": "Portable sanctuary shells offer shelter, then carry their occupants away to the swarm’s collection.",
+      "source": "/season/2026-27/new-work-the-stories-of-clothes",
+      "why": "A tempting safe place doubles as a mobile trap."
+    },
+    {
+      "idea": "Kaleidoscope scouts twist the corridor into repeating colored wedges; only one of each apparent set is solid.",
+      "source": "/articles/what-was-inside-a-victorian-christmas-stocking",
+      "why": "A small Victorian toy becomes a navigable optical trick."
+    },
+    {
+      "idea": "Stocking-stuffer grippers hide themselves inside improbable little parcels and spring out when a parcel is shaken.",
+      "source": "/articles/what-was-inside-a-victorian-christmas-stocking",
+      "why": "The crew can listen and compare packages before choosing what to open."
+    },
+    {
+      "idea": "Rococo spectacle engines grow curling ornament over every plain surface until handholds, exits and machines are buried.",
+      "source": "/event/px0V8ZMybaN/lunchtime-lecture-10-december-2026",
+      "why": "Their lavish decoration is both an obstacle and climbable cover."
+    },
+    {
+      "idea": "A folio-folding stage machine turns a room into a sequence of acts and swaps props whenever the scene changes.",
+      "source": "/collections/william-shakespeare",
+      "why": "Players can exploit the scene change to move props and open a route."
+    },
+    {
+      "idea": "Catwalk riggers turn a passage into a moving runway and sweep anyone who stops into a rotating wardrobe.",
+      "source": "/dundee/whatson",
+      "why": "The way through requires timing and a little theatrical nerve."
+    },
+    {
+      "idea": "Question looms ask why a crew is moving, connecting or creating, then weave each answer into a net of literal assumptions.",
+      "source": "/season/2026-27/ideas-exchange",
+      "why": "Answers alter the trap, so a clever question back can unravel it."
+    },
+    {
+      "idea": "Festive light strings blink a path across the floor, then switch the pattern just as the crew commits.",
+      "source": "/event/p1O2wn5Vn1e/festive-lights-at-young-v-a-nov-2026-jan-2027",
+      "why": "The lights telegraph a solvable moving-floor challenge."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Conservation overlook keepers teach the crew to spot stress and safely release objects from swarm machinery.",
+      "source": "/east/storehouse/visit",
+      "why": "Careful observation offers a non-destructive way to disable traps."
+    },
+    {
+      "idea": "A make-and-play workshop of surviving makers builds disguises and simple tools from discarded swarm parts.",
+      "source": "/young",
+      "why": "The crew can turn the enemy’s materials into a visibly handmade solution."
+    },
+    {
+      "idea": "The Exchange keeps a network of practitioners sharing questions and routes; an unusual answer earns a useful connection.",
+      "source": "/season/2026-27/ideas-exchange",
+      "why": "The alliance rewards curiosity and gives different crews different help."
+    },
+    {
+      "idea": "Access guides maintain routes with varied sensory cues and flexible ways around blocked passages.",
+      "source": "/dundee/info/accessibility",
+      "why": "They help the crew choose a route that works for everyone and reveal alternatives to a direct fight."
+    },
+    {
+      "idea": "Provenance researchers preserve the stories of displaced objects and can identify which part of a swarm machine belongs elsewhere.",
+      "source": "/collections",
+      "why": "Restoring an object’s context can weaken a machine without destroying it."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Ever-Changing Museum is a colossal collecting machine that absorbs each new tactic as cutting-edge design and rebuilds itself around it. The crew must introduce several incompatible creative ideas before it can settle on a single form.",
+      "source": "/info/our-work",
+      "why": "Its adaptation embodies the museum’s constantly evolving collection and makes invention the key to the encounter."
+    },
+    {
+      "idea": "The Grand Arrangement combines casts, textiles, furniture and performance into a single rotating gallery. Every rotation reclassifies the arena by material, changing which structures hold and which can be moved.",
+      "source": "/collections",
+      "why": "The breadth of the collections becomes a multi-stage encounter with clear material rules."
+    },
+    {
+      "idea": "The Family of Museums is a swarm of five linked engines, each defending a different approach: collection, making, performance, design and manufacture. Disabling one changes how the others cooperate.",
+      "source": "/visit",
+      "why": "The distributed family of venues becomes a coordinated puzzle with several possible routes through it."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A porter arrives with a carefully packed object that nobody present ordered; its retrieval ticket describes something the crew has lost.",
+      "source": "/east",
+      "why": "Opening it, returning it or following the porter each starts a different small adventure."
+    },
+    {
+      "idea": "A ceramic mould keeps producing a slightly different cup. A surviving maker asks the crew to find the damaged part before the next firing.",
+      "source": "/wedgwood",
+      "why": "The crew can diagnose a physical process by comparing its products."
+    },
+    {
+      "idea": "A story-making table has lost its ending; paper scenery keeps rearranging until the crew invents one together.",
+      "source": "/young",
+      "why": "A small act of collective play can open a route or earn a handmade prop."
+    },
+    {
+      "idea": "A provenance researcher has two conflicting histories for a rescued object and asks the crew to find one missing clue among nearby displays.",
+      "source": "/collections",
+      "why": "The answer changes where the object belongs and whom the crew can ask for help."
+    },
+    {
+      "idea": "A portable sanctuary is caught between two rival fastening machines; the crew can unpick its seams before either machine seals it.",
+      "source": "/season/2026-27/new-work-the-stories-of-clothes",
+      "why": "A delicate rescue gives the crew a useful mobile refuge."
+    },
+    {
+      "idea": "A kaleidoscope shows a hidden doorway in one colored pattern, but turning it to check the door changes the pattern.",
+      "source": "/articles/what-was-inside-a-victorian-christmas-stocking",
+      "why": "Two people coordinating sight and movement can solve a compact spatial mystery."
+    },
+    {
+      "idea": "Four abandoned workstations ask why the crew connects, asks, moves and creates; each answer powers a different bridge.",
+      "source": "/season/2026-27/ideas-exchange",
+      "why": "The crew chooses which capability to restore first."
+    },
+    {
+      "idea": "A sewing machine and a sound rig are arguing over which gets to start the next act; both stop when the crew gives them a shared cue.",
+      "source": "/exhibitions/punk-to-pop",
+      "why": "Synchronizing fashion and music creates a brief safe passage."
+    },
+    {
+      "idea": "An object encounter has begun with the object safely present but its handling supports missing. The crew can assemble supports from nearby packing materials before moving it.",
+      "source": "/east/storehouse/visit",
+      "why": "A hands-on conservation problem makes patience and ingenuity rewarding."
+    },
+    {
+      "idea": "A runway carries a needed key past the crew on a succession of empty outfits. They must time a retrieval or stop the mechanism without tangling the costumes.",
+      "source": "/dundee/whatson",
+      "why": "A fashion show becomes a moving-target puzzle."
+    },
+    {
+      "idea": "A string of handmade festive lights blinks a repeating pattern that briefly keeps nearby scouts at bay; one bulb has gone dark.",
+      "source": "/event/p1O2wn5Vn1e/festive-lights-at-young-v-a-nov-2026-jan-2027",
+      "why": "Repairing the pattern creates a temporary safe crossing."
+    },
+    {
+      "idea": "A stage machine has frozen between scenes with a cloak caught in its mechanism. Freeing it changes the backdrop and exposes a hidden exit.",
+      "source": "/collections/william-shakespeare",
+      "why": "A theatrical prop becomes a practical lever for changing the room."
+    },
+    {
+      "idea": "The garden has become a quiet refuge, but a polishing drone is approaching along the only clear path. The crew can redirect it with a scuffed decoy.",
+      "source": "/south-kensington/visit",
+      "why": "A low-stakes stealth encounter protects a place to pause."
+    },
+    {
+      "idea": "An ornament engine has overgrown a doorway with rococo curls; one curl is load-bearing and the rest can be detached to form a ladder.",
+      "source": "/event/px0V8ZMybaN/lunchtime-lecture-10-december-2026",
+      "why": "Reading the decoration turns an obstruction into a tool."
+    }
+  ]
+}

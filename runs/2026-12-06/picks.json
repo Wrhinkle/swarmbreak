@@ -1,0 +1,45 @@
+{
+  "thread": "Follow metal from the tools that shape it into useful objects and then into intricate works of decoration. The swarm can become a toothed saw, a hinged pair of shears, or a silver creature with a secret latch.",
+  "candidates": [
+    {
+      "name": "Hawley Tool Collection",
+      "url": "https://www.hawleytoolcollection.com/",
+      "why": "Saws, edge tools, measuring instruments, cutlery and the tools of Sheffield trades offer serrated jaws, folding limbs and precise little mechanisms."
+    },
+    {
+      "name": "Sheffield Museums Trust",
+      "url": "https://sheffieldmuseums.org.uk/",
+      "why": "Sheffield's making collections include grinding machinery, scissors, steel cutlery, teapots and other metal objects shaped for everyday use."
+    },
+    {
+      "name": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/",
+      "why": "The metalwork collections and guides to making techniques offer decorative ironwork, silver vessels, enamels and elaborate surfaces for the swarm to inhabit."
+    },
+    {
+      "name": "Royal Armouries",
+      "url": "https://royalarmouries.org/",
+      "why": "Articulated armour, shaped helmets, shields and ingenious combination objects turn forged metal into creatures with shells and moving joints."
+    },
+    {
+      "name": "Schell Collection",
+      "url": "https://www.schell-collection.com/en/",
+      "why": "A museum of locks, keys and ironwork holds chimera-shaped keys, concealed mechanisms and ornate chests that suggest creatures with secrets."
+    },
+    {
+      "name": "Company of Cutlers in Hallamshire",
+      "url": "https://www.cutlers-hallamshire.org.uk/",
+      "why": "A historic cutlers' guild preserves a collection of scissors, razors and knives, including elaborate folding pieces and carved handles."
+    },
+    {
+      "name": "National Museum in Krakow",
+      "url": "https://mnk.pl/en/",
+      "why": "Its arts and crafts holdings include forged copper vessels, pewter guild objects, blacksmithing, ornate locks and multi-pin safes."
+    },
+    {
+      "name": "Glasgow Museums Collections Online",
+      "url": "https://collections.glasgowmuseums.com/",
+      "why": "Collection records encompass iron, steel, brass, bronze, pewter and silver objects, from domestic vessels to decorative metalwork."
+    }
+  ]
+}

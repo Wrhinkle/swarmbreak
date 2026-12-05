@@ -1,0 +1,287 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [
+          [
+            "a1-hull-grinder"
+          ],
+          [
+            "a1-accession-crab"
+          ],
+          [
+            "a1-weather-probe"
+          ],
+          [
+            "a1-accession-crab",
+            "a1-weather-probe"
+          ],
+          [
+            "a1-hull-grinder",
+            "a1-accession-crab"
+          ]
+        ],
+        "mid": [
+          [
+            "a1-print-fragment",
+            "a1-accession-crab"
+          ],
+          [
+            "a1-armour-roller",
+            "a1-weather-probe"
+          ],
+          [
+            "a1-craft-copyist",
+            "a1-hull-grinder"
+          ],
+          [
+            "a1-pulley-tutor",
+            "a1-accession-crab"
+          ],
+          [
+            "a1-table-setter",
+            "a1-weather-probe"
+          ]
+        ],
+        "late": [
+          [
+            "a1-craft-copyist",
+            "a1-table-setter"
+          ],
+          [
+            "a1-armour-roller",
+            "a1-table-setter"
+          ],
+          [
+            "a1-print-fragment",
+            "a1-pulley-tutor"
+          ],
+          [
+            "a1-table-setter",
+            "a1-hull-grinder"
+          ],
+          [
+            "a1-armour-roller",
+            "a1-print-fragment"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "a1-tilt-heron",
+          "reward": "a1-wheel-keeper"
+        },
+        {
+          "id": "a1-edition-press",
+          "reward": "a1-makers-lab-helper"
+        },
+        {
+          "id": "a1-strata-borer",
+          "reward": "a1-wheel-keeper"
+        },
+        {
+          "id": "a1-tilt-heron",
+          "reward": "a1-wheel-keeper"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "finish",
+        "patch",
+        "brace",
+        "jam",
+        "strike+"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "a2-parcel-gripper"
+          ],
+          [
+            "a2-pin-drone"
+          ],
+          [
+            "a2-kiln-scrap"
+          ],
+          [
+            "a2-parcel-gripper",
+            "a2-pin-drone"
+          ],
+          [
+            "a2-parcel-gripper",
+            "a2-kiln-scrap"
+          ]
+        ],
+        "mid": [
+          [
+            "a2-storehouse-porter",
+            "a2-parcel-gripper"
+          ],
+          [
+            "a2-provenance-hound",
+            "a2-pin-drone"
+          ],
+          [
+            "a2-polishing-sentry",
+            "a2-kiln-scrap"
+          ],
+          [
+            "a2-mould-tender",
+            "a2-parcel-gripper"
+          ],
+          [
+            "a2-story-stitcher",
+            "a2-pin-drone"
+          ]
+        ],
+        "late": [
+          [
+            "a2-storehouse-porter",
+            "a2-provenance-hound",
+            "a2-pin-drone"
+          ],
+          [
+            "a2-mould-tender",
+            "a2-polishing-sentry"
+          ],
+          [
+            "a2-story-stitcher",
+            "a2-provenance-hound"
+          ],
+          [
+            "a2-storehouse-porter",
+            "a2-kiln-scrap"
+          ],
+          [
+            "a2-mould-tender",
+            "a2-story-stitcher"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "a2-cast-double",
+          "reward": "a2-route-guide"
+        },
+        {
+          "id": "a2-sanctuary-shell",
+          "reward": "a2-conservation-maker"
+        },
+        {
+          "id": "a2-three-act-stitcher",
+          "reward": "a2-route-guide"
+        },
+        {
+          "id": "a2-cast-double",
+          "reward": "a2-route-guide"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "finish",
+        "patch+",
+        "cover",
+        "jam",
+        "strike+"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "a3-mark-mite"
+          ],
+          [
+            "a3-crest-drone"
+          ],
+          [
+            "a3-tunnel-listener"
+          ],
+          [
+            "a3-crest-drone",
+            "a3-tunnel-listener"
+          ],
+          [
+            "a3-mark-mite",
+            "a3-tunnel-listener"
+          ]
+        ],
+        "mid": [
+          [
+            "a3-garniture-graft",
+            "a3-tunnel-listener"
+          ],
+          [
+            "a3-scar-tracker",
+            "a3-crest-drone"
+          ],
+          [
+            "a3-research-probe",
+            "a3-tunnel-listener"
+          ],
+          [
+            "a3-saddle-tender",
+            "a3-crest-drone"
+          ],
+          [
+            "a3-scanning-swarm",
+            "a3-tunnel-listener"
+          ]
+        ],
+        "late": [
+          [
+            "a3-garniture-graft",
+            "a3-scar-tracker"
+          ],
+          [
+            "a3-saddle-tender",
+            "a3-tunnel-listener"
+          ],
+          [
+            "a3-research-probe",
+            "a3-scanning-swarm"
+          ],
+          [
+            "a3-garniture-graft",
+            "a3-mark-mite"
+          ],
+          [
+            "a3-saddle-tender",
+            "a3-scanning-swarm"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "a3-rampart-traverser",
+          "reward": "a3-tunnel-guide"
+        },
+        {
+          "id": "a3-nomad-assembler",
+          "reward": "a3-handling-tutor"
+        },
+        {
+          "id": "a3-layered-mimic",
+          "reward": "a3-tunnel-guide"
+        },
+        {
+          "id": "a3-rampart-traverser",
+          "reward": "a3-tunnel-guide"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "finish",
+        "triage",
+        "cover",
+        "jam",
+        "strike+"
+      ]
+    }
+  ]
+}

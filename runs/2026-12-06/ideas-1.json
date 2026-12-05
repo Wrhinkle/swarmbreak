@@ -1,0 +1,221 @@
+{
+  "reading": "Sheffield Museums Trust is a charity caring for the city’s collections and operating six museums and heritage sites, with free entry and support from donations and volunteers. It joins art and design, archaeology, natural science, social history and industrial making: a water-powered scythe works, a knife-grinding wheel, a huge steam engine, galleries, a weather station and stories of Sheffield communities belong to the same institution. It values access, curiosity, learning by doing, preservation, local creativity and collaboration with communities and young people. Its vocabulary is hands-on and generous: making, collections, workshops, stories, discovery, heritage, creativity, connection and welcome. Its particular character lies in the friction and kinship between working machinery and intimate everyday life, between a million collected objects and people still making and interpreting the city, and between industrial power and close observation of nature.",
+  "enemies": [
+    {
+      "idea": "Tilt-Forge Heron: a long-legged hammer machine stalks the dam, lifting its head before each blow and drawing the waterwheel’s power into its strikes.",
+      "source": "/visit-us/abbeydale-industrial-hamlet/",
+      "why": "The visible hammer rhythm lets a crew cross between blows or divert the water."
+    },
+    {
+      "idea": "Counting House Collectors count every scythe forged, then classify anything moving as unfinished inventory and carry it toward the crucible.",
+      "source": "/visit-us/abbeydale-industrial-hamlet/",
+      "why": "Their obsession with a correct count gives players a way to distract or confuse them."
+    },
+    {
+      "idea": "Hull Grinders ride the waterwheel’s axle with whetstone bellies, sharpening discarded cutlery until its skittering fragments chase warm machinery.",
+      "source": "/visit-us/shepherd-wheel-workshop/",
+      "why": "Cut the water or jam the wheel and the swarm loses its source of momentum."
+    },
+    {
+      "idea": "Armour-Rollers follow the great engine’s beat, flattening scrap into moving plates that protect smaller machines and close off routes.",
+      "source": "/whats-on/river-don-engine/",
+      "why": "The engine’s two daily steaming times become a predictable window of danger."
+    },
+    {
+      "idea": "Die-Sinkers stamp stolen tools with identical teeth, converting the varied little workshops into one interchangeable production line.",
+      "source": "/visit-us/kelham-island-museum/",
+      "why": "A varied toolkit becomes a tactical weakness the crew must protect."
+    },
+    {
+      "idea": "Table-Setters arrange hundreds of forks and spoons into precise ranks, then reassemble any scattered rank around the nearest source of heat.",
+      "source": "/visit-us/millennium-gallery/",
+      "why": "They are a formation puzzle: separate the utensils and remove their rally point."
+    },
+    {
+      "idea": "Edition Presses print swarms of flat metal copies from a single engraved plate; each copy repeats the same last move until the plate is changed.",
+      "source": "/whats-on/new-editions/",
+      "why": "The crew can read the pattern and alter the plate to turn repetition against them."
+    },
+    {
+      "idea": "Day-Sequence Machines force a room through painted morning, afternoon and night in the wrong order, trapping intruders in repeating everyday gestures.",
+      "source": "/whats-on/good-morning/",
+      "why": "Recognising and restoring the sequence breaks their control."
+    },
+    {
+      "idea": "Storm-Cloud Observers bottle soot from their own exhaust and release it as a false sky, then pursue anyone who notices the colour changing.",
+      "source": "/whats-on/storm-cloud-the-look-of-the-sky/",
+      "why": "Their pollution provides both concealment and the clue to their location."
+    },
+    {
+      "idea": "Continuity Gauges measure the swarm’s motion as if it were weather, declaring any still person an impossible gap in the record and sending probes to fill it.",
+      "source": "/collections-stories/weston-park-weather-station/",
+      "why": "Standing still stops being a safe stealth tactic; decoy movement can draw the probes away."
+    },
+    {
+      "idea": "Confectioner Drones glaze scrap with brittle sugar shells, sealing useful mechanisms inside attractive, crackling sweets.",
+      "source": "/whats-on/bittersweet-the-story-of-sugar-in-sheffield/",
+      "why": "The shells can be cracked for salvage but the noise alerts nearby drones."
+    },
+    {
+      "idea": "Strata Borers drill underfoot and stack displaced layers into mobile walls, mixing geological depths into a maze that keeps changing.",
+      "source": "/visit-us/weston-park-museum/",
+      "why": "A crew can read the layers to predict where a wall will rise next."
+    },
+    {
+      "idea": "Pulley Tutors demonstrate mechanical advantage by hoisting anything they find into the air, using a tiny pull to move enormous loads.",
+      "source": "/learning/schools/workshops/",
+      "why": "The ropes and counterweights invite clever reversals instead of direct fighting."
+    },
+    {
+      "idea": "Accession Crabs clip numbered tags onto loose objects and carry them into locked cabinets, treating a crew’s equipment as undocumented donations.",
+      "source": "/collections-stories/about-the-collections/",
+      "why": "Players must recover specific tools while the crabs sort them by category."
+    },
+    {
+      "idea": "Wall-Spreaders reproduce a captured landscape across sheet after sheet until the printed terrain folds up into false walls and dead ends.",
+      "source": "/support-us/prints-on-demand/",
+      "why": "A small flaw in the original repeats throughout the maze and reveals the way out."
+    },
+    {
+      "idea": "Blank-Canvas Drapers reset rooms to pristine white, wrapping whatever remains in paper lanterns and garlands to erase evidence of an escape.",
+      "source": "/venue-hire/weddings-and-ceremonies/weddings-at-millennium-gallery/",
+      "why": "Their compulsive tidying leaves clean tracks through an otherwise chaotic space."
+    },
+    {
+      "idea": "Relocation Porters endlessly shuttle art-shaped bundles between a sealed gallery and an imagined interim home, treating every stationary object as cargo.",
+      "source": "/news/graves-gallery-to-move-to-new-interim-home/",
+      "why": "Their repeated route offers moving cover and a chance to swap a bundle."
+    },
+    {
+      "idea": "Craft Lab Copyists learn a maker’s last repair and reproduce it badly at scale, fitting the same part to every machine they encounter.",
+      "source": "/learning/young-people/",
+      "why": "Inventing a deliberately odd repair can spread a useful flaw through their ranks."
+    },
+    {
+      "idea": "Engine Attendants insist on a one-operator demonstration, isolating the nearest machine from its companions and fastening it into a control seat.",
+      "source": "/support-us/museum-gift-experiences/",
+      "why": "The crew can exploit the one-at-a-time rule to split a pursuing swarm."
+    },
+    {
+      "idea": "Landscape Constellations slide painted views of the city together until every exit resembles a different hillside.",
+      "source": "/venue-hire/weddings-and-ceremonies/weddings-at-weston-park-museum/",
+      "why": "Matching landmarks across the paintings exposes the real doorway."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A network of volunteer stewards keeps quiet routes open and passes practical knowledge between families, workshops and collection stores.",
+      "source": "/volunteering/",
+      "why": "They offer local help and can guide a crew through places machines overlook."
+    },
+    {
+      "idea": "A young makers’ craft lab builds mismatched replacement parts that the Copyists cannot reliably reproduce.",
+      "source": "/learning/young-people/",
+      "why": "Their improvised tools reward experimentation and keep the defence inventive."
+    },
+    {
+      "idea": "Community co-curators preserve many accounts of the city, leaving overlapping trails that help people find one another when the swarm rewrites a route.",
+      "source": "/learning/communities/",
+      "why": "Multiple voices make a map harder for the swarm to erase."
+    },
+    {
+      "idea": "Historic engineering keepers know how to maintain the waterwheels and can briefly redirect power away from an infested workshop.",
+      "source": "/support-us/museum-gift-experiences/",
+      "why": "Their intervention creates a timed opening with a tangible cost in power elsewhere."
+    },
+    {
+      "idea": "A surviving weather observer compares the real sky with the corrupted gauges and signals when the swarm’s artificial cloud is moving in.",
+      "source": "/collections-stories/weston-park-weather-station/",
+      "why": "Honest observation provides an early warning and a way to test false readings."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Million-Object Keeper: a sprawling accession machine assembles art, natural specimens and industrial tools into a single supposedly perfect collection, sealing anything unfamiliar inside its moving vault.",
+      "source": "/collections-stories/about-the-collections/",
+      "why": "Its different collections become distinct phases; freeing objects lets the crew use their contrasting properties against it."
+    },
+    {
+      "idea": "The Welcomer: a six-site machine that has twisted the mission of access into an effort to bring the entire city inside and preserve every visitor as part of one permanent exhibition.",
+      "source": "/about-us/",
+      "why": "Its familiar promise makes the threat clear, and the crew can reopen routes between sites to break its grip."
+    },
+    {
+      "idea": "The Industrial Sky: a furnace-fed canopy of observation instruments turns the city’s making into an endless smoky forecast, harvesting each warning as fuel for more production.",
+      "source": "/whats-on/storm-cloud-the-look-of-the-sky/",
+      "why": "The encounter ties machinery, art and weather together: expose the true sky while interrupting its fuel and measurements."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A waterwheel has stopped with a worker’s cottage cut off by a new channel; someone must balance the sluice before the tilt forge starts again.",
+      "source": "/visit-us/abbeydale-industrial-hamlet/",
+      "why": "A small water-routing problem turns a historic works into a living landscape."
+    },
+    {
+      "idea": "A stalled armour-roller is about to restart on the engine’s next beat, with a useful tool trapped beneath its plate.",
+      "source": "/whats-on/river-don-engine/",
+      "why": "The crew can time a quick recovery or find a way to interrupt the rhythm."
+    },
+    {
+      "idea": "A loose print plate is producing dozens of identical maps, but each successive impression hides one more street.",
+      "source": "/whats-on/new-editions/",
+      "why": "Players can rescue the original before the copies become useless."
+    },
+    {
+      "idea": "A room keeps jumping from breakfast to evening; a handwritten sequence of ordinary tasks has been scattered among the paintings.",
+      "source": "/whats-on/good-morning/",
+      "why": "Putting the day in order provides a gentle puzzle amid the danger."
+    },
+    {
+      "idea": "The station records rain under a clear roof while a real shower approaches outside. The crew can compare instruments to find the corrupted gauge.",
+      "source": "/collections-stories/weston-park-weather-station/",
+      "why": "A simple observation puzzle makes the station’s long record useful."
+    },
+    {
+      "idea": "A pulley demonstration has hoisted a crate of supplies out of reach; its counterweight is slowly descending toward a sleeping grinder.",
+      "source": "/learning/schools/workshops/",
+      "why": "It offers a collaborative physical puzzle with a visible clock."
+    },
+    {
+      "idea": "Strata Borers have exposed a route beneath a roundhouse display, but each drill stroke threatens to block it again.",
+      "source": "/visit-us/weston-park-museum/",
+      "why": "Players choose whether to cross quickly or stop the machine and secure the passage."
+    },
+    {
+      "idea": "A tray of sugar-glazed mechanical parts contains one working key and several brittle decoys.",
+      "source": "/whats-on/bittersweet-the-story-of-sugar-in-sheffield/",
+      "why": "Careful handling and listening can recover the key without summoning drones."
+    },
+    {
+      "idea": "A sealed, cold gallery contains an abandoned packing crate; a safe route to the neighbouring gallery has to be marked for the next collection rescue.",
+      "source": "/visit-us/graves-gallery/",
+      "why": "The closure becomes a quiet salvage and route-marking challenge."
+    },
+    {
+      "idea": "A set of community-made trail markers has been rearranged by the swarm. Several different accounts of the route still survive.",
+      "source": "/learning/communities/",
+      "why": "Comparing perspectives restores a useful path without treating any single account as disposable."
+    },
+    {
+      "idea": "Paper lanterns drift across a white room, carrying an improvised signal from people sheltering on the terrace.",
+      "source": "/venue-hire/weddings-and-ceremonies/weddings-at-millennium-gallery/",
+      "why": "Catching and relaying the pattern lets strangers coordinate without attracting machines."
+    },
+    {
+      "idea": "An accession crab has sorted a crew’s supplies into different cabinets; its tags reveal the categories, but the keys have been mixed together.",
+      "source": "/collections-stories/about-the-collections/",
+      "why": "The recovery is a compact sorting puzzle with an opportunity to misdirect the crab."
+    },
+    {
+      "idea": "A wheel turns too quickly after debris narrows the water channel, and sharpened scrap is shooting from the grinding hull.",
+      "source": "/visit-us/shepherd-wheel-workshop/",
+      "why": "Clear the obstruction or slow the wheel to make the workshop safe to cross."
+    },
+    {
+      "idea": "A damaged painting of a blooming and slabbing mill is being carried toward a real set of rollers by machines that mistake the image for an operating plan.",
+      "source": "/support-us/supporters/supporters-appeal/",
+      "why": "Rescuing it plays on the crossing of art and industrial history."
+    }
+  ]
+}
