@@ -1,0 +1,246 @@
+{
+  "reading": "Visible Body makes interactive visual anatomy, physiology, and biology resources for students, instructors, librarians, and practitioners. Its mission is to make life science understandable and accessible across a lifetime of learning: free introductory material sits alongside subscription reference tools and courseware. It cares about scientific accuracy, visual understanding, accessibility, multilingual and cross-device use, and making teaching and assessment manageable. Its vocabulary moves between body systems, structures and functions, microanatomy, dissection, simulations, lab activities, tours, flashcard decks, assignments, and correlations. What distinguishes it is the shift in scale and use: a learner can inspect a 3D body, follow circulation or a cellular process, compare animal and human anatomy, place models in a room through augmented reality, and then be assessed on the same material. The crawl also spans plant biology and evolution, patient education, curriculum-aligned courses, and translated learning collections, giving the swarm an entire working educational ecosystem to inhabit.",
+  "enemies": [
+    {
+      "idea": "The Auto-Grader marks every movement as an anatomy answer; a wrong gesture summons a model of the muscle it expected.",
+      "source": "/teaching-anatomy/courseware",
+      "why": "The crew can deliberately perform absurd poses to choose which threat arrives."
+    },
+    {
+      "idea": "A membrane gatekeeper admits only shapes matching its channel proteins, then spends energy to pump the crew back the way they came.",
+      "source": "/blog/topic/lesson-plans",
+      "why": "Polarity and active transport become a physical puzzle with a reversible current."
+    },
+    {
+      "idea": "A mitosis machine divides whenever struck, but each daughter inherits only half the original armor.",
+      "source": "/learn/biology",
+      "why": "Attacking creates more enemies while making each one easier to break."
+    },
+    {
+      "idea": "A chloroplast harvester steals the light from a room for its light-dependent reaction, then builds rigid sugar scaffolds in the dark.",
+      "source": "/learn/biology",
+      "why": "A battle changes between darkness and the structures made from captured light."
+    },
+    {
+      "idea": "A virtual frog dissection model reassembles itself inside out, offering removable organ decoys while its real frame hops away.",
+      "source": "/tours",
+      "why": "The dissection mechanic becomes a shell game rather than a gruesome animal encounter."
+    },
+    {
+      "idea": "The phylogenetic brancher grafts passing machines onto a growing tree according to shared features, creating new hybrid patrols.",
+      "source": "/tours",
+      "why": "Players can alter visible traits to mislead its classification and change the resulting hybrids."
+    },
+    {
+      "idea": "A pancreatic acinus-and-islet pair fires two different signals: one breaks down equipment, the other calls nearby machines to collect the fragments.",
+      "source": "/flashcard-decks",
+      "why": "Two neighboring structures force a choice of which role to interrupt first."
+    },
+    {
+      "idea": "A cross-section cutter reduces cover to successive anatomical planes, leaving only the thin slice it is currently inspecting.",
+      "source": "/blog/topic/anatomy-physiology",
+      "why": "Directional terms and planes turn the arena itself into a moving hazard."
+    },
+    {
+      "idea": "A touch-skin sentinel mistakes every vibration for an intruder and sends the strongest signal along branching artificial nerves.",
+      "source": "/videos",
+      "why": "A thrown object can redirect its attention, but the signal may alert another patrol."
+    },
+    {
+      "idea": "A homeostasis regulator keeps changing the room to restore a fictional ideal temperature and pressure, overshooting each time the crew intervenes.",
+      "source": "/videos",
+      "why": "Its predictable feedback loop can be exploited to open a route or trap it."
+    },
+    {
+      "idea": "An augmented-reality skull appears at room scale and locks its wandering bones around anyone standing where a worksheet says a landmark belongs.",
+      "source": "/manuals/ar-lab-activities",
+      "why": "The crew must navigate a recognizable skull by anticipating where separate bones fit."
+    },
+    {
+      "idea": "A circulation loop drives two streams of mechanical blood cells through the room, tagging anything that enters one loop for delivery to the other.",
+      "source": "/manuals/ar-lab-activities",
+      "why": "Pulmonary and systemic routes become a timing and routing challenge."
+    },
+    {
+      "idea": "The Correlator forces every encountered object to match a different textbook sequence; mismatched parts are seized and reorganized into new lab specimens.",
+      "source": "/teaching-anatomy/courses",
+      "why": "Changing the reference sequence alters what counts as safe cover or a valid tool."
+    },
+    {
+      "idea": "A reusable assignment assembler copies an old obstacle course into every new room, including the damage and alterations the crew left behind.",
+      "source": "/blog/topic/technology-in-education",
+      "why": "Earlier choices echo forward and let the crew plant a useful flaw in a later encounter."
+    },
+    {
+      "idea": "A joint-replacement mechanic keeps swapping functional hinges for immaculate artificial joints that lock at the wrong angle.",
+      "source": "/blog/topic/pathology",
+      "why": "It can immobilize doors and machines as well as threaten the crew, creating useful accidents."
+    },
+    {
+      "idea": "A diffusion simulator flattens concentration differences by scattering supplies throughout the room, then sends channel drones after anything kept together.",
+      "source": "/blog/topic/news",
+      "why": "Protecting a concentrated stash conflicts with moving quickly through the area."
+    },
+    {
+      "idea": "A peristaltic corridor squeezes in waves and carries anything loose toward a sorting maw that calls useful equipment waste.",
+      "source": "/learn/",
+      "why": "The crew can ride the wave, brace against it, or send a decoy down first."
+    },
+    {
+      "idea": "A hormone messenger delivers an erroneous command to every artificial gland it passes, making each one call for still more messengers.",
+      "source": "/learn/",
+      "why": "The chase has a clear escalation that can be stopped by intercepting the signal."
+    },
+    {
+      "idea": "A diagnostic-image projector overlays an incorrect internal view on machines, causing repair drones to remove healthy components.",
+      "source": "/librarians/overview",
+      "why": "The crew can expose the mismatch between the image and the physical machine to turn the drones aside."
+    },
+    {
+      "idea": "A patient-education model tries to demonstrate every structure at once, unfolding into a many-layered anatomy that blocks exits and follows observers.",
+      "source": "/practitioners",
+      "why": "Taking away layers reveals both new routes and the motor controlling the model."
+    },
+    {
+      "idea": "A pig-and-human comparison engine swaps matching heart and intestine models between two mechanical frames, then hunts for the missing equivalents in the crew’s gear.",
+      "source": "/blog/topic/biology",
+      "why": "Recognizing which structures belong to which frame lets the crew confuse its search."
+    },
+    {
+      "idea": "A virtual dissection rig treats every machine as a specimen and separates its components into labeled trays while the machine is still moving.",
+      "source": "/teaching-biology",
+      "why": "The crew can recover separated components or use the rig against a pursuing machine."
+    },
+    {
+      "idea": "A single-sign-on usher escorts the crew into a chain of linked practicals, where every completed task automatically enrolls them in the next.",
+      "source": "/teaching-anatomy/lms-integration",
+      "why": "A convenience becomes a procedural trap that rewards breaking the chain at its junction."
+    },
+    {
+      "idea": "A muscle-action model attaches cable tendons to furniture and contracts them in coordinated pairs, turning the room into an articulated limb.",
+      "source": "/librarians/overview",
+      "why": "The furniture telegraphs each motion through its attachment points."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "An uncorrupted lymphatic patrol identifies swarm fragments as intruders and ferries them to a sealed node, provided the crew clears its vessels.",
+      "source": "/learn/",
+      "why": "A body-defense system offers a concrete cleanup objective and a safe route."
+    },
+    {
+      "idea": "A portable AR lab guide can anchor a stable anatomical model in a room and expose which apparent obstacles are swarm projections.",
+      "source": "/ar",
+      "why": "Its original teaching purpose gives the crew a useful way to distinguish models from machinery."
+    },
+    {
+      "idea": "A surviving accessibility course renders the same anatomical landmark in several modes, helping the crew navigate when light, sound, or a display fails.",
+      "source": "/teaching-anatomy/courses",
+      "why": "Alternate representations remain useful under different environmental hazards."
+    },
+    {
+      "idea": "A reference model lets the crew peel back its own layers to reveal intact routes between bones, vessels, and nerves through a swarm-built anatomy maze.",
+      "source": "/anatomy-and-physiology-apps/vb-suite",
+      "why": "Exploration and dissection become tools for planning rather than just threats."
+    },
+    {
+      "idea": "A macrophage model still recognizes and engulfs stray machine fragments, though the crew must guide it around intact equipment.",
+      "source": "/learn/biology",
+      "why": "Its appetite is useful but demands careful positioning."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Visible Organism is a building-sized anatomy model assembled from thousands of gross and microscopic assets; its heart powers patrols, its nerves coordinate them, and its immune system defends the other systems.",
+      "source": "/anatomy-and-physiology-apps/",
+      "why": "Each organ is both a distinct encounter and a way to weaken the whole machine."
+    },
+    {
+      "idea": "The Perfect Course turns the entire complex into a self-grading curriculum, rebuilding failed labs until the crew demonstrates a way to interrupt its assessment loop.",
+      "source": "/teaching-anatomy/courseware",
+      "why": "A site-wide teaching system becomes a boss whose phases are lessons the crew can learn to subvert."
+    },
+    {
+      "idea": "The Scale Keeper joins plant cells, animal organs, chromosomes, and whole-body models into one rotating specimen; every rotation changes the scale of the battlefield.",
+      "source": "/learn/biology",
+      "why": "It expresses the site’s range from molecular biology to anatomy through shifting terrain and tactics."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A room-sized eye and ear lab has confused sight and balance: a rotating visual marker makes a bridge tilt. Stop the marker or cross by its rhythm.",
+      "source": "/manuals/ar-lab-activities",
+      "why": "A small sensory puzzle has two immediately visible solutions."
+    },
+    {
+      "idea": "Two stranded model cells are exchanging supplies across a membrane, but a swarm channel keeps pumping the supplies back. Help them block the pump.",
+      "source": "/blog/topic/lesson-plans",
+      "why": "A transport lesson becomes a compact rescue with a clear physical mechanism."
+    },
+    {
+      "idea": "A set of skeletal, cardiac, and smooth muscle models argues over how to open a heavy door; each pulls with a different rhythm. Coordinate their contractions.",
+      "source": "/learn/",
+      "why": "The three muscle types provide distinct timing cues for a cooperative encounter."
+    },
+    {
+      "idea": "A misplaced flashcard pairs a peripheral nerve with a spinal cross-section from another deck; matching the right structures restores a safe signal to a lift.",
+      "source": "/flashcard-decks",
+      "why": "A study exercise becomes a short repair puzzle."
+    },
+    {
+      "idea": "An abandoned lab contains a virtual pig and frog whose parts have been mixed by the swarm. Reassemble either model to learn which passage its original tour used.",
+      "source": "/tours",
+      "why": "Comparative dissection offers a choice and a navigational reward."
+    },
+    {
+      "idea": "A kidney-filter demonstration has caught the crew’s map among material marked for disposal. Divert the flow through filtration, reabsorption, and secretion to recover it.",
+      "source": "/learn/",
+      "why": "Three named stages create a sequence the crew can inspect and manipulate."
+    },
+    {
+      "idea": "A leaf model is gathering light for a photosynthesis display while a machine keeps moving it into shade. Redirect the light to grow a temporary bridge of model tissue.",
+      "source": "/learn/biology",
+      "why": "A biological process provides an improvised route through the space."
+    },
+    {
+      "idea": "A row of anatomy models points in contradictory directions because their anatomical planes have rotated. Align them to reveal a hidden passage.",
+      "source": "/blog/topic/anatomy-physiology",
+      "why": "Directional vocabulary becomes a spatial puzzle with observable feedback."
+    },
+    {
+      "idea": "A library’s moving muscle model is stuck mid-action, blocking a door. Release its attachments in the right order and it folds back into a useful demonstration.",
+      "source": "/librarians/overview",
+      "why": "The obstacle can be solved by observing how the model moves."
+    },
+    {
+      "idea": "A premade lab has restarted with the crew’s last alterations still in place. Retrieve a tool left there before the assessment mechanism resets the room.",
+      "source": "/blog/topic/technology-in-education",
+      "why": "A reused assignment creates a small deadline and a callback to an earlier visit."
+    },
+    {
+      "idea": "A 3D patient-education model is trying to show a damaged machine its own missing part. Find the corresponding physical part and the machine points out a safe exit.",
+      "source": "/practitioners",
+      "why": "An educational demonstration turns into an exchange with a potential helper."
+    },
+    {
+      "idea": "A circulation exhibit sends harmless marker beads around pulmonary and systemic loops; one carries a key, but the junction switches each time the heart model beats.",
+      "source": "/manuals/ar-lab-activities",
+      "why": "Following the two routes makes a timed retrieval challenge legible."
+    },
+    {
+      "idea": "A phylogenetic tree is growing branches around a doorway as it sorts a pile of model organisms. Move one misplaced specimen to free the branch.",
+      "source": "/tours",
+      "why": "The crew can solve the obstruction by comparing visible shared traits."
+    },
+    {
+      "idea": "A multilingual anatomy collection repeats the same landmark in several languages, but one translation points to a swarm decoy. Compare the models to find the actual structure.",
+      "source": "/fr/learn/",
+      "why": "The site’s translated learning material gives the crew multiple clues to cross-check."
+    },
+    {
+      "idea": "A lab manual’s body-system models have lost their connecting vessels. Reconnect a short route so an allied lymphatic patrol can pass through.",
+      "source": "/manuals/vbsuite-lab-manuals",
+      "why": "A straightforward construction task can change later movement through the area."
+    }
+  ]
+}

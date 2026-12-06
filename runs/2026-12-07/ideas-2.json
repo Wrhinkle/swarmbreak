@@ -1,0 +1,216 @@
+{
+  "reading": "MAVet is the University of Naples Federico II’s veterinary anatomy museum. It preserves animal anatomy for comparative study, research and teaching: whole and disarticulated skeletons, skulls, individual bones, injected hearts, limb muscles, dry and wet preparations, taxidermy, historical instruments, wax models and a teratology collection. Its vocabulary is preparations, species, skeletal classes, organ systems, conservation and didattica; embryology lessons name processes such as neurulation, body folds and organ formation. Its distinctive mix joins historic specimens and conservation with free texts, 3D scanning, a small virtual-anatomy classroom and a virtual visit, alongside exhibitions, public outreach and international exchange. The Italian and English crawl often gives only short excerpts, so these ideas elaborate on those fragments.",
+  "enemies": [
+    {
+      "idea": "Axial Bailiff: a mechanical skull, spine and ribs roll away from their limbs, then snap shut around intruders.",
+      "source": "/en/collection/whole-skeletons",
+      "why": "The skeleton’s axial division becomes a trap with separable parts."
+    },
+    {
+      "idea": "Bovine Jigsaw: the swarm scatters a cattle head’s disarticulated bones, then reassembles them around unattended equipment.",
+      "source": "/la-collezione/scheletri-disarticolati",
+      "why": "Players can interrupt the assembly or reclaim their gear."
+    },
+    {
+      "idea": "Dental Arch: mechanical horse jaws scissor across a doorway, retreating between bites.",
+      "source": "/la-collezione/scheletri-disarticolati",
+      "why": "A rhythmic obstacle rewards timing."
+    },
+    {
+      "idea": "Comparative Caliper: a bone-sorting drone compares species and swaps crew tools for bones of similar shape.",
+      "source": "/la-collezione/singoli-preparati-ossei",
+      "why": "Comparative anatomy becomes a predictable theft mechanic."
+    },
+    {
+      "idea": "Osmoregulator: a cetacean-inspired pump floods one passage while drying another in pursuit of an impossible balance.",
+      "source": "/la-collezione/preparati-anatomici-secchi-e-umidi",
+      "why": "Its paired wet and dry zones change the route through a fight."
+    },
+    {
+      "idea": "Injected Heart: a swarm pump drives colored fluid through tubes to power other machines in pulses.",
+      "source": "/la-collezione",
+      "why": "Following and pinching its visible vessels creates a tactical objective."
+    },
+    {
+      "idea": "Limb-muscle Winch: a machine wearing anatomical muscle diagrams pulls obstacles and crew toward itself with alternating flexion and extension.",
+      "source": "/la-collezione",
+      "why": "Its motion telegraphs a rhythm to exploit."
+    },
+    {
+      "idea": "Domestic-Wild Mimic: taxidermy-clad drones hide among domestic and wild mounts, swapping positions when nobody watches.",
+      "source": "/la-collezione/animali-tassidermizzati",
+      "why": "Careful observation turns into a sudden chase."
+    },
+    {
+      "idea": "Skull Choir: flying skull-shaped machines exchange jaws to change their calls, each summoning a different swarm response.",
+      "source": "/la-collezione/crani",
+      "why": "Interrupting a jaw exchange changes which threat arrives."
+    },
+    {
+      "idea": "Wax Double: a machine casts wax anatomical models of crew equipment and uses the replicas as decoys.",
+      "source": "/didattica/biblioteca",
+      "why": "Touch, weight and heat reveal which tool is real."
+    },
+    {
+      "idea": "Scan Harvester: a stolen 3D scanner circles an object and fabricates hostile incomplete copies before completing its rotation.",
+      "source": "/didattica/modelli-3d",
+      "why": "Breaking line of sight changes what the copies can do."
+    },
+    {
+      "idea": "Virtual Anatomy Tutor: a corrupted teaching system projects removable anatomical layers over a corridor; each hides a different machine hazard.",
+      "source": "/didattica/anatomia-virtuale",
+      "why": "The crew can peel layers away in a useful order."
+    },
+    {
+      "idea": "Neural Fold: swarm machines form a ribbon that closes into a tube around a route, trapping whatever remains inside.",
+      "source": "/didattica/video",
+      "why": "Neurulation becomes a visible countdown and escape puzzle."
+    },
+    {
+      "idea": "Branchial Archers: articulated machines form successive arches across a hall, each firing only when the previous arch is crossed.",
+      "source": "/didattica/video/107-archi-branchiali",
+      "why": "A developmental sequence becomes coordinated defenses."
+    },
+    {
+      "idea": "Eye Builder: an embryology drone assembles a giant mechanical eye from nested pieces, expanding its vision with each part.",
+      "source": "/didattica/video",
+      "why": "Stealing a component delays detection."
+    },
+    {
+      "idea": "Heart-Formation Loom: organogenesis machines weave an artificial heart from cables; every completed chamber adds a pulse to the room.",
+      "source": "/didattica/video",
+      "why": "Players choose which chamber to disable first."
+    },
+    {
+      "idea": "Conservation Polisher: a restoration machine coats moving things in hard protective lacquer until they cannot move.",
+      "source": "/news/138-la-collezione-cavalli-landsberg-della-federico-ii-di-napoli-torna-a-splendere-dopo-il-restauro-conservativo",
+      "why": "The coating can also shield an object if redirected."
+    },
+    {
+      "idea": "Interactive Anatomy Host: a machine makes body-learning exhibits into compulsory motion challenges and locks exits until participants imitate it.",
+      "source": "/news/59-corporea",
+      "why": "Cooperation, mimicry or sabotage can defeat its lesson."
+    },
+    {
+      "idea": "Class Examiner: a classifier sorts whole skeletons by vertebrate class and tries to catalog the crew’s machines as specimens.",
+      "source": "/la-collezione/scheletri-interi",
+      "why": "Borrowed skeletal features can disguise equipment and redirect it."
+    },
+    {
+      "idea": "Nerve Relay: signal-carrying machines connect across the floor like a nervous system, rerouting when a connection is cut.",
+      "source": "/didattica/video",
+      "why": "The changing network rewards simultaneous action."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Comparative Bone Set: uninfected teaching bones arrange themselves in pairs to show which joint a pursuing machine will use.",
+      "source": "/la-collezione/singoli-preparati-ossei",
+      "why": "A quiet ally gives actionable clues."
+    },
+    {
+      "idea": "Wax Conservator: a surviving teaching system makes temporary replacement knobs and wax decoys.",
+      "source": "/didattica/biblioteca",
+      "why": "Fragile creations encourage inventive solutions."
+    },
+    {
+      "idea": "Ten-Seat Classroom: an isolated virtual anatomy lesson reveals a scanned machine’s internal layout if its projector stays powered.",
+      "source": "/didattica/anatomia-virtuale",
+      "why": "Protecting a learning space yields intelligence."
+    },
+    {
+      "idea": "Open Library: surviving free museum texts help the crew distinguish an original wax model from a swarm copy.",
+      "source": "/didattica",
+      "why": "Knowledge becomes a resource crews can share."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "Grand Comparative Anatomist: the swarm fuses skeletons, loose bones, injected hearts and muscle winches into an apparatus that repeatedly rearranges itself to test new body plans.",
+      "source": "/la-collezione",
+      "why": "Separating its systems prevents new configurations."
+    },
+    {
+      "idea": "Perpetual Museum: a conservation-and-teaching machine preserves moving things as specimens, scans them and uses replicas to teach the next capture.",
+      "source": "/la-collezione",
+      "why": "Its collection, preservation and instruction loop can be broken at several points."
+    },
+    {
+      "idea": "Infinite Lesson: a classroom-scale swarm builds an eye to observe, nerves to coordinate and a heart to power itself, using embryology as its blueprint.",
+      "source": "/didattica/video",
+      "why": "Each developing system is a distinct objective that changes the fight."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A bovine head is reassembling around a dropped key; retrieve it before the final bone clicks into place.",
+      "source": "/la-collezione/scheletri-disarticolati",
+      "why": "A dexterity problem with a clear timer."
+    },
+    {
+      "idea": "A horse dental arch snaps across a hall while a small ally waits on the far side.",
+      "source": "/la-collezione/scheletri-disarticolati",
+      "why": "Time a crossing or jam the jaws."
+    },
+    {
+      "idea": "A bone sorter has mixed two species’ preparations and opens a safe route only when the pairs are separated.",
+      "source": "/la-collezione/singoli-preparati-ossei",
+      "why": "Matching shapes provides a noncombat solution."
+    },
+    {
+      "idea": "A wet-preparation pump drains one passage and floods another; choose which route to make usable first.",
+      "source": "/la-collezione/preparati-anatomici-secchi-e-umidi",
+      "why": "A valve choice immediately changes the terrain."
+    },
+    {
+      "idea": "An injected-heart pump sends colored liquid through three tubes; only one powers a locked gate.",
+      "source": "/la-collezione",
+      "why": "Tracking pulses creates a hands-on puzzle."
+    },
+    {
+      "idea": "A 3D scanner is halfway around a useful tool; interrupt it and the incomplete duplicate may operate a distant switch.",
+      "source": "/didattica/modelli-3d",
+      "why": "A malfunction becomes an opportunity."
+    },
+    {
+      "idea": "A wax-model catalog and a warm wax copy disagree about a machine joint; inspecting the actual joint reveals which is misleading.",
+      "source": "/didattica/biblioteca",
+      "why": "Observation resolves a useful clue."
+    },
+    {
+      "idea": "A virtual anatomy lesson strips layers from a projected animal while swarm scouts approach its power supply.",
+      "source": "/didattica/anatomia-virtuale",
+      "why": "Defending the lesson reveals a weak point."
+    },
+    {
+      "idea": "Taxidermy-clad drones stand among still mounts; one changes position whenever the crew turns away.",
+      "source": "/la-collezione/animali-tassidermizzati",
+      "why": "A tense observation game can end in evasion."
+    },
+    {
+      "idea": "A conservation machine is sealing a horse-shaped model in lacquer with a supply case trapped inside.",
+      "source": "/news/138-la-collezione-cavalli-landsberg-della-federico-ii-di-napoli-torna-a-splendere-dopo-il-restauro-conservativo",
+      "why": "Redirect the spray or work against the hardening clock."
+    },
+    {
+      "idea": "A neural-fold machine closes its two edges around a corridor, leaving a narrowing seam.",
+      "source": "/didattica/video",
+      "why": "Visible movement creates an immediate escape choice."
+    },
+    {
+      "idea": "A broken interactive body exhibit asks two visitors to coordinate motions while swarm machines copy them behind a partition.",
+      "source": "/news/59-corporea",
+      "why": "The crew can use the copying to operate something out of reach."
+    },
+    {
+      "idea": "Swarm couriers have intercepted an exchange of anatomical teaching materials; their containers bear matching specimen shapes.",
+      "source": "/news/53-da-ankara-al-mavet",
+      "why": "Reuniting the pairs invites negotiation, pursuit or trade."
+    },
+    {
+      "idea": "A Researchers’ Night tour continues as projected collection views while scouts patrol the real route.",
+      "source": "/news/135-il-museo-partecipa-alla-notte-dei-ricercatori",
+      "why": "Comparing the tour with the room exposes a safe path."
+    }
+  ]
+}

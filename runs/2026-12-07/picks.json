@@ -1,0 +1,45 @@
+{
+  "thread": "Build a body from the inside out: begin with the bones that give it shape, add the muscles that set it moving, and follow the nerves and senses that connect it to the world. The swarm can become a grasping primate hand, a contracting muscle, or a signal traveling from an ear to a brain.",
+  "candidates": [
+    {
+      "name": "eSkeletons",
+      "url": "https://www.eskeletons.org/",
+      "why": "Compare primate skulls, hands, feet, and other bones across baboons, lemurs, gibbons, and their relatives; each skeleton offers a different set of shapes for the swarm."
+    },
+    {
+      "name": "Visible Body Learn",
+      "url": "https://www.visiblebody.com/learn/",
+      "why": "Explore muscles, joints, bones, and the systems that keep a body moving, with detailed illustrated lessons on the parts and their jobs."
+    },
+    {
+      "name": "Neuroscience for Kids",
+      "url": "https://faculty.washington.edu/chudler/neurok.html",
+      "why": "Neurons, brains, reflexes, eyes, ears, and animal senses turn the body's wiring and perceptions into lively creatures and experiments."
+    },
+    {
+      "name": "Museum of Veterinary Anatomy, Federico II",
+      "url": "https://mavet.org/en/",
+      "why": "Whole animal skeletons, skulls, individual bones, preserved preparations, and anatomical models offer a cabinet of body parts in many forms."
+    },
+    {
+      "name": "AskNature",
+      "url": "https://asknature.org/",
+      "why": "Biological strategies show how living bodies grip, move, sense, and protect themselves, with adaptations that can become inventive creatures."
+    },
+    {
+      "name": "Animal Diversity Web",
+      "url": "https://animaldiversity.org/",
+      "why": "University species accounts describe body structures, locomotion, senses, and behavior across a huge range of animals."
+    },
+    {
+      "name": "Oxford University Museum of Natural History",
+      "url": "https://oumnh.web.ox.ac.uk/",
+      "why": "Its skeleton parade and collections compare skulls, teeth, limbs, horns, and other adaptations across the animal kingdom."
+    },
+    {
+      "name": "Muséum national d'Histoire naturelle",
+      "url": "https://www.mnhn.fr/en",
+      "why": "Comparative anatomy collections bring together skeletons, organs, and specimens that reveal how animal bodies vary with their ways of life."
+    }
+  ]
+}

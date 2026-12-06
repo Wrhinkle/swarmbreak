@@ -1,0 +1,290 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [
+          [
+            "cell-bud"
+          ],
+          [
+            "channel-pump"
+          ],
+          [
+            "hormone-runner"
+          ],
+          [
+            "cell-bud",
+            "channel-pump"
+          ],
+          [
+            "hormone-runner",
+            "channel-pump"
+          ]
+        ],
+        "mid": [
+          [
+            "grader"
+          ],
+          [
+            "skin-sentinel",
+            "cell-bud"
+          ],
+          [
+            "joint-mechanic",
+            "hormone-runner"
+          ],
+          [
+            "islet-mender",
+            "channel-pump"
+          ],
+          [
+            "slice-cutter",
+            "cell-bud"
+          ]
+        ],
+        "late": [
+          [
+            "islet-mender",
+            "slice-cutter"
+          ],
+          [
+            "joint-mechanic",
+            "grader"
+          ],
+          [
+            "skin-sentinel",
+            "slice-cutter"
+          ],
+          [
+            "grader",
+            "channel-pump",
+            "cell-bud"
+          ],
+          [
+            "islet-mender",
+            "skin-sentinel",
+            "hormone-runner"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "skull-cage",
+          "reward": "anchor-guide"
+        },
+        {
+          "id": "muscle-winch",
+          "reward": "lymph-patrol"
+        },
+        {
+          "id": "course-correlator",
+          "reward": "anchor-guide"
+        },
+        {
+          "id": "muscle-winch",
+          "reward": "lymph-patrol"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "finish",
+        "patch",
+        "cover",
+        "jam",
+        "strike+"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "bone-sorter"
+          ],
+          [
+            "dental-arch"
+          ],
+          [
+            "wax-double"
+          ],
+          [
+            "bone-sorter",
+            "dental-arch"
+          ],
+          [
+            "wax-double",
+            "dental-arch"
+          ]
+        ],
+        "mid": [
+          [
+            "injected-heart"
+          ],
+          [
+            "skull-choir",
+            "bone-sorter"
+          ],
+          [
+            "nerve-relay",
+            "dental-arch"
+          ],
+          [
+            "conservation-polisher",
+            "wax-double"
+          ],
+          [
+            "axial-bailiff",
+            "bone-sorter"
+          ]
+        ],
+        "late": [
+          [
+            "injected-heart",
+            "dental-arch"
+          ],
+          [
+            "conservation-polisher",
+            "skull-choir"
+          ],
+          [
+            "nerve-relay",
+            "axial-bailiff"
+          ],
+          [
+            "conservation-polisher",
+            "bone-sorter",
+            "dental-arch"
+          ],
+          [
+            "injected-heart",
+            "nerve-relay",
+            "wax-double"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "scan-harvester",
+          "reward": "wax-conservator"
+        },
+        {
+          "id": "neural-fold",
+          "reward": "bone-pair"
+        },
+        {
+          "id": "limb-winch",
+          "reward": "wax-conservator"
+        },
+        {
+          "id": "neural-fold",
+          "reward": "bone-pair"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "finish",
+        "patch+",
+        "brace",
+        "jam",
+        "charge"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "remora-hitchhiker"
+          ],
+          [
+            "burr-train"
+          ],
+          [
+            "solar-facet"
+          ],
+          [
+            "remora-hitchhiker",
+            "solar-facet"
+          ],
+          [
+            "burr-train",
+            "solar-facet"
+          ]
+        ],
+        "mid": [
+          [
+            "quorum-silencer",
+            "remora-hitchhiker"
+          ],
+          [
+            "route-pruner"
+          ],
+          [
+            "leaf-rebuilder",
+            "solar-facet"
+          ],
+          [
+            "crackskin-reservoir",
+            "burr-train"
+          ],
+          [
+            "gravity-centipede",
+            "remora-hitchhiker"
+          ]
+        ],
+        "late": [
+          [
+            "leaf-rebuilder",
+            "gravity-centipede"
+          ],
+          [
+            "crackskin-reservoir",
+            "route-pruner"
+          ],
+          [
+            "crackskin-reservoir",
+            "gravity-centipede"
+          ],
+          [
+            "crackskin-reservoir",
+            "remora-hitchhiker",
+            "solar-facet"
+          ],
+          [
+            "route-pruner",
+            "quorum-silencer",
+            "burr-train"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "touch-choir",
+          "reward": "quiet-listener"
+        },
+        {
+          "id": "glasshouse-colony",
+          "reward": "gentle-arm"
+        },
+        {
+          "id": "invitation-architect",
+          "reward": "quiet-listener"
+        },
+        {
+          "id": "invitation-architect",
+          "reward": "gentle-arm"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "finish",
+        "triage",
+        "cover",
+        "purge",
+        "jam",
+        "patch+"
+      ]
+    }
+  ]
+}

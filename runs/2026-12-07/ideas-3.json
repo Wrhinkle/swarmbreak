@@ -1,0 +1,231 @@
+{
+  "reading": "AskNature, an initiative of the nonprofit Biomimicry Institute, is a field guide and learning community for solving human problems by studying how living systems work. It connects biological strategies to real innovations, curated collections, research references, and teaching resources from early childhood through high school, including hand-translated Spanish material. Its vocabulary is functional: capture, attach, sense, transform, regulate, build, decompose, and regenerate; nature is model, measure, and mentor. The site cares about scientific grounding, ecological ethics, reconnection, and practical solutions that support living systems. Its distinctive pleasure is the leap from a precise mechanism—an anemone disrupting a chemical conversation or a remora releasing its grip—to an unexpected design, and then outward to whole interdependent habitats. The swarm can mimic that leap while losing the listening, restraint, and reciprocity that make it meaningful.",
+  "enemies": [
+    {
+      "idea": "Invitation Architect: a feijoa-flower machine reshapes petals into corridors that position visitors precisely for capture, rewarding anyone who approaches from the wrong angle with a changing maze.",
+      "source": "/strategy/shape-the-invitation-to-guide-the-visitor/",
+      "why": "A trap based on the geometry of an invitation gives observant crews a route through it."
+    },
+    {
+      "idea": "Flavonoid Herald: a bright feijoa-inspired drone switches pigments between a welcoming pollinator beacon and a pest-defense alarm, turning the same color display into bait and armor.",
+      "source": "/strategy/colourful-compounds-aid-pollination-pest-resistance-and-immune-response/",
+      "why": "Players must learn when a beautiful signal means welcome and when it means danger."
+    },
+    {
+      "idea": "Shipworm Borer: a submarine machine chews wooden supports and feeds the scrap into its own engine, leaving sound-looking piers hollow from within.",
+      "source": "/strategy/digesting-wood-to-transform-it-into-energy-in-the-sea/",
+      "why": "Its food is also the terrain the crew needs to cross."
+    },
+    {
+      "idea": "Quorum Silencer: an anemone-inspired patrol sprays imitation signaling peptides that break up friendly machine coordination, then picks off isolated defenders.",
+      "source": "/innovation/non-toxic-biofilm-prevention-inspired-by-sea-anemones/",
+      "why": "Interrupting communication creates a rescue problem instead of a simple damage race."
+    },
+    {
+      "idea": "Sunlit Purifier: a photocatalyst engine treats every colored object in its water channel as contamination, stripping camouflage and revealing crews to the swarm whenever sunlight reaches it.",
+      "source": "/innovation/light-driven-water-treatment-inspired-by-photosynthesis/",
+      "why": "Light and water become tools to redirect or block the enemy."
+    },
+    {
+      "idea": "Route Pruner: a slime-mold planning engine grows paths toward moving targets and retracts routes it deems inefficient, cutting off escapes while making its own network vulnerable to decoys.",
+      "source": "/innovation/resilient-urban-network-design-engine-inspired-by-slime-molds/",
+      "why": "The crew can manipulate the network by changing what looks worth connecting."
+    },
+    {
+      "idea": "Gravity Centipede: segments move in a timed wave down an old shaft, hoisting massive weights and dropping them in sequence to shake intruders from ledges.",
+      "source": "/innovation/underground-gravity-energy-storage-system-inspired-by-metachronal-wave-locomotion/",
+      "why": "Reading the wave gives a rhythm for crossing the shaft."
+    },
+    {
+      "idea": "Remora Hitchhiker: a small disc machine grips the underside of a vehicle underwater, detaches at an obstacle, and reattaches to whichever hull offers the next ride.",
+      "source": "/innovation/waterproof-adhesive-disc-inspired-by-remora-fish/",
+      "why": "The crew can dislodge it, but its ability to release makes the chase mobile."
+    },
+    {
+      "idea": "Texture Ambusher: an octopus-skin machine raises programmable ridges to match nearby rocks, then turns the same surface into gripping barbs when stepped on.",
+      "source": "/innovation/programmable-stretchable-surfaces-inspired-by-octopuses/",
+      "why": "Camouflage becomes a physical puzzle that can be detected by touch or motion."
+    },
+    {
+      "idea": "Touch Choir: artificial-skin sentries share pressure and temperature readings through a wall; touching one patch wakes sentries across the room.",
+      "source": "/innovation/multimodal-artificial-skin-inspired-by-human-skin/",
+      "why": "A space-wide sense organ makes timing and insulation useful."
+    },
+    {
+      "idea": "Solar Facet: an insect-eye-inspired solar machine uses a tough, low-reflection shell to harvest light while its many facets watch for movement.",
+      "source": "/innovation/durable-solar-cells-inspired-by-insect-eyes/",
+      "why": "Its power source and surveillance share an exposed weakness: shade."
+    },
+    {
+      "idea": "False Carrion Bloom: a mechanical Hydnora emits decay scent to lure scavenger drones into a fleshy-looking trap, then uses their parts to build more lures.",
+      "source": "/strategy/emitting-chemical-decay-odor-attracts-prey-to-fleshy-trap/",
+      "why": "Following a smell can lead to either salvage or a layered ambush."
+    },
+    {
+      "idea": "Crackskin Reservoir: a heavy machine stores water in channels across its elephant-inspired armor and sheds heat while it chases; dry its cracks and it must retreat to cool.",
+      "source": "/strategy/cracking-skin-retains-moisture-and-regulates-temperature/",
+      "why": "A cooling mechanism turns water control into a nonviolent way past."
+    },
+    {
+      "idea": "Counterfeit Flower: a beetle-like infiltrator broadcasts a flower scent to recruit pollinator drones as unwitting transport into defended gardens.",
+      "source": "/strategy/the-scented-lure-of-chemical-mimicry/",
+      "why": "The apparent helpers are carriers, so the crew must separate the mimic from its ride."
+    },
+    {
+      "idea": "Burr Train: hooked seed machines latch onto clothing and packs, collecting into a rattling train that marks a crew’s route and spreads more hooks wherever it brushes.",
+      "source": "/resource/hooked-on-you/",
+      "why": "A tiny hitchhiker can become a trail of evidence unless discovered early."
+    },
+    {
+      "idea": "Lotus Washer: a rolling cleanup machine coats floors in water-repellent texture; droplets collect loose supplies and roll them straight into its intake.",
+      "source": "/resource/keeping-it-clean/",
+      "why": "A cleaning mechanism rearranges the battlefield and can be redirected with barriers."
+    },
+    {
+      "idea": "Undertaker Beetle: a burial machine masks the scent of its hidden salvage caches and coats them with antimicrobial secretions, making ordinary scent tracking unreliable.",
+      "source": "/strategy/the-antimicrobial-odor-masking-secretions-of-underground-undertakers/",
+      "why": "The missing smell is itself a clue to the hidden cache."
+    },
+    {
+      "idea": "Rebuilder: a feijoa-extract-inspired repair machine produces a fast burst of replacement cells, then stops; the swarm restarts the burst repeatedly by moving it between damaged shells.",
+      "source": "/strategy/rapid-limited-cell-growth-from-feijoa-leaf-extract/",
+      "why": "Its limited growth creates a window between repairs for a crew to intervene."
+    },
+    {
+      "idea": "Glass-house Colony: diatom-inspired machines assemble strong transparent shells around a water source, filtering supplies for the swarm while keeping their workers visible inside.",
+      "source": "/collection/microbes/",
+      "why": "A visible but inaccessible workforce invites a clever infiltration."
+    },
+    {
+      "idea": "Seed Mortar: a fynbos-inspired patrol stores pressure in fruitlike pods and ejects adhesive machine seeds when disturbed.",
+      "source": "/collection/wind-fire-and-fynbos-bioregion/",
+      "why": "The crew can trigger the pods from a distance or use them to reach a high place."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Quiet Listener: a surviving observer follows the practice of asking, listening, and giving thanks; it will identify a machine’s mechanism after the crew gives it a safe moment to watch.",
+      "source": "/about/",
+      "why": "Observation earns a useful clue and embodies the site’s ethic."
+    },
+    {
+      "idea": "Gentle Arm: a flexible trunk-inspired robot shelters fragile objects in its grip and can carefully extract a trapped companion from a tight space.",
+      "source": "/resource/a-gentler-robot-2/",
+      "why": "A tool designed for delicacy solves problems force would worsen."
+    },
+    {
+      "idea": "Bilingual Field Guide: a survivor carries paired English and Spanish strategy cards and helps different groups share discoveries about the same mechanism.",
+      "source": "/resource/introducing-biomimicry-in-spanish/",
+      "why": "Knowledge can travel between separated groups and open a cooperative solution."
+    },
+    {
+      "idea": "Burrow Keeper: a tortoise-inspired defender maintains a fire-resistant refuge for living creatures and crews, but needs help clearing its entrance.",
+      "source": "/biological-strategies/",
+      "why": "A safe haven has a concrete need and protects more than the players."
+    },
+    {
+      "idea": "Water Lantern: a photosynthesis-inspired treatment unit still cleans a small supply of water when exposed to sunlight; defenders can move mirrors to keep it working.",
+      "source": "/innovation/light-driven-water-treatment-inspired-by-photosynthesis/",
+      "why": "Protecting a useful process creates a goal beyond defeating enemies."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Function Engine: the swarm’s central strategist takes any problem as permission to optimize one function without limit. It grows slime-mold routes, deploys adhesive hitchhikers, and reroutes around obstacles; its defenses weaken when crews present competing needs it cannot reduce to one objective.",
+      "source": "/innovations/",
+      "why": "A site-wide habit of translating biological function into inventions becomes a multi-stage opponent with exploitable tradeoffs."
+    },
+    {
+      "idea": "The Severed Circle: an enormous machine decomposes anything it calls obsolete and rebuilds it as swarm infrastructure, but never returns resources to living communities. Crews can interrupt its intake and divert material to regrowing habitats, shrinking its supply of replacement parts.",
+      "source": "/collection/how-nature-breaks-down-the-old-and-builds-up-the-new/",
+      "why": "The whole cycle of breakdown and renewal becomes a boss whose defeat requires restoring the missing half."
+    },
+    {
+      "idea": "The Answer Without Listening: a vast storyteller machine instantly turns every question into a single aggressive design prescription, combining borrowed mechanisms into new bodies. Crews expose its blind spots by bringing it conflicting observations and reliable sources from the field.",
+      "source": "/asknature-chat/",
+      "why": "The site’s bridge between questions, mechanisms, and sources becomes an encounter about recovering curiosity."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A stranded crew finds a tundra shelter whose fur-like rim holds a pocket of warmer air; a patrol is tugging fibers away to insulate itself.",
+      "source": "/collection/wild-ideas-the-biomimicry-of-the-arctic-tundra/",
+      "why": "A small repair preserves a refuge and offers a visible demonstration of boundary layers."
+    },
+    {
+      "idea": "A house of compacted mud is shaking: a builder’s rhythmic tapping is strengthening its walls, but a passing swarm has mistaken the vibration for a challenge.",
+      "source": "/collection/how-does-nature-build-a-home/",
+      "why": "The crew must distinguish constructive tapping from an attack before intervening."
+    },
+    {
+      "idea": "A buoyancy-shell courier is trapped between rising and sinking chambers; adjust the balance and it can carry a message across a flooded passage.",
+      "source": "/collection/navigating-deeper-into-nature/",
+      "why": "A physical balancing problem pays off with a new route."
+    },
+    {
+      "idea": "An underground microbe-inspired network is distributing a scarce resource to two gardens; a broken branch sends everything to one. Repair or reroute it before either garden dries.",
+      "source": "/collection/microbes/",
+      "why": "The network makes distribution and interdependence visible."
+    },
+    {
+      "idea": "A pile of discarded fibers is being dismantled by different decomposer machines; one missing specialist leaves the whole cycle jammed, and replacement material is accumulating nearby.",
+      "source": "/collection/how-nature-breaks-down-the-old-and-builds-up-the-new/",
+      "why": "A crew can restore a cooperative process by finding the missing function."
+    },
+    {
+      "idea": "A false flower and a real one attract the same pollinator drones; observe which scent source moves before deciding which to follow.",
+      "source": "/strategy/the-scented-lure-of-chemical-mimicry/",
+      "why": "Careful observation prevents an avoidable chase."
+    },
+    {
+      "idea": "A collection of hooked seed machines has fastened two supply bags together and is spreading with every tug. Unhook them slowly or carry the joined load to a safe clearing.",
+      "source": "/resource/hooked-on-you/",
+      "why": "A mundane fastening strategy creates a tactile, low-stakes dilemma."
+    },
+    {
+      "idea": "After rain, lotus-textured ramps send droplets and loose tools rolling into a drain. A crew can build a catch basin before the next shower.",
+      "source": "/resource/keeping-it-clean/",
+      "why": "The same water-repellent surface is both hazard and useful transport."
+    },
+    {
+      "idea": "A solar-cell scout has stopped in the shade beneath debris; freeing it exposes its insect-eye facets to sunlight and wakes it, but the debris also blocks a needed route.",
+      "source": "/innovation/durable-solar-cells-inspired-by-insect-eyes/",
+      "why": "The crew must plan around the consequence of clearing the path."
+    },
+    {
+      "idea": "A slime-mold route engine is growing two bridges to a food store. Move a decoy cache and it will redirect one bridge, possibly opening a route for the crew.",
+      "source": "/innovation/resilient-urban-network-design-engine-inspired-by-slime-molds/",
+      "why": "The crew can solve navigation by influencing what the network values."
+    },
+    {
+      "idea": "A repair arm tries to retrieve a fragile seed vessel from a thorny gap but its reach is too short; the crew can brace its flexible trunk while it works.",
+      "source": "/resource/a-gentler-robot-2/",
+      "why": "Cooperation with an ally makes delicacy the interesting constraint."
+    },
+    {
+      "idea": "A gravity-storage shaft pulses with descending segments. A loose weight threatens a lower work platform unless the crew interrupts the sequence at the right moment.",
+      "source": "/innovation/underground-gravity-energy-storage-system-inspired-by-metachronal-wave-locomotion/",
+      "why": "A readable wave creates a timed rescue."
+    },
+    {
+      "idea": "A patch of armored crackskin has collected the last rainwater in a dry corridor. Its owner is overheating; share water or wait for it to move away and recover the trapped supplies.",
+      "source": "/strategy/cracking-skin-retains-moisture-and-regulates-temperature/",
+      "why": "The same resource can cool a pursuer or unlock a safer passage."
+    },
+    {
+      "idea": "A pressure-fruit pod is wedged in a gate. If it bursts, its seeds will jam the hinges; a crew can move it into an open patch before it releases.",
+      "source": "/collection/wind-fire-and-fynbos-bioregion/",
+      "why": "A natural dispersal mechanism becomes a compact environmental puzzle."
+    },
+    {
+      "idea": "Two field groups have matching strategy cards in different languages but think they describe different solutions. Reuniting the pairs reveals how to repair a shared water collector.",
+      "source": "/resource/introducing-biomimicry-in-spanish/",
+      "why": "Translation and shared observation unlock a practical repair."
+    },
+    {
+      "idea": "A grade-school nature journal has sketches of a route before the swarm reshaped it; comparing the drawings with present landmarks reveals a safe way through.",
+      "source": "/resource/introducing-biomimicry-in-ms/",
+      "why": "Observation becomes a navigational tool and makes the learning material useful in the world."
+    }
+  ]
+}

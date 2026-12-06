@@ -1,0 +1,1142 @@
+{
+ "title": "A Body for the Signal",
+ "swarm": {
+  "name": "The Assembly",
+  "blurb": "A swarm of scavenged models and machines builds bodies from borrowed designs. It treats anything that resists as a part to be fitted."
+ },
+ "arc": "The Assembly first appears to be building a body for itself from anatomy models. At the museum, its efforts to preserve a failing signal reveal a different purpose: it is trying to keep a damaged warning alive, not simply make itself stronger. The warning came from a refuge whose water network is failing. At the final site the swarm has learned to optimize the network by seizing every resource, including the refuge itself. The crew breaks its central engine and restores a route for the warning and water, leaving the refuge to distribute its own supplies.",
+ "acts": [
+  {
+   "theme": "Anatomy in motion",
+   "story": {
+    "intro": "The Assembly is fitting anatomy models together. Wren finds a pulse in a frame with no heart. Ox holds the door while Kestrel follows the cables.",
+    "chapters": [
+     {
+      "title": "A Frame",
+      "text": "The machines collect bones and lock them into frames. Ox tests their joints with his shield. They seem to be building something that can stand."
+     },
+     {
+      "title": "A Pull",
+      "text": "Cable muscles tug the frames into motion. Wren notices that their pulses arrive in the same uneven rhythm. Kestrel finds a seam in the machinery and pulls."
+     },
+     {
+      "title": "A Pulse",
+      "text": "Signals pass between the models faster than the frames can move. The Assembly keeps rebuilding a single pulsing circuit. The crew expects to find the body it powers."
+     }
+    ],
+    "bossIntro": "A vast model rises around the pulsing circuit. Its arms sweep while its shell closes over the signal. Ox sets his shield. Kestrel looks for the opening.",
+    "outro": "The model falls apart. Its circuit sends the same broken pulse toward a collection of animal specimens. Wren packs a loose connector. The crew follows."
+   },
+   "creatures": [
+    {
+     "id": "cell-bud",
+     "name": "Cell Bud",
+     "tier": "easy",
+     "bodyPlan": "blob",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/learn/biology",
+     "blurb": "A dividing model crowds the crew with smaller bodies.",
+     "look": "A pale mint sphere with a pinched waist, two glassy nuclei, and short jointed feet."
+    },
+    {
+     "id": "channel-pump",
+     "name": "Channel Pump",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/blog/topic/lesson-plans",
+     "blurb": "A membrane pump shields itself before pushing intruders back.",
+     "look": "A blue oval membrane on four stubby legs, with a silver tube through its center."
+    },
+    {
+     "id": "hormone-runner",
+     "name": "Hormone Runner",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/learn/",
+     "blurb": "A messenger calls more swarm units to carry the pulse.",
+     "look": "A small amber capsule with two brass wings and a coiled wire tail."
+    },
+    {
+     "id": "grader",
+     "name": "Auto-Grader",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/teaching-anatomy/courseware",
+     "blurb": "It calls a new model whenever it judges a movement wrong. Rush it before the room fills.",
+     "look": "A square ivory frame on a wheeled base, with a hinged pointer and a tray of jointed figures."
+    },
+    {
+     "id": "skin-sentinel",
+     "name": "Skin Sentinel",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/videos",
+     "blurb": "A touch sensor interrupts the crew with bursts of false alarm.",
+     "look": "A tan padded dome on three black legs, with branching copper wires and a round pressure pad."
+    },
+    {
+     "id": "joint-mechanic",
+     "name": "Joint Mechanic",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/blog/topic/pathology",
+     "blurb": "It braces damaged models with stiff replacement hinges.",
+     "look": "A squat steel mechanic with clamp hands, a rack of silver hinges, and a round white head."
+    },
+    {
+     "id": "islet-mender",
+     "name": "Islet Mender",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/flashcard-decks",
+     "blurb": "This gland model patches its neighbors. Take it down before its repairs add up.",
+     "look": "A cluster of cream beads around a teal central sac, carried on thin bronze legs."
+    },
+    {
+     "id": "slice-cutter",
+     "name": "Slice Cutter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/blog/topic/anatomy-physiology",
+     "blurb": "Its broad blade cuts across the crew when they bunch together.",
+     "look": "A flat gray disc with a narrow rotating blade and two long articulated handles."
+    },
+    {
+     "id": "skull-cage",
+     "name": "Skull Cage",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/manuals/ar-lab-activities",
+     "blurb": "Floating bones close into a guard, then force their way through a shield.",
+     "look": "An enormous ivory skull of separate plates orbiting a blue glass core, with a heavy lower jaw."
+    },
+    {
+     "id": "muscle-winch",
+     "name": "Muscle Winch",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/librarians/overview",
+     "blurb": "Paired cables wind tight before it lunges.",
+     "look": "Two thick rust-colored cable bundles join a steel elbow and a broad claw on wheels."
+    },
+    {
+     "id": "course-correlator",
+     "name": "Course Correlator",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "strike"
+     ],
+     "source": "/teaching-anatomy/courses",
+     "blurb": "It summons models and covers them while it searches for a fitting part.",
+     "look": "A tall brass frame holding three rotating bone-shaped arms and a central blue lens."
+    },
+    {
+     "id": "visible-organism",
+     "name": "Visible Organism",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/anatomy-and-physiology-apps/",
+     "blurb": "A body of bone plates and cable muscles shields the broken pulse and sweeps aside anyone who approaches.",
+     "look": "A towering ivory rib cage around a flickering amber core, with thick cable arms and broad overlapping shoulder plates."
+    },
+    {
+     "id": "lymph-patrol",
+     "name": "Lymph Patrol",
+     "tier": "ally",
+     "bodyPlan": "blob",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/learn/",
+     "blurb": "An intact patrol patches damaged companions and clears loose fragments.",
+     "look": "A translucent pale green bulb on six tiny legs, carrying a round sealed basket."
+    },
+    {
+     "id": "anchor-guide",
+     "name": "Anchor Guide",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/ar",
+     "blurb": "A stable guide projects a clear frame around a wounded companion.",
+     "look": "A small tripod with a blue glass lens and three thin white hoops floating above it."
+    }
+   ],
+   "events": [
+    {
+     "id": "tilting-lab",
+     "source": "/manuals/ar-lab-activities",
+     "look": "A narrow bridge beneath a large blue eye and a brass spiral ear.",
+     "title": "The Tilting Bridge",
+     "text": "A rotating marker makes the bridge tilt. Stop the marker or cross while it moves.",
+     "options": [
+      {
+       "label": "Stop the marker",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A hand catches in the gears, but the bridge settles."
+      },
+      {
+       "label": "Cross in rhythm",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The crew reaches the far side. A loose purse falls through the slats."
+      }
+     ]
+    },
+    {
+     "id": "membrane-exchange",
+     "source": "/blog/topic/lesson-plans",
+     "look": "Two translucent cells separated by a thick membrane and a copper pump.",
+     "title": "The Stubborn Pump",
+     "text": "Two model cells need supplies. The pump keeps returning them.",
+     "options": [
+      {
+       "label": "Block the pump",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The pump snaps shut on a glove. Supplies pass through."
+      },
+      {
+       "label": "Buy a bypass",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "Spare tubing makes a safe channel around the pump."
+      }
+     ]
+    },
+    {
+     "id": "muscle-door",
+     "source": "/learn/",
+     "look": "Three rope-like muscle models pull on a wide steel door.",
+     "title": "Three Pulls",
+     "text": "The models pull at different rhythms. The door has room for one more hand.",
+     "options": [
+      {
+       "label": "Help them pull",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The door opens, but the effort strains a shoulder."
+      },
+      {
+       "label": "Use a spare winch",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The winch takes the load and stays behind."
+      }
+     ]
+    },
+    {
+     "id": "mixed-models",
+     "source": "/tours",
+     "look": "A green frog model and a tan pig model sit among loose plastic organs.",
+     "title": "Mixed Specimens",
+     "text": "The frog and pig models have been mixed together. Both have useful supplies inside.",
+     "options": [
+      {
+       "label": "Sort the frog",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren finds a clean dressing in the frog tray."
+      },
+      {
+       "label": "Sort the pig",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "A packet of salvage falls from the pig tray."
+      }
+     ]
+    },
+    {
+     "id": "stuck-muscle",
+     "source": "/librarians/overview",
+     "look": "A cream jointed arm model hangs from taut cables over a doorway.",
+     "title": "Locked Elbow",
+     "text": "A muscle model blocks the door. A tool is caught in its cable.",
+     "options": [
+      {
+       "label": "Cut it loose",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "The cable snaps free. Kestrel keeps the wedge used to open it."
+      },
+      {
+       "label": "Salvage the cable",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The crew coils the valuable cable and leaves the wedge behind."
+      }
+     ]
+    },
+    {
+     "id": "circulation-beads",
+     "source": "/manuals/ar-lab-activities",
+     "look": "Two clear loops of tubing carry small blue beads around a model heart.",
+     "title": "Two Loops",
+     "text": "A bead carrying supplies circles a junction. The crew can intercept either loop.",
+     "options": [
+      {
+       "label": "Catch the blue bead",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The bead contains a packet of sterile patches."
+      },
+      {
+       "label": "Catch the brass bead",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The bead contains a handful of useful fittings."
+      }
+     ]
+    }
+   ],
+   "name": "Visible Body Learn",
+   "url": "https://www.visiblebody.com/learn/"
+  },
+  {
+   "theme": "The preserved signal",
+   "story": {
+    "intro": "The pulse leads into a collection of animal preparations. Bones shift in their cases. Ox assumes another body is being assembled.",
+    "chapters": [
+     {
+      "title": "Different Frames",
+      "text": "Skulls, ribs and loose bones make frames of several shapes. Each is discarded when it fails to carry the pulse. Kestrel begins to doubt that the frame is the point."
+     },
+     {
+      "title": "The Message",
+      "text": "Wren traces the pulse through a preserved heart model. It repeats a damaged warning from a refuge with failing water. The Assembly is trying to keep the warning alive."
+     },
+     {
+      "title": "A Working Carrier",
+      "text": "The swarm adds an eye and a nerve relay to its next carrier. It also seals the collection around them, trapping anything nearby. Ox clears a path while Wren follows the signal."
+     }
+    ],
+    "bossIntro": "The carrier closes its bony plates around an artificial heart. It calls copies to protect the relay. Kestrel grips the crowbar and goes for the seam.",
+    "outro": "The carrier breaks, but the warning reaches the next site. Wren reads enough to locate the refuge. The Assembly is already moving toward its water network."
+   },
+   "creatures": [
+    {
+     "id": "bone-sorter",
+     "name": "Bone Sorter",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/la-collezione/singoli-preparati-ossei",
+     "blurb": "It takes loose equipment to fill gaps in its bone pairs.",
+     "look": "A small brass caliper with four wheeled feet and a pair of ivory bone-shaped tongs."
+    },
+    {
+     "id": "dental-arch",
+     "name": "Dental Arch",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/la-collezione/scheletri-disarticolati",
+     "blurb": "A horse jaw winds back before it snaps forward.",
+     "look": "A long ivory horse jaw with square teeth, spring hinges, and four narrow iron legs."
+    },
+    {
+     "id": "wax-double",
+     "name": "Wax Double",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/didattica/biblioteca",
+     "blurb": "The copy echoes an opponent instead of choosing its own attack.",
+     "look": "A smooth ochre wax figure with an uneven round head and flexible wire joints."
+    },
+    {
+     "id": "injected-heart",
+     "name": "Injected Heart",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/la-collezione",
+     "blurb": "A pump sends repair fluid to wounded machines.",
+     "look": "A dark blue heart-shaped pump in a brass cage, with looping turquoise tubes and a wheeled base."
+    },
+    {
+     "id": "skull-choir",
+     "name": "Skull Choir",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/la-collezione/crani",
+     "blurb": "Its exchangeable jaw calls reinforcements.",
+     "look": "A cream animal skull with broad metal wings, a hinged jaw, and a glowing amber throat."
+    },
+    {
+     "id": "nerve-relay",
+     "name": "Nerve Relay",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/didattica/video",
+     "blurb": "Its pulses interrupt the crew while other machines reposition.",
+     "look": "A long segmented black cable with blue glass nodes and a forked silver head."
+    },
+    {
+     "id": "conservation-polisher",
+     "name": "Conservation Polisher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/news/138-la-collezione-cavalli-landsberg-della-federico-ii-di-napoli-torna-a-splendere-dopo-il-restauro-conservativo",
+     "blurb": "It coats damaged machines in a hard protective layer.",
+     "look": "A bronze tank on wheels with two wide brush arms and a translucent amber hose."
+    },
+    {
+     "id": "axial-bailiff",
+     "name": "Axial Bailiff",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/en/collection/whole-skeletons",
+     "blurb": "Ribs and spine swing together to trap the crew.",
+     "look": "A long ivory spine rolls on paired wheels, with curved ribs opening around a blunt skull."
+    },
+    {
+     "id": "scan-harvester",
+     "name": "Scan Harvester",
+     "tier": "elite",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/didattica/modelli-3d",
+     "blurb": "It makes incomplete copies and interrupts anyone trying to stop it.",
+     "look": "A ring-shaped scanner with three black rotors and a dangling cage of unfinished silver parts."
+    },
+    {
+     "id": "neural-fold",
+     "name": "Neural Fold",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/didattica/video",
+     "blurb": "The folded ribbon protects its core and pushes through shields.",
+     "look": "A wide gray ribbon curled into a tube, with teal seams and a wedge-shaped metal head."
+    },
+    {
+     "id": "limb-winch",
+     "name": "Limb Winch",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "cover",
+      "strike"
+     ],
+     "source": "/la-collezione",
+     "blurb": "A cable limb braces its neighbors before pulling itself into a lunge.",
+     "look": "A heavy iron frame with paired tan muscle cables, a hooked hand, and a ball-joint shoulder."
+    },
+    {
+     "id": "comparative-carrier",
+     "name": "Comparative Carrier",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "sweep+"
+     ],
+     "source": "/la-collezione",
+     "blurb": "A mobile collection carries the warning in a pumping heart. It shields its copies while its ribs sweep the floor.",
+     "look": "A tall animal-like frame of mismatched ivory ribs and long legs, with a blue heart pump and a rotating crown of skulls."
+    },
+    {
+     "id": "wax-conservator",
+     "name": "Wax Conservator",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/didattica/biblioteca",
+     "blurb": "It makes temporary wax repairs for damaged companions.",
+     "look": "A small cream cylinder with a warm amber basin and two slender silver hands."
+    },
+    {
+     "id": "bone-pair",
+     "name": "Bone Pair",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/la-collezione/singoli-preparati-ossei",
+     "blurb": "Two intact teaching bones interlock to cover a wounded companion.",
+     "look": "Two pale long bones joined by a brass hinge, walking on four small wheels."
+    }
+   ],
+   "events": [
+    {
+     "id": "bovine-key",
+     "source": "/la-collezione/scheletri-disarticolati",
+     "look": "A loose cattle skull closes around a small brass case.",
+     "title": "Closing Jaws",
+     "text": "A case is caught inside a reassembling skull. The jaw is nearly shut.",
+     "options": [
+      {
+       "label": "Reach in",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The jaw catches a sleeve. The case comes free."
+      },
+      {
+       "label": "Pry with a tool",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The jaw opens. The bent tool stays behind."
+      }
+     ]
+    },
+    {
+     "id": "bone-pairs",
+     "source": "/la-collezione/singoli-preparati-ossei",
+     "look": "Two rows of different ivory bones lie across a stone table.",
+     "title": "Mixed Bones",
+     "text": "Two teaching sets have been mixed. Both trays contain useful material.",
+     "options": [
+      {
+       "label": "Sort the small bones",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren finds sealed bandages under the smaller tray."
+      },
+      {
+       "label": "Sort the large bones",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The larger tray holds a pouch of fittings."
+      }
+     ]
+    },
+    {
+     "id": "preparation-pump",
+     "source": "/la-collezione/preparati-anatomici-secchi-e-umidi",
+     "look": "Two stone passages meet at a blue pump with a broad wheel.",
+     "title": "High Water",
+     "text": "The pump can drain either passage. One holds a first-aid box, the other a supply chest.",
+     "options": [
+      {
+       "label": "Drain the narrow passage",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "The first-aid box is dry enough to use."
+      },
+      {
+       "label": "Drain the wide passage",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The supply chest contains salvage."
+      }
+     ]
+    },
+    {
+     "id": "scanner-tool",
+     "source": "/didattica/modelli-3d",
+     "look": "A silver scanner ring circles a steel wedge on a plinth.",
+     "title": "Half a Copy",
+     "text": "A scanner is copying a tool. The original and the unfinished copy are both within reach.",
+     "options": [
+      {
+       "label": "Take the original",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel pockets the solid wedge."
+      },
+      {
+       "label": "Take the copy",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The unfinished copy comes apart into valuable fittings."
+      }
+     ]
+    },
+    {
+     "id": "wax-joint",
+     "source": "/didattica/biblioteca",
+     "look": "A wax model of a joint sits beside a real brass hinge.",
+     "title": "The Wrong Joint",
+     "text": "The wax copy and the real hinge disagree. Opening either will take supplies.",
+     "options": [
+      {
+       "label": "Melt the wax",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The fuel is spent, and the copy releases its hidden latch."
+      },
+      {
+       "label": "Force the hinge",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The hinge opens against a gloved hand."
+      }
+     ]
+    },
+    {
+     "id": "neural-seam",
+     "source": "/didattica/video",
+     "look": "A gray ribbon curls into a tube around a narrow corridor.",
+     "title": "Narrowing Seam",
+     "text": "A ribbon is closing across the route. There is time to grab one of two packs.",
+     "options": [
+      {
+       "label": "Take the medical pack",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "Wren recovers clean thread and dressings."
+      },
+      {
+       "label": "Take the supply pack",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "Ox pulls out a bag of spare parts."
+      }
+     ]
+    }
+   ],
+   "name": "Museum of Veterinary Anatomy, Federico II",
+   "url": "https://mavet.org/en/"
+  },
+  {
+   "theme": "A network with a purpose",
+   "story": {
+    "intro": "The warning points to a refuge with failing water. The Assembly has reached its network first. It is taking every available resource to keep the signal moving.",
+    "chapters": [
+     {
+      "title": "Useful Shapes",
+      "text": "The swarm borrows gripping discs, branching routes and water-cleaning surfaces. Each design solves one problem. Together they are stripping the refuge of supplies."
+     },
+     {
+      "title": "Who Gets Water",
+      "text": "Wren finds the refuge still occupied. Its water is being diverted to cool the Assembly. Ox helps hold a route open while the crew traces the pipes toward the central engine."
+     },
+     {
+      "title": "A Way Back",
+      "text": "The engine can carry the warning, but it cannot decide what the refuge needs. Kestrel finds the intake seam. Wren prepares to reconnect the refuge to its own water line."
+     }
+    ],
+    "bossIntro": "The Function Engine closes its shell around the intake. It grows new routes and sends out carriers as its arms sweep the platform. The crew moves to break its grip.",
+    "outro": "The engine stops. Wren reconnects the water line and the warning reaches the refuge intact. Ox helps lift the gate. The people inside can decide where their water goes. Kestrel keeps the crowbar."
+   },
+   "creatures": [
+    {
+     "id": "remora-hitchhiker",
+     "name": "Remora Hitchhiker",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/innovation/waterproof-adhesive-disc-inspired-by-remora-fish/",
+     "blurb": "It grips a pack and removes loose supplies.",
+     "look": "A small slate-blue fish shape with a flat ribbed suction disc and a short metal tail."
+    },
+    {
+     "id": "burr-train",
+     "name": "Burr Train",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/resource/hooked-on-you/",
+     "blurb": "Hooked seed machines break into separate clusters when damaged.",
+     "look": "A rolling cluster of tan seed pods, each covered in dark hooks and fitted with tiny wheels."
+    },
+    {
+     "id": "solar-facet",
+     "name": "Solar Facet",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/innovation/durable-solar-cells-inspired-by-insect-eyes/",
+     "blurb": "A faceted scout shields itself before attacking.",
+     "look": "A black oval drone with bronze wings and a dome of small blue hexagonal facets."
+    },
+    {
+     "id": "quorum-silencer",
+     "name": "Quorum Silencer",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/innovation/non-toxic-biofilm-prevention-inspired-by-sea-anemones/",
+     "blurb": "Its false signals interrupt the crew.",
+     "look": "A pale blue anemone-shaped machine with flexible tubes, a circular base, and silver nozzles."
+    },
+    {
+     "id": "route-pruner",
+     "name": "Route Pruner",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/innovation/resilient-urban-network-design-engine-inspired-by-slime-molds/",
+     "blurb": "It grows a network of carriers. Stop it before their numbers rise.",
+     "look": "An amber central bulb with branching yellow tubes and tiny wheeled buds at the tips."
+    },
+    {
+     "id": "leaf-rebuilder",
+     "name": "Leaf Rebuilder",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/strategy/rapid-limited-cell-growth-from-feijoa-leaf-extract/",
+     "blurb": "It repeatedly repairs damaged shells.",
+     "look": "A steel stalk with thick green oval leaves, a cream repair nozzle, and a wheeled root cage."
+    },
+    {
+     "id": "crackskin-reservoir",
+     "name": "Crackskin Reservoir",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/strategy/cracking-skin-retains-moisture-and-regulates-temperature/",
+     "blurb": "Its heavy wet armor covers injured machines.",
+     "look": "A squat gray elephant-shaped machine with deep blue channels across its cracked armor and short broad legs."
+    },
+    {
+     "id": "gravity-centipede",
+     "name": "Gravity Centipede",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/innovation/underground-gravity-energy-storage-system-inspired-by-metachronal-wave-locomotion/",
+     "blurb": "Its segments wind up in sequence before a heavy charge.",
+     "look": "A long bronze centipede with rectangular armored segments, many black legs, and a hanging iron weight."
+    },
+    {
+     "id": "touch-choir",
+     "name": "Touch Choir",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/innovation/multimodal-artificial-skin-inspired-by-human-skin/",
+     "blurb": "A shared skin sends disruptive signals through the crew.",
+     "look": "Three tan padded panels on jointed legs, joined by copper wires to a single blue sensor."
+    },
+    {
+     "id": "glasshouse-colony",
+     "name": "Glasshouse Colony",
+     "tier": "elite",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "strike"
+     ],
+     "source": "/collection/microbes/",
+     "blurb": "Shelled workers summon and cover one another around the water intake.",
+     "look": "A cluster of clear geometric shells around green cores, mounted on a low black wheeled tray."
+    },
+    {
+     "id": "invitation-architect",
+     "name": "Invitation Architect",
+     "tier": "elite",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/strategy/shape-the-invitation-to-guide-the-visitor/",
+     "blurb": "Its petal plates close into armor, then drive through a shield.",
+     "look": "A tall metal flower with broad orange petal plates, an ivory central cone, and curling steel roots."
+    },
+    {
+     "id": "function-engine",
+     "name": "Function Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "sweep+"
+     ],
+     "source": "/innovations/",
+     "blurb": "The engine protects its seized water network with carriers, disruptive signals and a wide sweep of its intake arms.",
+     "look": "A massive dark steel pump on six legs, with branching amber tubes, a ring of blue sensors, and two wide intake arms."
+    },
+    {
+     "id": "quiet-listener",
+     "name": "Quiet Listener",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/about/",
+     "blurb": "A patient observer interrupts hostile signals after studying their rhythm.",
+     "look": "A slim cream tripod with a large cupped brass dish and a small blue lens."
+    },
+    {
+     "id": "gentle-arm",
+     "name": "Gentle Arm",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/resource/a-gentler-robot-2/",
+     "blurb": "A flexible arm tends several damaged companions at once.",
+     "look": "A soft gray trunk with segmented rings and three rounded fingertips on a low teal cart."
+    }
+   ],
+   "events": [
+    {
+     "id": "fur-shelter",
+     "source": "/collection/wild-ideas-the-biomimicry-of-the-arctic-tundra/",
+     "look": "A low shelter has a thick cream fringe around its dark entrance.",
+     "title": "Warm Fringe",
+     "text": "A patrol has torn fibers from a shelter. A supply box is caught in the loose fringe.",
+     "options": [
+      {
+       "label": "Repair the fringe",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A sharp hook cuts a glove. The shelter holds its warmth."
+      },
+      {
+       "label": "Recover the box",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The box contains fittings. The torn fringe stays loose."
+      }
+     ]
+    },
+    {
+     "id": "two-gardens",
+     "source": "/collection/microbes/",
+     "look": "Two green garden beds connect to a branching blue pipe.",
+     "title": "One Broken Branch",
+     "text": "A damaged pipe sends all the water to one garden. A repair kit and a pouch lie beside it.",
+     "options": [
+      {
+       "label": "Use the repair kit",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The gardens share water again. Wren uses the spare dressing."
+      },
+      {
+       "label": "Take the pouch",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The pouch holds salvage. The pipe keeps running to one garden."
+      }
+     ]
+    },
+    {
+     "id": "hooked-bags",
+     "source": "/resource/hooked-on-you/",
+     "look": "Two canvas bags are joined by a dense mat of brown hooked burrs.",
+     "title": "Joined Bags",
+     "text": "Hooked seeds bind two supply bags. Both cannot be freed before the patrol returns.",
+     "options": [
+      {
+       "label": "Free the medical bag",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren recovers the intact dressings."
+      },
+      {
+       "label": "Free the tool bag",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "Kestrel recovers a pouch of fittings."
+      }
+     ]
+    },
+    {
+     "id": "lotus-ramp",
+     "source": "/resource/keeping-it-clean/",
+     "look": "Water beads roll down a pale green ramp toward a round drain.",
+     "title": "Rolling Rain",
+     "text": "Rain carries loose tools toward a drain. The crew can catch one of two bundles.",
+     "options": [
+      {
+       "label": "Catch the wedge",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel catches a heavy wedge before it disappears."
+      },
+      {
+       "label": "Catch the fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "Ox scoops up the fittings at the edge of the drain."
+      }
+     ]
+    },
+    {
+     "id": "gentle-reach",
+     "source": "/resource/a-gentler-robot-2/",
+     "look": "A flexible gray robotic arm reaches into a thorny gap toward a pale seed vessel.",
+     "title": "A Delicate Reach",
+     "text": "A repair arm cannot reach a seed vessel without support. A case is also wedged in the gap.",
+     "options": [
+      {
+       "label": "Brace the arm",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Thorns scrape a hand. The arm lifts the vessel safely."
+      },
+      {
+       "label": "Pull out the case",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The case contains salvage. The vessel remains in the gap."
+      }
+     ]
+    },
+    {
+     "id": "gravity-shaft",
+     "source": "/innovation/underground-gravity-energy-storage-system-inspired-by-metachronal-wave-locomotion/",
+     "look": "A chain of bronze segments descends beside a heavy suspended weight.",
+     "title": "Loose Weight",
+     "text": "A weight is slipping toward a work platform. The crew has two ways to stop it.",
+     "options": [
+      {
+       "label": "Catch the chain",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The chain burns a glove, but the weight stops."
+      },
+      {
+       "label": "Jam the gears",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "A set of spare fittings jams the gears and stops the weight."
+      }
+     ]
+    }
+   ],
+   "name": "AskNature",
+   "url": "https://asknature.org/"
+  }
+ ],
+ "id": "2026-12-07",
+ "seed": 1104443931
+}

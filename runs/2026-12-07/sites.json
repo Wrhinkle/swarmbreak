@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.visiblebody.com",
+   "name": "Visible Body Learn",
+   "url": "https://www.visiblebody.com/learn/",
+   "file": "runs/2026-12-07/sites/www.visiblebody.com.json"
+  },
+  {
+   "host": "mavet.org",
+   "name": "Museum of Veterinary Anatomy, Federico II",
+   "url": "https://mavet.org/en/",
+   "file": "runs/2026-12-07/sites/mavet.org.json"
+  },
+  {
+   "host": "asknature.org",
+   "name": "AskNature",
+   "url": "https://asknature.org/",
+   "file": "runs/2026-12-07/sites/asknature.org.json"
+  }
+ ]
+}
