@@ -1,0 +1,50 @@
+{
+  "thread": "Follow a letter from a roadside postbox through the sorting room and out along a delivery route. The swarm can become a cast-iron box, a canceling machine, a mailbag, or a vehicle carrying the post.",
+  "candidates": [
+    {
+      "name": "Letter Box Study Group",
+      "url": "https://lbsg.org/",
+      "why": "Pillar, wall and lamp boxes come in hundreds of designs, with elaborate caps, slots, collection plates and royal ciphers that could give the swarm distinctive bodies."
+    },
+    {
+      "name": "British Postal Museum & Archive",
+      "url": "https://www.postoffice.alectritton.co.uk/",
+      "why": "Its collections and exhibitions follow mail through post offices, handstamps, sorting equipment and delivery vehicles, from horse-drawn coaches to postal bicycles."
+    },
+    {
+      "name": "National Postal Education Center",
+      "url": "https://nationalpostaleducationcenter.org/",
+      "why": "An old post office, stamp vending machines, postmarks and Arizona mail routes offer a journey from the counter to the carrier's bag and onward across the landscape."
+    },
+    {
+      "name": "Post Mark Collectors Club",
+      "url": "https://www.postmarks.org/",
+      "why": "Postmarks, a virtual postmark museum and a large collection of post office photographs turn cancellation marks and the places that made them into a landscape to explore."
+    },
+    {
+      "name": "Postmuseum",
+      "url": "https://www.postmuseum.se/",
+      "why": "Sweden's postal museum has collections and exhibitions encompassing stamps, postboxes, mail coaches and postal equipment, with unfamiliar forms for the swarm to inhabit."
+    },
+    {
+      "name": "Pony Express National Museum",
+      "url": "https://www.ponyexpress.org/",
+      "why": "The original stables, mail-carrying equipment and exhibits about the horseback relay suggest a journey made of saddles, mail pouches, horses and changing stations."
+    },
+    {
+      "name": "American Philatelic Society",
+      "url": "https://stamps.org/",
+      "why": "Its public learning resources and collections explore stamps, postal markings and the tools used to identify them, offering tiny designs and unusual marks for the swarm."
+    },
+    {
+      "name": "The Philatelic Foundation",
+      "url": "https://www.philatelicfoundation.org/",
+      "why": "Research articles and collections of stamps, covers and forgeries invite the swarm to take on the details of postmarks, perforations and elusive imitations."
+    },
+    {
+      "name": "United States Postal Service: Postal History",
+      "url": "https://about.usps.com/",
+      "why": "Historical accounts of rural delivery, overland mail, mailboxes and changing postal equipment give the swarm routes and working machinery to follow."
+    }
+  ]
+}

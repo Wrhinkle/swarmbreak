@@ -1,0 +1,1177 @@
+{
+ "title": "The Long Collection",
+ "swarm": {
+  "name": "The Collection",
+  "blurb": "A swarm of postal machinery gathers boxes, tools and routes around one stubbornly undelivered letter."
+ },
+ "arc": "The Collection takes over street boxes while carrying a sealed letter, making it look like a collector of anything it can seize. In the sorting archive, repeated failed delivery records reveal that it is trying to complete one delivery, using an obsolete address and gathering more machinery after each failure. At the working counter the crew finds the current recipient, stops the routing machine and hands over the letter. The swarm goes still once its task is complete.",
+ "acts": [
+  {
+   "theme": "Street collection",
+   "story": {
+    "intro": "The boxes are collecting more than letters. Wren finds a folded envelope held inside an iron jaw. Ox keeps the jaw open. Kestrel follows the marks on the envelope.",
+    "chapters": [
+     {
+      "title": "The first collection",
+      "text": "Boxes close around anything near a slot. The envelope bears a destination, but its final line has been scratched away. Wren keeps it dry."
+     },
+     {
+      "title": "A safe place",
+      "text": "Collectors bolt their doors and wrap old boxes in bands. Ox notices that they guard the envelope instead of tearing it. Kestrel finds matching bands on the route ahead."
+     },
+     {
+      "title": "The route closes",
+      "text": "The collection clock gathers boxes into a moving ring. Each box has a place in the circuit. The envelope is being carried toward a sorting room."
+     }
+    ],
+    "bossIntro": "The Perpetual Collection closes its iron ring. Its boxes shield one another while fresh collectors crawl out. The envelope is caught under the clock.",
+    "outro": "Kestrel pries the clock apart. The ring opens and a conveyor carries the envelope onward. The swarm follows it into the sorting room."
+   },
+   "creatures": [
+    {
+     "id": "slot-nipper",
+     "name": "Slot Nipper",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "strike"
+     ],
+     "source": "/about-us/",
+     "blurb": "It snaps at hands near the slot.",
+     "look": "A squat iron mailbox with a hinged black jaw and stubby brass legs."
+    },
+    {
+     "id": "lamp-climber",
+     "name": "Lamp Climber",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/photographs/lamp-boxes/",
+     "blurb": "It drops from its post onto the nearest obstruction.",
+     "look": "A narrow blue lamp box with hooked feet and a swinging iron door."
+    },
+    {
+     "id": "petal-scout",
+     "name": "Petal Scout",
+     "tier": "easy",
+     "bodyPlan": "plant",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/2022/05/",
+     "blurb": "Its metal petals mark targets for the collectors.",
+     "look": "A green box with thin wire stalks and sharp yellow metal flowers."
+    },
+    {
+     "id": "wall-snatcher",
+     "name": "Wall Snatcher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/photographs/wall-boxes/",
+     "blurb": "It steals supplies through a sliding aperture.",
+     "look": "A flat red iron box on four brick-like legs, with a long brass slot.",
+     "key": "green"
+    },
+    {
+     "id": "yarn-mender",
+     "name": "Yarn Mender",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/2022/06/",
+     "blurb": "It stitches damaged collectors back together. Take it down early.",
+     "look": "A squat iron box wearing a blue knitted cap, trailing long loops of yellow yarn."
+    },
+    {
+     "id": "pillar-twin",
+     "name": "Pillar Twin",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/photographs/pillar-boxes/",
+     "blurb": "It covers a damaged neighbor with its heavy door.",
+     "look": "A round red pillar box with a domed cap and a broad black hinged door.",
+     "key": "green"
+    },
+    {
+     "id": "upshoot-nest",
+     "name": "Upshoot Nest",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/about-us/",
+     "blurb": "It launches paper scouts until its roots are cut.",
+     "look": "A green iron box with pale paper shoots and a tangle of black wire roots."
+    },
+    {
+     "id": "cipher-clerk",
+     "name": "Cipher Clerk",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/about-boxes/ciphers/",
+     "blurb": "Its stamping arm interrupts the crew.",
+     "look": "A square navy iron box with a blank round plate and a long hinged stamping arm."
+    },
+    {
+     "id": "solar-collector",
+     "name": "Solar Collector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/2026/04/29/april-2026-belfasts-new-solar-powered-charles-iii-parcel-postbox/",
+     "blurb": "Its panels fold into a shield around its parcel slot.",
+     "look": "A red parcel box with dark blue rectangular panels and a wide silver hatch.",
+     "key": "green"
+    },
+    {
+     "id": "fluted-roller",
+     "name": "Fluted Roller",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "brace"
+     ],
+     "source": "/about-us/",
+     "blurb": "Its ridged shell rolls through the line and closes over its seams.",
+     "look": "A barrel-shaped red cast-iron box with deep vertical ribs and heavy black wheels.",
+     "key": "green"
+    },
+    {
+     "id": "heritage-binder",
+     "name": "Heritage Binder",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "jam",
+      "strike"
+     ],
+     "source": "/heritage/",
+     "blurb": "It clamps protective bands over wounded collectors and anyone in its way.",
+     "look": "A dark green iron box with brass bands and two long jointed clamp arms."
+    },
+    {
+     "id": "nested-colony",
+     "name": "Nested Colony",
+     "tier": "elite",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/heritage/",
+     "blurb": "A smaller collector falls out when its shell breaks.",
+     "look": "Three nested green metal boxes with tiny hinged mouths and clawed feet."
+    },
+    {
+     "id": "perpetual-collection",
+     "name": "Perpetual Collection",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "spawn",
+      "sweep"
+     ],
+     "source": "/heritage/",
+     "blurb": "It seals boxes to protect the letter and calls collectors to fill the gaps. Break its guard while the collectors are active.",
+     "look": "A huge circular iron route of green pillar and wall boxes, driven by a brass clock and broad spoked wheels."
+    },
+    {
+     "id": "field-surveyor",
+     "name": "Field Surveyor",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/about-us/",
+     "blurb": "A careful surveyor spots the fittings that betray a disguised collector.",
+     "look": "A wooden figure made of pencils and cream measuring tapes, with a small blue coat."
+    },
+    {
+     "id": "snow-lamp",
+     "name": "Snow Lamp",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/2025/12/18/december-2025-royal-mail-post-box-lifts-spirits-for-staff-in-antarctica/",
+     "blurb": "Its warm cache gives the crew a place to mend.",
+     "look": "A squat blue lamp box with a glowing amber window and white snow on its cap."
+    }
+   ],
+   "events": [
+    {
+     "id": "street-photographs",
+     "source": "/photographs/",
+     "look": "Two photographs of a street beside a green pillar box and a brass magnifier.",
+     "title": "A changed box",
+     "text": "Two photographs show different fittings on the same box. A collector is approaching.",
+     "options": [
+      {
+       "label": "Study both",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox learns to use the box as cover."
+      },
+      {
+       "label": "Take the loose fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "Kestrel pockets the brass fittings before the collector arrives."
+      }
+     ]
+    },
+    {
+     "id": "solar-bundle",
+     "source": "/2026/04/29/april-2026-belfasts-new-solar-powered-charles-iii-parcel-postbox/",
+     "look": "A red parcel box under a dark awning, with a supply bundle inside.",
+     "title": "The shaded box",
+     "text": "A supply bundle sits inside a solar box. Moving it into the sun will wake the mechanism.",
+     "options": [
+      {
+       "label": "Drag it into the sun",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The box wakes and catches Ox on the arm."
+      },
+      {
+       "label": "Sell the loose panel",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "Kestrel removes a panel and trades it for spare coin."
+      }
+     ]
+    },
+    {
+     "id": "wool-bridge",
+     "source": "/2022/06/",
+     "look": "A blue knitted bridge stretched between two iron boxes above a gap.",
+     "title": "A stitch holds",
+     "text": "A trapped scout is tangled in a yarn bridge. Freeing it will pull the bridge apart.",
+     "options": [
+      {
+       "label": "Free the scout",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The bridge gives way under the crew, but the scout escapes."
+      },
+      {
+       "label": "Keep the bridge",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "Wren uses the sheltered crossing to mend the crew. The scout stays caught."
+      }
+     ]
+    },
+    {
+     "id": "sealed-letters",
+     "source": "/2026/03/04/march-2026-boxes-standing-the-test-of-time/",
+     "look": "A sealed iron box with cream envelopes visible through its slot.",
+     "title": "The sealed box",
+     "text": "Letters sit behind an old casting. The lock can be forced or carefully opened.",
+     "options": [
+      {
+       "label": "Force the lock",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The lock breaks and a spring catches Kestrel. The letters come free."
+      },
+      {
+       "label": "Sell a spare key",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "A collector buys the spare. The careful opening takes longer."
+      }
+     ]
+    },
+    {
+     "id": "small-key",
+     "source": "/heritage/",
+     "look": "A tiny brass key resting in a miniature green box inside a larger one.",
+     "title": "A smaller request",
+     "text": "A tiny box contains a key and a request for help. The key fits a locked supply tin.",
+     "options": [
+      {
+       "label": "Open the tin",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren uses the supplies. The little box keeps its request."
+      },
+      {
+       "label": "Return the key",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The small box opens and shows Wren how to lift a swarm mark."
+      }
+     ]
+    },
+    {
+     "id": "snow-signal",
+     "source": "/2025/12/18/december-2025-royal-mail-post-box-lifts-spirits-for-staff-in-antarctica/",
+     "look": "A blue lamp box glowing in a white snowfield under a dark sky.",
+     "title": "Signal in the snow",
+     "text": "A lamp box can call a friendly courier, but the flash will also reveal the crew.",
+     "options": [
+      {
+       "label": "Flash the lamp",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The courier finds the crew. So does a scout."
+      },
+      {
+       "label": "Keep it dark",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew rests unseen, though the courier passes by."
+      }
+     ]
+    }
+   ],
+   "name": "Letter Box Study Group",
+   "url": "https://lbsg.org/"
+  },
+  {
+   "theme": "Sorting room",
+   "story": {
+    "intro": "The conveyor carries the envelope into a crowded sorting room. Kestrel expects a machine making copies. Wren finds the same envelope in every record, always returned undelivered.",
+    "chapters": [
+     {
+      "title": "Wrong address",
+      "text": "The machines stamp the envelope with addresses that no longer exist. Ox shields a map long enough for Wren to compare the marks."
+     },
+     {
+      "title": "A delivery, not a theft",
+      "text": "The records show the swarm has been trying to deliver one letter. Its old route ended at a closed counter. Each failed attempt made it collect more equipment for the next."
+     },
+     {
+      "title": "The missing line",
+      "text": "A routing drum holds the last address fragment. The sorter keeps calling helpers to protect it. Kestrel looks for the drum seam."
+     }
+    ],
+    "bossIntro": "The General Sorter feeds the letter back into its own belt. It calls replacements and sweeps the floor with its arms. The address fragment turns inside the drum.",
+    "outro": "The drum opens. The fragment points to a working counter beyond the archive. The swarm takes the letter there, bringing its whole collection with it."
+   },
+   "creatures": [
+    {
+     "id": "plate-mite",
+     "name": "Plate Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "bruiser",
+     "routines": [
+      "strike"
+     ],
+     "source": "/page/stamps/",
+     "blurb": "It bites at anything near the printing plate.",
+     "look": "A cluster of tiny brass beetles with square ink-blue backs."
+    },
+    {
+     "id": "scale-runner",
+     "name": "Scale Runner",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/page/counters/",
+     "blurb": "It charges toward the heaviest load.",
+     "look": "A brass balance scale on four short jointed legs, with two swinging pans."
+    },
+    {
+     "id": "map-moth",
+     "name": "Map Moth",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/collections/m/",
+     "blurb": "It covers equipment in misleading route fragments.",
+     "look": "A paper moth with cream map-shaped wings and thin black wire antennae."
+    },
+    {
+     "id": "cat-officer",
+     "name": "Cat Allowance Officer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/page/headquarters/",
+     "blurb": "The filing cabinet sends clockwork cats to gather rations.",
+     "look": "A tall brown filing cabinet on wheels, with brass cat-shaped machines in open drawers."
+    },
+    {
+     "id": "stamp-conservator",
+     "name": "Ink Stitcher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/page/stamps/",
+     "blurb": "It repairs the swarm\u2019s damaged impressions.",
+     "look": "A narrow cream workbench on legs with a blue ink pad and a jointed silver brush."
+    },
+    {
+     "id": "counter-guide",
+     "name": "Counter Guide",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/page/counters/",
+     "blurb": "Its sliding grille covers a wounded sorter.",
+     "look": "A wooden counter on blocky feet with a folding brass grille and a round glass window."
+    },
+    {
+     "id": "savings-book",
+     "name": "Savings Book",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/page/savingsbank/",
+     "blurb": "Its pages close on coins and carry them away.",
+     "look": "A thick green ledger with a brass clasp, paper legs and a pouch under its spine."
+    },
+    {
+     "id": "telegram-relay",
+     "name": "Telegram Relay",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/page/telecommunications/",
+     "blurb": "Its repeated bell interrupts the crew.",
+     "look": "A black wooden relay box with a brass bell and tangled copper wire arms."
+    },
+    {
+     "id": "route-poster",
+     "name": "Route Poster",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/collections/posters/",
+     "blurb": "It copies an opponent\u2019s maneuver into its folded route.",
+     "look": "A cream paper poster folded into a wheel with blue and orange arrows and thin paper limbs."
+    },
+    {
+     "id": "sorting-list",
+     "name": "Sorting List",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/collections/searchcbpt/2/s____/",
+     "blurb": "Its belt calls more sorters and separates anyone who stops it.",
+     "look": "A long green conveyor with many brass grabbing arms and blank cream address tiles."
+    },
+    {
+     "id": "retirement-engine",
+     "name": "Retirement Engine",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/collections/gratuities/",
+     "blurb": "It boxes up wounded machines and braces its own gears.",
+     "look": "A dark wooden cabinet with interlocking brass gears and padded square drawers."
+    },
+    {
+     "id": "district-doubler",
+     "name": "District Doubler",
+     "tier": "elite",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/collections/m/",
+     "blurb": "A torn district map keeps fighting in separate pieces.",
+     "look": "A large cream map folded into a beetle, with blue district lines and serrated paper edges."
+    },
+    {
+     "id": "general-sorter",
+     "name": "General Sorter",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "sweep+"
+     ],
+     "source": "/",
+     "blurb": "It calls sorters and jams the crew while its wide arms sweep the floor. The missing address is held in its routing drum.",
+     "look": "A towering green sorting rack on rail wheels, with a brass drum, many chutes and long mechanical arms."
+    },
+    {
+     "id": "archive-map",
+     "name": "Archive Map",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/collections/m/",
+     "blurb": "Its old district lines help the crew shelter from the moving belt.",
+     "look": "A cream map folded around a small brass frame with two sturdy paper arms."
+    },
+    {
+     "id": "conservation-bench",
+     "name": "Conservation Bench",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "purge"
+     ],
+     "source": "/page/stamps/",
+     "blurb": "Its soft brushes remove ink and mend torn equipment.",
+     "look": "A low wooden bench on wheels carrying silver brushes, a blue pad and small cloth rolls."
+    }
+   ],
+   "events": [
+    {
+     "id": "cat-rations",
+     "source": "/page/headquarters/",
+     "look": "A brown filing cabinet dispensing tins to brass cats while a real grey cat waits nearby.",
+     "title": "Cat rations",
+     "text": "A file machine feeds clockwork cats. A hungry real cat waits beyond them. There is only one accessible tin.",
+     "options": [
+      {
+       "label": "Give the cat the tin",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "The cat leads Wren to a discarded medical kit."
+      },
+      {
+       "label": "Sell the tin",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "A shelter trades coins for the ration. The cat waits for another meal."
+      }
+     ]
+    },
+    {
+     "id": "counter-mouse",
+     "source": "/page/counters/",
+     "look": "A brass scale with a small clockwork mouse beneath a brown parcel.",
+     "title": "Excess weight",
+     "text": "A mouse under a parcel keeps the scale from balancing. The counter is closing.",
+     "options": [
+      {
+       "label": "Lift the mouse",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Its spring snaps at Ox. The parcel passes."
+      },
+      {
+       "label": "Trade the parcel",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "A collector buys it before the counter closes."
+      }
+     ]
+    },
+    {
+     "id": "shared-leaflet",
+     "source": "/page/savingsbank/",
+     "look": "Two halves of a cream leaflet on a wooden table between two small shelters.",
+     "title": "Two halves",
+     "text": "Two shelters need a leaflet to arrange a supply exchange. The crew has one half.",
+     "options": [
+      {
+       "label": "Deliver the half",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The shelters share supplies with Wren."
+      },
+      {
+       "label": "Copy its diagrams",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox studies the diagrams while the shelters wait."
+      }
+     ]
+    },
+    {
+     "id": "bell-relay",
+     "source": "/page/telecommunications/",
+     "look": "A black relay box and ringing brass bell with copper wires running in two directions.",
+     "title": "The ringing wire",
+     "text": "A greeting loops through the wrong relay. Cut the wire or follow it to the sender.",
+     "options": [
+      {
+       "label": "Cut the wire",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The live wire shocks Kestrel. The bell stops."
+      },
+      {
+       "label": "Follow the wire",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The sender pays for the recovered relay parts. The bell keeps ringing."
+      }
+     ]
+    },
+    {
+     "id": "old-district",
+     "source": "/collections/m/",
+     "look": "A cream street map with a gap between blue district lines and a small wheeled courier.",
+     "title": "The missing street",
+     "text": "A courier vanishes along a street absent from the current map. Its dropped bag lies nearby.",
+     "options": [
+      {
+       "label": "Take the bag",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The bag contains a little coin. The courier keeps its route."
+      },
+      {
+       "label": "Trace the old line",
+       "effect": {
+        "type": "routine",
+        "id": "charge"
+       },
+       "result": "Kestrel learns the courier\u2019s quick approach. The bag rolls away."
+      }
+     ]
+    },
+    {
+     "id": "packing-crates",
+     "source": "/visiting/museum/",
+     "look": "Three nested wooden crates beside a small handcart wheel.",
+     "title": "Nested crates",
+     "text": "A useful handcart is packed inside three crates. One crate contains a packet of coins.",
+     "options": [
+      {
+       "label": "Unpack the cart",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The cart lets Wren move supplies without strain."
+      },
+      {
+       "label": "Take the coin packet",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The crew takes the packet and leaves the cart packed."
+      }
+     ]
+    }
+   ],
+   "name": "British Postal Museum & Archive",
+   "url": "https://www.postoffice.alectritton.co.uk/"
+  },
+  {
+   "theme": "The working counter",
+   "story": {
+    "intro": "The swarm reaches a working counter and blocks the queue with its collected machinery. The crew has the address fragment. The letter has not been opened.",
+    "chapters": [
+     {
+      "title": "A crowded counter",
+      "text": "The swarm sorts people, tools and exhibits into packets. Ox keeps a path clear for the waiting visitors. Wren checks the fragment against the counter records."
+     },
+     {
+      "title": "The recipient",
+      "text": "The records identify a recipient who can accept the letter at this counter. The swarm cannot read the changed address with its old routing drum. Kestrel finds the cable feeding it false routes."
+     },
+     {
+      "title": "One last circuit",
+      "text": "The Grand Postmaster keeps cycling the letter through its rack. Its helpers repair and guard the chain. The crew must stop the machine long enough to hand the letter over."
+     }
+    ],
+    "bossIntro": "The Grand Postmaster closes its shutters and calls more sorters. Its arms sweep the queue and punch through shields. The letter circles behind the glass.",
+    "outro": "Kestrel opens the routing chain. Wren gives the sealed letter to the waiting recipient. Ox holds the counter door as the swarm goes still. It wanted the letter delivered; it never knew the route had changed."
+   },
+   "creatures": [
+    {
+     "id": "fraction-snipper",
+     "name": "Fraction Snipper",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/product-tag/beginning-math/",
+     "blurb": "Its paper shell divides when damaged.",
+     "look": "A small cream stamp-sheet beetle with silver scissor jaws and blue square panels."
+    },
+    {
+     "id": "cover-examiner",
+     "name": "Cover Examiner",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/slusser-library/research-tips/",
+     "blurb": "It stamps false markings onto the crew.",
+     "look": "A cream envelope on thin black legs with a round brass stamping arm."
+    },
+    {
+     "id": "paper-pollinator",
+     "name": "Paper Pollinator",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/2017/08/21/whats-all-the-buzz-about/",
+     "blurb": "It carries off bright loose objects.",
+     "look": "A tiny yellow paper moth with blue stamp-edged wings and a black wire body."
+    },
+    {
+     "id": "topical-sorter",
+     "name": "Topical Sorter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/education/lesson-and-topical-orders/",
+     "blurb": "It sends out matching paper drones to fill its packets.",
+     "look": "A blue sorting rack on wheels with square paper packets and a brass scoop."
+    },
+    {
+     "id": "archive-keeper",
+     "name": "Archive Keeper",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/slusser-library/archives/",
+     "blurb": "It shields a damaged machine inside a glass case.",
+     "look": "A brown rolling cabinet with a glass case, brass corners and two padded arms."
+    },
+    {
+     "id": "starter-mender",
+     "name": "Starter Mender",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/education/stamp-collecting-starter-kits/",
+     "blurb": "It repairs damaged paper machines before they can be cleared.",
+     "look": "A small blue tool case on legs with silver tweezers and a spool of cream tape."
+    },
+    {
+     "id": "heliograph-indexer",
+     "name": "Heliograph Indexer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam"
+     ],
+     "source": "/visit/museum/online-exhibits/heliograph-journal/",
+     "blurb": "Its flashing index calls reinforcements and interrupts the crew.",
+     "look": "A brass lamp mounted on a dark wooden index cabinet with stacks of cream cards."
+    },
+    {
+     "id": "bridge-builder",
+     "name": "Bridge Builder",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/product-tag/architecture/",
+     "blurb": "It lays a paper bridge and rushes across it.",
+     "look": "A squat blue machine with folding cream paper arches and four black wheels."
+    },
+    {
+     "id": "catalog-double",
+     "name": "Catalog Double",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/slusser-library/catalog/",
+     "blurb": "It repeats the maneuver used against its twin.",
+     "look": "Two narrow green card cabinets joined by a brass hinge, each with one glass lens."
+    },
+    {
+     "id": "donation-intake",
+     "name": "Donation Intake",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "brace"
+     ],
+     "source": "/support-us/philatelic-donations/",
+     "blurb": "It steals supplies and closes its armored intake.",
+     "look": "A large green hopper with a black conveyor belt and thick brass shutters."
+    },
+    {
+     "id": "rotating-curator",
+     "name": "Rotating Curator",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "sweep"
+     ],
+     "source": "/visit/museum/",
+     "blurb": "Its exhibit panels shield itself and nearby machines.",
+     "look": "A rotating glass display case on a dark wheeled base with broad cream panels and brass arms."
+    },
+    {
+     "id": "exhibit-truck",
+     "name": "Exhibit Truck",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "spawn"
+     ],
+     "source": "/visit/museum/rotating-exhibits/",
+     "blurb": "Its open sides release paper drones as it charges.",
+     "look": "A long blue wheeled truck with unfolded cream display panels and a black grille."
+    },
+    {
+     "id": "grand-postmaster",
+     "name": "Grand Postmaster",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "breach"
+     ],
+     "source": "/visit/post-office/",
+     "blurb": "It calls replacements, sweeps the counter and breaks shields while trying to force the letter through. Stop its routing chain and let the address be read.",
+     "look": "A towering brown counter fused to a green sorting rack and glass case, on heavy black wheels with long brass arms."
+    },
+    {
+     "id": "discovery-guide",
+     "name": "Discovery Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/education/",
+     "blurb": "The guide spots a machine\u2019s subject and interrupts its sorting.",
+     "look": "A small cream paper figure with a blue satchel and a fan of colorful blank stamp shapes."
+    },
+    {
+     "id": "research-assistant",
+     "name": "Research Assistant",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/slusser-library/research-tips/",
+     "blurb": "The assistant follows the markings and helps Wren repair torn gear.",
+     "look": "A small wooden figure with a green apron, a magnifying lens and a cloth repair roll."
+    }
+   ],
+   "events": [
+    {
+     "id": "joined-stamps",
+     "source": "/education/field-trips-and-classroom-visits/",
+     "look": "Two large paper stamps joined at a perforated edge across a narrow gap.",
+     "title": "Shared edge",
+     "text": "Two joined stamps span a gap. Their separate images would be valuable, but cutting them breaks the bridge.",
+     "options": [
+      {
+       "label": "Keep the bridge",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew crosses and rests on the far side."
+      },
+      {
+       "label": "Separate the stamps",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "A collector buys the two images. The crew takes the long way around."
+      }
+     ]
+    },
+    {
+     "id": "reading-room-map",
+     "source": "/slusser-library/archives/",
+     "look": "A cream map under glass in a wooden reading case with a brass lamp.",
+     "title": "Read in place",
+     "text": "A map cannot leave its case. One person can copy it while another holds the lamp.",
+     "options": [
+      {
+       "label": "Copy the map",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox learns where to plant a shield while Wren copies."
+      },
+      {
+       "label": "Sell the spare lamp",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "A volunteer buys the spare. The map stays in its case."
+      }
+     ]
+    },
+    {
+     "id": "two-shelves",
+     "source": "/slusser-library/catalog/",
+     "look": "Two tall green card catalogs pointing toward separate wooden shelves.",
+     "title": "Two references",
+     "text": "Two catalog entries point to different shelves. One holds a useful manual; the other holds saleable spare parts.",
+     "options": [
+      {
+       "label": "Choose the manual",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "Wren learns to remove a swarm mark."
+      },
+      {
+       "label": "Choose the parts",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "Kestrel trades the parts. The manual stays on its shelf."
+      }
+     ]
+    },
+    {
+     "id": "rotating-exhibit",
+     "source": "/visit/museum/rotating-exhibits/",
+     "look": "Overlapping blue and yellow paper exhibit panels turning around a central brass axle.",
+     "title": "Between displays",
+     "text": "Two exhibit panels briefly overlap. Crossing now is quick; waiting gives the crew time to rest.",
+     "options": [
+      {
+       "label": "Cross now",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A panel clips Ox before the crew reaches the far side."
+      },
+      {
+       "label": "Wait for the next turn",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "Wren mends a torn sleeve while the panels rotate."
+      }
+     ]
+    },
+    {
+     "id": "paper-lighthouse",
+     "source": "/product-tag/water/",
+     "look": "A cream paper lighthouse shining over a blue floor scattered with paper boats.",
+     "title": "The harbor light",
+     "text": "A lighthouse beam can guide stranded boats or light the crew\u2019s route. Its lamp has one setting.",
+     "options": [
+      {
+       "label": "Guide the boats",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The boat maker shows Ox how to angle a panel for cover."
+      },
+      {
+       "label": "Light the route",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The clear path gives Wren time to tend the crew. The boats remain stranded."
+      }
+     ]
+    },
+    {
+     "id": "donation-choice",
+     "source": "/support-us/philatelic-donations/",
+     "look": "A green intake hopper with a brass tool and a cloth medical roll balanced at its lip.",
+     "title": "At the intake",
+     "text": "A tool and a medical roll are caught in an intake. There is time to pull out one.",
+     "options": [
+      {
+       "label": "Take the medical roll",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren uses the roll. The tool disappears into the hopper."
+      },
+      {
+       "label": "Take the tool",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel keeps the tool for opening armored shutters. The roll is pulled away."
+      }
+     ]
+    }
+   ],
+   "name": "National Postal Education Center",
+   "url": "https://nationalpostaleducationcenter.org/"
+  }
+ ],
+ "id": "2026-12-08",
+ "seed": 210897887
+}

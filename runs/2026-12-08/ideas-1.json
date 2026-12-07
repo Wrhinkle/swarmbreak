@@ -1,0 +1,236 @@
+{
+  "reading": "The Letter Box Study Group is an independent, self-financing group founded in 1976 to study the history and development of British roadside letter boxes. It values public service, careful surveys, preservation, shared expertise and the small differences that distinguish ordinary street furniture. Its language is wonderfully specific: pillar, wall, lamp and pedestal boxes; ciphers, apertures, escutcheons, flutes, Penfolds, foundries and years of casting. The crawl combines member-contributed photographs and historical classifications with preservation policy, membership, news of new parcel technology and community-made decorations. Its distinctive tension is between a durable, familiar public object and the astonishing variety, local history and continuing adaptations hidden in plain sight.",
+  "enemies": [
+    {
+      "idea": "Dual-aperture sorter: one mouth accepts equipment and the other accepts the person holding it; both slam shut if the wrong thing is offered.",
+      "source": "/about-us/",
+      "why": "A visible sorting rule lets a crew bait, jam or outwit it."
+    },
+    {
+      "idea": "The Next Collection advances its clock whenever anyone approaches, then sweeps up everything left in the street when the hands meet.",
+      "source": "/about-us/",
+      "why": "The timetable becomes a moving deadline that players can manipulate."
+    },
+    {
+      "idea": "An upshoot sprouts from below a sealed box and fires intercepted letters upward as sharp, fluttering decoys.",
+      "source": "/about-us/",
+      "why": "Attacks reveal a hidden underground route to the machine."
+    },
+    {
+      "idea": "Giant Fluted box rolls sideways, its ridges catching loose gear and winding it around its iron body.",
+      "source": "/about-us/",
+      "why": "The ornate surface creates a rescue puzzle as well as a threat."
+    },
+    {
+      "idea": "Wall-box ambusher withdraws into masonry, then extends an aperture through another wall to snatch supplies.",
+      "source": "/photographs/wall-boxes/",
+      "why": "Its fixed street-furniture identity becomes a spatial trick."
+    },
+    {
+      "idea": "Lamp-box climber travels along lampposts and drops its hinged door like a trap over anyone seeking light.",
+      "source": "/photographs/lamp-boxes/",
+      "why": "Light offers safety but also telegraphs where the hunter can strike."
+    },
+    {
+      "idea": "Pillar-box twins pass captured objects between their sealed bodies underground, each pretending the other has the goods.",
+      "source": "/photographs/pillar-boxes/",
+      "why": "Two seemingly ordinary sentries make a shell game out of recovery."
+    },
+    {
+      "idea": "Cipher classifier stamps arbitrary reigns onto travellers and sends each to a different mechanical holding queue.",
+      "source": "/about-boxes/ciphers/",
+      "why": "Players can swap markings to infiltrate or confuse the queues."
+    },
+    {
+      "idea": "A Victorian survival counter hunts uncounted old boxes, clamping them into a marching census before anyone can document them.",
+      "source": "/2026/03/04/march-2026-boxes-standing-the-test-of-time/",
+      "why": "A question about surviving examples becomes a race against an obsessive census."
+    },
+    {
+      "idea": "Solar parcel box unfolds reflective panels to charge in daylight and swallows tools as parcels, sealing them in nested compartments.",
+      "source": "/2026/04/29/april-2026-belfasts-new-solar-powered-charles-iii-parcel-postbox/",
+      "why": "Shadows weaken it while its stolen inventory becomes a prize."
+    },
+    {
+      "idea": "Retrofit swarm attaches solar upgrades to old pillar boxes, turning a familiar safe route into a charging network one box at a time.",
+      "source": "/2025/09/04/september-2025-royal-mail-delivers-solar-powered-postboxes-nationwide/",
+      "why": "The spread is visible and reversible at individual boxes."
+    },
+    {
+      "idea": "A policy enforcer wraps anything it calls historic in iron preservation bands, including a crew member carrying an old key.",
+      "source": "/heritage/",
+      "why": "Protection becomes immobilisation, with a precise rule to exploit."
+    },
+    {
+      "idea": "A miniature box colony nests inside full-size boxes; every recovered letter reveals a smaller collector attempting to take it back.",
+      "source": "/heritage/",
+      "why": "Scale shifts make a routine retrieval unexpectedly layered."
+    },
+    {
+      "idea": "Airmail box launches paper gliders that map escape routes and call ground collectors to wherever the crew hides.",
+      "source": "/contact/",
+      "why": "The scouts create a chase where hiding places can betray themselves."
+    },
+    {
+      "idea": "Knitted topper unravels into a patient net that stitches loose swarm parts onto a box until it can walk.",
+      "source": "/2022/06/",
+      "why": "Cutting the yarn can dismantle the creature without destroying the box."
+    },
+    {
+      "idea": "A preservation-order clerk issues binding tags to buildings and then attempts to carry the tagged buildings away for safekeeping.",
+      "source": "/2020/11/",
+      "why": "The crew can intercept or exchange tags before the collection begins."
+    },
+    {
+      "idea": "The book-day box spits animated punctuation that rearranges labels on supplies and doors into misleading instructions.",
+      "source": "/2022/03/",
+      "why": "Wordplay changes navigation without needing a generic monster."
+    },
+    {
+      "idea": "A Valentine box sends paired metal hearts after two separate targets; the hearts pull their targets together with a magnetic snap.",
+      "source": "/2022/02/",
+      "why": "Players can redirect the attraction to collide enemy machines."
+    },
+    {
+      "idea": "A catalogue of box shapes assembles itself into a many-bodied collector, changing between old and modern silhouettes to fit each street.",
+      "source": "/2025/06/",
+      "why": "Recognising the current shape gives clues to its next movement."
+    },
+    {
+      "idea": "A first-cipher sentinel guards a plaque and demands that every replacement part bear the newest mark, stripping older boxes to update them.",
+      "source": "/2025/03/",
+      "why": "The urge to modernise threatens the very variety the group studies."
+    },
+    {
+      "idea": "A flower-show box grows wire stems through its aperture; each flower turns toward a passer-by and broadcasts their location.",
+      "source": "/2022/05/",
+      "why": "The colourful display doubles as a sensor field that can be pruned."
+    },
+    {
+      "idea": "A sports-decorated box challenges passers-by to a race and rolls after anyone who crosses its painted starting line.",
+      "source": "/2022/07/",
+      "why": "Its competitive rule allows a crew to lure it away from a route."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A field surveyor made from pencils and measuring tapes identifies a box by its aperture, flutes and casting details, exposing disguised swarm units.",
+      "source": "/about-us/",
+      "why": "Careful observation becomes a practical counter to impersonation."
+    },
+    {
+      "idea": "The beginner’s booklet folds into a pocket guide that highlights one identifying feature at a time and teaches the crew to spot safe boxes.",
+      "source": "/2024/04/",
+      "why": "Newcomers can learn the site’s vocabulary through useful discoveries."
+    },
+    {
+      "idea": "An Antarctic lamp box keeps a small cache of unsent messages warm and signals a safe rendezvous through snow.",
+      "source": "/2025/12/18/december-2025-royal-mail-post-box-lifts-spirits-for-staff-in-antarctica/",
+      "why": "A remote object of connection becomes a quiet refuge."
+    },
+    {
+      "idea": "A circle of member surveyors shares sightings and compares photographs to reconstruct which boxes have been moved or altered.",
+      "source": "/photographs/",
+      "why": "Collective documentation gives the crew intelligence without a magic map."
+    },
+    {
+      "idea": "A library copy of an out-of-print box history contains a foldout key to obsolete locks that modern swarm collectors cannot read.",
+      "source": "/contact/",
+      "why": "An overlooked reference becomes an actionable tool."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Surveyor: a rolling foundry made of pillar, wall and lamp boxes attempts to catalogue every object as a box, then melts mismatches into standard fittings. Its many apertures expose different mechanisms as the crew disrupts its survey.",
+      "source": "/about-boxes/",
+      "why": "The site’s passion for classification becomes a whole-world threat, with varied phases tied to box types."
+    },
+    {
+      "idea": "The Perpetual Collection: a city-spanning clockwork route that preserves every historic box by sealing it forever and collecting every new parcel before it can be sent. Open its route in the right sequence to let messages move again.",
+      "source": "/heritage/",
+      "why": "Preservation and public service collide in a boss fight about restoring circulation."
+    },
+    {
+      "idea": "The Future Retrofit: a solar-fed network joins modified old boxes into one distributed machine, borrowing the strength of historic castings to deploy ever more parcel collectors. Shade its charging nodes and separate the old boxes to break its grip.",
+      "source": "/2025/09/04/september-2025-royal-mail-delivers-solar-powered-postboxes-nationwide/",
+      "why": "A real transition from old infrastructure to new service supplies a clear multi-location encounter."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A survey team has two photographs of the same street, but one box has changed type overnight. Compare the visible fittings to find the impostor before collection time.",
+      "source": "/photographs/",
+      "why": "A small visual mystery rewards attention to the collection."
+    },
+    {
+      "idea": "A wall box and a lamp box both insist a lost letter belongs in them; each offers a different route to its destination.",
+      "source": "/about-boxes/",
+      "why": "The crew must choose between two physical delivery routes."
+    },
+    {
+      "idea": "A solar parcel box is stuck open in the shade with a useful supply bundle inside; moving it into sunlight will also wake its collector.",
+      "source": "/2026/04/29/april-2026-belfasts-new-solar-powered-charles-iii-parcel-postbox/",
+      "why": "The solution and the danger share the same power source."
+    },
+    {
+      "idea": "A woolly topper has snagged a swarm scout, but pulling it free will unravel a bridge of yarn holding a second box upright.",
+      "source": "/2022/06/",
+      "why": "A charming decoration creates a concrete rescue tradeoff."
+    },
+    {
+      "idea": "A preservation machine has sealed a working box with a family’s undelivered letters inside. The crew can free the letters while keeping the old casting intact.",
+      "source": "/2026/03/04/march-2026-boxes-standing-the-test-of-time/",
+      "why": "The puzzle respects both use and preservation."
+    },
+    {
+      "idea": "A beginner’s guide identifies a safe box by one feature, but the swarm has swapped that feature between two boxes.",
+      "source": "/2024/04/",
+      "why": "A simple lesson turns into a test of observing several details."
+    },
+    {
+      "idea": "A parcel retrofit crew of machines is about to convert a row of old boxes. Interrupt the work or rearrange the parts so the machines retrofit each other.",
+      "source": "/2025/09/04/september-2025-royal-mail-delivers-solar-powered-postboxes-nationwide/",
+      "why": "The passing crew can improvise a non-destructive sabotage."
+    },
+    {
+      "idea": "A miniature box found inside a full-size box contains a still smaller request for help and a key too small for the outer lock.",
+      "source": "/heritage/",
+      "why": "Nested scale offers an inviting physical puzzle."
+    },
+    {
+      "idea": "A postbox decorated with hearts keeps pulling two separated messages together; delivering them requires temporarily breaking their magnetic pairing.",
+      "source": "/2022/02/",
+      "why": "A festive detail becomes a gentle logistics problem."
+    },
+    {
+      "idea": "A lone lamp box at a snowbound station flashes when a letter is posted. Its signal could guide friends home or attract the swarm.",
+      "source": "/2025/12/18/december-2025-royal-mail-post-box-lifts-spirits-for-staff-in-antarctica/",
+      "why": "A beacon creates a clear choice about when to communicate."
+    },
+    {
+      "idea": "An old book in a local library describes an unfamiliar escutcheon on a locked box; matching the drawing reveals how to open it.",
+      "source": "/contact/",
+      "why": "Research pays off in a tactile discovery."
+    },
+    {
+      "idea": "A newly marked pillar box has a plaque on its back; a roaming classifier cannot read it while the box faces a wall. Turn the box to redirect the machine.",
+      "source": "/2025/03/",
+      "why": "A small placement detail changes the encounter."
+    },
+    {
+      "idea": "A flower-show box releases a cloud of metal petals whenever someone approaches. Catch enough petals to blind its searching blossoms.",
+      "source": "/2022/05/",
+      "why": "The hazard supplies its own countermeasure."
+    },
+    {
+      "idea": "A collection of many box shapes has been shuffled by the swarm. Return three to matching plinths to reveal a sheltered passage.",
+      "source": "/2025/06/",
+      "why": "Distinct silhouettes make a quick environmental sorting puzzle."
+    },
+    {
+      "idea": "Four festive boxes relay a fragment of a message each; the crew must visit them in order while a collector tries to interrupt the chain.",
+      "source": "/2020/12/",
+      "why": "A distributed seasonal message becomes a short cooperative route."
+    }
+  ]
+}

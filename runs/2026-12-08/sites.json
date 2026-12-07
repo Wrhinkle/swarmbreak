@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "lbsg.org",
+   "name": "Letter Box Study Group",
+   "url": "https://lbsg.org/",
+   "file": "runs/2026-12-08/sites/lbsg.org.json"
+  },
+  {
+   "host": "www.postoffice.alectritton.co.uk",
+   "name": "British Postal Museum & Archive",
+   "url": "https://www.postoffice.alectritton.co.uk/",
+   "file": "runs/2026-12-08/sites/www.postoffice.alectritton.co.uk.json"
+  },
+  {
+   "host": "nationalpostaleducationcenter.org",
+   "name": "National Postal Education Center",
+   "url": "https://nationalpostaleducationcenter.org/",
+   "file": "runs/2026-12-08/sites/nationalpostaleducationcenter.org.json"
+  }
+ ]
+}

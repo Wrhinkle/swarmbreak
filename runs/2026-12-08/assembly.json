@@ -1,0 +1,355 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [
+          [
+            "slot-nipper"
+          ],
+          [
+            "lamp-climber"
+          ],
+          [
+            "petal-scout"
+          ],
+          [
+            "slot-nipper",
+            "petal-scout"
+          ],
+          [
+            "slot-nipper",
+            "lamp-climber"
+          ],
+          [
+            "petal-scout",
+            "lamp-climber"
+          ]
+        ],
+        "mid": [
+          [
+            "wall-snatcher",
+            "slot-nipper"
+          ],
+          [
+            "yarn-mender",
+            "lamp-climber"
+          ],
+          [
+            "pillar-twin",
+            "petal-scout"
+          ],
+          [
+            "upshoot-nest",
+            "slot-nipper"
+          ],
+          [
+            "cipher-clerk",
+            "lamp-climber"
+          ],
+          [
+            "solar-collector",
+            "petal-scout"
+          ],
+          [
+            "wall-snatcher",
+            "lamp-climber"
+          ]
+        ],
+        "late": [
+          [
+            "pillar-twin",
+            "wall-snatcher",
+            "lamp-climber"
+          ],
+          [
+            "yarn-mender",
+            "lamp-climber",
+            "slot-nipper"
+          ],
+          [
+            "upshoot-nest",
+            "petal-scout"
+          ],
+          [
+            "cipher-clerk",
+            "solar-collector"
+          ],
+          [
+            "wall-snatcher",
+            "yarn-mender"
+          ],
+          [
+            "pillar-twin",
+            "lamp-climber"
+          ],
+          [
+            "upshoot-nest",
+            "lamp-climber"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "fluted-roller",
+          "reward": "field-surveyor"
+        },
+        {
+          "id": "heritage-binder",
+          "reward": "snow-lamp"
+        },
+        {
+          "id": "nested-colony",
+          "reward": "field-surveyor"
+        },
+        {
+          "id": "fluted-roller",
+          "reward": "snow-lamp"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "patch",
+        "brace",
+        "purge",
+        "jam",
+        "finish",
+        "strike+"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "plate-mite"
+          ],
+          [
+            "scale-runner"
+          ],
+          [
+            "map-moth"
+          ],
+          [
+            "plate-mite",
+            "scale-runner"
+          ],
+          [
+            "plate-mite",
+            "map-moth"
+          ],
+          [
+            "map-moth",
+            "scale-runner"
+          ]
+        ],
+        "mid": [
+          [
+            "cat-officer",
+            "plate-mite"
+          ],
+          [
+            "stamp-conservator",
+            "scale-runner"
+          ],
+          [
+            "counter-guide",
+            "map-moth"
+          ],
+          [
+            "savings-book",
+            "plate-mite"
+          ],
+          [
+            "telegram-relay",
+            "scale-runner"
+          ],
+          [
+            "route-poster",
+            "plate-mite"
+          ],
+          [
+            "savings-book",
+            "map-moth"
+          ]
+        ],
+        "late": [
+          [
+            "counter-guide",
+            "savings-book",
+            "scale-runner"
+          ],
+          [
+            "stamp-conservator",
+            "scale-runner",
+            "plate-mite"
+          ],
+          [
+            "cat-officer",
+            "map-moth"
+          ],
+          [
+            "telegram-relay",
+            "route-poster"
+          ],
+          [
+            "counter-guide",
+            "scale-runner"
+          ],
+          [
+            "stamp-conservator",
+            "savings-book"
+          ],
+          [
+            "cat-officer",
+            "scale-runner"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "sorting-list",
+          "reward": "archive-map"
+        },
+        {
+          "id": "retirement-engine",
+          "reward": "conservation-bench"
+        },
+        {
+          "id": "district-doubler",
+          "reward": "archive-map"
+        },
+        {
+          "id": "retirement-engine",
+          "reward": "conservation-bench"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "patch+",
+        "triage",
+        "purge",
+        "jam",
+        "finish",
+        "strike+"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "fraction-snipper"
+          ],
+          [
+            "cover-examiner"
+          ],
+          [
+            "paper-pollinator"
+          ],
+          [
+            "fraction-snipper",
+            "cover-examiner"
+          ],
+          [
+            "fraction-snipper",
+            "paper-pollinator"
+          ],
+          [
+            "cover-examiner",
+            "paper-pollinator"
+          ]
+        ],
+        "mid": [
+          [
+            "topical-sorter",
+            "paper-pollinator"
+          ],
+          [
+            "archive-keeper",
+            "cover-examiner"
+          ],
+          [
+            "starter-mender",
+            "fraction-snipper"
+          ],
+          [
+            "heliograph-indexer",
+            "paper-pollinator"
+          ],
+          [
+            "bridge-builder",
+            "cover-examiner"
+          ],
+          [
+            "catalog-double",
+            "fraction-snipper"
+          ],
+          [
+            "bridge-builder",
+            "paper-pollinator"
+          ]
+        ],
+        "late": [
+          [
+            "archive-keeper",
+            "paper-pollinator",
+            "bridge-builder"
+          ],
+          [
+            "starter-mender",
+            "cover-examiner"
+          ],
+          [
+            "topical-sorter",
+            "cover-examiner"
+          ],
+          [
+            "heliograph-indexer",
+            "fraction-snipper"
+          ],
+          [
+            "catalog-double",
+            "archive-keeper"
+          ],
+          [
+            "starter-mender",
+            "paper-pollinator"
+          ],
+          [
+            "bridge-builder",
+            "cover-examiner",
+            "paper-pollinator"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "donation-intake",
+          "reward": "discovery-guide"
+        },
+        {
+          "id": "rotating-curator",
+          "reward": "research-assistant"
+        },
+        {
+          "id": "exhibit-truck",
+          "reward": "discovery-guide"
+        },
+        {
+          "id": "donation-intake",
+          "reward": "research-assistant"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "patch+",
+        "cover",
+        "purge",
+        "jam",
+        "finish",
+        "strike+"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "reading": "The British Postal Museum & Archive preserves and shares the social, communications and design history of British postal services. It treats the post as both a human connection and a vast working system: staff appointments and pensions sit beside stamp dies, posters, vehicles, maps, counter equipment and mail routes. Its vocabulary is precise and institutional—philately, postal markings, cancellation dies, circulation maps, POST archive classes, money orders and gratuities—yet its collection also notices small everyday details such as a cat allowance. The unusual breadth is the point: a single letter connects graphic design, labour, finance, transport and a local community across centuries. The archive, museum store, exhibitions and learning programme make those traces available for research and public discovery.",
+  "enemies": [
+    {
+      "idea": "Plate Mites swarm from stamp dies and emboss a tiny postal marking onto anything they bite; each mark makes another mite mistake the victim for a sheet to perforate.",
+      "source": "/page/stamps/",
+      "why": "A collectible design process becomes a spreading, readable threat."
+    },
+    {
+      "idea": "A Registration Sheet unfurls into a grid of adhesive cells, trying to pin the crew in neat rows until each has a matching impression.",
+      "source": "/page/stamps/",
+      "why": "The crew can tear or rearrange the grid to escape its demand for uniformity."
+    },
+    {
+      "idea": "The Steam Packet Auditor drags a ledger of stores and seizes fuel, food and tools to balance an 1821 expenditure column.",
+      "source": "/page/financial/",
+      "why": "Its bookkeeping gives the crew a way to distract it with plausible substitutions."
+    },
+    {
+      "idea": "A parcel scale scuttles on balance arms, weighing people by the gear they carry and stamping the heaviest as excess postage.",
+      "source": "/page/counters/",
+      "why": "Changing equipment changes who it pursues and makes a fight into a quick packing puzzle."
+    },
+    {
+      "idea": "The Counter Guide is a mechanical clerk that treats every movement as a transaction and traps a visitor behind a sliding grille until the proper sequence is performed.",
+      "source": "/page/counters/",
+      "why": "Its procedures can be learned, spoofed or interrupted by a teammate."
+    },
+    {
+      "idea": "The Cat Allowance Officer is a cabinet of clattering files that deploys clockwork cats to confiscate any supplies it decides exceed the allowance.",
+      "source": "/page/headquarters/",
+      "why": "A wonderfully small archive detail becomes an absurd resource raid."
+    },
+    {
+      "idea": "Norwich Coding Beetles rearrange address tiles as they crawl, making doorways lead to the district printed on the last tile they touched.",
+      "source": "/page/headquarters/",
+      "why": "The crew can turn an enemy navigation hazard into a shortcut."
+    },
+    {
+      "idea": "A deposit book automaton demands that travellers deposit a memory before crossing; its pages snap shut on anyone who tries to withdraw more than they put in.",
+      "source": "/page/savingsbank/",
+      "why": "A familiar savings mechanism creates a bargain with a clear cost and tempting escape."
+    },
+    {
+      "idea": "A greetings telegram relay repeats a harmless greeting louder at every switch until its vibrating wires lash out at anything that interrupts the message.",
+      "source": "/page/telecommunications/",
+      "why": "Breaking the loop safely requires following the signal rather than simply hitting the loudest part."
+    },
+    {
+      "idea": "An appointment index stalks in alphabetical order, promoting the first initial it finds into a rigid clockwork uniform and sending it after the next.",
+      "source": "/collections/appointments/",
+      "why": "Initials become a visible order of pursuit that the crew can scramble."
+    },
+    {
+      "idea": "The Superannuation Engine retires working machines on sight, sealing their moving parts in presentation boxes while its own gears grind ever faster.",
+      "source": "/collections/gratuities/",
+      "why": "It threatens useful equipment and can be baited with a decoy mechanism."
+    },
+    {
+      "idea": "Circulation Map Moths shed fragments of old postal districts; the fragments fence off territory and redirect anything carrying a letter along obsolete routes.",
+      "source": "/collections/m/",
+      "why": "The map changes the battlefield in pieces the crew can remove or reuse."
+    },
+    {
+      "idea": "A Cycle of a Letter poster folds into a spinning courier that insists every object complete its illustrated delivery circuit, including the crew’s tools.",
+      "source": "/collections/posters/",
+      "why": "The poster’s depicted sequence telegraphs where stolen equipment will go next."
+    },
+    {
+      "idea": "A wireless licence examiner made of poster ink silences radios it cannot inspect and follows their last transmission like a scent.",
+      "source": "/collections/posters/",
+      "why": "Communication itself becomes a tactical choice with a clear tell."
+    },
+    {
+      "idea": "A primary sorting list drives a belt of grabbing arms that sorts travellers by invented destinations and drops each into a different chute.",
+      "source": "/collections/searchcbpt/2/s____/",
+      "why": "A separation hazard invites the crew to forge matching destinations or jam the belt."
+    },
+    {
+      "idea": "Wayleave Spiders string consent forms across a passage and spin tighter around anyone who crosses a line without a signed permit.",
+      "source": "/collections/searchcbpt/2/s____/",
+      "why": "The web is both a physical obstacle and a puzzle about granting passage."
+    },
+    {
+      "idea": "The Plymouth Concentrator is a mobile sorting office that compacts parcels and loose machinery into dense cubes for transport.",
+      "source": "/files/andFinanceSection)_8uasrijykiurht6g07tuz6/",
+      "why": "A slow compactor makes rescuing trapped equipment a timed operation."
+    },
+    {
+      "idea": "Slogan Die Rollers imprint repeated messages over maps and labels until every destination looks the same, then hunt anyone trying to restore the original marks.",
+      "source": "/files/hive_FreelingHouse_55bbikubxip07nb7ev0nmn/",
+      "why": "The crew must protect legible directions while fighting an ink-spreading machine."
+    },
+    {
+      "idea": "A Penny Black sheet breaks into a flock of identical perforated scouts; each only knows one fragment of the route home until they reassemble.",
+      "source": "/beta_subdomain/index/",
+      "why": "Separating the flock disrupts its navigation without requiring the crew to destroy every piece."
+    },
+    {
+      "idea": "A mail coach assembled from mismatched historic fittings refuses to stop at a modern destination, dragging anything it catches toward the next old coaching stage.",
+      "source": "/explore/history/",
+      "why": "Its fixed route provides a moving hazard and a chance to board or divert it."
+    },
+    {
+      "idea": "The Museum Store Keeper packs moving objects into ever larger nested crates, including any crew member who tries to open one.",
+      "source": "/visiting/museum/",
+      "why": "Its protective instinct becomes a rescue puzzle with crates inside crates."
+    },
+    {
+      "idea": "A postal-rate calculator grows extra legs for each category it invents and pursues anyone whose parcel no longer fits its latest rate.",
+      "source": "/explore/history/",
+      "why": "Changing a parcel’s size or destination changes the rules of the chase."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A conservation bench of surviving stamp-care tools can lift swarm markings without tearing the surface beneath, but needs a steady hand and a little time.",
+      "source": "/page/stamps/",
+      "why": "It gives the crew a practical way to reverse the mites’ work under pressure."
+    },
+    {
+      "idea": "A surveyor’s circulation map still shows older routes the swarm has overlooked; align its district boundaries with landmarks to find a safe detour.",
+      "source": "/collections/m/",
+      "why": "A historical artifact rewards navigation and close observation."
+    },
+    {
+      "idea": "A search-room guide helps match an unfamiliar object to its archive class, revealing the procedure that a nearby machine has distorted.",
+      "source": "/visiting/archive/",
+      "why": "Research becomes actionable intelligence rather than a magic answer."
+    },
+    {
+      "idea": "A bilingual savings leaflet survives as a fold-out decoder that helps neighbours exchange simple instructions across a jammed relay.",
+      "source": "/page/savingsbank/",
+      "why": "The collection’s role in communication offers a cooperative workaround."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The General Sorter is a many-era postal organism of chutes, cancellation dies, vehicles and address-reading arms. It declares the whole district undeliverable and tries to sort every person into permanent storage; restoring several conflicting routes overloads its single destination rule.",
+      "source": "/",
+      "why": "It combines the collection’s transport, markings and sorting into a fight about reconnecting a place."
+    },
+    {
+      "idea": "The Archive of Everything is a walking central filing system that records each encounter and turns its notes into new machines, then attempts to file the crew as objects. The crew can use the discrepancies between a map, appointment index and physical artifact to make it question its own classification.",
+      "source": "/about/",
+      "why": "The museum’s ambition to preserve the human story becomes a boss whose strength and weakness are accumulated evidence."
+    },
+    {
+      "idea": "The Last Delivery is a rolling chain of mail coach, rail carriage and aerial rig that keeps passing the same undeliverable parcel between eras. Each handoff changes its movement and exposes the coupling the crew must free to return the parcel to its sender.",
+      "source": "/explore/history/",
+      "why": "A whole history of postal transport becomes a staged chase with a humane resolution."
+    }
+  ],
+  "events": [
+    {
+      "idea": "At an abandoned counter, a scale keeps declaring a small parcel too heavy because a clockwork mouse is hiding beneath the pan. The sender will trade a route tip if the crew gets the parcel weighed.",
+      "source": "/page/counters/",
+      "why": "A simple inspection offers a nonviolent solution and useful local knowledge."
+    },
+    {
+      "idea": "A cat-allowance file is issuing rations to clockwork cats while a real hungry cat waits outside their cordon. The crew can redirect the machines or find another way to feed it.",
+      "source": "/page/headquarters/",
+      "why": "A tiny bureaucratic detail makes a concrete, lighthearted choice."
+    },
+    {
+      "idea": "Two neighbouring shelters each have half of a bilingual savings leaflet and cannot coordinate a supply exchange through the jammed wires.",
+      "source": "/page/savingsbank/",
+      "why": "Reuniting a document repairs a human connection and earns allies."
+    },
+    {
+      "idea": "A greetings telegram keeps arriving at the wrong relay, triggering a bell every few seconds. Trace the wire and choose whether to reconnect it or safely quiet the loop.",
+      "source": "/page/telecommunications/",
+      "why": "The repeating sound is a clue, a hazard and a small repair job."
+    },
+    {
+      "idea": "A circulation map shows a street that no longer exists, but a swarm courier keeps vanishing there with useful supplies. Follow it to discover the old route under a newer building.",
+      "source": "/collections/m/",
+      "why": "Historical geography hides a tangible shortcut."
+    },
+    {
+      "idea": "A sorting list sends all parcels marked with the same invented district into one chute. A trapped supply bundle will be compacted unless the crew alters its destination or stops the belt.",
+      "source": "/collections/searchcbpt/2/s____/",
+      "why": "The visible sorting rule supports several quick solutions."
+    },
+    {
+      "idea": "A stamp plate is still printing perfect impressions while mites carry away its registration sheet. A conservator asks the crew to recover the sheet before the next impression.",
+      "source": "/page/stamps/",
+      "why": "An ordinary collection object becomes a timed retrieval with a clear purpose."
+    },
+    {
+      "idea": "The store’s packing machine has boxed a helpful handcart inside three progressively larger crates. Each crate bears a different handling mark that hints how it opens.",
+      "source": "/visiting/museum/",
+      "why": "Unpacking becomes a small spatial puzzle with a useful reward."
+    },
+    {
+      "idea": "A cycling courier circles a poster’s illustrated letter route and will hand over a message only at the final stop. The crew can follow, intercept or fix the missing step.",
+      "source": "/collections/posters/",
+      "why": "The graphic design supplies both the route and the clues."
+    },
+    {
+      "idea": "An appointment index has assigned a broken machine a promotion and the other automatons are waiting for its orders. Repair it, replace its entry or slip through the stalled queue.",
+      "source": "/collections/appointments/",
+      "why": "The crew can exploit a bureaucratic bottleneck without a fight."
+    },
+    {
+      "idea": "A loan exhibition arrives in a crate carried by swarm porters who insist on setting it up in the middle of a passage. Guide them to a safer venue or find another way around.",
+      "source": "/whats-on/forhire/",
+      "why": "An outreach programme becomes a movable obstacle with a peaceful solution."
+    },
+    {
+      "idea": "A postal-history workshop has left a table of model mail coaches and route cards. Arrange them in sequence to signal a safe route to a group sheltering nearby.",
+      "source": "/explore/learning/",
+      "why": "Hands-on learning turns into a practical communication task."
+    },
+    {
+      "idea": "A cancellation die has stamped over a hand-drawn route map. Find an unstamped copy of the route among the crew’s earlier notes before the next courier leaves.",
+      "source": "/files/hive_FreelingHouse_55bbikubxip07nb7ev0nmn/",
+      "why": "The pressure comes from preserving a specific useful piece of information."
+    },
+    {
+      "idea": "A parcel has been passed between a coach and a rail trolley so often that neither accepts responsibility. Match its address to an old district map to break the loop.",
+      "source": "/explore/history/",
+      "why": "A small delivery mystery links transport history to a satisfying handoff."
+    }
+  ]
+}

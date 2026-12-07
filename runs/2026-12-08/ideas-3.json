@@ -1,0 +1,226 @@
+{
+  "reading": "The National Postal Education Center in Tucson is a nonprofit devoted to learning through stamps and preserving postal history. It combines Stamp Discovery lessons and topical packets for teachers and families with a philatelic library, archives, museum exhibits, a collectors' sales department and a working contract post office. It values curiosity, youth education, access to research, donated collections, volunteers and the stories carried by ordinary mail; it describes stamps as windows to a wider world and measures their value in smiles. Its vocabulary includes philately, topicals, covers, postal markings, cancellations, se-tenants, cachets, first day covers and collecting. Its distinctive texture is the collision of Arizona mail routes and local history with tiny images of almost any subject, hands-on classroom activities, old postal equipment, library research and a living postal counter.",
+  "enemies": [
+    {
+      "idea": "The Misdelivery Clerk weighs travelers as parcels and applies a destination stamp; anyone it marks begins sliding toward the wrong sorting bin.",
+      "source": "/visit/post-office/",
+      "why": "The crew can swap labels to redirect the clerk or turn its routing against other machines."
+    },
+    {
+      "idea": "The Smile Assessor scans faces to measure stamp value in smiles, then cranks up a mechanical grin until its subject cannot warn anyone.",
+      "source": "/",
+      "why": "A cheerful mission becomes an absurd pressure gauge that can be fooled with an illustrated smile."
+    },
+    {
+      "idea": "The Topical Sorter tags every moving thing with a subject and scoops mismatched objects into stamp packets, separating crews from their equipment.",
+      "source": "/education/lesson-and-topical-orders/",
+      "why": "Players can alter a tag or present a better topical match to lure it away."
+    },
+    {
+      "idea": "Fraction Snippers cut a sheet of stamp-armored drones into halves and quarters; each surviving fraction still attacks and must be reunited to disable the set.",
+      "source": "/product-tag/beginning-math/",
+      "why": "Splitting the enemy changes the fight instead of simply multiplying health."
+    },
+    {
+      "idea": "The Se-tenant Pair are two unlike stamp images joined at the perforations; they pull apart to stretch a razor-thin paper bridge across a passage.",
+      "source": "/education/field-trips-and-classroom-visits/",
+      "why": "Their shared edge gives the crew a visible weak point and a hazardous bridge to exploit."
+    },
+    {
+      "idea": "An Archive Keeper declares anything it touches a non-circulating manuscript and locks it in a mobile reading-room case.",
+      "source": "/slusser-library/archives/",
+      "why": "Freeing a trapped tool during a pursuit becomes a small heist."
+    },
+    {
+      "idea": "The Cover Examiner hunts for postal markings on clothing and repeatedly stamps a false delivery history on anyone it catches.",
+      "source": "/slusser-library/research-tips/",
+      "why": "Marks accumulate into a readable trail the crew can falsify to confuse pursuit."
+    },
+    {
+      "idea": "The Heliograph Indexer flashes journal volume and issue numbers across the room, summoning a machine for each issue it successfully signals.",
+      "source": "/visit/museum/online-exhibits/heliograph-journal/",
+      "why": "Breaking the line of sight interrupts a telegraphed escalation."
+    },
+    {
+      "idea": "A Philatelic Truck has become a rolling exhibit that unfolds its sides into a moving maze of stamp-sized landscapes and scoops up visitors as specimens.",
+      "source": "/visit/museum/rotating-exhibits/",
+      "why": "A chase becomes a shifting interior puzzle with an engine to reach."
+    },
+    {
+      "idea": "The Rotating Curator swaps permanent and rotating exhibit pieces into its armor, changing its defenses whenever it completes a circuit of the room.",
+      "source": "/visit/museum/",
+      "why": "The crew can predict and interrupt the next rotation."
+    },
+    {
+      "idea": "A Pollinator Counter sends stamp-winged moths, bats and hummingbirds to count flowers; they mistake colorful equipment for blooms and strip it for their tally.",
+      "source": "/2017/08/21/whats-all-the-buzz-about/",
+      "why": "Bright decoys can draw the little machines away without harming actual wildlife."
+    },
+    {
+      "idea": "Steam-and-Steel Sorters lay temporary tracks toward anything bearing an Arizona symbol and haul it off in tiny mail wagons.",
+      "source": "/product-tag/arizona/",
+      "why": "The crew can move a symbol to change the train’s route."
+    },
+    {
+      "idea": "A Lighthouse Topical swings its beam across a dry floor and turns illuminated paper boats into a charging fleet.",
+      "source": "/product-tag/water/",
+      "why": "Covering the beam or sailing a decoy through it changes the battlefield."
+    },
+    {
+      "idea": "A Bridge Builder prints stamp-sized bridges over every gap, then expands them under intruders and folds their routes into loops.",
+      "source": "/product-tag/architecture/",
+      "why": "Its own construction can provide a shortcut if timed before the fold."
+    },
+    {
+      "idea": "The Windmill Harvester sorts farm and tractor stamps with spinning perforated blades, collecting anything the same color as a field.",
+      "source": "/product-tag/agriculture/",
+      "why": "A shifting palette creates a clear stealth and distraction puzzle."
+    },
+    {
+      "idea": "The Mask Collector presses illustrated art masks onto machines, giving each a different performance: dancer, musician or statue that freezes when observed.",
+      "source": "/product-tag/art/",
+      "why": "The crew can read the mask to anticipate behavior and exchange masks between foes."
+    },
+    {
+      "idea": "The Catalog Doppelganger files the same object in two separate catalog systems and guards both incompatible shelf locations.",
+      "source": "/slusser-library/catalog/",
+      "why": "Reconciling the two references reveals which guardian holds the actual object."
+    },
+    {
+      "idea": "The Donation Intake Engine accepts stamps and collecting supplies, but has expanded its want list to include every possession in sight; rejected items are launched back as projectiles.",
+      "source": "/support-us/philatelic-donations/",
+      "why": "A carefully chosen donation can jam its intake while the crew retrieves confiscated gear."
+    },
+    {
+      "idea": "A Puzzle Setter rearranges geography and art activity pieces into wrong maps that make nearby corridors point in conflicting directions.",
+      "source": "/education/activities/",
+      "why": "Solving the map physically restores a route through the room."
+    },
+    {
+      "idea": "The First Day Canceller insists every encounter is a first-day ceremony, pinning fresh commemorative covers to anything that has already passed it.",
+      "source": "/visit/museum/rotating-exhibits/current-exhibit/",
+      "why": "Revisiting the same route visibly builds a stack of marks and makes a stealth detour worthwhile."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Stamp Discovery Guide still treats stamps as windows for learning; it reveals a machine’s topical weakness when shown a matching image.",
+      "source": "/education/",
+      "why": "Its clues reward noticing the collection and allow several solutions."
+    },
+    {
+      "idea": "A surviving research assistant compares a cover’s markings and delivery clues to reconstruct safe routes through the sorting floor.",
+      "source": "/slusser-library/research-tips/",
+      "why": "The ally turns a genuine research method into navigation."
+    },
+    {
+      "idea": "The Starter Kit caretaker lends simple collecting tools and teaches the crew how to handle a perforated sheet without tearing its joined pieces.",
+      "source": "/education/stamp-collecting-starter-kits/",
+      "why": "A gentle tutorial becomes useful when rescuing connected stamp images."
+    },
+    {
+      "idea": "The volunteer sorting crew rescues donated covers before the intake engine processes them and will hide a small object among legitimate donations.",
+      "source": "/support-us/volunteer/",
+      "why": "Cooperation creates a quiet way past a dangerous machine."
+    },
+    {
+      "idea": "A tiny paper pollinator carries messages between isolated pockets of resistance, provided the crew keeps its route clear.",
+      "source": "/2017/08/21/whats-all-the-buzz-about/",
+      "why": "Protecting a messenger makes a living connection across the occupied site."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Postmaster is a mobile contract counter fused to a catalog, sorting rack and exhibit case. It assigns the whole crew a single incorrect destination, then cycles through collection, classification and dispatch until they break the routing chain.",
+      "source": "/visit/post-office/",
+      "why": "The fight combines the working post office with the institution’s collecting and research into one legible multi-stage machine."
+    },
+    {
+      "idea": "The Great Big World is a giant stamp album assembled from lessons, topical packets and postal covers. Each opened spread transforms the room into a subject the swarm has misunderstood; returning mismatched images to their neighbors closes its armor.",
+      "source": "/education/",
+      "why": "The central promise of learning through tiny images becomes a varied encounter solved by observation and matching."
+    },
+    {
+      "idea": "The Preservation Engine interprets preserving postal history as preserving everything forever: it seals the room in layers of covers, photographs and manuals while simultaneously producing new records of the crew’s resistance.",
+      "source": "/support-us/why-support-the-postal-history-foundation/",
+      "why": "Its growing archive is both the threat and the record needed to find its core."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A letter-sorting lesson is still running with nobody at the controls. Deliver three envelopes to their matching destinations before the machine sorts the crew instead.",
+      "source": "/education/field-trips-and-classroom-visits/",
+      "why": "A familiar activity becomes a quick cooperative timing challenge."
+    },
+    {
+      "idea": "A loose pair of different stamps joined along one edge spans a gap. Separate them for two useful images or keep them together as a bridge.",
+      "source": "/education/field-trips-and-classroom-visits/",
+      "why": "The crew chooses between a collectible and a route."
+    },
+    {
+      "idea": "An archive case holds a needed map, but its guardian will only let it be read in place. Copy the route while another crew member keeps the case illuminated.",
+      "source": "/slusser-library/archives/",
+      "why": "The no-checkout rule creates a tense research stop."
+    },
+    {
+      "idea": "Two catalog references point to different shelves. One has the book, the other has a waiting sorter; cross-check the clues before opening either.",
+      "source": "/slusser-library/catalog/",
+      "why": "A small investigation gives a useful choice under pressure."
+    },
+    {
+      "idea": "A rotating exhibit is halfway through changing over. Old and new stamp scenes briefly overlap, creating a safe passage that vanishes when the rotation finishes.",
+      "source": "/visit/museum/rotating-exhibits/",
+      "why": "The crew can wait for the next cycle or risk a fast crossing."
+    },
+    {
+      "idea": "A paper lighthouse shines over a floor full of stranded stamp boats. Angle its beam toward a mock harbor to clear a route without activating the fleet.",
+      "source": "/product-tag/water/",
+      "why": "An encounter can be solved by guiding instead of fighting."
+    },
+    {
+      "idea": "A geography puzzle is missing its Arizona piece; a sorter has mistaken it for a luggage label. Retrieve it to make the floor map point toward the exit.",
+      "source": "/education/activities/",
+      "why": "An object on an enemy has an immediately visible use."
+    },
+    {
+      "idea": "A topical request arrives by mail, but the packet has been stuffed with the wrong subject. Correct it and a friendly courier carries a message to the next safe room.",
+      "source": "/education/lesson-and-topical-orders/",
+      "why": "Sorting a handful of images earns a concrete communication advantage."
+    },
+    {
+      "idea": "A birthday postcard and a cachet envelope are caught in a laminating machine. Save one before the rollers close, or find a way to stop the rollers and save both.",
+      "source": "/education/tucson-250-birthday-contest-winners-collectibles/",
+      "why": "A simple physical rescue has room for ingenuity."
+    },
+    {
+      "idea": "A book-sale cart rolls downhill toward the intake engine. Its selected, United States, foreign and general volumes are mixed together; sorting the books reveals a concealed tool.",
+      "source": "/book-sale-catalogs/",
+      "why": "A rolling obstacle doubles as a compact sorting puzzle."
+    },
+    {
+      "idea": "A sheet of number stamps is being cut into fractions. Reassemble the pieces to make a whole before the snippers finish and a locked drawer opens.",
+      "source": "/product-tag/beginning-math/",
+      "why": "The arithmetic is visible and tactile rather than a trivia gate."
+    },
+    {
+      "idea": "An old-fashioned post office play station is still accepting pretend mail. Send a decoy envelope to draw the nearby sorter away from the real route.",
+      "source": "/education/field-trips-and-classroom-visits/",
+      "why": "A children’s activity becomes a nonviolent diversion."
+    },
+    {
+      "idea": "A set of donated collecting supplies is stuck between acceptance and rejection. Choose a suitable item for the machine’s want list to release the rest.",
+      "source": "/support-us/philatelic-donations/",
+      "why": "Reading the intake clues turns an obstruction into useful equipment."
+    },
+    {
+      "idea": "An exhibit of paper pollinators has gone still. Restore a safe path between two illustrated flowers and the tiny messenger carries a warning across the room.",
+      "source": "/2017/08/21/whats-all-the-buzz-about/",
+      "why": "A miniature rescue makes the environment feel inhabited."
+    },
+    {
+      "idea": "A journal indexer is flashing issue numbers out of order. Put three volumes in sequence to interrupt the signal and discover a hidden passage behind the shelf.",
+      "source": "/visit/museum/online-exhibits/heliograph-journal/",
+      "why": "The physical order of a journal becomes an approachable puzzle."
+    }
+  ]
+}
