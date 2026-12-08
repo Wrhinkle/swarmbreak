@@ -1,0 +1,251 @@
+{
+  "reading": "The IUCN SSC Cat Specialist Group is a worldwide network of scientists, wildlife managers and conservationists working for the long-term survival of wild cats, their habitats and prey. It joins species portraits and evolutionary classification to a practical conservation cycle: assess extinction risk and recovery, plan across borders, act, and communicate results. Its language is precise and provisional: Felidae, lineages, subspecies, morphology, molecular evidence, populations and metapopulations, range countries, Red List, Green Status, action plans and working groups. Unlike a general animal site, it treats a small, easily overlooked guiña and a lion as subjects of the same global enterprise; it connects changing taxonomy with field reports, national plans, conventions, training, a growing digital library and species-specific alliances. The crawl gives short, sometimes truncated excerpts, so the ideas below build from the details actually visible rather than assuming full species accounts.",
+  "enemies": [
+    {
+      "idea": "The Classification Tribunal deploys three nested rings of core, expert and review drones; each ring relabels a crew member, changing which machines consider them prey.",
+      "source": "/classification",
+      "why": "A fight becomes a shifting identity puzzle with three distinct layers to interrupt."
+    },
+    {
+      "idea": "False Cat mimics a familiar feline silhouette, then unfolds into a Nimravidae machine with a completely different attack pattern.",
+      "source": "/evolution",
+      "why": "The distinction between false cats and true cats becomes a readable feint."
+    },
+    {
+      "idea": "Scimitar-tooth excavators cut sweeping arcs through cover and carry the severed pieces away as building material.",
+      "source": "/evolution",
+      "why": "Their conspicuous tooth shape changes the terrain and telegraphs the danger."
+    },
+    {
+      "idea": "A Red List assessor scans a crew’s equipment for extinction risk, then confiscates the rarest tool to keep it supposedly safe.",
+      "source": "/iucnredlist",
+      "why": "A protective assessment becomes a heist in reverse, with a recoverable prize."
+    },
+    {
+      "idea": "The Green Score engine breeds replacement drones until its recovery meter rises, consuming safe ground as proof of success.",
+      "source": "/greenstatus",
+      "why": "The crew can exploit a visible score while confronting a warped definition of recovery."
+    },
+    {
+      "idea": "A status-report surveyor counts a whole crew as one metapopulation and seals the spaces between its members to prevent dispersal.",
+      "source": "/statusreports",
+      "why": "A conservation term becomes a positional threat that rewards staying connected."
+    },
+    {
+      "idea": "A national action-plan machine paints borders across the floor; crossing one makes a different set of capture devices activate.",
+      "source": "/actionplans",
+      "why": "Local implementation produces a navigable patchwork of rules."
+    },
+    {
+      "idea": "A strategy loom stitches neighboring territories into one conservation unit, pulling doors and pathways across borders as it tightens.",
+      "source": "/conservationstrategies",
+      "why": "Cross-border planning becomes a moving map the crew can cut apart."
+    },
+    {
+      "idea": "A convention enforcer carries regional policy plates and switches restraints when a target crosses a marked jurisdiction.",
+      "source": "/conventions",
+      "why": "Its rules can be turned against it by luring it across boundaries."
+    },
+    {
+      "idea": "The Training Dummy learns the last maneuver used against it and teaches that maneuver to nearby swarm machines.",
+      "source": "/training",
+      "why": "Players must vary their tactics or interrupt the lesson."
+    },
+    {
+      "idea": "A working-group knot repeatedly revises its own armor after each encounter, but pauses to deliberate whenever presented with conflicting evidence.",
+      "source": "/workinggroups",
+      "why": "Reconsideration is both its adaptation and a deliberate opening."
+    },
+    {
+      "idea": "A library custodian collects field observations by extracting memories from anyone it meets, filing each one in a roaming archive.",
+      "source": "/library",
+      "why": "Rescuing stolen knowledge supplies a concrete reason to pursue it."
+    },
+    {
+      "idea": "Clouded-leopard splitters compare coat patterns and molecular signals, then divide into two machines when both tests agree.",
+      "source": "/living-species-cloudedleopard",
+      "why": "The actual evidence behind a species split becomes an avoidable multiplication mechanic."
+    },
+    {
+      "idea": "A marbled decoy looks like a clouded-leopard machine but signals its actual allies through a different genetic code.",
+      "source": "/living-species-marbledcat",
+      "why": "Appearance and relatedness disagree, making recognition more interesting than silhouette alone."
+    },
+    {
+      "idea": "A bay-cat skull assembler reconstructs a whole hunter from one incomplete skull, filling every unknown with spare machinery.",
+      "source": "/living-species-baycat",
+      "why": "A fragmentary specimen gives the crew an eerie, changing construction to dismantle."
+    },
+    {
+      "idea": "The ocelot variant press alternates between four, nine and two competing templates, stamping different traits onto each new machine.",
+      "source": "/living-species-ocelot",
+      "why": "Unsettled proposed subspecies make enemy composition unpredictable but legible."
+    },
+    {
+      "idea": "A margay range divider marks three competing genetic regions; drones become stronger when they can maintain their assigned territory.",
+      "source": "/living-species-margay",
+      "why": "The crew can disrupt a territorial formation by redrawing its boundaries."
+    },
+    {
+      "idea": "Tiny guiña machines slip through gaps larger enemies cannot use and quietly reconnect severed swarm circuits.",
+      "source": "/living-species-kodkod",
+      "why": "The smallest cat inspires a nuisance whose small size matters tactically."
+    },
+    {
+      "idea": "A Pampas partitioner projects seven proposed ranges onto the ground, building walls wherever its boundaries overlap.",
+      "source": "/living-species-pampascat",
+      "why": "A taxonomic map becomes a changing obstacle course."
+    },
+    {
+      "idea": "A bobcat measurer sorts targets by outward shape, then sends the wrong patrol after anything that changes size or silhouette.",
+      "source": "/living-species-bobcat",
+      "why": "The gap between morphology and classification offers a playful disguise tactic."
+    },
+    {
+      "idea": "A lion reclassifier folds eleven old plates into two armored shields, then reopens them to trap anyone between the plates.",
+      "source": "/living-species-lions",
+      "why": "A changing subspecies scheme becomes a large, readable mechanical attack."
+    },
+    {
+      "idea": "A species-portrait hunter measures body and tail length with retractable calipers, trying to fit every moving thing into a known cat profile.",
+      "source": "/cats/livingspecies",
+      "why": "Specific portrait measurements become tools of capture that can be jammed."
+    },
+    {
+      "idea": "A network relay links scattered hunters so damage to one summons the others; severing its connections isolates them.",
+      "source": "/network",
+      "why": "The strength of collaboration becomes an intelligible tactical weakness."
+    },
+    {
+      "idea": "A report courier updates the swarm’s global count of forty species by tagging anything unrecognized as missing inventory.",
+      "source": "/reporting",
+      "why": "The crew can intercept its tally or plant a misleading identification."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A surviving small-cat working group uses a mesh of quiet observation posts to reveal machines hiding below the main radar.",
+      "source": "/affiliatedgroups",
+      "why": "An overlooked network makes stealthy threats visible without needing a famous hero."
+    },
+    {
+      "idea": "A Green Status field kit distinguishes actual recovery from the swarm’s inflated drone count and can restore a damaged refuge.",
+      "source": "/greenstatus",
+      "why": "It gives the crew a constructive counter to the score engine."
+    },
+    {
+      "idea": "A portable Digital Cat Library preserves field knowledge and identifies a machine’s borrowed lineage when fed an observation.",
+      "source": "/library",
+      "why": "Players learn from exploration and earn useful, specific clues."
+    },
+    {
+      "idea": "A conservation trainer teaches a nonlethal restraint that disables a machine long enough to rescue what it has seized.",
+      "source": "/training",
+      "why": "A practical skill supports rescue as well as combat."
+    },
+    {
+      "idea": "A network of independent field observers passes the crew safe routes and warns when one contact goes silent.",
+      "source": "/network",
+      "why": "Collaboration supplies useful information without relying on real people."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Conservation Cycle: a three-stage swarm engine assesses the crew, plans a tailored containment route, then acts; each completed cycle feeds its next assessment.",
+      "source": "/strategicplanning",
+      "why": "The site’s central Assess–Plan–Act framework becomes a boss whose feedback loop can be broken at different stages."
+    },
+    {
+      "idea": "The Forty-Fold Ark: a vast mechanical cat holds forty species profiles and rebuilds its limbs from whichever lineage the crew has least disrupted, claiming to conserve everything by enclosing it.",
+      "source": "/cats/livingspecies",
+      "why": "The breadth of the species catalogue becomes a multi-phase rescue fight with visible choices."
+    },
+    {
+      "idea": "The Transboundary Concordance: an immense survey-and-policy machine joins regional plans into a single moving territory, imposing different capture rules on each side of its body.",
+      "source": "/conservationstrategies",
+      "why": "The challenge of coordinating across countries becomes a spatial boss encounter."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A field kit reports a healthy Green Score while a refuge is being crowded out by replacement drones; the crew can redirect its sensor to count the refuge instead.",
+      "source": "/greenstatus",
+      "why": "A small investigation reveals the difference between a number and genuine recovery."
+    },
+    {
+      "idea": "Two classifier drones dispute a specimen’s identity while a third waits to seal it away; supplying the missing evidence or carrying it to safety resolves the standoff.",
+      "source": "/classification",
+      "why": "An argument over evidence creates a timed choice without needing a fight."
+    },
+    {
+      "idea": "A severed working-group relay has stranded observations from several small-cat ranges; reconnecting two stations reveals a safe route.",
+      "source": "/affiliatedgroups",
+      "why": "Restoring collaboration has an immediate navigational payoff."
+    },
+    {
+      "idea": "A national action machine keeps rebuilding a fence on one side of a marked border while another dismantles it on the other; the crew can interrupt either schedule to pass.",
+      "source": "/actionplans",
+      "why": "Different local plans create a compact moving puzzle."
+    },
+    {
+      "idea": "A status survey mistakes the crew’s scattered packs for separate populations and dispatches a collector to each; bringing the packs together changes its count.",
+      "source": "/statusreports",
+      "why": "Population scale becomes a puzzle solved with ordinary objects."
+    },
+    {
+      "idea": "A library carrier spills field records as it flees a harvester; saving a bundle reveals one nearby machine’s weakness.",
+      "source": "/library",
+      "why": "A brief rescue rewards attention with usable knowledge."
+    },
+    {
+      "idea": "Two clouded-leopard machines insist they are the same unit until a pattern scanner passes over them and splits their patrol.",
+      "source": "/living-species-cloudedleopard",
+      "why": "The crew can time movement around a recognizable taxonomic split."
+    },
+    {
+      "idea": "A false-cat fossil machine lies among true-cat reconstructions; disturb the wrong set and it springs up, but its tracks betray the impostor.",
+      "source": "/evolution",
+      "why": "The false-cat distinction becomes a clue-based encounter."
+    },
+    {
+      "idea": "A machine attempts to measure a guiña-sized gap with full-sized calipers; the crew can wedge them open to crawl through before it resets.",
+      "source": "/living-species-kodkod",
+      "why": "Small scale creates a physical opportunity for the crew."
+    },
+    {
+      "idea": "A training circuit demonstrates a restraint on an empty target; copying the sequence disables a nearby patrol briefly.",
+      "source": "/training",
+      "why": "Observation provides a concrete skill with immediate use."
+    },
+    {
+      "idea": "Three margay range markers keep drifting apart; carrying a signal between them lets a stranded observer transmit a warning.",
+      "source": "/living-species-margay",
+      "why": "Geographic groups become a short relay mission."
+    },
+    {
+      "idea": "A Cat News courier is trying to deliver a case study through a swarm blockade; escorting it yields a report on a route ahead.",
+      "source": "/catnews",
+      "why": "The site’s exchange of scientific reports becomes a useful roadside encounter."
+    },
+    {
+      "idea": "A planner cannot act because its assessment describes yesterday’s terrain; bringing it a fresh observation opens a temporary corridor.",
+      "source": "/plan",
+      "why": "The dependency between assessment and planning becomes a simple interaction."
+    },
+    {
+      "idea": "A portrait measurer has trapped a supply crate because its dimensions do not match any known cat; altering the caliper stops frees it.",
+      "source": "/cats/livingspecies",
+      "why": "Biological measurements create a small mechanical rescue."
+    },
+    {
+      "idea": "An old lion classification plate is wedged beneath a moving machine, forcing it to repeat an obsolete formation; removing the plate changes its patrol.",
+      "source": "/living-species-lions",
+      "why": "A historical reclassification gives the crew control over an encounter."
+    },
+    {
+      "idea": "Two regional strategy machines each protect half a corridor but cannot agree where the border lies; aligning their markers keeps the route open briefly.",
+      "source": "/conservationstrategies",
+      "why": "Cross-border coordination becomes a cooperative timing challenge."
+    }
+  ]
+}

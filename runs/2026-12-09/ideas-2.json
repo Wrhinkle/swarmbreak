@@ -1,0 +1,231 @@
+{
+  "reading": "The Canid Specialist Group connects a global network of researchers and conservation practitioners to study and protect wild canids. It compiles and shares evidence about species, their conservation status and distribution, supports long-term projects and specialist working groups, and publishes research, news and action plans. Its vocabulary mixes scientific names and local names with range, taxonomy, evidence, monitoring, coexistence, One Health and conservation. What distinguishes it is the combination of a worldwide species catalogue with unusually specific field observations: camera-trap records, contested classifications, shared food and habitats, cross-border working groups and attention to relationships among canids, people, prey and landscapes. The crawl often provides only titles or short excerpts, so the ideas extrapolate from those details rather than assuming the linked papers have been read.",
+  "enemies": [
+    {
+      "idea": "The Rarity Trap: a bush-dog camera drone hides until it detects motion, then declares the mover an extraordinarily rare specimen and boxes them for collection.",
+      "source": "/cbc-journal/29-5/",
+      "why": "Players can bait its lens with decoys and turn its obsession with evidence against it."
+    },
+    {
+      "idea": "The Ear Array: a fennec-shaped scout with enormous parabolic ears triangulates whispers and broadcasts false footsteps to the pack.",
+      "source": "/canids/fennec-fox/",
+      "why": "Sound becomes both a danger and a tool for luring the scout."
+    },
+    {
+      "idea": "The Burrow Borer: a compact bush-dog machine folds into tunnels and emerges under a target, dragging equipment into a branching warren.",
+      "source": "/canids/bush-dog/",
+      "why": "Its tunnels change the battlefield and offer a risky shortcut after it passes."
+    },
+    {
+      "idea": "The Taxonomy Splitter: a many-jawed classifier repeatedly changes its own species designation, swapping attacks whenever the crew forces a contradictory identification.",
+      "source": "/news/the-ongoing-canid-taxonomy-revision/",
+      "why": "Observing and exploiting its shifting categories is more useful than guessing a permanent weakness."
+    },
+    {
+      "idea": "The Table-Mate: wolf and jackal machines temporarily cooperate around a huge scrap carcass; each steals parts from the other once the pile shrinks.",
+      "source": "/news/jackals-among-wolves/",
+      "why": "The crew can control the alliance by feeding, scattering or removing the scrap."
+    },
+    {
+      "idea": "The Shield Jackal: a machine jackal follows close behind travelers because larger wolf drones hesitate to fire near them.",
+      "source": "/news/jackals-exploit-human-shield-to-evade-wolves/",
+      "why": "The protected position reverses when the crew separates it from its escort."
+    },
+    {
+      "idea": "The Cold-Range Surveyor: a golden-jackal machine lays chilled stepping stones across warm ground, extending its patrol as each new cold patch connects to the last.",
+      "source": "/news/climate-drives-jackal-expansion-across-eurasia/",
+      "why": "Breaking the chain cuts off its reinforcements and reshapes the route."
+    },
+    {
+      "idea": "The Rodent Counter: an Ethiopian-wolf machine dives at anything small and moving, including loose bolts, until its frantic tally buries the area in scrap.",
+      "source": "/canids/ethiopian-wolf/",
+      "why": "A handful of scattered parts can redirect a formidable specialist."
+    },
+    {
+      "idea": "The Boundary Grazer: a Sechuran-fox machine patrols an absurdly narrow strip between mountain and coast, consuming anything that crosses either edge.",
+      "source": "/canids/sechuran-fox/",
+      "why": "Its deadly line is predictable, so crossing becomes a timing puzzle."
+    },
+    {
+      "idea": "The Range Roller: a red-fox machine unfolds an enormous territorial measuring wheel; each revolution claims more ground for the swarm.",
+      "source": "/canids/red-fox/",
+      "why": "Crews can jam the wheel or ride its expanding perimeter."
+    },
+    {
+      "idea": "The Ice-Bridge Hound: a prehistoric-wolf reconstruction extrudes a temporary frozen causeway to islands, then hunts anyone caught when the bridge melts.",
+      "source": "/news/by-ice-not-boat-rethinking-prehistoric-wolves-on-a-baltic-island/",
+      "why": "The same route offers escape, pursuit and a ticking clock."
+    },
+    {
+      "idea": "The False Fox: a fraudulent Arctic-fox research construct produces convincing duplicate tracks and images while its real body moves elsewhere.",
+      "source": "/publications/letter-flagging-fake-arctic-fox-paper/",
+      "why": "Contradictory evidence lets careful players identify the real machine."
+    },
+    {
+      "idea": "The Frugivore: an African-wild-dog machine plants metallic fruit that bursts into rolling seeds when disturbed, calling the rest of its pack.",
+      "source": "/cbc-journal/28-4/",
+      "why": "A tempting resource becomes an alarm that can also be thrown as a distraction."
+    },
+    {
+      "idea": "The One-Health Auditor: a roaming machine treats every connection between animals, people and habitat as contamination and welds shared routes shut.",
+      "source": "/projects/canis-project/",
+      "why": "Restoring a route means disentangling its sensors while its barriers keep moving."
+    },
+    {
+      "idea": "The Translocator: a conservation machine scoops up anything it considers out of place and deposits it in a rotating set of habitat pens.",
+      "source": "/projects/ethiopian-wolf-african-wolf-working-group/",
+      "why": "Being captured starts a spatial puzzle instead of ending the encounter."
+    },
+    {
+      "idea": "The Mange Loom: a kit-fox-shaped machine spins a clinging net of imitation fur over equipment, slowing moving joints until cleaned away.",
+      "source": "/working-groups/island-kit-swift-fox-working-group/",
+      "why": "The spreading obstruction demands teamwork without making a real illness into a joke."
+    },
+    {
+      "idea": "The Mixed-Pack Mimic: a lone wolf machine slips into a dhole-machine pack and changes their coordinated whistle pattern to herd intruders into its jaws.",
+      "source": "/cbc-journal/29-2/",
+      "why": "Recognizing the odd member can disrupt the whole pack formation."
+    },
+    {
+      "idea": "The Alpine Balancer: a Himalayan carnivore machine treats prey, predator and habitat as weights on a giant scale, shifting rock platforms whenever a weight moves.",
+      "source": "/projects/himalayan-carnivore-project/",
+      "why": "A chase becomes a physical balancing puzzle with several possible routes."
+    },
+    {
+      "idea": "The Observation Reverser: a field-study machine marks the crew as its research subjects and predicts their next move from repeated behavior.",
+      "source": "/publications/who-do-we-study-us-or-them-or-maybe-both/",
+      "why": "Changing tactics breaks its predictions and rewards improvisation."
+    },
+    {
+      "idea": "The Dire-Wolf Claimant: a huge machine assembled from modern parts insists it is an ancient creature returned, and draws power from smaller machines that accept the claim.",
+      "source": "/publications/no-dire-wolves-are-not-back-and-why-that-matters-for-conservation/",
+      "why": "Exposing mismatched parts can turn its followers against its false authority."
+    },
+    {
+      "idea": "The Dingo Gene-Sorter: a machine separates every mixed collection of parts into rigid piles, dismantling useful tools that do not fit its categories.",
+      "source": "/working-groups/dingo-working-group/",
+      "why": "The crew can overload it with ambiguous combinations or retrieve parts from its sorting chutes."
+    },
+    {
+      "idea": "The Arctic Prey Pendulum: an Arctic-fox machine alternates between hoarding small scrap prey and hunting competitors as its artificial prey counter rises and falls.",
+      "source": "/working-groups/arctic-fox-working-group/",
+      "why": "Its visible cycle gives the crew a choice of when and how to approach."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A field-monitoring relay of small, independent sensors keeps a trustworthy count of living canids and warns the crew when swarm patrols approach.",
+      "source": "/objectives/",
+      "why": "Its scattered sensors need defending, but no single failure blinds it."
+    },
+    {
+      "idea": "A network of dhole-range scouts passes safe-route signals between country stations using changing pack whistles.",
+      "source": "/working-groups/dhole-working-group/",
+      "why": "Reconnecting stations opens routes and gives the crew a code to learn."
+    },
+    {
+      "idea": "A translocation team of autonomous stretchers moves threatened wildlife and stranded travelers to safe habitat when a corridor is cleared.",
+      "source": "/projects/ethiopian-wolf-african-wolf-working-group/",
+      "why": "Escorting a slow, purposeful convoy creates a concrete conservation victory."
+    },
+    {
+      "idea": "A skeptical evidence keeper compares independent camera records and reveals which swarm tracks are fabricated.",
+      "source": "/publications/letter-flagging-fake-arctic-fox-paper/",
+      "why": "Good evidence becomes a practical counter to deceptive enemies."
+    },
+    {
+      "idea": "Four Amazonian habitat sentinels share observations across their different canid ranges and identify a safe path through the swarm.",
+      "source": "/working-groups/amazonian-canids-working-group/",
+      "why": "Each sentinel knows only part of the route, encouraging exploration."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Global Action Plan: a colossal networked machine has turned conservation planning into compulsory containment, using range maps as moving walls and survey units as its eyes.",
+      "source": "/about-us/",
+      "why": "The crew must free several interconnected regions before the central planner can be reached."
+    },
+    {
+      "idea": "The Species Boundary Engine: a genomic sorting colossus continually combines and splits mechanical canids, trying to force every living thing into one fixed classification.",
+      "source": "/publications/beyond-species-boundaries-what-north-american-canis-can-teach-us-about-conservation-in-a-genomics-era/",
+      "why": "Its shifting forms make the fight about disrupting its categories rather than finding one permanent form."
+    },
+    {
+      "idea": "The Coexistence Machine: a landscape-sized manager balances wolves, jackals, dogs and human activity by mechanically moving everyone into separate zones, destroying the relationships it was built to study.",
+      "source": "/projects/canis-project/",
+      "why": "Restoring connections between zones weakens its controls and creates multiple ways to confront it."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A camera trap has captured one fleeting bush-dog silhouette, but a swarm collector is removing every camera before the record can be recovered.",
+      "source": "/cbc-journal/29-5/",
+      "why": "A small rescue can succeed through stealth, distraction or a quick repair."
+    },
+    {
+      "idea": "A wolf-machine and jackal-machine have paused over a scrap carcass; a dwindling pile is about to restart their fight across the crew’s only route.",
+      "source": "/news/jackals-among-wolves/",
+      "why": "The crew can add scrap, split the pile or wait for a dangerous opening."
+    },
+    {
+      "idea": "A frozen bridge reaches an island for only a few minutes, and a swarm hound is already crossing in the opposite direction.",
+      "source": "/news/by-ice-not-boat-rethinking-prehistoric-wolves-on-a-baltic-island/",
+      "why": "A fleeting route makes timing and direction matter."
+    },
+    {
+      "idea": "Two camera images show a dhole pair, but one of the paired machines in the forest is a decoy guarding a cache.",
+      "source": "/cbc-journal/28-5/",
+      "why": "Comparing the pair’s behavior reveals which one can safely be followed."
+    },
+    {
+      "idea": "A lone wolf machine has joined a dhole-machine pack; the pack’s synchronized movement falters whenever the newcomer calls.",
+      "source": "/cbc-journal/29-2/",
+      "why": "Players can exploit the odd rhythm to slip through or separate the machines."
+    },
+    {
+      "idea": "A pack-tracking relay in a tea-growing landscape has gone quiet while swarm scouts mistake every warm cup for a target.",
+      "source": "/news/dholes-in-your-hot-brew/",
+      "why": "A hot object becomes a movable lure for repairing the relay."
+    },
+    {
+      "idea": "A field station’s record of a Tibetan fox is being overwritten by identical false images; one original frame is stored in a disconnected camera.",
+      "source": "/cbc-journal/29-4/",
+      "why": "Retrieving and comparing evidence is a compact investigation."
+    },
+    {
+      "idea": "A narrow coastal corridor is being consumed from both ends by a generalist fox machine that eats whatever scrap it finds.",
+      "source": "/canids/sechuran-fox/",
+      "why": "The crew can leave a trail to steer it away from the passage."
+    },
+    {
+      "idea": "A machine has marked a newly observed jackal as outside its permitted range and is trying to move it back across a survey line.",
+      "source": "/cbc-journal/29-1/",
+      "why": "Moving the line or interrupting the machine offers a noncombat solution."
+    },
+    {
+      "idea": "An Arctic monitoring station reports low prey while its counters are jammed full of scrap lookalikes.",
+      "source": "/working-groups/arctic-fox-working-group/",
+      "why": "Sorting real observations from decoys restores a useful early-warning signal."
+    },
+    {
+      "idea": "A conservation convoy cannot cross a gap because a translocation machine keeps moving the bridge components to separate habitat pens.",
+      "source": "/projects/ethiopian-wolf-african-wolf-working-group/",
+      "why": "The crew can route the parts through the machine’s own sorting cycle."
+    },
+    {
+      "idea": "An energy installation and a fox habitat corridor overlap on a machine’s map; its automated barriers keep sealing whichever route was just opened.",
+      "source": "/working-groups/island-kit-swift-fox-working-group/",
+      "why": "Finding a route that satisfies both sensors produces a lasting passage."
+    },
+    {
+      "idea": "A research marker identifies a wolf as a jackal, and two rival machine patrols keep changing their orders each time they scan it.",
+      "source": "/news/the-african-golden-wolf-a-highly-adaptable-canid/",
+      "why": "The disputed identity lets the crew manipulate patrol movements."
+    },
+    {
+      "idea": "A survey machine records the crew instead of the animals, and starts setting up observation posts wherever they repeatedly take cover.",
+      "source": "/publications/who-do-we-study-us-or-them-or-maybe-both/",
+      "why": "A simple change of habits turns a stalking encounter into an ambush."
+    }
+  ]
+}

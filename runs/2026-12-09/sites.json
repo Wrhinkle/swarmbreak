@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.catsg.org",
+   "name": "IUCN Cat Specialist Group",
+   "url": "https://www.catsg.org/",
+   "file": "runs/2026-12-09/sites/www.catsg.org.json"
+  },
+  {
+   "host": "canids.org",
+   "name": "IUCN Canid Specialist Group",
+   "url": "https://canids.org/",
+   "file": "runs/2026-12-09/sites/canids.org.json"
+  },
+  {
+   "host": "www.bearbiology.org",
+   "name": "International Association for Bear Research and Management",
+   "url": "https://www.bearbiology.org/",
+   "file": "runs/2026-12-09/sites/www.bearbiology.org.json"
+  }
+ ]
+}

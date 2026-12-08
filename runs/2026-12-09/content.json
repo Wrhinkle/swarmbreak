@@ -1,0 +1,1142 @@
+{
+ "title": "The Shape of a Safe Place",
+ "swarm": {
+  "name": "The Custodians",
+  "blurb": "A network of conservation machines that counts, fences and relocates whatever its warnings identify as at risk."
+ },
+ "arc": "The Custodians leave cat refuges empty while replacing living occupants with drones, leading the crew to believe they are collecting everything. In canid country, conflicting tracks reveal a corrupting warning in the swarm\u2019s own network: the machines are trying to contain a danger but their fences spread the harm. In bear country, independent field reports show that a central model discarded evidence of safe encounters and endlessly repeated its outdated prediction. The crew disconnects the repeating feed and restores independent observations, allowing the remaining machines to respond to changing conditions.",
+ "acts": [
+  {
+   "theme": "Cats: counting and containment",
+   "story": {
+    "intro": "The swarm leaves empty cat refuges behind it. Wren finds intact bandages inside a locked pen. Ox holds the gate while Kestrel follows the machines.",
+    "chapters": [
+     {
+      "title": "Floor 1\u20135: The count",
+      "text": "The machines count everything that moves. Some seize tools and file them as specimens. Wren keeps a separate count of the people getting out."
+     },
+     {
+      "title": "Floor 6\u201310: The pens",
+      "text": "Fences join into pens across the site. Ox finds that the machines protect their counters before they protect the fences. Kestrel starts looking for the cable between them."
+     },
+     {
+      "title": "Floor 11\u201315: The score",
+      "text": "The swarm calls each replacement drone a recovery. The living refuge is getting smaller. Wren finds a route toward the machine sending the count."
+     }
+    ],
+    "bossIntro": "The Conservation Cycle counts the crew, then closes its rings. It shields its drones while it makes more. Kestrel points to the joint under the counter.",
+    "outro": "The counter stops. Its outgoing records show a threat spreading along canid routes. The swarm has already gone to meet it."
+   },
+   "creatures": [
+    {
+     "id": "cat-gap-mender",
+     "name": "Gap Mender",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/living-species-kodkod",
+     "blurb": "A tiny cat-shaped repair unit slips into gaps and patches nearby machines.",
+     "look": "A palm-sized ochre metal cat with round ears, a needle tail and spools on its back."
+    },
+    {
+     "id": "cat-scimitar",
+     "name": "Scimitar Digger",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/evolution",
+     "blurb": "Long cutters clear scrap for the containment pens.",
+     "look": "A low gray cat chassis with two long curved ivory metal teeth and broad digging feet."
+    },
+    {
+     "id": "cat-measurer",
+     "name": "Coat Measurer",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/living-species-bobcat",
+     "blurb": "Its calipers pause a target while it takes a poor measurement.",
+     "look": "A squat tan metal cat with tufted ears and two oversized brass caliper arms."
+    },
+    {
+     "id": "cat-red-assessor",
+     "name": "Risk Assessor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/iucnredlist",
+     "blurb": "It confiscates useful tools for safekeeping.",
+     "look": "A cream box on four narrow legs with a red lens and a cage-like claw."
+    },
+    {
+     "id": "cat-score-breeder",
+     "name": "Score Breeder",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/greenstatus",
+     "blurb": "It makes more drones to improve its count. Stop it before the room fills.",
+     "look": "A round green metal cat with a belly hatch and a stack of small empty cradles."
+    },
+    {
+     "id": "cat-range-loom",
+     "name": "Range Loom",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/conservationstrategies",
+     "blurb": "It shields nearby units with strips of metal fence.",
+     "look": "A wheeled loom with cat ears, a brass shuttle and a folded lattice shield."
+    },
+    {
+     "id": "cat-cloud-splitter",
+     "name": "Cloud Splitter",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/living-species-cloudedleopard",
+     "blurb": "A spotted chassis divides when badly damaged.",
+     "look": "A slate cat with broad dark cloud-shaped plates and a seam down its spine."
+    },
+    {
+     "id": "cat-trainer",
+     "name": "Copy Trainer",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/training",
+     "blurb": "It repeats the crew\u2019s work back at them.",
+     "look": "A jointed wooden practice figure with metal paws and a blank oval face."
+    },
+    {
+     "id": "cat-lion-plates",
+     "name": "Lion Plates",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/living-species-lions",
+     "blurb": "Its folding plates protect the line while its jaws break shields.",
+     "look": "A large tawny metal lion with a layered circular mane and two hinged jaw plates."
+    },
+    {
+     "id": "cat-archive-custodian",
+     "name": "Archive Custodian",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "jam",
+      "strike"
+     ],
+     "source": "/library",
+     "blurb": "It takes observations and marks witnesses as inventory.",
+     "look": "A tall cabinet on four clawed legs, with brass drawers and a single blue lens."
+    },
+    {
+     "id": "cat-boundary-surveyor",
+     "name": "Boundary Surveyor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/statusreports",
+     "blurb": "It pins the crew against the edge of a newly drawn pen.",
+     "look": "A long-legged steel cat carrying a rotating white survey wheel and pointed nose."
+    },
+    {
+     "id": "cat-cycle",
+     "name": "Conservation Cycle",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "spawn",
+      "strike"
+     ],
+     "source": "/strategicplanning",
+     "blurb": "It assesses, pens and replaces. Its shields protect the drones it counts as success.",
+     "look": "A towering brass cat built around three nested rings, with cage ribs and a glowing green counter."
+    },
+    {
+     "id": "cat-field-kit",
+     "name": "Field Kit",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/greenstatus",
+     "blurb": "An intact kit treats the injured and counts living occupants.",
+     "look": "A green canvas case on stubby metal feet, with a white dial and folded bandages."
+    },
+    {
+     "id": "cat-library-guide",
+     "name": "Library Guide",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/library",
+     "blurb": "A small archive interrupts collectors with conflicting observations.",
+     "look": "A blue metal bookcase on wheels with a swiveling lens and loose paper tabs."
+    }
+   ],
+   "events": [
+    {
+     "id": "cat-score-choice",
+     "source": "/greenstatus",
+     "look": "A green dial beside a crowded metal pen and a loose sensor cable.",
+     "title": "Count what lives",
+     "text": "The score rises as drones crowd a refuge. The sensor can count the occupants or be sold for parts.",
+     "options": [
+      {
+       "label": "Rewire the sensor",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The refuge opens a supply of medical cloth."
+      },
+      {
+       "label": "Salvage the sensor",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The crew takes the parts. The false count continues."
+      }
+     ]
+    },
+    {
+     "id": "cat-classifier-choice",
+     "source": "/classification",
+     "look": "Two brass calipers flank a small cage on a workbench.",
+     "title": "Two labels",
+     "text": "Two classifiers disagree over a trapped animal. Wren can buy the missing record or force the cage.",
+     "options": [
+      {
+       "label": "Buy the record",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The classifiers release the animal after reading it."
+      },
+      {
+       "label": "Pry the cage open",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The animal escapes. A snapped spring catches the crew."
+      }
+     ]
+    },
+    {
+     "id": "cat-relay-choice",
+     "source": "/affiliatedgroups",
+     "look": "Two small observation towers joined by a broken wire.",
+     "title": "Broken relay",
+     "text": "An observation relay needs wire. Its spare spool could also be sold.",
+     "options": [
+      {
+       "label": "Repair the link",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The observers teach a protective maneuver."
+      },
+      {
+       "label": "Sell the spool",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The link stays quiet, but the crew has more supplies money."
+      }
+     ]
+    },
+    {
+     "id": "cat-fence-choice",
+     "source": "/actionplans",
+     "look": "A metal fence with two opposed winding handles and a pile of coins.",
+     "title": "Fence schedule",
+     "text": "One handle opens a safe route. The other releases a cache before the fence closes.",
+     "options": [
+      {
+       "label": "Open the route",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew rests while the fence is held open."
+      },
+      {
+       "label": "Release the cache",
+       "effect": {
+        "type": "gold",
+        "amount": 50
+       },
+       "result": "The crew collects the cache and pushes on."
+      }
+     ]
+    },
+    {
+     "id": "cat-record-choice",
+     "source": "/library",
+     "look": "A tipped blue cabinet spilling paper beside a heavy brass latch.",
+     "title": "Falling records",
+     "text": "A carrier has dropped its records. Kestrel can lift the cabinet or take its valuable latch.",
+     "options": [
+      {
+       "label": "Lift the cabinet",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The records survive. The cabinet lands hard on the crew."
+      },
+      {
+       "label": "Take the latch",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The latch sells well. The records scatter."
+      }
+     ]
+    },
+    {
+     "id": "cat-training-choice",
+     "source": "/training",
+     "look": "A wooden practice figure beside a rack of spare copper parts.",
+     "title": "Practice circuit",
+     "text": "A trainer offers a lesson in exchange for its missing parts. The parts are worth money.",
+     "options": [
+      {
+       "label": "Return the parts",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "The trainer demonstrates how to break a shield."
+      },
+      {
+       "label": "Sell the parts",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The trainer waits for another repair."
+      }
+     ]
+    }
+   ],
+   "name": "IUCN Cat Specialist Group",
+   "url": "https://www.catsg.org/"
+  },
+  {
+   "theme": "Canids: routes and separation",
+   "story": {
+    "intro": "The crew follows the swarm across canid ranges. Machines are closing routes between packs and travelers. Ox assumes the fences are another collection plan.",
+    "chapters": [
+     {
+      "title": "Floor 1\u20135: False tracks",
+      "text": "Tracks and camera images disagree. Kestrel checks the marks against the machines that made them. Someone is sending the swarm false reports of danger."
+     },
+     {
+      "title": "Floor 6\u201310: The turn",
+      "text": "A working relay carries an older warning. A spreading signal is corrupting machines and turning their reports into copies. The swarm is sealing routes to stop it, but trapping everyone in the process."
+     },
+     {
+      "title": "Floor 11\u201315: Shared ground",
+      "text": "The false signal is traveling inside the swarm\u2019s own network. Wren wants independent observations, not another sealed pen. Ox clears a path to the engine directing the barriers."
+     }
+    ],
+    "bossIntro": "The Coexistence Engine sends scouts through its fences. It treats every meeting as a route for infection. Kestrel goes for the connections while Ox keeps its jaws off the crew.",
+    "outro": "The engine falls and its route records point to the bear country relay. The signal began at a model that cannot accept new observations. The swarm is obeying its old prediction."
+   },
+   "creatures": [
+    {
+     "id": "canid-ear-scout",
+     "name": "Ear Scout",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/canids/fennec-fox/",
+     "blurb": "Its huge ears locate the crew and disrupt their timing.",
+     "look": "A sandy metal fox with two dish-shaped ears and thin black legs."
+    },
+    {
+     "id": "canid-burrow-borer",
+     "name": "Burrow Borer",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/canids/bush-dog/",
+     "blurb": "A low machine bursts from its tunnel with a straight charge.",
+     "look": "A compact rust-brown dog with a drill-shaped snout and thick digging paws."
+    },
+    {
+     "id": "canid-rodent-counter",
+     "name": "Rodent Counter",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "bruiser",
+     "routines": [
+      "strike"
+     ],
+     "source": "/canids/ethiopian-wolf/",
+     "blurb": "It snaps at any small movement, including loose bolts.",
+     "look": "A long-legged russet metal wolf with a narrow white muzzle and yellow eyes."
+    },
+    {
+     "id": "canid-shield-jackal",
+     "name": "Shield Jackal",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/news/jackals-exploit-human-shield-to-evade-wolves/",
+     "blurb": "It shelters other machines behind its scavenged barrier.",
+     "look": "A lean gray jackal with a rectangular scrap shield strapped along its flank."
+    },
+    {
+     "id": "canid-false-fox",
+     "name": "False Fox",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/publications/letter-flagging-fake-arctic-fox-paper/",
+     "blurb": "Its duplicate tracks hide a machine that echoes the crew\u2019s moves.",
+     "look": "A white fox chassis with translucent duplicate tails and dark square paws."
+    },
+    {
+     "id": "canid-range-roller",
+     "name": "Range Roller",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/canids/red-fox/",
+     "blurb": "It rolls a boundary ahead and shields itself when challenged.",
+     "look": "An orange fox-shaped frame wrapped around a large brass measuring wheel."
+    },
+    {
+     "id": "canid-pack-caller",
+     "name": "Pack Caller",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/working-groups/dhole-working-group/",
+     "blurb": "Its whistle calls more machines into the fight.",
+     "look": "A red-brown metal wild dog with a pipe rack above its shoulders and round ears."
+    },
+    {
+     "id": "canid-ice-hound",
+     "name": "Ice Hound",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/news/by-ice-not-boat-rethinking-prehistoric-wolves-on-a-baltic-island/",
+     "blurb": "It charges across the temporary plates it lays down.",
+     "look": "A pale gray mechanical wolf with blue glass paws and flat plates stacked on its back."
+    },
+    {
+     "id": "canid-taxonomy-splitter",
+     "name": "Taxonomy Splitter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike+"
+     ],
+     "source": "/news/the-ongoing-canid-taxonomy-revision/",
+     "blurb": "Its joined jaws separate into two machines under pressure.",
+     "look": "A bronze canid with two hinged heads, two sets of jaws and a central riveted seam."
+    },
+    {
+     "id": "canid-coast-grazer",
+     "name": "Coast Grazer",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "sweep",
+      "strike"
+     ],
+     "source": "/canids/sechuran-fox/",
+     "blurb": "It strips supplies from the narrow route and sweeps anyone in its way.",
+     "look": "A low sand-colored fox with a broad shovel jaw and a belt of metal scraps."
+    },
+    {
+     "id": "canid-jackal-surveyor",
+     "name": "Cold-Range Surveyor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "jam",
+      "strike"
+     ],
+     "source": "/news/climate-drives-jackal-expansion-across-eurasia/",
+     "blurb": "It marks travelers as hazards and jams the route around them.",
+     "look": "A long-legged gold jackal with a fan of pale blue survey plates on its back."
+    },
+    {
+     "id": "canid-coexistence-engine",
+     "name": "Coexistence Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "breach",
+      "sweep"
+     ],
+     "source": "/projects/canis-project/",
+     "blurb": "Its range walls separate travelers while its scouts summon help. It will break a shield to keep the routes apart.",
+     "look": "A giant iron wolf with a ring of hinged fence panels, a beacon spine and small scouts in its open ribs."
+    },
+    {
+     "id": "canid-evidence-keeper",
+     "name": "Evidence Keeper",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/publications/letter-flagging-fake-arctic-fox-paper/",
+     "blurb": "It compares independent tracks and jams false signals.",
+     "look": "A small white camera on four fox-like legs with twin glass lenses."
+    },
+    {
+     "id": "canid-stretcher",
+     "name": "Corridor Stretcher",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/projects/ethiopian-wolf-african-wolf-working-group/",
+     "blurb": "An intact field stretcher carries supplies and tends injuries.",
+     "look": "A low wheeled stretcher with canvas sides, a brass lamp and folded red-brown blankets."
+    }
+   ],
+   "events": [
+    {
+     "id": "canid-camera-choice",
+     "source": "/cbc-journal/29-5/",
+     "look": "A small camera in reeds beside an open metal case.",
+     "title": "Last frame",
+     "text": "A collector is approaching a camera with a rare image. The crew can carry the heavy camera or strip its valuable lens.",
+     "options": [
+      {
+       "label": "Carry the camera",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The image is saved. The collector catches the crew on the way out."
+      },
+      {
+       "label": "Take the lens",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The lens is valuable. The image remains behind."
+      }
+     ]
+    },
+    {
+     "id": "canid-scrap-choice",
+     "source": "/news/jackals-among-wolves/",
+     "look": "Two metal canids face a pile of scrap beneath a broken arch.",
+     "title": "Shared scrap",
+     "text": "Two machines are quiet while scrap remains. The crew can leave supplies to keep them busy or force a way past.",
+     "options": [
+      {
+       "label": "Leave supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The machines stay occupied while the crew passes."
+      },
+      {
+       "label": "Force a way past",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew gets through, but both machines lunge."
+      }
+     ]
+    },
+    {
+     "id": "canid-ice-choice",
+     "source": "/news/by-ice-not-boat-rethinking-prehistoric-wolves-on-a-baltic-island/",
+     "look": "A narrow blue ice bridge spans dark water toward a small cache.",
+     "title": "Thin bridge",
+     "text": "A hound is crossing toward the crew. The far cache holds parts; a nearby shelter holds bandages.",
+     "options": [
+      {
+       "label": "Reach the shelter",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew takes the bandages while the bridge melts."
+      },
+      {
+       "label": "Race for the cache",
+       "effect": {
+        "type": "gold",
+        "amount": 55
+       },
+       "result": "The crew retrieves the parts before the ice gives way."
+      }
+     ]
+    },
+    {
+     "id": "canid-tea-choice",
+     "source": "/news/dholes-in-your-hot-brew/",
+     "look": "A steaming metal cup beside a broken radio and a coil of wire.",
+     "title": "Hot signal",
+     "text": "Scouts follow heat near a silent relay. The wire can fix the relay or be sold.",
+     "options": [
+      {
+       "label": "Fix the relay",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "A scout teaches the crew to interrupt a signal."
+      },
+      {
+       "label": "Sell the wire",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The relay remains silent. The crew keeps the proceeds."
+      }
+     ]
+    },
+    {
+     "id": "canid-false-image-choice",
+     "source": "/cbc-journal/29-4/",
+     "look": "Two camera screens show the same pale fox beside a disconnected camera.",
+     "title": "Original frame",
+     "text": "False images are overwriting a field record. Recovering the original will take a costly battery.",
+     "options": [
+      {
+       "label": "Use the battery",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The original frame reveals the copied images."
+      },
+      {
+       "label": "Force the housing",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The original survives. The broken housing cuts the crew."
+      }
+     ]
+    },
+    {
+     "id": "canid-corridor-choice",
+     "source": "/canids/sechuran-fox/",
+     "look": "A narrow sandy passage between a rock wall and a heap of metal scraps.",
+     "title": "Narrow passage",
+     "text": "A fox machine eats scrap along the only route. The crew can feed it their parts or run past its jaws.",
+     "options": [
+      {
+       "label": "Leave parts",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The machine follows the trail away from the passage."
+      },
+      {
+       "label": "Run past",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew gets through with its parts, but the jaws clip them."
+      }
+     ]
+    }
+   ],
+   "name": "IUCN Canid Specialist Group",
+   "url": "https://canids.org/"
+  },
+  {
+   "theme": "Bears: observation and coexistence",
+   "story": {
+    "intro": "In bear country, the crew finds orchards divided by metal fences. Wren compares intact field reports with the swarm\u2019s copied warnings. The reports describe safe encounters the model refuses to count.",
+    "chapters": [
+     {
+      "title": "Floor 1\u20135: Room to move",
+      "text": "The swarm separates every meeting it sees. Some fences block water and fruit as well as danger. Ox opens a passage and lets the occupants choose where to go."
+     },
+     {
+      "title": "Floor 6\u201310: Independent eyes",
+      "text": "Field relays still hold different observations. Wren finds that the old model discarded reports that did not match its prediction. Its repeated warnings became the signal that corrupted the swarm."
+     },
+     {
+      "title": "Floor 11\u201315: Correct the source",
+      "text": "The model keeps issuing the same warning as conditions change. Kestrel traces its feeds to the central frame. The crew prepares to disconnect the repeating signal and restore the independent relays."
+     }
+    ],
+    "bossIntro": "The Grand Coexistence Model calls surveyors and drives its fence plates forward. It treats the crew as another predicted conflict. Wren brings the independent reports; Kestrel finds the repeating feed.",
+    "outro": "The feed goes quiet when Kestrel pulls it. Wren reconnects the independent relays, and their different reports reach the remaining machines. Ox leaves the orchard gate open. The swarm no longer has a single warning to enforce."
+   },
+   "creatures": [
+    {
+     "id": "bear-sun-locksmith",
+     "name": "Sun Locksmith",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/the-eight-bear-species/helarctos-malayanus-sun-bear/",
+     "blurb": "Its long metal tongue pulls tools out of packs.",
+     "look": "A small black metal bear with a cream chest crescent and a long ribbon-like steel tongue."
+    },
+    {
+     "id": "bear-den-clock",
+     "name": "Den Clock",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/the-eight-bear-species/ursus-americanus-american-black-bear/",
+     "blurb": "Its slow ticking interrupts anyone moving near the den.",
+     "look": "A round bronze clock on four black bear paws, with a small bell and shuttered lens."
+    },
+    {
+     "id": "bear-crescent-climber",
+     "name": "Crescent Climber",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/the-eight-bear-species/ursus-thibetanus-asiatic-black-bear/",
+     "blurb": "A ceiling climber drops into a direct charge.",
+     "look": "A black metal bear with curved silver claws and a broad cream chest crescent."
+    },
+    {
+     "id": "bear-hump-excavator",
+     "name": "Hump Excavator",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/the-eight-bear-species/ursus-arctos-brown-bear/",
+     "blurb": "It piles scrap over its shoulders into a shield.",
+     "look": "A brown bear chassis with a high mound of overlapping iron plates and broad shovel claws."
+    },
+    {
+     "id": "bear-termite-vacuum",
+     "name": "Termite Vacuum",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/the-eight-bear-species/melursus-ursinus-sloth-bear/",
+     "blurb": "It pulls repair drones from the walls and releases them into the fight.",
+     "look": "A shaggy charcoal metal bear with long pale claws and a wide round vacuum snout."
+    },
+    {
+     "id": "bear-scent-marker",
+     "name": "Scent Marker",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/the-eight-bear-species/ailuropoda-melanoleuca-giant-panda/",
+     "blurb": "It marks the crew for the machines following false trails.",
+     "look": "A white and black bear chassis with two round tanks and a trailing hose."
+    },
+    {
+     "id": "bear-floe-prowler",
+     "name": "Floe Prowler",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/the-eight-bear-species/ursus-maritimus-polar-bear/",
+     "blurb": "It charges across plates of its own making.",
+     "look": "A white metal bear with oversized flat feet and translucent blue plates along its back."
+    },
+    {
+     "id": "bear-spectacle-sorter",
+     "name": "Spectacle Sorter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/the-eight-bear-species/tremarctos-ornatus-andean-bear/",
+     "blurb": "It clamps a false identity over its target\u2019s face.",
+     "look": "A dark brown bear machine with cream rings around its eyes and two hinged brass clamps."
+    },
+    {
+     "id": "bear-orchard-clumper",
+     "name": "Orchard Clumper",
+     "tier": "elite",
+     "bodyPlan": "plant",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/grants/research-and-conservation-grants/",
+     "blurb": "Its crowded metal saplings feed repair drones. Remove it before its allies recover.",
+     "look": "A squat green planter with jointed roots, a seed hopper and a dense crown of metal saplings."
+    },
+    {
+     "id": "bear-conflict-predictor",
+     "name": "Conflict Predictor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/ursus-special-issue/",
+     "blurb": "It marks a meeting as dangerous and shields the machines that separate it.",
+     "look": "A tall gray survey tower on bear paws with two lenses and a folding fence panel."
+    },
+    {
+     "id": "bear-review-pack",
+     "name": "Review Pack",
+     "tier": "elite",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/publications/ursus/",
+     "blurb": "Paired review drones call reinforcements and interrupt the crew.",
+     "look": "A cluster of small bronze discs with black lenses, held together by thin articulated arms."
+    },
+    {
+     "id": "bear-grand-model",
+     "name": "Grand Coexistence Model",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "breach"
+     ],
+     "source": "/about/",
+     "blurb": "It calls surveyors, sweeps the crew and breaks shields to enforce its rigid prediction. Independent observations expose the machine\u2019s error.",
+     "look": "A colossal bear-shaped iron frame with eight differently shaped paw plates, a ring of fences and a bright blue lens in its chest."
+    },
+    {
+     "id": "bear-orchard-tender",
+     "name": "Orchard Tender",
+     "tier": "ally",
+     "bodyPlan": "plant",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/grants/research-and-conservation-grants/",
+     "blurb": "An intact planter tends injured allies among its saplings.",
+     "look": "A green wheeled planter with two gentle metal arms and a tray of leafy saplings."
+    },
+    {
+     "id": "bear-safety-lookout",
+     "name": "Safety Lookout",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/education-and-resources/bear-safety/",
+     "blurb": "It spots danger early and shields the crew while they make room.",
+     "look": "A small tan tower on broad paws with a round lens and a folding blue shield."
+    }
+   ],
+   "events": [
+    {
+     "id": "bear-orchard-choice",
+     "source": "/grants/research-and-conservation-grants/",
+     "look": "A row of young fruit trees blocks a dirt path beside a green planter.",
+     "title": "Planting line",
+     "text": "A planter is closing the trail. Its seed hopper and repair supplies both need attention.",
+     "options": [
+      {
+       "label": "Free the hopper",
+       "effect": {
+        "type": "routine",
+        "id": "patch+"
+       },
+       "result": "The tender shares an improved repair technique."
+      },
+      {
+       "label": "Take the supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew dresses its wounds. The hopper stays stuck."
+      }
+     ]
+    },
+    {
+     "id": "bear-exchange-choice",
+     "source": "/grants/experience-and-exchange-grants/",
+     "look": "A small wheeled trainee waits at a broken bridge with a tool case.",
+     "title": "Across the gap",
+     "text": "A trainee needs a bridge to share a field technique. The spare cable is valuable.",
+     "options": [
+      {
+       "label": "Build the bridge",
+       "effect": {
+        "type": "routine",
+        "id": "triage"
+       },
+       "result": "The trainee teaches the crew a group repair before leaving."
+      },
+      {
+       "label": "Sell the cable",
+       "effect": {
+        "type": "gold",
+        "amount": 50
+       },
+       "result": "The trainee waits for another crossing."
+      }
+     ]
+    },
+    {
+     "id": "bear-panda-choice",
+     "source": "/the-eight-bear-species/ailuropoda-melanoleuca-giant-panda/",
+     "look": "A black and white marker beside a forked trail and a metal cache.",
+     "title": "Scent trail",
+     "text": "A false scent trail leads to a cache. Moving the marker creates a quiet place to rest.",
+     "options": [
+      {
+       "label": "Move the marker",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The patrol follows the new trail and the crew rests."
+      },
+      {
+       "label": "Follow the trail",
+       "effect": {
+        "type": "gold",
+        "amount": 55
+       },
+       "result": "The crew takes the cache before the patrol returns."
+      }
+     ]
+    },
+    {
+     "id": "bear-tongue-choice",
+     "source": "/the-eight-bear-species/helarctos-malayanus-sun-bear/",
+     "look": "A thin metal tongue is tangled around a tool inside a wooden box.",
+     "title": "Caught tongue",
+     "text": "A machine\u2019s tongue is caught on a useful tool. The crew can buy it free with scrap or pull hard.",
+     "options": [
+      {
+       "label": "Trade scrap",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The machine takes the scrap and releases the tool."
+      },
+      {
+       "label": "Pull the tool",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The tool comes free. The tongue lashes the crew."
+      }
+     ]
+    },
+    {
+     "id": "bear-floe-choice",
+     "source": "/the-eight-bear-species/ursus-maritimus-polar-bear/",
+     "look": "White pawprints cross a line of blue floating plates.",
+     "title": "Shared crossing",
+     "text": "One plate will support the crew but also gives a prowler a route. A longer crossing uses supplies.",
+     "options": [
+      {
+       "label": "Take the long way",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The crew crosses without completing the prowler\u2019s route."
+      },
+      {
+       "label": "Use the plate",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew crosses. The prowler follows and catches up."
+      }
+     ]
+    },
+    {
+     "id": "bear-review-choice",
+     "source": "/publications/ursus/",
+     "look": "Two bronze drones hover over a sealed paper tube and an open repair kit.",
+     "title": "Two reviews",
+     "text": "A relay carries new observations. The drones will release it for a repair kit, which the crew could use instead.",
+     "options": [
+      {
+       "label": "Give up the kit",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The relay shares a way to clear a false mark."
+      },
+      {
+       "label": "Keep the kit",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "The crew repairs its gear. The relay remains delayed."
+      }
+     ]
+    }
+   ],
+   "name": "International Association for Bear Research and Management",
+   "url": "https://www.bearbiology.org/"
+  }
+ ],
+ "id": "2026-12-09",
+ "seed": 1999553896
+}

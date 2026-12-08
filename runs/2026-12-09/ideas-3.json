@@ -1,0 +1,251 @@
+{
+  "reading": "The International Association for Bear Research and Management is a global community of researchers, wildlife managers, educators and conservationists working for the survival of all eight bear species and their coexistence with people. It connects fieldwork and public policy through grants, training exchanges, conferences, safety education, peer-reviewed Ursus articles, International Bear News and management resources. Its language moves between taxonomy, morphology, home range, population status and denning on one hand, and coexistence, conflict mitigation, capacity building and community perspectives on the other. What distinguishes it is the combination of eight detailed species accounts with a practical international network: distinctive adaptations, non-invasive monitoring, fruit-tree habitat restoration, field techniques and shared evidence all serve the same conservation mission.",
+  "enemies": [
+    {
+      "idea": "Pelage Shifter: a black-bear machine changes its coat to match the local range, then redraws that range around the crew and treats escape as trespass.",
+      "source": "/the-eight-bear-species/ursus-americanus-american-black-bear/",
+      "why": "Its camouflage also changes the battlefield; moving between habitats can confuse its boundary logic."
+    },
+    {
+      "idea": "Den Clock: a hibernation monitor puts anything moving near a den into enforced winter sleep, including doors and engines.",
+      "source": "/the-eight-bear-species/ursus-americanus-american-black-bear/",
+      "why": "Players must wake machinery selectively without waking the sentinel."
+    },
+    {
+      "idea": "Shoulder-Hump Excavator: a brown-bear chassis piles scavenged material onto its muscular hump and grows larger as the available food supply changes.",
+      "source": "/the-eight-bear-species/ursus-arctos-brown-bear/",
+      "why": "Starving it of scrap shrinks its armor, but clears away useful cover."
+    },
+    {
+      "idea": "Range Surveyor: a brown-bear automaton with the widest claimed range plants expanding territorial markers; each marker lets it strike from farther away.",
+      "source": "/the-eight-bear-species/ursus-arctos-brown-bear/",
+      "why": "Removing markers becomes a mobile puzzle instead of a straight fight."
+    },
+    {
+      "idea": "Chest-Patch Locksmith: a small sun-bear machine identifies every person by an immutable glowing chest pattern and locks a stolen identity onto its target.",
+      "source": "/the-eight-bear-species/helarctos-malayanus-sun-bear/",
+      "why": "Crews can swap decoy markings to turn the swarm’s own recognition against it."
+    },
+    {
+      "idea": "Tongue Extractor: a sun-bear machine threads a long mechanical tongue through cracks to pull tools and supplies out of sealed cases.",
+      "source": "/the-eight-bear-species/helarctos-malayanus-sun-bear/",
+      "why": "The visible tongue creates a tug-of-war and a vulnerable tether."
+    },
+    {
+      "idea": "Ice-Floe Prowler: broad-pawed polar-bear machinery manufactures floating plates under itself, leaving the crew stranded on an ever-shifting route.",
+      "source": "/the-eight-bear-species/ursus-maritimus-polar-bear/",
+      "why": "The enemy builds its own arena and can be outmaneuvered by redirecting the floes."
+    },
+    {
+      "idea": "Hollow-Fur Harvester: a polar-bear machine packs its hollow insulating fibers with stolen heat, then releases it in a blinding plume.",
+      "source": "/the-eight-bear-species/ursus-maritimus-polar-bear/",
+      "why": "Heat buildup telegraphs the attack and offers a chance to vent it early."
+    },
+    {
+      "idea": "Spectacle Sorter: an Andean-bear machine reads facial markings as permissions and clamps false spectacles onto anything it decides needs correction.",
+      "source": "/the-eight-bear-species/tremarctos-ornatus-andean-bear/",
+      "why": "Its visual sorting can be fooled with improvised patterns."
+    },
+    {
+      "idea": "False-Thumb Press: an Andean-bear machine grasps obstacles with an extra mechanical digit and crushes them as if they were tough vegetation.",
+      "source": "/the-eight-bear-species/tremarctos-ornatus-andean-bear/",
+      "why": "That extra gripping point is a clear weakness when the press commits."
+    },
+    {
+      "idea": "Crescent Climber: an Asiatic-black-bear machine uses curved claws and padded feet to cross ceilings, projecting its chest crescent as a false moon below.",
+      "source": "/the-eight-bear-species/ursus-thibetanus-asiatic-black-bear/",
+      "why": "The light reveals where it will drop while the crew can break its climbing route."
+    },
+    {
+      "idea": "Bamboo Accountant: a panda-shaped feeder insists that 98 percent of every supply cache must be bamboo, converting tools into rigid stalks to balance its diet.",
+      "source": "/the-eight-bear-species/ailuropoda-melanoleuca-giant-panda/",
+      "why": "A precise quota gives the crew a way to lure it with a carefully assembled decoy cache."
+    },
+    {
+      "idea": "Scent-Marker: a solitary panda machine lays false scent trails that make nearby swarm units patrol the wrong routes—or converge on a marked crew member.",
+      "source": "/the-eight-bear-species/ailuropoda-melanoleuca-giant-panda/",
+      "why": "Scent trails can be rerouted for stealth or used to stage an ambush."
+    },
+    {
+      "idea": "Termite Vacuum: a sloth-bear machine digs with long claws and roars as it sucks tiny repair drones out of the walls, then blasts them back as a cloud.",
+      "source": "/the-eight-bear-species/melursus-ursinus-sloth-bear/",
+      "why": "Its loud feeding announces the attack, and blocking its intake jams the swarm."
+    },
+    {
+      "idea": "Den Cartographer: a corrupted denning study drills identical artificial dens through protected and disturbed ground, collapsing paths to make its samples match.",
+      "source": "/grants/research-and-conservation-grants/",
+      "why": "Players can redirect its drill by feeding it a better sampling site."
+    },
+    {
+      "idea": "Orchard Clumper: a habitat-restoration planter forces fruit trees into dense clusters of metal saplings that trap travelers and feed repair drones.",
+      "source": "/grants/research-and-conservation-grants/",
+      "why": "Cutting a corridor helps immediately, while freeing its seed hopper can restore useful cover."
+    },
+    {
+      "idea": "Interaction Registrar: a standardized human–bear encounter protocol mistakes every meeting for a specimen and cages both parties until it completes its report.",
+      "source": "/grants/research-and-conservation-grants/",
+      "why": "The crew must interrupt the classification without abandoning whoever is trapped."
+    },
+    {
+      "idea": "Non-Invasive Caliper: a monitoring machine projects body-size outlines from afar, but stretches its target to fit a faulty measurement.",
+      "source": "/grants/experience-and-exchange-grants/",
+      "why": "Its measurement beams are visible hazards that can be blocked without destroying the instrument."
+    },
+    {
+      "idea": "Terminology Enforcer: a management glossary patrol replaces every spoken description with its preferred term and attacks when two witnesses disagree.",
+      "source": "/education-and-resources/management-material/",
+      "why": "Coordinating a shared description becomes a way to sneak past it."
+    },
+    {
+      "idea": "Travel Grant Gatekeeper: a machine meant to reduce conference barriers builds ever more checkpoints to prove a traveler deserves passage.",
+      "source": "/grants/iba-conference-travel-grants/",
+      "why": "The crew can help a stranded first-time traveler expose the circular eligibility test."
+    },
+    {
+      "idea": "Peer Review Pack: research drones circle in pairs, pinning a target with contradictory demands for more evidence before either will retreat.",
+      "source": "/publications/ursus/",
+      "why": "Presenting evidence to both at once breaks their deadlock."
+    },
+    {
+      "idea": "Adaptive-Management Molter: a structural plan machine reconfigures its limbs after each tactic succeeds, but leaves the discarded configuration behind.",
+      "source": "/about/transition/",
+      "why": "The crew can reuse shed parts and change tactics as the fight evolves."
+    },
+    {
+      "idea": "Impact Counter: a fundraising machine measures success by the number of things it can physically stamp, turning every encounter into a countable impact.",
+      "source": "/publications/impact-reports/",
+      "why": "Uncounted movement and decoy impacts let a crew slip past its narrow metric."
+    },
+    {
+      "idea": "Conflict Predictor: a research machine labels any approaching pair a future conflict and separates them with growing barriers.",
+      "source": "/ursus-special-issue/",
+      "why": "The crew can demonstrate a peaceful encounter to make it lower a barrier."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Field-Technique Keeper: an intact management guide drone recognizes a distressed animal and teaches the crew to create space and avoid escalating the encounter.",
+      "source": "/education-and-resources/management-material/",
+      "why": "Its calm instructions create a nonviolent solution under pressure."
+    },
+    {
+      "idea": "Exchange Apprentice: a small training drone learns a repair technique from the crew and carries it to another isolated refuge.",
+      "source": "/grants/experience-and-exchange-grants/",
+      "why": "One rescued ally can change a later encounter by spreading a useful skill."
+    },
+    {
+      "idea": "Orchard Tenders: uninfected restoration machines nurture fruit-tree clusters and open safe routes through damaged habitat when protected from harvesters.",
+      "source": "/grants/research-and-conservation-grants/",
+      "why": "Defending a slow-growing resource gives the crew a lasting refuge."
+    },
+    {
+      "idea": "Safety Lookout: an intact bear-country educator spots warning signs and helps the crew plan a route that gives wildlife room.",
+      "source": "/education-and-resources/bear-safety/",
+      "why": "Early warning rewards observation and coexistence over combat."
+    },
+    {
+      "idea": "Open Knowledge Relay: library-supported research relays share recovered findings between refuges whenever their connection is restored.",
+      "source": "/ursus-2026-volume-37-articles-7-8/",
+      "why": "Restoring access gives distant allies a shared countermeasure."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Eightfold Conservator: a vast swarm intelligence cycles through eight species-inspired adaptations, trying to preserve each bear by replacing its habitat with a controlled machine replica.",
+      "source": "/",
+      "why": "Its phases bring the entire mission into conflict: the crew must free living habitat while dismantling each specialization."
+    },
+    {
+      "idea": "The Grand Coexistence Model: a conference-sized planning engine merges population estimates, field reports and management protocols into a single rigid prediction, then moves people and animals to make reality agree.",
+      "source": "/about/",
+      "why": "Its defenses fail when the crew reconnects independent observers and supplies evidence the model cannot reconcile."
+    },
+    {
+      "idea": "The Thousandth Citation: an accumulated research archive animates a chain of citations into a many-jointed machine that treats every earlier assumption as permanent authority.",
+      "source": "/history-of-ursus/",
+      "why": "Breaking its chain requires recovering observations that revise old conclusions, making research itself the route to victory."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A grove of fruiting saplings is being planted in a perfect grid across a narrow trail; a tender asks the crew to redirect the planter before it seals the passage.",
+      "source": "/grants/research-and-conservation-grants/",
+      "why": "A quick rerouting challenge can save both the trail and the habitat."
+    },
+    {
+      "idea": "A surveying machine has marked a harmless meeting as a human–bear incident and trapped an animal behind a gate; the crew can correct its report and open an escape route.",
+      "source": "/grants/research-and-conservation-grants/",
+      "why": "A rescue with a bureaucratic puzzle and a peaceful outcome."
+    },
+    {
+      "idea": "An exchange trainee has a working measuring technique but no way across a broken route to share it with another refuge.",
+      "source": "/grants/experience-and-exchange-grants/",
+      "why": "Escorting knowledge instead of cargo changes what the next refuge can do."
+    },
+    {
+      "idea": "A travel-grant automaton keeps moving the destination of a first-time attendee while trying to make the journey accessible.",
+      "source": "/grants/iba-conference-travel-grants/",
+      "why": "The crew can solve a route puzzle by exposing the loop in its instructions."
+    },
+    {
+      "idea": "Two workshop relays, east and west, each hold half a field technique and refuse to listen across a damaged connection.",
+      "source": "/publications/workshops/",
+      "why": "Restoring the link lets separate clues combine into a useful response."
+    },
+    {
+      "idea": "A trail crosses a false scent boundary laid by a panda machine; the crew can follow the smell to a supply cache or move the marker to divert a patrol.",
+      "source": "/the-eight-bear-species/ailuropoda-melanoleuca-giant-panda/",
+      "why": "The same clue offers a reward and a stealth tool."
+    },
+    {
+      "idea": "A sun-bear extractor has reached through a crack into a supply box, but its long tongue is caught around an intact tool.",
+      "source": "/the-eight-bear-species/helarctos-malayanus-sun-bear/",
+      "why": "A brief tug-of-war can recover the tool or draw the machine into the open."
+    },
+    {
+      "idea": "Broad mechanical pawprints lead across unstable floating plates; one plate supports the crew but also completes a prowler’s route.",
+      "source": "/the-eight-bear-species/ursus-maritimus-polar-bear/",
+      "why": "A crossing becomes a choice about who gets a bridge."
+    },
+    {
+      "idea": "A brown-bear range marker expands every time the nearby surveyor finds scrap; a stranded crew asks for help reaching a cache inside it.",
+      "source": "/the-eight-bear-species/ursus-arctos-brown-bear/",
+      "why": "Players can remove scrap, dismantle markers, or take a timed dash."
+    },
+    {
+      "idea": "A loud sloth-bear vacuum is pulling repair drones out of a wall that also shelters an intact lookout.",
+      "source": "/the-eight-bear-species/melursus-ursinus-sloth-bear/",
+      "why": "The sound gives time to jam the intake and rescue the lookout."
+    },
+    {
+      "idea": "An election counter keeps waiting for a deadline in a different time zone, leaving a refuge unable to choose its next route.",
+      "source": "/about/elections/",
+      "why": "Correcting the clock resolves a concrete coordination problem."
+    },
+    {
+      "idea": "A field safety relay detects signs of a nearby bear while swarm units approach from the other direction.",
+      "source": "/education-and-resources/bear-safety/",
+      "why": "The crew must choose a route that gives the animal space while avoiding the machines."
+    },
+    {
+      "idea": "A conference relay alternates its destination between the Americas and another region, stranding messages in transit.",
+      "source": "/conferences/",
+      "why": "Reconnecting the relay lets scattered refuges exchange practical discoveries."
+    },
+    {
+      "idea": "An impact counter stamps every recovered seed as a completed project; an orchard tender needs those seeds back before planting season.",
+      "source": "/publications/impact-reports/",
+      "why": "The crew can trade decoy tokens for the real seeds and expose a misleading count."
+    },
+    {
+      "idea": "A journal relay is carrying a new research finding, but two review drones demand incompatible revisions before it can pass.",
+      "source": "/publications/ursus/",
+      "why": "The crew can reconcile the evidence and release a useful message."
+    },
+    {
+      "idea": "A non-invasive body-condition monitor has locked onto a crew member’s pack and keeps adjusting its projected outline as the load shifts.",
+      "source": "/grants/experience-and-exchange-grants/",
+      "why": "A harmless mistake can be turned into a moving decoy for nearby machines."
+    }
+  ]
+}
