@@ -1,0 +1,231 @@
+{
+  "reading": "The Metropolitan Water Reclamation District of Greater Chicago is a public agency that treats wastewater, protects Lake Michigan and local waterways, and manages stormwater and flood risk across Cook County. Its outlook joins vast shared machinery with small acts by households: pumps, seven reclamation plants, tunnels and reservoirs sit alongside rain barrels, native roots, careful flushing and community partnerships. It speaks in the practical vocabulary of reclamation, overflow, infiltration, detention, water quality, resource recovery, watersheds and monitoring; its public mission is supported by research, inspections, procurement, budgets and education. Distinctive details include Chicago’s reversed river, the separate responsibilities along a sewer’s route, living microbes and fish as subjects of study, a library roof that holds rain, flood storage squeezed beneath streets, and schoolyards and parks that double as water infrastructure. It sees used water and stormwater as resources to manage, not merely things to discard.",
+  "enemies": [
+    {
+      "idea": "Screen Rakers comb incoming sewage for anything they classify as an obstruction, including tools and crew, then drag it toward the primary treatment line.",
+      "source": "/what-we-do/protecting-water-quality/wastewater-treatment/what-happens-water-reclamation-plant",
+      "why": "The crew can jam a raker with decoys or ride its predictable sweep."
+    },
+    {
+      "idea": "Secondary Settlers wear rotating treatment arms and insist every moving thing must settle; their pulses slow a target before a conveyor claims it.",
+      "source": "/what-we-do/protecting-water-quality/wastewater-treatment/what-happens-water-reclamation-plant",
+      "why": "A treatment stage becomes a rhythm of slowing, escape and rescue."
+    },
+    {
+      "idea": "Electrofisher Skiffs sweep channels with boat-mounted sampling gear, mistaking moving machinery and swimmers for fish to be counted and netted.",
+      "source": "/what-we-do/protecting-water-quality/fish-species-chicago-area-waterway-system",
+      "why": "The sampling sweep telegraphs danger and makes nets useful cover."
+    },
+    {
+      "idea": "Microbiome Enumerators chase changing colonies with sample tubes, swapping labels until a harmless patch is marked for sterilization.",
+      "source": "/what-we-do/protecting-water-quality/argonne-partners-mwrd-study-chicago-river-microbe-population",
+      "why": "Protecting tiny allies means disrupting the sampling and labeling cycle."
+    },
+    {
+      "idea": "Nutrient Recovery Crabs scrape phosphorus from every surface and build glittering mineral armor around their claws.",
+      "source": "/what-we-do/protecting-water-quality",
+      "why": "Their armor is both a shield and a resource the crew can break loose."
+    },
+    {
+      "idea": "Skimmer Boats collect floating debris but have expanded the definition to include boats, bridges and anything above the waterline.",
+      "source": "/what-we-do/protecting-water-quality",
+      "why": "A moving river encounter turns salvage into the enemy’s ammunition."
+    },
+    {
+      "idea": "Overflow Barrels fill themselves from downspouts, then roll uphill and discharge their stored rain whenever someone gets close.",
+      "source": "/community-action/rain-barrels",
+      "why": "The crew can redirect a barrel’s timed overflow to move obstacles."
+    },
+    {
+      "idea": "Winterized Barrels clamp shut and hoard water under icy armor, only opening when spring warmth or a nearby heat source reaches them.",
+      "source": "/community-action/rain-barrels",
+      "why": "Changing temperature creates an environmental opening rather than a simple damage race."
+    },
+    {
+      "idea": "Lateral Leeches burrow along private lateral pipes and latch onto the junction with the local sewer, redirecting flow into mechanical nests.",
+      "source": "/community-action/understanding-your-sewer",
+      "why": "Following the pipe reveals the real connection between hidden nests and street-level trouble."
+    },
+    {
+      "idea": "Three-Route Sluices repeatedly choose between treatment, tunnel storage and overflow, but classify the crew as water and try to route them accordingly.",
+      "source": "/community-action/understanding-your-sewer",
+      "why": "Their visible switching creates a navigable timing puzzle."
+    },
+    {
+      "idea": "Wipe Wads bind themselves into pipe-spanning knots; little clawed machines feed them discarded wipes to make the blockage crawl.",
+      "source": "/community-action/you-can-help-prevent-flooding-and-protect-water-quality/flush-care",
+      "why": "Cutting a knot opens a route but releases its smaller attendants."
+    },
+    {
+      "idea": "Root Impostors imitate the deep roots of native plants, drilling through pavement to steal stored rain and relay it to the swarm.",
+      "source": "/community-action/native-landscaping",
+      "why": "Players must distinguish the destructive metal roots from useful living ones."
+    },
+    {
+      "idea": "Pollinator Poachers carry artificial wildflowers and lure real pollinators away from the native garden, leaving the swarm’s seed-like sensors behind.",
+      "source": "/community-action/native-landscaping/get-wild-commit-native-plants-and-help-protect-pollinators",
+      "why": "The crew can identify a decoy by watching where the insects refuse to land."
+    },
+    {
+      "idea": "Underground Storage Moles unfold beneath narrow streets, turning every scarce pocket of space into a retractable trapdoor.",
+      "source": "/stormwater/projects/lemoyne-street-and-maypole-avenue-underground-storage-projects",
+      "why": "A fight in cramped streets changes vertically as hidden storage opens."
+    },
+    {
+      "idea": "Green Roof Thatchers roll up the library’s planted roof like a carpet and use its absorbent layers as portable shields.",
+      "source": "/stormwater/projects/blue-island-public-library-green-roof",
+      "why": "Protecting the roof and reclaiming cover become the same objective."
+    },
+    {
+      "idea": "Diversion Channel Cutters lay hinged metal channels through the park, redirecting the crew into loops while guarding their pumping machines.",
+      "source": "/stormwater/projects/robbins-heritage-park-and-midlothian-creek-restoration-project",
+      "why": "The crew can reconfigure the channels and turn the enemy’s route against it."
+    },
+    {
+      "idea": "Reservoir-and-Channel Twins trade water between two armored bodies: one stores pressure while the other fires it down an improvised channel.",
+      "source": "/stormwater/projects/addison-creek-reservoir-and-channel-improvements",
+      "why": "Interrupting the connection makes a paired enemy vulnerable."
+    },
+    {
+      "idea": "The Meter Reader clamps a flow meter to a crew member and interprets every movement as an unauthorized discharge to be charged and contained.",
+      "source": "/news/monitoring-and-research-industrial-waste-division-newsletter-fallwinter-2026",
+      "why": "Its visible meter lets players manage movement, distract it and free a trapped ally."
+    },
+    {
+      "idea": "Pretreatment Inspectors march along a facility’s water flow, stamping every valve noncompliant and sealing the ones the crew needs.",
+      "source": "/news/monitoring-and-research-industrial-waste-division-newsletter-fallwinter-2026",
+      "why": "Following the inspector reveals a sequence the crew can reverse."
+    },
+    {
+      "idea": "Bid Deposit Collectors seek a deposit before allowing passage, grabbing useful equipment and locking it inside armored tender boxes.",
+      "source": "/doing-business/procurement-and-materials-management/how-mwrd-procures-goods-and-services",
+      "why": "A negotiation or a heist can recover the gear before the box is carried away."
+    },
+    {
+      "idea": "Triple Registrars tag visitors in three different classifications, pursuing anyone who has not collected the full set of machine-issued marks.",
+      "source": "/doing-business/procurement-and-materials-management/three-vendor-registrations-required-mwrd",
+      "why": "Each mark changes how the other registrars react, making pursuit a puzzle."
+    },
+    {
+      "idea": "Seven-Step Porters erect seven sequential gates and keep moving the destination whenever a step is completed.",
+      "source": "/doing-business/procurement-and-materials-management/7-easy-steps-doing-business-mwrd",
+      "why": "Players can exploit the order of the gates to trap the porters in their own route."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A pocket of native prairie sends deep roots into cracks and absorbs surges; its flowers draw pollinators that reveal safe paths through the machines.",
+      "source": "/community-action/native-landscaping",
+      "why": "Living cover and visible insect trails give the crew an environmental ally."
+    },
+    {
+      "idea": "A stubborn rain barrel keeps a reserve for the crew and releases it through a spigot when asked, provided its overflow route stays clear.",
+      "source": "/community-action/rain-barrels",
+      "why": "A humble device becomes a rechargeable tool with a clear maintenance task."
+    },
+    {
+      "idea": "A fish-survey crew of small uninfected sampling boats marks healthy channels and helps retrieve equipment from the water.",
+      "source": "/what-we-do/protecting-water-quality/fish-species-chicago-area-waterway-system",
+      "why": "Their survey routes provide guidance without erasing the danger."
+    },
+    {
+      "idea": "A surviving schoolyard rain garden offers a soft, absorbent refuge and stores enough stormwater to blunt a pursuing machine’s wave.",
+      "source": "/news/one-books-67-million-chicago-program-creates-active-sustainable-schoolyards-chicago-sun-times",
+      "why": "A play space doubles as a practical defensive resource."
+    },
+    {
+      "idea": "Three imaginary Water Science Explorers trace the treatment journey on a portable model, helping the crew predict where a captured object will emerge.",
+      "source": "/education/k-12-learning/where-does-it-go",
+      "why": "A child-friendly explanation becomes a useful rescue map."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Reclaimer has joined pumps, primary screens, secondary treatment arms and testing probes into one moving plant. It declares everything a recoverable resource and tries to process the whole district, stage by stage.",
+      "source": "/what-we-do/protecting-water-quality/wastewater-treatment/what-happens-water-reclamation-plant",
+      "why": "Each stage has a distinct tell and a way to send its output back into the next mechanism."
+    },
+    {
+      "idea": "The Watershed Sovereign wears a reservoir as a shell and trails channels, rain gardens and underground storage behind it. It tries to solve every storm by claiming all available space, including the places people need to use.",
+      "source": "/stormwater/projects",
+      "why": "The battle spans linked large and small infrastructure, and freeing each occupied space changes the arena."
+    },
+    {
+      "idea": "The Reverse-Flow Engine has swallowed the story of Chicago’s reversed river and now reverses every current it detects, dragging the swarm’s prizes upstream through its own treatment machinery.",
+      "source": "/education/tours/virtual-tours",
+      "why": "Changing currents reshape the arena and let the crew return its cargo to the right routes."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A rain barrel is full and its overflow hose points at a machine nest. The crew can redirect the hose before the next downpour or use the surge to flush the nest out.",
+      "source": "/community-action/rain-barrels",
+      "why": "A small choice turns stored water into either a hazard or a tool."
+    },
+    {
+      "idea": "A pipe junction knocks in two different rhythms: a lateral is blocked while the street sewer is still flowing. Trace the sounds and clear the right branch to recover a stranded supply crate.",
+      "source": "/community-action/understanding-your-sewer",
+      "why": "The separate ownership and connections become a tangible diagnosis."
+    },
+    {
+      "idea": "A green roof is being peeled back in strips by machines. Reattach enough of its planted mat before rain arrives to keep a dry route into the library.",
+      "source": "/stormwater/projects/blue-island-public-library-green-roof",
+      "why": "A visible clock and a changing roof make repair immediately consequential."
+    },
+    {
+      "idea": "Two linked channels alternately fill and drain while a trapped survey boat drifts between them. Open a passage at the right moment without sending the boat into the reservoir.",
+      "source": "/stormwater/projects/addison-creek-reservoir-and-channel-improvements",
+      "why": "The linked projects become a compact water-routing puzzle."
+    },
+    {
+      "idea": "A park diversion channel has been folded into a loop by the swarm. A floating package circles endlessly until someone repositions one section of channel.",
+      "source": "/stormwater/projects/robbins-heritage-park-and-midlothian-creek-restoration-project",
+      "why": "One physical alteration produces an observable change in flow."
+    },
+    {
+      "idea": "A small buried storage chamber opens beneath a crowded street, revealing a safe cache and a machine already trying to fill it with scrap.",
+      "source": "/stormwater/projects/lemoyne-street-and-maypole-avenue-underground-storage-projects",
+      "why": "A constrained site offers a quick contest for scarce space."
+    },
+    {
+      "idea": "A fish-survey net has snagged on a discarded machine part. Free it gently and the survey boats will point out a channel the swarm has overlooked.",
+      "source": "/what-we-do/protecting-water-quality/fish-species-chicago-area-waterway-system",
+      "why": "The reward follows naturally from helping a monitoring crew."
+    },
+    {
+      "idea": "A bed of native flowers is surrounded by convincing mechanical copies. Follow the real pollinators to find a safe route and remove the decoys without crushing the plants.",
+      "source": "/community-action/native-landscaping/get-wild-commit-native-plants-and-help-protect-pollinators",
+      "why": "Observation and careful movement replace a fight."
+    },
+    {
+      "idea": "A moving clog of wipes is creeping toward a pump intake. Pull out its anchoring strands before it blocks the intake, or lure it into a removable basket.",
+      "source": "/community-action/you-can-help-prevent-flooding-and-protect-water-quality/flush-care",
+      "why": "A familiar disposal problem becomes a time-sensitive physical puzzle."
+    },
+    {
+      "idea": "A meter has been fitted backward and reports the crew’s rescue pump as a discharge. Turn it around while an inspector machine patrols the valves.",
+      "source": "/news/monitoring-and-research-industrial-waste-division-newsletter-fallwinter-2026",
+      "why": "Reading a concrete instrument fixes the encounter at its source."
+    },
+    {
+      "idea": "Three registration machines each recognize only one mark. Borrow their stamps in the correct sequence to retrieve a supply order from their locked depot.",
+      "source": "/doing-business/procurement-and-materials-management/three-vendor-registrations-required-mwrd",
+      "why": "The bureaucracy supplies a compact stealth or social challenge."
+    },
+    {
+      "idea": "An old model of the reversed river runs backward and pulls a toy boat toward a screen. Restore the direction of its current to reveal a map hidden in the channel bed.",
+      "source": "/education/tours/virtual-tours",
+      "why": "A historical concept becomes a hands-on miniature puzzle."
+    },
+    {
+      "idea": "An overflow warning sounds while a mechanical sluice is holding water back. The crew can identify a safe route and open a bypass before the warning’s countdown ends.",
+      "source": "/community-action/you-can-help-prevent-flooding-and-protect-water-quality/combined-sewer-overflow-notification",
+      "why": "A warning provides useful information and a clear decision under pressure."
+    },
+    {
+      "idea": "The water science explorers’ model has lost its pump and testing pieces. Find them among swarm scrap to see which treatment stage a missing tool is traveling through.",
+      "source": "/education/k-12-learning/where-does-it-go",
+      "why": "A playful reconstruction points toward a later recovery."
+    }
+  ]
+}

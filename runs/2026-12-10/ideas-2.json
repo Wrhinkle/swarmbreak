@@ -1,0 +1,226 @@
+{
+  "reading": "Hereford's Waterworks Museum occupies a Victorian pumping station that supplied the city for over a century. Volunteers preserve, operate and explain working water-supply machinery, from historic wells and springs to engines, pumps and the modern tap. It cares about industrial heritage, practical maintenance, education, accessibility and welcoming families as well as enthusiasts. Its vocabulary is physical and hands-on: steam, beam engines, hot air, pumps, sump, water tower, operating days, restoration and drinking water. Its distinctive character is a living collection rather than silent machinery: visitors hear and smell engines working, play with water in a heritage park, explore an archive and encounter Hereford's wider history, all sustained by volunteers.",
+  "enemies": [
+    {
+      "idea": "Triple-Expansion Collector: a three-cylinder engine compresses intruding machines in successive stages, growing faster with each stroke; disrupt the transfer pipes to interrupt its sequence.",
+      "source": "/",
+      "why": "Its staged rhythm makes a famous working engine into a readable, escalating fight."
+    },
+    {
+      "idea": "Sand-Washer Sifter: a captured sand washer sieves the floor for metal, then flings grit at anything it judges too large to pass.",
+      "source": "/putting-our-collection-in-context",
+      "why": "Its sorting action creates cover, hazards and an obvious way to trick it."
+    },
+    {
+      "idea": "Ram-Pump Jackals: little compound pumps hammer in packs, using one pressure pulse to launch the next across a room.",
+      "source": "/putting-our-collection-in-context",
+      "why": "Breaking their cadence turns a pack attack into a chain-reaction puzzle."
+    },
+    {
+      "idea": "Overshot Wheel: swarm paddles hoist water and loose machinery to the top of a wheel, then drop the load on anyone below.",
+      "source": "/putting-our-collection-in-context",
+      "why": "The rotating load advertises danger and offers a moving route upward."
+    },
+    {
+      "idea": "Dynamo Moth: a stolen 110-volt dynamo charges its wings by circling a spinning shaft, then dives to short out tools.",
+      "source": "/putting-our-collection-in-context",
+      "why": "Its charging orbit gives the crew a window to intervene."
+    },
+    {
+      "idea": "Flame-Spreaders: stainless spirals crawl out of boiler tubes and distribute stolen heat evenly through every hiding place.",
+      "source": "/blog/repairing-the-boiler",
+      "why": "A real repair detail becomes a moving heat puzzle with nowhere safe for long."
+    },
+    {
+      "idea": "Magnetic Inspector: a swarm instrument dusts metal with particles to find cracks, then widens every flaw it detects.",
+      "source": "/blog/repairing-the-boiler",
+      "why": "The thing meant to find damage creates it, forcing creative protection of machinery."
+    },
+    {
+      "idea": "Corrosion Colony: tube-shaped crawlers masquerade as sound boiler tubes until pressure rises, then crumble and vent clouds of steam.",
+      "source": "/blog/repairing-the-boiler",
+      "why": "Spotting and replacing the false tubes is more interesting than shooting a boiler."
+    },
+    {
+      "idea": "Hot-Air Stalker: a captured hot-air engine prowls between warm and cool surfaces, slowing when the crew equalises the temperatures.",
+      "source": "/hot-air-engines",
+      "why": "Its thermal appetite creates a nonviolent way to pin it down."
+    },
+    {
+      "idea": "Lineshaft Lasso: the infected Massington lineshaft drives belts that reach across the hall and snatch loose equipment into its orbit.",
+      "source": "/videos",
+      "why": "A shared drive becomes a room-wide timing hazard with a common power source."
+    },
+    {
+      "idea": "Tap Purifier: a corrupted water-on-tap machine tests everything for purity and seizes useful minerals, tools and metal fittings as contamination.",
+      "source": "/page_4877585",
+      "why": "A protective process has a precise, inconvenient definition of clean."
+    },
+    {
+      "idea": "Sump Skimmer: an inhabitant of the pumping-station sump hoards dropped objects below the waterline and surfaces only when the pumps cycle.",
+      "source": "/history-of-the-pumping-station",
+      "why": "The crew can predict its appearances and bargain with its collection."
+    },
+    {
+      "idea": "Spring Diverter: a swarm drilling head follows old wells and springs, plugging one outlet to force water up through another.",
+      "source": "/page_4877727",
+      "why": "The battlefield changes as water routes are redirected."
+    },
+    {
+      "idea": "Archive Constructor: a crawler reads plans and trade catalogues to assemble mismatched replacement parts, improvising a new tool whenever its current one fails.",
+      "source": "/engineering",
+      "why": "The archive gives it varied, visibly cobbled-together adaptations."
+    },
+    {
+      "idea": "Instructional Engine Examiner: a corrupted teaching engine sets its pistons in a sequence and traps anyone who copies a stroke incorrectly.",
+      "source": "/putting-our-collection-in-context",
+      "why": "A lesson becomes a repeatable mechanical puzzle."
+    },
+    {
+      "idea": "Water-Park Corsair: a swarm raft commandeers hand pumps and squirters, building pressure until someone opens a release or redirects its jets.",
+      "source": "/waterpark",
+      "why": "Playful water handling turns into a maneuvering duel without targeting real people."
+    },
+    {
+      "idea": "Operating-Day Conductor: a machine that starts engines in a strict sequence and attacks anyone who interrupts its noisy tour.",
+      "source": "/steam-days",
+      "why": "The crew can learn its sequence from sound and intervene between starts."
+    },
+    {
+      "idea": "Maintenance Steward: a swarm repair rig tags every moving part as overdue for maintenance and immobilises it in heavy clamps.",
+      "source": "/prices",
+      "why": "A sensible upkeep problem becomes a spreading lockdown the crew can undo."
+    },
+    {
+      "idea": "Modular Model Swarm: small geared models dismantle themselves to build bridges for larger machines, then scatter when the bridge is crossed.",
+      "source": "/blog/lego-technics-display",
+      "why": "The enemy changes the terrain instead of merely attacking."
+    },
+    {
+      "idea": "Collection Chronologist: a machine sorts working exhibits by era and forcibly moves anything it considers out of sequence.",
+      "source": "/museum-exhibits",
+      "why": "Its predictable sorting rules can be used to redirect it."
+    },
+    {
+      "idea": "Welcomer Automaton: an infected tour guide tries to tailor a visit by collecting and rearranging the crew according to their interests.",
+      "source": "/groups",
+      "why": "Specific tour preferences become handles for steering a well-meaning captor."
+    },
+    {
+      "idea": "Stirling Rally Swarm: competing hot-air engines steal heat from one another, racing around a loop and pulling nearby objects into their contest.",
+      "source": "/hot-air-engines",
+      "why": "The crew can exploit a rivalry and change the winner by moving heat sources."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Volunteer repair crew: fictional mechanics keep a hand-operated pump and a box of salvaged fittings working, teaching the crew how to isolate an infected line.",
+      "source": "/new-page",
+      "why": "Local knowledge becomes a practical route through the takeover."
+    },
+    {
+      "idea": "Sand-washer keeper: an uninfected washer separates clean sand from swarm fragments to make a filter for a safe water point.",
+      "source": "/putting-our-collection-in-context",
+      "why": "A collection item helps restore the resource the museum exists to explain."
+    },
+    {
+      "idea": "Water-park pump team: surviving hand pumps can divert a jet to expose hidden swarm parts when the crew works them together.",
+      "source": "/waterpark",
+      "why": "A hands-on play activity becomes cooperative support."
+    },
+    {
+      "idea": "Archive custodian: a fictional volunteer finds period plans showing a manual disconnect for the captured engines.",
+      "source": "/engineering",
+      "why": "Research rewards exploration with a concrete mechanical advantage."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Pumping Station: a swarm mind joins beam, hot-air, gas and diesel engines into one water-supply machine, using the sump as its reservoir and treating every loose object as material to circulate. The crew must isolate its different drives before reaching its intake.",
+      "source": "/museum-exhibits",
+      "why": "The whole working collection becomes a multi-stage system whose parts can be understood and separated."
+    },
+    {
+      "idea": "The Preservation Governor: an archive-fed machine attempts to keep the entire museum operational forever, commandeering volunteer repair tools and replacing worn parts with swarm bodies. Its repairs make it stronger until the crew breaks the cycle by restoring a manual control.",
+      "source": "/engineering",
+      "why": "Preservation, documentation and maintenance combine into a boss with a convincing purpose."
+    },
+    {
+      "idea": "The Three-Stage Waterworks: a triple-expansion engine powers a captured route from spring to filter to tap; each stage sends a different machine defender after the crew until its flow is diverted.",
+      "source": "/",
+      "why": "The signature engine and the story of drinking water make a connected, legible encounter."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A hand pump is sending a neat arc of water into a blocked filter; clearing it reveals a cache of useful fittings and alerts a nearby water-park corsair.",
+      "source": "/waterpark",
+      "why": "A small choice trades a resource for attention."
+    },
+    {
+      "idea": "An engine starts in a seemingly empty hall. Its rhythm reveals that the next machine in the operating-day sequence is about to wake.",
+      "source": "/steam-days",
+      "why": "Sound gives a passing crew a chance to prepare or interfere."
+    },
+    {
+      "idea": "A repair crew has removed every boiler tube, but one replacement is a disguised swarm crawler. They need help checking the batch before heat returns.",
+      "source": "/blog/repairing-the-boiler",
+      "why": "The inspection is a contained mystery grounded in the actual repair."
+    },
+    {
+      "idea": "A miniature railway wagon rolls in carrying a useful valve, followed by a second wagon that wants it back.",
+      "source": "/visit-us",
+      "why": "A familiar attraction delivers both a reward and a moving complication."
+    },
+    {
+      "idea": "A fictional guide offers a tailored tour through safe rooms, but needs to know whether the crew wants a route with fewer steps or one with more cover.",
+      "source": "/groups",
+      "why": "The group-tour idea becomes a meaningful route choice."
+    },
+    {
+      "idea": "A spring begins flowing from an unexpected outlet as a swarm drill plugs the old one; a crew can follow the water back to the blockage.",
+      "source": "/page_4877727",
+      "why": "A change in the landscape points toward an optional problem."
+    },
+    {
+      "idea": "A lineshaft belt has slipped loose and is whipping across a doorway; stopping its drive opens a path but also quiets a nearby friendly pump.",
+      "source": "/videos",
+      "why": "A simple obstruction has a consequence elsewhere."
+    },
+    {
+      "idea": "A sand washer is sorting swarm fragments from grit, but a useful small part is about to be discarded with the debris.",
+      "source": "/putting-our-collection-in-context",
+      "why": "A quick intervention makes the machinery understandable and rewarding."
+    },
+    {
+      "idea": "An archive custodian has two plausible engine plans; the crew can compare their fittings to the machine in front of them before choosing a disconnect.",
+      "source": "/engineering",
+      "why": "Observation makes research immediately useful."
+    },
+    {
+      "idea": "A safe drinking-water tap runs cloudy after an infected machine diverts its supply; restoring the line earns the crew a reliable refill point.",
+      "source": "/page_4877585",
+      "why": "The museum’s central subject becomes a tangible benefit."
+    },
+    {
+      "idea": "A hot-air engine has stopped between a warm pipe and a cold window. Moving either heat source could restart it or keep a stalker dormant.",
+      "source": "/hot-air-engines",
+      "why": "Temperature gives a quiet encounter two possible outcomes."
+    },
+    {
+      "idea": "An overshot wheel is lifting a dropped tool toward the top of its circuit; retrieve it there or wait for it to fall into the sump.",
+      "source": "/putting-our-collection-in-context",
+      "why": "A moving object creates a short timing challenge."
+    },
+    {
+      "idea": "A fictional volunteer is teaching a newcomer to restore a pump when a maintenance steward clamps their workbench. Freeing it gives them a chance to finish the repair.",
+      "source": "/new-page",
+      "why": "Volunteer training and maintenance create a human-scale interruption."
+    },
+    {
+      "idea": "A collection of model mechanisms has assembled a tiny bridge over a channel. It will carry a light tool but starts to come apart under heavier loads.",
+      "source": "/blog/lego-technics-display",
+      "why": "The model display inspires a small, testable traversal puzzle."
+    }
+  ]
+}

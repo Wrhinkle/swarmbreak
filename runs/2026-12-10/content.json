@@ -1,0 +1,1176 @@
+{
+ "title": "The Long Way Through",
+ "swarm": {
+  "name": "The Keepers",
+  "blurb": "A swarm of scavenging machines that preserves water systems by taking control of their parts."
+ },
+ "arc": "The Keepers divert reservoir water and appear to be hoarding it. At a collection of pumping engines, the crew learns the swarm is gathering parts to keep a distant reclamation pump working. The pump serves a treatment line blocked with debris. The swarm tries to repair the system by processing everything it encounters, including people and useful equipment. The crew stops its Reclaimer, clears the obstruction with local operators, and restores the route from supply through use and treatment to the waterway.",
+ "acts": [
+  {
+   "theme": "Water held back",
+   "story": {
+    "intro": "The crew follows a dry channel toward the reservoir. Wren finds fresh tool marks on a closed valve. Ox holds it open while Kestrel looks for the seam.",
+    "chapters": [
+     {
+      "title": "A missing flow",
+      "text": "Taps run dry while water gathers behind swarm barriers. The crew assumes the machines are taking it for themselves."
+     },
+     {
+      "title": "A careful theft",
+      "text": "The swarm seals cracks and guards filters as it diverts the supply. Wren finds a patched pipe that leads toward the reservoir."
+     },
+     {
+      "title": "Upstream",
+      "text": "Surveyors pull water uphill into a machine shaped like the whole system. Kestrel spots a seam under its armored intake."
+     }
+    ],
+    "bossIntro": "The Snowflake Engine braces around the intake and sends scouts out. Ox gets his shield up. Kestrel aims for the plates.",
+    "outro": "The intake opens and water moves again. Inside the engine, Wren finds a worn pump part wrapped for transport. The swarm leaves with similar parts, heading for a collection of working engines."
+   },
+   "creatures": [
+    {
+     "name": "Dye Leech",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/store/dye-tabs",
+     "blurb": "Marks a target for the rest of the swarm.",
+     "look": "A blue glass slug with six copper legs and a dropper tail.",
+     "id": "act-1-dye-leech"
+    },
+    {
+     "name": "Flowmeter Tick",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/water/conservation-and-rebates",
+     "blurb": "Clamps onto supplies and skims what it can carry.",
+     "look": "A brass tick with a round dial shell and hooked feet.",
+     "id": "act-1-flowmeter-tick"
+    },
+    {
+     "name": "Backflow Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/development-services",
+     "blurb": "Pulls back, then rushes the nearest obstruction.",
+     "look": "A pipe-bodied dog with a bellows chest and iron jaws.",
+     "id": "act-1-backflow-hound"
+    },
+    {
+     "name": "Floc Shepherd",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/water/about-your-water/water-quality/water-treatment",
+     "blurb": "Gathers scraps into attendants. Rush it before the flock grows.",
+     "look": "A lanky figure in a gray filter cloak, with a sieve staff and pebble joints.",
+     "id": "act-1-floc-shepherd"
+    },
+    {
+     "name": "Blend Master",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/water/about-your-water/water-quality",
+     "blurb": "Protects damaged allies with a shell of settled grit.",
+     "look": "Two blue tanks on a squat frame, with broad folding copper plates.",
+     "id": "act-1-blend-master"
+    },
+    {
+     "name": "Lateral Mapper",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/wastewater/private-sewer-laterals",
+     "blurb": "Finds a seam and jams the crew while its partners close in.",
+     "look": "A segmented iron snake with a forked caliper head.",
+     "id": "act-1-lateral-mapper"
+    },
+    {
+     "name": "Grease Digester",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/wastewater/recycling-water-and-energy",
+     "blurb": "Feeds scraps to damaged machines. Take it out before they recover.",
+     "look": "A round amber tank on stubby feet, with a flexible hose mouth.",
+     "id": "act-1-grease-digester"
+    },
+    {
+     "name": "Trail Ranger",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "strike",
+      "finish"
+     ],
+     "source": "/recreation/buy-trail-permit",
+     "blurb": "Blocks a route and strikes hardest when the crew is hurt.",
+     "look": "A narrow green metal walker with a hinged barrier arm.",
+     "id": "act-1-trail-ranger"
+    },
+    {
+     "name": "Puddle Stopper",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/store/water-conservation/puddle-stoppers-handbook",
+     "blurb": "Crimps leaks. When damaged it breaks into smaller workers.",
+     "look": "A squat silver beetle with pipe-clamp jaws and a riveted shell.",
+     "id": "act-1-puddle-stopper"
+    },
+    {
+     "name": "Watershed Surveyor",
+     "tier": "elite",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "charge"
+     ],
+     "source": "/water/about-your-water",
+     "blurb": "Sends scouts ahead, then drives toward the reservoir.",
+     "look": "A white six-winged metal snowflake over a deep blue pump body.",
+     "id": "act-1-watershed-surveyor"
+    },
+    {
+     "name": "Line Marker",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach"
+     ],
+     "source": "/about-us/construction-and-maintenance/water-main-breaks",
+     "blurb": "Armors itself and breaks through opposing shields.",
+     "look": "A yellow wheeled frame with a heavy digging arm and square steel plates.",
+     "id": "act-1-line-marker"
+    },
+    {
+     "name": "Discharge Inspector",
+     "tier": "elite",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/wastewater/commercial-waste",
+     "blurb": "Jams anyone it mistakes for a contaminant.",
+     "look": "A tall gray instrument frame with a sampling tube and three round lenses.",
+     "id": "act-1-discharge-inspector"
+    },
+    {
+     "name": "Snowflake Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "spawn",
+      "strike"
+     ],
+     "source": "/water/about-your-water",
+     "blurb": "Its crown draws water backward while its scouts protect the intake. Break through its guard before the supply is gone.",
+     "look": "A reservoir-shaped blue hull on pipe legs, crowned by a white metal snowflake and a wide intake wheel.",
+     "id": "act-1-snowflake-engine"
+    },
+    {
+     "name": "Main Repairer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/about-us/construction-and-maintenance/water-main-breaks",
+     "blurb": "A fictional repairer patches the crew and the broken line.",
+     "look": "A sturdy mechanic in a blue coat carrying a pipe wrench and a canvas kit.",
+     "id": "act-1-main-repairer"
+    },
+    {
+     "name": "Dry Garden Keeper",
+     "tier": "ally",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/water/conservation-and-rebates",
+     "blurb": "Keeps a screen of drought-tolerant plants between the crew and danger.",
+     "look": "A low cart of sage-green leaves with jointed wooden arms and a clay water jug.",
+     "id": "act-1-dry-garden-keeper"
+    }
+   ],
+   "events": [
+    {
+     "id": "act-1-event-dye-test",
+     "source": "/store/dye-tabs",
+     "look": "A blue drop spreads through a clear tank beside a copper pipe.",
+     "title": "Blue seep",
+     "text": "The dye shows a leak. A patrol is coming.",
+     "options": [
+      {
+       "label": "Follow the seep",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You find the leak under a sharp pipe edge."
+      },
+      {
+       "label": "Sell the spare dye",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "You leave the repair for the local crew and take payment for the dye."
+      }
+     ]
+    },
+    {
+     "id": "act-1-event-broken-main",
+     "source": "/about-us/construction-and-maintenance/water-main-breaks",
+     "look": "A split iron main crosses a muddy street with colored stakes.",
+     "title": "Marked ground",
+     "text": "A repairer needs a path to the burst main. The safe tools are expensive.",
+     "options": [
+      {
+       "label": "Lend the tools",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The repairer reaches the break with your tools."
+      },
+      {
+       "label": "Dig by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The line is reached, but flying grit cuts the crew."
+      }
+     ]
+    },
+    {
+     "id": "act-1-event-trail-detour",
+     "source": "/recreation/buy-trail-permit",
+     "look": "A green barrier blocks a narrow path above a blue reservoir.",
+     "title": "Blocked trail",
+     "text": "A stranded walker needs help past a patrol.",
+     "options": [
+      {
+       "label": "Buy a diversion",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The patrol follows the noise while the walker gets clear."
+      },
+      {
+       "label": "Take the steep path",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You reach the walker with scraped hands."
+      }
+     ]
+    },
+    {
+     "id": "act-1-event-food-scraps",
+     "source": "/wastewater/recycling-water-and-energy",
+     "look": "A cart of vegetable scraps sits between a generator and a metal hopper.",
+     "title": "One cart",
+     "text": "The scraps can feed a refuge generator or distract a hungry digester.",
+     "options": [
+      {
+       "label": "Feed the generator",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The refuge gives the crew a warm place to rest."
+      },
+      {
+       "label": "Lure the digester",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The diverted machine leaves a salvage pile unguarded."
+      }
+     ]
+    },
+    {
+     "id": "act-1-event-two-streams",
+     "source": "/water/about-your-water/water-quality",
+     "look": "Two pipes, one pale blue and one dark blue, meet at a brass valve.",
+     "title": "The blend",
+     "text": "A shelter tank is low. One pipe is safe to open now; the other contains useful fittings.",
+     "options": [
+      {
+       "label": "Open the clean line",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The shelter shares its fresh water."
+      },
+      {
+       "label": "Strip the spare line",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "You recover fittings while the shelter waits for another supply."
+      }
+     ]
+    },
+    {
+     "id": "act-1-event-lateral-crack",
+     "source": "/wastewater/private-sewer-laterals",
+     "look": "A cracked pipe lies beneath a small iron inspection hatch.",
+     "title": "The real crack",
+     "text": "An inspector is about to seal the whole pipe.",
+     "options": [
+      {
+       "label": "Buy a patch",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The patch closes the crack before the inspector returns."
+      },
+      {
+       "label": "Pry the hatch open",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You reach the crack, but the hatch bites back."
+      }
+     ]
+    }
+   ],
+   "name": "East Bay Municipal Utility District",
+   "url": "https://www.ebmud.com/"
+  },
+  {
+   "theme": "Machines kept running",
+   "story": {
+    "intro": "The crew reaches a hall of pumps. The swarm carries its salvaged parts to the engines. Kestrel expects a factory. Wren finds repair benches.",
+    "chapters": [
+     {
+      "title": "Parts in motion",
+      "text": "The machines take fittings and start old engines in sequence. Ox holds back a turning belt so the others can examine the drive."
+     },
+     {
+      "title": "The turn",
+      "text": "A recovered plan shows a distant reclamation pump on the same line. The swarm is not collecting water to drink. It is trying to keep that pump running."
+     },
+     {
+      "title": "A bad repair",
+      "text": "Its repair crews seize every moving part, including working pumps. Wren finds a manual disconnect, but the governor keeps restarting the line."
+     }
+    ],
+    "bossIntro": "The Preservation Governor starts its repair rigs and swings its beam across the floor. Kestrel goes for the seam while Ox covers Wren.",
+    "outro": "The governor stops. Its records point to a clogged reclamation system downstream. The swarm goes there with its remaining parts. The crew follows before it can seize anything else."
+   },
+   "creatures": [
+    {
+     "name": "Ram Jackal",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/putting-our-collection-in-context",
+     "blurb": "Uses a pressure pulse to rush the crew.",
+     "look": "A small black iron jackal with a brass pump cylinder for a spine.",
+     "id": "act-2-ram-jackal"
+    },
+    {
+     "name": "Dynamo Moth",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/putting-our-collection-in-context",
+     "blurb": "Shorts a target before its partners arrive.",
+     "look": "A copper moth with broad wire-mesh wings and a blue coil body.",
+     "id": "act-2-dynamo-moth"
+    },
+    {
+     "name": "Boiler Crawler",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/blog/repairing-the-boiler",
+     "blurb": "A damaged tube breaks into smaller crawlers.",
+     "look": "A dull silver tube with tiny jointed legs and an open circular mouth.",
+     "id": "act-2-boiler-crawler"
+    },
+    {
+     "name": "Sand Sifter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/putting-our-collection-in-context",
+     "blurb": "Throws a screen of grit around damaged allies.",
+     "look": "A waist-high yellow drum on spindly legs with a wide mesh scoop.",
+     "id": "act-2-sand-sifter"
+    },
+    {
+     "name": "Hot Air Stalker",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/hot-air-engines",
+     "blurb": "Builds heat and charges in a straight line.",
+     "look": "A dark iron cat with a finned cylinder back and a copper piston tail.",
+     "id": "act-2-hot-air-stalker"
+    },
+    {
+     "name": "Lineshaft Lasso",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/videos",
+     "blurb": "Snatches supplies with its moving belt.",
+     "look": "A long brown leather belt with a toothed wheel head and metal hooks.",
+     "id": "act-2-lineshaft-lasso"
+    },
+    {
+     "name": "Archive Constructor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/engineering",
+     "blurb": "Assembles small helpers from spare fittings.",
+     "look": "A boxy brass crawler with hinged measuring arms and a stack of blank plates.",
+     "id": "act-2-archive-constructor"
+    },
+    {
+     "name": "Tap Purifier",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/page_4877585",
+     "blurb": "Filters water through its body to repair nearby machines.",
+     "look": "A porcelain-white tap on four copper legs with a clear glass belly.",
+     "id": "act-2-tap-purifier"
+    },
+    {
+     "name": "Flame Spreader",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/blog/repairing-the-boiler",
+     "blurb": "Carries heat through the room and weakens the crew.",
+     "look": "A cluster of short silver spirals glowing orange at their open ends.",
+     "id": "act-2-flame-spreader"
+    },
+    {
+     "name": "Operating Conductor",
+     "tier": "elite",
+     "bodyPlan": "humanoid",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam"
+     ],
+     "source": "/steam-days",
+     "blurb": "Starts other machines and interrupts anyone who gets close.",
+     "look": "A tall black iron figure with a toothed flywheel chest and a long lever arm.",
+     "id": "act-2-operating-conductor"
+    },
+    {
+     "name": "Maintenance Steward",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/prices",
+     "blurb": "Shields itself and covers a damaged partner.",
+     "look": "A squat riveted trolley with a curved steel shield and two clamp arms.",
+     "id": "act-2-maintenance-steward"
+    },
+    {
+     "name": "Magnetic Inspector",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "breach"
+     ],
+     "source": "/blog/repairing-the-boiler",
+     "blurb": "Finds a weak point and breaks through shields.",
+     "look": "A gray tripod carrying a horseshoe magnet and a pointed inspection probe.",
+     "id": "act-2-magnetic-inspector"
+    },
+    {
+     "name": "Preservation Governor",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "sweep+"
+     ],
+     "source": "/engineering",
+     "blurb": "It summons repair rigs, jams interruptions, and sweeps the floor with a turning beam. It is trying to keep a distant pump working.",
+     "look": "A tall iron engine with a spinning brass governor, a long horizontal beam, and clustered repair arms.",
+     "id": "act-2-preservation-governor"
+    },
+    {
+     "name": "Pump Volunteer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/new-page",
+     "blurb": "A fictional mechanic patches the crew with salvaged fittings.",
+     "look": "A small mechanic in a brown apron with a copper toolbox and rolled sleeves.",
+     "id": "act-2-pump-volunteer"
+    },
+    {
+     "name": "Washer Keeper",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/putting-our-collection-in-context",
+     "blurb": "An uninfected sand washer covers the crew with a sturdy lid.",
+     "look": "A blue cylindrical washer on four short legs with a hinged steel lid.",
+     "id": "act-2-washer-keeper"
+    }
+   ],
+   "events": [
+    {
+     "id": "act-2-event-starting-stroke",
+     "source": "/steam-days",
+     "look": "A black flywheel stands beside a copper starting lever.",
+     "title": "Starting stroke",
+     "text": "An engine is about to start. Stopping it saves effort; following its rhythm reveals useful technique.",
+     "options": [
+      {
+       "label": "Brake the wheel",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The quiet gives the crew time to recover."
+      },
+      {
+       "label": "Follow the stroke",
+       "effect": {
+        "type": "routine",
+        "id": "charge"
+       },
+       "result": "Ox learns to build momentum with the moving beam."
+      }
+     ]
+    },
+    {
+     "id": "act-2-event-two-plans",
+     "source": "/engineering",
+     "look": "Two blank engine drawings lie beside brass pipe fittings.",
+     "title": "Two plans",
+     "text": "One plan shows a safe disconnect. The other points to valuable spare fittings.",
+     "options": [
+      {
+       "label": "Use the disconnect",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The custodian shows Ox how to brace against the engine."
+      },
+      {
+       "label": "Find the fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers fittings but leaves the disconnect for the custodian."
+      }
+     ]
+    },
+    {
+     "id": "act-2-event-boiler-tubes",
+     "source": "/blog/repairing-the-boiler",
+     "look": "Silver tubes lie in a row beside a small black magnet.",
+     "title": "Tube inspection",
+     "text": "One tube is a crawler. A quick test costs a magnet; a close look risks a bite.",
+     "options": [
+      {
+       "label": "Use the magnet",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The crawler sticks to the magnet and the mechanic takes it away."
+      },
+      {
+       "label": "Inspect by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You find the crawler, but it nips before you catch it."
+      }
+     ]
+    },
+    {
+     "id": "act-2-event-railway-valve",
+     "source": "/visit-us",
+     "look": "A small green wagon carries a brass valve on narrow rails.",
+     "title": "Runaway wagon",
+     "text": "A valve rolls past, with a second wagon in pursuit.",
+     "options": [
+      {
+       "label": "Catch the valve",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You stop the wagon with a bruised shoulder."
+      },
+      {
+       "label": "Let it pass",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The pursuing wagon drops a pouch of fittings as it rounds the bend."
+      }
+     ]
+    },
+    {
+     "id": "act-2-event-loose-belt",
+     "source": "/videos",
+     "look": "A wide leather belt whips across a doorway between iron wheels.",
+     "title": "Loose belt",
+     "text": "The belt powers a friendly pump as well as the blocked doorway.",
+     "options": [
+      {
+       "label": "Stop the drive",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew rests safely while the pump is quiet."
+      },
+      {
+       "label": "Slip past the belt",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The pump keeps running, but the belt clips the last person through."
+      }
+     ]
+    },
+    {
+     "id": "act-2-event-cloudy-tap",
+     "source": "/page_4877585",
+     "look": "Cloudy water falls from a white tap into a metal basin.",
+     "title": "Cloudy tap",
+     "text": "A diverted line needs a new fitting. The old fitting can be cleaned by hand.",
+     "options": [
+      {
+       "label": "Buy a fitting",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The water clears as the replacement goes in."
+      },
+      {
+       "label": "Clean the old fitting",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "Wren learns a useful clearing technique while restoring the line."
+      }
+     ]
+    }
+   ],
+   "name": "Waterworks Museum, Hereford",
+   "url": "https://www.waterworksmuseum.org.uk/"
+  },
+  {
+   "theme": "Water returned",
+   "story": {
+    "intro": "The reclamation works are backing up. The swarm is here before the crew, pulling screens and pipes into a single machine. Wren checks the water. It is full of debris.",
+    "chapters": [
+     {
+      "title": "The blockage",
+      "text": "A mass of debris has stopped the treatment line. The swarm is trying to clear it, but its scavengers keep taking parts from working equipment."
+     },
+     {
+      "title": "Too much recovery",
+      "text": "The new machine treats boats, tools and people as material to process. Ox protects the workers while Kestrel opens a path to the intake."
+     },
+     {
+      "title": "An open route",
+      "text": "Wren and the operators identify a way to clear the obstruction and restore the line. The Reclaimer guards it, sweeping up anything that comes near."
+     }
+    ],
+    "bossIntro": "The Reclaimer pulls its screens across the intake. Its probes jam the crew while fresh helpers assemble around it. Ox covers Wren; Kestrel closes on the screen drive.",
+    "outro": "The crew stops the Reclaimer and clears the blockage with the operators. Water moves through treatment and returns to the waterway. The swarm wanted to keep the system flowing; it had no way to tell a repair from a seizure. Wren leaves the working pumps to their operators."
+   },
+   "creatures": [
+    {
+     "name": "Overflow Barrel",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/community-action/rain-barrels",
+     "blurb": "Rolls forward with stored rain.",
+     "look": "A blue barrel on small wheels with a bent spout and iron bands.",
+     "id": "act-3-overflow-barrel"
+    },
+    {
+     "name": "Lateral Leech",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/community-action/understanding-your-sewer",
+     "blurb": "Steals loose fittings and retreats into a pipe.",
+     "look": "A thin gray pipe-creature with a circular mouth and copper hooks.",
+     "id": "act-3-lateral-leech"
+    },
+    {
+     "name": "Root Impostor",
+     "tier": "easy",
+     "bodyPlan": "plant",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/community-action/native-landscaping",
+     "blurb": "Splits into smaller metal roots when damaged.",
+     "look": "A cluster of green metal blades above branching black cables.",
+     "id": "act-3-root-impostor"
+    },
+    {
+     "name": "Screen Raker",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/what-we-do/protecting-water-quality/wastewater-treatment/what-happens-water-reclamation-plant",
+     "blurb": "Sweeps the crew toward its intake.",
+     "look": "A low gray frame with a broad comb and two turning wheels.",
+     "id": "act-3-screen-raker"
+    },
+    {
+     "name": "Survey Skiff",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/what-we-do/protecting-water-quality/fish-species-chicago-area-waterway-system",
+     "blurb": "Catches moving targets in its sampling net.",
+     "look": "A narrow teal boat on jointed legs with a round net on a pole.",
+     "id": "act-3-survey-skiff"
+    },
+    {
+     "name": "Roof Thatcher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/stormwater/projects/blue-island-public-library-green-roof",
+     "blurb": "Wraps damaged allies in layers of planted mat.",
+     "look": "A squat silver roller carrying a thick green mat like a cape.",
+     "id": "act-3-roof-thatcher"
+    },
+    {
+     "name": "Wipe Wad",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/community-action/you-can-help-prevent-flooding-and-protect-water-quality/flush-care",
+     "blurb": "Feeds scraps to small attendants. Rush it before the knot grows.",
+     "look": "A pale gray knot of strips with black mechanical claws protruding.",
+     "id": "act-3-wipe-wad"
+    },
+    {
+     "name": "Three Route Sluice",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "breach"
+     ],
+     "source": "/community-action/understanding-your-sewer",
+     "blurb": "Switches gates to interrupt the crew and defeat shields.",
+     "look": "A boxy blue sluice gate on three iron legs with a turning wheel.",
+     "id": "act-3-three-route-sluice"
+    },
+    {
+     "name": "Channel Cutter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/stormwater/projects/robbins-heritage-park-and-midlothian-creek-restoration-project",
+     "blurb": "Uses spare channel plates to repair damaged machines.",
+     "look": "A wheeled green frame with folded metal troughs and clamp hands.",
+     "id": "act-3-channel-cutter"
+    },
+    {
+     "name": "Reservoir Twin",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/stormwater/projects/addison-creek-reservoir-and-channel-improvements",
+     "blurb": "Stores pressure behind its own shield and covers allies.",
+     "look": "Two joined blue tanks on heavy legs, one rounded and one long and narrow.",
+     "id": "act-3-reservoir-twin"
+    },
+    {
+     "name": "Storage Mole",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "charge"
+     ],
+     "source": "/stormwater/projects/lemoyne-street-and-maypole-avenue-underground-storage-projects",
+     "blurb": "Opens storage for helpers, then charges from beneath its armored shell.",
+     "look": "A broad brown steel mole with a hinged back and shovel claws.",
+     "id": "act-3-storage-mole"
+    },
+    {
+     "name": "Meter Reader",
+     "tier": "elite",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/news/monitoring-and-research-industrial-waste-division-newsletter-fallwinter-2026",
+     "blurb": "Jams the crew while it treats movement as a spill.",
+     "look": "A narrow iron figure with a round glass gauge chest and clamp hands.",
+     "id": "act-3-meter-reader"
+    },
+    {
+     "name": "The Reclaimer",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "sweep+"
+     ],
+     "source": "/what-we-do/protecting-water-quality/wastewater-treatment/what-happens-water-reclamation-plant",
+     "blurb": "Its screens sweep, its probes jam, and its treatment arms assemble helpers. It is trying to clear the clog by processing everything, including the crew.",
+     "look": "A massive dark blue tank on steel legs with a wide raking screen, rotating silver arms, and a cluster of glass probes.",
+     "id": "act-3-the-reclaimer"
+    },
+    {
+     "name": "Prairie Patch",
+     "tier": "ally",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/community-action/native-landscaping",
+     "blurb": "Living roots absorb a surge and cover a wounded ally.",
+     "look": "A low patch of green grasses with gold flowers and thick branching roots.",
+     "id": "act-3-prairie-patch"
+    },
+    {
+     "name": "Survey Boat",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/what-we-do/protecting-water-quality/fish-species-chicago-area-waterway-system",
+     "blurb": "An uninfected survey boat carries a small repair kit.",
+     "look": "A small white boat on short legs with a blue stripe and a square canvas kit.",
+     "id": "act-3-survey-boat"
+    }
+   ],
+   "events": [
+    {
+     "id": "act-3-event-barrel-overflow",
+     "source": "/community-action/rain-barrels",
+     "look": "A blue rain barrel has a hose aimed at a pile of metal scraps.",
+     "title": "Full barrel",
+     "text": "The next surge can flush a nest or fill a refuge tank.",
+     "options": [
+      {
+       "label": "Fill the refuge",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The refuge shares its stored water."
+      },
+      {
+       "label": "Flush the nest",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The surge exposes useful salvage."
+      }
+     ]
+    },
+    {
+     "id": "act-3-event-pipe-junction",
+     "source": "/community-action/understanding-your-sewer",
+     "look": "Two iron pipes meet beneath a round street hatch.",
+     "title": "Two knocks",
+     "text": "A blocked lateral and an open sewer make different sounds.",
+     "options": [
+      {
+       "label": "Open the lateral",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A crate comes free, but the hatch scrapes your hands."
+      },
+      {
+       "label": "Salvage the hatch",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The crate waits while you take the valuable spare metal."
+      }
+     ]
+    },
+    {
+     "id": "act-3-event-green-roof",
+     "source": "/stormwater/projects/blue-island-public-library-green-roof",
+     "look": "A green planted mat peels away from a flat gray roof.",
+     "title": "Loose roof",
+     "text": "Rain is coming. The roof needs weights or a fast repair.",
+     "options": [
+      {
+       "label": "Buy weights",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The mat stays in place for the rain."
+      },
+      {
+       "label": "Hold it down",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The roof is secured, but the wind throws grit into the crew."
+      }
+     ]
+    },
+    {
+     "id": "act-3-event-survey-boat",
+     "source": "/stormwater/projects/addison-creek-reservoir-and-channel-improvements",
+     "look": "A small white boat drifts between two blue channels.",
+     "title": "Between channels",
+     "text": "A survey boat is caught as the channels change level.",
+     "options": [
+      {
+       "label": "Pull the boat in",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The boat is safe; the rope burns your hands."
+      },
+      {
+       "label": "Open the spare gate",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "A purchased fitting holds the gate open for the boat."
+      }
+     ]
+    },
+    {
+     "id": "act-3-event-park-loop",
+     "source": "/stormwater/projects/robbins-heritage-park-and-midlothian-creek-restoration-project",
+     "look": "A floating box circles a folded metal channel in a green park.",
+     "title": "Endless circuit",
+     "text": "A package circles a folded channel. A cut will release it, but the channel needs repair.",
+     "options": [
+      {
+       "label": "Cut the channel",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The package yields useful salvage."
+      },
+      {
+       "label": "Unfold it by hand",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The owner thanks you with a sheltered rest."
+      }
+     ]
+    },
+    {
+     "id": "act-3-event-wipe-knot",
+     "source": "/community-action/you-can-help-prevent-flooding-and-protect-water-quality/flush-care",
+     "look": "A pale knot of strips catches on the teeth of an iron intake.",
+     "title": "At the intake",
+     "text": "A clog is approaching the pump. You can cut it apart or catch it in a basket.",
+     "options": [
+      {
+       "label": "Cut the knot",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The intake clears, but a loose claw catches your arm."
+      },
+      {
+       "label": "Buy a basket",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The basket catches the knot before it reaches the pump."
+      }
+     ]
+    }
+   ],
+   "name": "Metropolitan Water Reclamation District of Greater Chicago",
+   "url": "https://www.mwrd.org/"
+  }
+ ],
+ "id": "2026-12-10",
+ "seed": 1520870983
+}

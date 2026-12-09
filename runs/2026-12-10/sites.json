@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.ebmud.com",
+   "name": "East Bay Municipal Utility District",
+   "url": "https://www.ebmud.com/",
+   "file": "runs/2026-12-10/sites/www.ebmud.com.json"
+  },
+  {
+   "host": "www.waterworksmuseum.org.uk",
+   "name": "Waterworks Museum, Hereford",
+   "url": "https://www.waterworksmuseum.org.uk/",
+   "file": "runs/2026-12-10/sites/www.waterworksmuseum.org.uk.json"
+  },
+  {
+   "host": "www.mwrd.org",
+   "name": "Metropolitan Water Reclamation District of Greater Chicago",
+   "url": "https://www.mwrd.org/",
+   "file": "runs/2026-12-10/sites/www.mwrd.org.json"
+  }
+ ]
+}

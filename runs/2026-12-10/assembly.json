@@ -1,0 +1,322 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [
+          [
+            "act-1-dye-leech"
+          ],
+          [
+            "act-1-flowmeter-tick"
+          ],
+          [
+            "act-1-backflow-hound"
+          ],
+          [
+            "act-1-dye-leech",
+            "act-1-flowmeter-tick"
+          ],
+          [
+            "act-1-flowmeter-tick",
+            "act-1-backflow-hound"
+          ],
+          [
+            "act-1-dye-leech",
+            "act-1-backflow-hound"
+          ]
+        ],
+        "mid": [
+          [
+            "act-1-floc-shepherd"
+          ],
+          [
+            "act-1-blend-master",
+            "act-1-flowmeter-tick"
+          ],
+          [
+            "act-1-lateral-mapper",
+            "act-1-backflow-hound"
+          ],
+          [
+            "act-1-grease-digester"
+          ],
+          [
+            "act-1-trail-ranger",
+            "act-1-dye-leech"
+          ],
+          [
+            "act-1-puddle-stopper",
+            "act-1-flowmeter-tick"
+          ]
+        ],
+        "late": [
+          [
+            "act-1-blend-master",
+            "act-1-flowmeter-tick",
+            "act-1-backflow-hound"
+          ],
+          [
+            "act-1-grease-digester",
+            "act-1-backflow-hound"
+          ],
+          [
+            "act-1-floc-shepherd",
+            "act-1-dye-leech"
+          ],
+          [
+            "act-1-lateral-mapper",
+            "act-1-trail-ranger"
+          ],
+          [
+            "act-1-puddle-stopper",
+            "act-1-dye-leech"
+          ],
+          [
+            "act-1-blend-master",
+            "act-1-floc-shepherd"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "act-1-watershed-surveyor",
+          "reward": "act-1-main-repairer"
+        },
+        {
+          "id": "act-1-line-marker",
+          "reward": "act-1-dry-garden-keeper"
+        },
+        {
+          "id": "act-1-discharge-inspector",
+          "reward": "act-1-main-repairer"
+        },
+        {
+          "id": "act-1-line-marker",
+          "reward": "act-1-dry-garden-keeper"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "patch",
+        "brace",
+        "purge",
+        "jam",
+        "finish",
+        "strike+"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "act-2-ram-jackal"
+          ],
+          [
+            "act-2-dynamo-moth"
+          ],
+          [
+            "act-2-boiler-crawler"
+          ],
+          [
+            "act-2-ram-jackal",
+            "act-2-dynamo-moth"
+          ],
+          [
+            "act-2-boiler-crawler",
+            "act-2-ram-jackal"
+          ],
+          [
+            "act-2-dynamo-moth",
+            "act-2-boiler-crawler"
+          ]
+        ],
+        "mid": [
+          [
+            "act-2-sand-sifter",
+            "act-2-ram-jackal"
+          ],
+          [
+            "act-2-hot-air-stalker"
+          ],
+          [
+            "act-2-lineshaft-lasso",
+            "act-2-dynamo-moth"
+          ],
+          [
+            "act-2-archive-constructor"
+          ],
+          [
+            "act-2-tap-purifier",
+            "act-2-boiler-crawler"
+          ],
+          [
+            "act-2-flame-spreader",
+            "act-2-ram-jackal"
+          ]
+        ],
+        "late": [
+          [
+            "act-2-sand-sifter",
+            "act-2-lineshaft-lasso",
+            "act-2-ram-jackal"
+          ],
+          [
+            "act-2-tap-purifier",
+            "act-2-hot-air-stalker"
+          ],
+          [
+            "act-2-archive-constructor",
+            "act-2-dynamo-moth"
+          ],
+          [
+            "act-2-flame-spreader",
+            "act-2-boiler-crawler"
+          ],
+          [
+            "act-2-sand-sifter",
+            "act-2-archive-constructor"
+          ],
+          [
+            "act-2-hot-air-stalker",
+            "act-2-dynamo-moth"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "act-2-operating-conductor",
+          "reward": "act-2-pump-volunteer"
+        },
+        {
+          "id": "act-2-maintenance-steward",
+          "reward": "act-2-washer-keeper"
+        },
+        {
+          "id": "act-2-magnetic-inspector",
+          "reward": "act-2-pump-volunteer"
+        },
+        {
+          "id": "act-2-maintenance-steward",
+          "reward": "act-2-washer-keeper"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "patch+",
+        "cover",
+        "purge",
+        "jam",
+        "finish",
+        "strike+"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "act-3-overflow-barrel"
+          ],
+          [
+            "act-3-lateral-leech"
+          ],
+          [
+            "act-3-root-impostor"
+          ],
+          [
+            "act-3-overflow-barrel",
+            "act-3-lateral-leech"
+          ],
+          [
+            "act-3-root-impostor",
+            "act-3-overflow-barrel"
+          ],
+          [
+            "act-3-lateral-leech",
+            "act-3-root-impostor"
+          ]
+        ],
+        "mid": [
+          [
+            "act-3-screen-raker",
+            "act-3-lateral-leech"
+          ],
+          [
+            "act-3-survey-skiff",
+            "act-3-overflow-barrel"
+          ],
+          [
+            "act-3-roof-thatcher",
+            "act-3-lateral-leech"
+          ],
+          [
+            "act-3-wipe-wad"
+          ],
+          [
+            "act-3-three-route-sluice"
+          ],
+          [
+            "act-3-channel-cutter",
+            "act-3-root-impostor"
+          ]
+        ],
+        "late": [
+          [
+            "act-3-roof-thatcher",
+            "act-3-lateral-leech",
+            "act-3-overflow-barrel"
+          ],
+          [
+            "act-3-channel-cutter",
+            "act-3-overflow-barrel"
+          ],
+          [
+            "act-3-wipe-wad",
+            "act-3-survey-skiff"
+          ],
+          [
+            "act-3-screen-raker",
+            "act-3-root-impostor"
+          ],
+          [
+            "act-3-three-route-sluice",
+            "act-3-lateral-leech"
+          ],
+          [
+            "act-3-roof-thatcher",
+            "act-3-wipe-wad"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "act-3-reservoir-twin",
+          "reward": "act-3-prairie-patch"
+        },
+        {
+          "id": "act-3-storage-mole",
+          "reward": "act-3-survey-boat"
+        },
+        {
+          "id": "act-3-meter-reader",
+          "reward": "act-3-prairie-patch"
+        },
+        {
+          "id": "act-3-reservoir-twin",
+          "reward": "act-3-prairie-patch"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "triage",
+        "brace",
+        "purge",
+        "jam",
+        "charge",
+        "strike+"
+      ]
+    }
+  ]
+}

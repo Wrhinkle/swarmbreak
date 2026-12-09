@@ -1,0 +1,13 @@
+{
+  "thread": "Follow a city's water from its reservoirs through the pumping machinery that sends it to homes, then down into the sewers and treatment works that return it to the environment. The swarm can become an aqueduct, a beam engine, a sluice gate, or a tiny worker in an aeration tank.",
+  "candidates": [
+    {"name": "East Bay Municipal Utility District", "url": "https://www.ebmud.com/", "why": "Follow water from the Mokelumne watershed through Pardee Reservoir and long aqueducts to local treatment plants; the district also has watershed trails, reservoirs, and wastewater facilities."},
+    {"name": "Waterworks Museum, Hereford", "url": "https://www.waterworksmuseum.org.uk/", "why": "A collection of water-raising machines includes a triple-expansion steam engine, a ram pump, an overshot waterwheel, a sand washer, and an Italianate water tower."},
+    {"name": "Metropolitan Water Reclamation District of Greater Chicago", "url": "https://www.mwrd.org/", "why": "Explore wastewater treatment, vast stormwater tunnels and reservoirs, resource recovery, and the pipes and tanks that carry water back toward the waterways."},
+    {"name": "Crossness Pumping Station", "url": "https://crossness.org.uk/", "why": "Ornamental beam engines, Victorian sanitary ware, sewer tools, engineering drawings, and a toilet timeline reveal the machinery of a city's drainage."},
+    {"name": "Paris Sewer Museum", "url": "https://musee-egouts.paris.fr/en/", "why": "Beneath the streets are sewer galleries, cleaning machines, siphons, and the tools and history of the people who maintain the network."},
+    {"name": "Metropolitan Waterworks Museum", "url": "https://waterworksmuseum.org/", "why": "Boston's historic pumping station houses immense steam engines, including the unusual Leavitt engine, with exhibits about reservoirs, engineering, and water supply."},
+    {"name": "Water for LA", "url": "https://waterforla.lacounty.gov/", "why": "Trace water through distant aqueducts, reservoirs, spreading grounds, stormwater capture, treatment, and the local water cycle."},
+    {"name": "New York City Department of Environmental Protection", "url": "https://www.nyc.gov/site/dep/index.page", "why": "A sprawling water system connects upstate reservoirs and aqueducts with city distribution tunnels, wastewater recovery facilities, and harbor waterways."}
+  ]
+}
