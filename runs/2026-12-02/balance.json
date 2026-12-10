@@ -5,7 +5,7 @@
       "policy": "novice",
       "winRate": 0,
       "avgFloor": 47,
-      "fightSeconds": 37.28396730827987,
+      "fightSeconds": 37.00520164986251,
       "killers": {
         "unstable-association": 800
       }
@@ -13,17 +13,23 @@
     {
       "policy": "typical, random route",
       "winRate": 0,
-      "avgFloor": 47,
-      "fightSeconds": 38.67102497715504,
+      "avgFloor": 46.85,
+      "fightSeconds": 37.463275197496465,
       "killers": {
-        "unstable-association": 800
+        "unstable-association": 790,
+        "absence-auditor+parasite-drone": 3,
+        "habitat-switcher": 1,
+        "root-mender+image-stalker": 1,
+        "crust-mender": 1,
+        "underworld-colony": 3,
+        "forced-symbiont+parasite-drone": 1
       }
     },
     {
       "policy": "typical, no routine edits",
       "winRate": 0,
       "avgFloor": 47,
-      "fightSeconds": 38.15830258302583,
+      "fightSeconds": 37.94952965937889,
       "killers": {
         "unstable-association": 800
       }
@@ -31,21 +37,22 @@
     {
       "policy": "typical",
       "winRate": 0,
-      "avgFloor": 46.88375,
-      "fightSeconds": 40.54261563545868,
+      "avgFloor": 46.915,
+      "fightSeconds": 38.652381156500496,
       "killers": {
-        "unstable-association": 794,
-        "underworld-colony": 3,
-        "mistletoe-clamp+loan-cabinet": 1,
-        "monad-crawler": 1,
-        "habitat-switcher": 1
+        "unstable-association": 795,
+        "crust-mender+monad-crawler": 1,
+        "root-mender": 1,
+        "underworld-colony": 1,
+        "monad-crawler+parasite-drone": 1,
+        "outcrop-decoy+parasite-drone": 1
       }
     },
     {
       "policy": "expert",
       "winRate": 0,
       "avgFloor": 47,
-      "fightSeconds": 39.93824228028504,
+      "fightSeconds": 38.864709406830436,
       "killers": {
         "unstable-association": 60
       }
