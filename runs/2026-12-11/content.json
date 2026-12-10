@@ -1,0 +1,1186 @@
+{
+ "title": "The Things We Keep",
+ "swarm": {
+  "name": "The Keepers",
+  "blurb": "A swarm of collectors and repair machines that tries to preserve creatures by fixing them in place."
+ },
+ "arc": "The Keepers move from Greek myth to medieval bestiaries and then fairy tales, collecting creatures and enforcing assigned roles. The crew first assumes the swarm wants to own a collection. In the bestiary, Wren discovers its real aim is protection from loss, distorted into locked cages and controlled copies. At the fairy tales, its attempt to preserve everything has become one compulsory ending. Ox holds the way open, Kestrel opens the central machine, and Wren helps its stored variants leave. The swarm feared change as loss; its attempted cure was the cage.",
+ "acts": [
+  {
+   "theme": "Greek myths and assigned places",
+   "story": {
+    "intro": "The swarm has entered a world of gods and monsters. It is sorting everything into families and duties. Wren finds a repair mark on a captured machine. Ox keeps the gate open while Kestrel checks the seams.",
+    "chapters": [
+     {
+      "title": "Assigned",
+      "text": "The machines give each traveler a place and refuse to let them leave it. Ox holds them back. Kestrel finds the same stamped wheel on their frames."
+     },
+     {
+      "title": "Contradictions",
+      "text": "Wren compares the machines\u2019 records. They disagree about who belongs to whom. The swarm treats each answer as a reason to build another guard."
+     },
+     {
+      "title": "The Collector",
+      "text": "The guards are moving captured creatures toward a central engine. It looks like an attempt to own the whole family. Ox suggests asking it after they have stopped it."
+     }
+    ],
+    "bossIntro": "The Pantheon Engine turns its masks toward the crew. It raises a shield and sends guards to enforce their assigned places. Kestrel looks for the hatch that makes them.",
+    "outro": "The engine stops, but its outbound signal continues. It asks the next site for copies of its captured creatures. Wren follows the signal. The crew still thinks the swarm wants a collection."
+   },
+   "creatures": [
+    {
+     "id": "harpy-snatcher",
+     "name": "Harpy Snatcher",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/Pontios/Harpyiai.html",
+     "blurb": "Steals supplies while the others attack.",
+     "look": "A brass bird with hooked feet, gray wings and a canvas pouch."
+    },
+    {
+     "id": "panic-piper",
+     "name": "Panic Piper",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/Georgikos/Pan.html",
+     "blurb": "Interrupts the crew with its pipe.",
+     "look": "A small goat-legged machine with ivory pipes and black eyes."
+    },
+    {
+     "id": "dove-magnet",
+     "name": "Dove Magnet",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/Olympios/Aphrodite.html",
+     "blurb": "Folds its wings into a shield.",
+     "look": "A white metal dove with horseshoe magnets under its wings."
+    },
+    {
+     "id": "loom-sentinel",
+     "name": "Loom Sentinel",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/Olympios/Athena.html",
+     "blurb": "Weaves cover for damaged machines.",
+     "look": "A bronze frame with spindle arms and a square wire shield."
+    },
+    {
+     "id": "staff-serpent",
+     "name": "Staff Serpent",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/Ouranios/Asklepios.html",
+     "blurb": "Repairs damaged swarm machines.",
+     "look": "A copper snake coiled around an ivory staff with a green glass eye."
+    },
+    {
+     "id": "vine-carrier",
+     "name": "Vine Carrier",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/Olympios/Dionysos.html",
+     "blurb": "Sends fresh growth into the fight.",
+     "look": "A walking tangle of green metal vines with brass grape pods."
+    },
+    {
+     "id": "forge-walker",
+     "name": "Forge Walker",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "strike+",
+      "last_stand"
+     ],
+     "source": "/Olympios/Hephaistos.html",
+     "blurb": "Hits hard and braces when damaged.",
+     "look": "A squat iron smith with a furnace belly and hammer arm."
+    },
+    {
+     "id": "fate-spinner",
+     "name": "Fate Spinner",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/Daimon/Moirai.html",
+     "blurb": "Catches a fighter at the wrong moment.",
+     "look": "A thin ceramic figure with three arms, a spindle and white thread."
+    },
+    {
+     "id": "griffin-prospector",
+     "name": "Griffin Prospector",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/Thaumasios/Grypes.html",
+     "blurb": "Charges to protect its glittering scrap.",
+     "look": "A gold-plated lion body with an eagle head and brown wings."
+    },
+    {
+     "id": "hydra-salvager",
+     "name": "Hydra Salvager",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike+"
+     ],
+     "source": "/Ther/DrakonHydra.html",
+     "blurb": "Damage releases another machine from its neck assembly.",
+     "look": "A heavy green serpent of linked plates with three tool-headed necks."
+    },
+    {
+     "id": "cloud-grabber",
+     "name": "Cloud Grabber",
+     "tier": "elite",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/Titan/Hekatonkheires.html",
+     "blurb": "Its hands shield it and its wounded companions.",
+     "look": "A gray stone torso on bronze legs, ringed with small hands holding a metal canopy."
+    },
+    {
+     "id": "gorgon-kite",
+     "name": "Gorgon Kite",
+     "tier": "elite",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "breach",
+      "strike"
+     ],
+     "source": "/Pontios/Gorgones.html",
+     "blurb": "Its mirrored wings interrupt attacks and break shields.",
+     "look": "A wide silver kite with a bronze mask and coiled wire hair."
+    },
+    {
+     "id": "pantheon-engine",
+     "name": "Pantheon Engine",
+     "tier": "boss",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/greek-mythology/olympian-gods.html",
+     "blurb": "Assigns visitors a place, shields itself and builds guards to keep them there.",
+     "look": "A bronze wheel of overlapping masks on six legs, with a shield and a hatch of small drones."
+    },
+    {
+     "id": "hearth-keeper",
+     "name": "Hearth Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/Ouranios/Hestia.html",
+     "blurb": "Carries a coal for travelers and mends scorched gear.",
+     "look": "A small clay figure in a soot-black apron carrying a copper brazier."
+    },
+    {
+     "id": "remnant-muse",
+     "name": "Remnant Muse",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/Ouranios/Mousai.html",
+     "blurb": "Knows more than one version and protects those who listen.",
+     "look": "A slender ivory automaton with a blue cloak and brass lyre."
+    }
+   ],
+   "events": [
+    {
+     "id": "seasonal-gate",
+     "source": "/Ouranios/Horai.html",
+     "look": "A bronze gate between flowering branches and a fruit-laden orchard.",
+     "title": "Seasonal Gate",
+     "text": "Two gatekeepers disagree about the season. One asks a toll; the other has let the branches grow across the way.",
+     "options": [
+      {
+       "label": "Pay the toll: lose 25 gold",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The fruiting gate opens."
+      },
+      {
+       "label": "Push through: take 10% damage",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The branches scrape the crew."
+      }
+     ]
+    },
+    {
+     "id": "rainbow-span",
+     "source": "/Pontios/Iris.html",
+     "look": "A rainbow bridge over a gap, with a brass messenger at one end.",
+     "title": "Rainbow Span",
+     "text": "A messenger needs fittings for its bridge. It can pay, or show Ox how it braces the span.",
+     "options": [
+      {
+       "label": "Sell fittings: gain 20 gold",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The messenger buys the fittings."
+      },
+      {
+       "label": "Study the brace: gain Cover",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox studies the bracing technique."
+      }
+     ]
+    },
+    {
+     "id": "atlas-support",
+     "source": "/Titan/TitanAtlas.html",
+     "look": "A bronze sky plate resting on a bent pillar beside a weary giant.",
+     "title": "Atlas Support",
+     "text": "A bearer needs room to reset a pillar. It offers a safe passage for either help or payment.",
+     "options": [
+      {
+       "label": "Hold the plate: take 10% damage",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The pillar is reset. The plate is heavy."
+      },
+      {
+       "label": "Pay for the passage: lose 20 gold",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The bearer hires help and clears the path."
+      }
+     ]
+    },
+    {
+     "id": "cyclops-forge",
+     "source": "/Titan/Kyklopes.html",
+     "look": "A glowing bolt on a stone anvil beside an iron hammer.",
+     "title": "Cyclops Forge",
+     "text": "A lightning bolt sparks on an anvil. Its grounding wire is valuable, and its force is instructive.",
+     "options": [
+      {
+       "label": "Salvage wire: gain 30 gold",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The wire is worth carrying."
+      },
+      {
+       "label": "Study the bolt: gain Charge",
+       "effect": {
+        "type": "routine",
+        "id": "charge"
+       },
+       "result": "Kestrel notes how the bolt builds force."
+      }
+     ]
+    },
+    {
+     "id": "harpy-lunch",
+     "source": "/Pontios/Harpyiai.html",
+     "look": "A nest of twigs and brass scraps on a cliff, with crumbs leading up to it.",
+     "title": "Harpy Lunch",
+     "text": "A harpy dropped the crew\u2019s lunch near a nest of abandoned belongings. There is time to retrieve one.",
+     "options": [
+      {
+       "label": "Retrieve food: heal 20%",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren salvages a decent meal."
+      },
+      {
+       "label": "Collect valuables: gain 25 gold",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The crew takes the loose valuables."
+      }
+     ]
+    },
+    {
+     "id": "labyrinth-thread",
+     "source": "/Ther/Minotauros.html",
+     "look": "A stone maze entrance with white thread and a bull-shaped shadow.",
+     "title": "Labyrinth Thread",
+     "text": "Footsteps shift the passages. A spool offers a careful route; the open passage is quicker.",
+     "options": [
+      {
+       "label": "Follow the thread: gain Brace",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox learns to brace against the moving walls."
+      },
+      {
+       "label": "Rush through: take 15% damage",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew gets through before the walls settle."
+      }
+     ]
+    }
+   ],
+   "name": "Theoi Greek Mythology",
+   "url": "https://www.theoi.com/?%24NMW_TRANS%24=ext"
+  },
+  {
+   "theme": "Bestiary copies and captivity",
+   "story": {
+    "intro": "The signal leads to a place of animal accounts and illustrated beasts. The swarm is gathering copies here too. Ox notices that some of its cages have repair stations.",
+    "chapters": [
+     {
+      "title": "Shelter",
+      "text": "The swarm guards damaged beasts and brings them food and repairs. Wren recognizes the same careful work on its cages. It is keeping its collection alive."
+     },
+     {
+      "title": "The Turn",
+      "text": "The cages lock when their occupants try to leave. Wren finds an instruction repeated in each mechanism: keep the creatures safe from being lost. The swarm wants to protect them, but cannot tell shelter from confinement."
+     },
+     {
+      "title": "One Safe Copy",
+      "text": "The collector replaces conflicting beasts with versions it can control. Kestrel pries open a cage; Ox holds it while its occupant leaves. The central engine keeps making replacements."
+     }
+    ],
+    "bossIntro": "The Grand Physiologus repairs its flock and makes more guards. Its cages are full. It will not open them while anyone can escape.",
+    "outro": "The collector breaks and its cages open. Its last message asks the next site for an ending in which nothing can be lost. Wren says a good repair should let the patient leave. The crew follows."
+   },
+   "creatures": [
+    {
+     "id": "margin-stalker",
+     "name": "Margin Stalker",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/manuscripts/manu973.htm",
+     "blurb": "Flickers along the edge and disrupts the crew.",
+     "look": "A flat ink-black cat with pale paper joints and an angular tail."
+    },
+    {
+     "id": "shelf-hound",
+     "name": "Shelf Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/manuscripts/manulocshelf.htm",
+     "blurb": "Takes loose supplies to its assigned shelf.",
+     "look": "A thin ochre hound with wooden legs and empty brass tabs."
+    },
+    {
+     "id": "hoopoe-groomer",
+     "name": "Hoopoe Groomer",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/beasts/beast243.htm",
+     "blurb": "Polishes and repairs damaged swarm wings.",
+     "look": "A sandy bird with a striped fan crest and tiny polishing pads."
+    },
+    {
+     "id": "island-whale",
+     "name": "Island Whale",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/beasts/beast282.htm",
+     "blurb": "Its armored back shelters a stubborn mechanism.",
+     "look": "A broad blue-gray whale with a sandy back and small iron chimney."
+    },
+    {
+     "id": "dovecote-sovereign",
+     "name": "Dovecote Sovereign",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/beasts/beast253.htm",
+     "blurb": "Calls a flock to defend the collection.",
+     "look": "A white metal dove with a cobalt collar and cage-like body full of wings."
+    },
+    {
+     "id": "renewal-eagle",
+     "name": "Renewal Eagle",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/beasts/beast232.htm",
+     "blurb": "Repairs allies before they are close to breaking.",
+     "look": "A cream-feathered eagle with copper wing joints and a gold backplate."
+    },
+    {
+     "id": "stone-crocodile",
+     "name": "Stone Crocodile",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "strike"
+     ],
+     "source": "/beasts/beast146.htm",
+     "blurb": "Its heavy jaws break through shields.",
+     "look": "A low crocodile of overlapping gray stone slabs with a bronze jaw."
+    },
+    {
+     "id": "rootbound-ward",
+     "name": "Rootbound Ward",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/beasts/beast263.htm",
+     "blurb": "Its roots cover wounded machines.",
+     "look": "A gnarled green tree on root legs with copper fruit and a woven canopy."
+    },
+    {
+     "id": "type-sorter",
+     "name": "Type Sorter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/manuscripts/manutype.htm",
+     "blurb": "Interrupts the crew while its sorting gates close.",
+     "look": "A square wooden cabinet on wheels with three brass jaws."
+    },
+    {
+     "id": "mercy-pelican",
+     "name": "Mercy Pelican",
+     "tier": "elite",
+     "bodyPlan": "flier",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike+"
+     ],
+     "source": "/beasts/beast244.htm",
+     "blurb": "Restores a badly damaged flock. Stop it before the flock recovers.",
+     "look": "A large white pelican with a copper breast tank and long blue bill."
+    },
+    {
+     "id": "lineage-graft",
+     "name": "Lineage Graft",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike+"
+     ],
+     "source": "/articles/family/mf_intro.htm",
+     "blurb": "Borrowed limbs separate into another attacker when damaged.",
+     "look": "A stitched parchment beast with a lion forebody and mismatched bird wings."
+    },
+    {
+     "id": "gold-leaf-sentinel",
+     "name": "Gold Leaf Sentinel",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "breach"
+     ],
+     "source": "/manuscripts/manu100.htm",
+     "blurb": "Protects the collector and tears through opposing shields.",
+     "look": "A tall flat knight of gold leaf over dark wood, with a round shield and spear."
+    },
+    {
+     "id": "grand-physiologus",
+     "name": "Grand Physiologus",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "spawn",
+      "strike+"
+     ],
+     "source": "/prisources/psdetail869.htm",
+     "blurb": "Repairs and replaces beasts to keep its collection intact. Its shelter has become a cage.",
+     "look": "A huge oak lectern on clawed feet, with a bronze animal mask, repair arms and cages."
+    },
+    {
+     "id": "peridexion-refuge",
+     "name": "Peridexion Refuge",
+     "tier": "ally",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/beasts/beast263.htm",
+     "blurb": "Shelters those the collector would confine.",
+     "look": "A compact green tree with pale fruit and four sturdy root feet."
+    },
+    {
+     "id": "margin-guide",
+     "name": "Margin Guide",
+     "tier": "ally",
+     "bodyPlan": "beast",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/manuscripts/manu973.htm",
+     "blurb": "Points out damaged gear and helps mend it.",
+     "look": "A small blue ink fox with paper-white paws and a canvas repair pouch."
+    }
+   ],
+   "events": [
+    {
+     "id": "whale-island",
+     "source": "/beasts/beast282.htm",
+     "look": "A sandy whale back with a small stove and waves around its edges.",
+     "title": "Whale Island",
+     "text": "The sand breathes. The stove is lit, and the whale is preparing to dive.",
+     "options": [
+      {
+       "label": "Eat the meal: heal 20%",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew eats and jumps clear."
+      },
+      {
+       "label": "Salvage the stove: gain 30 gold",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The stove comes away before the dive."
+      }
+     ]
+    },
+    {
+     "id": "tree-fruit",
+     "source": "/beasts/beast263.htm",
+     "look": "A fruit tree sheltering white doves, with a dragon beyond the branches.",
+     "title": "Tree Fruit",
+     "text": "A fallen fruit lies beyond the shelter. A dove will sell a stored one instead.",
+     "options": [
+      {
+       "label": "Retrieve fruit: take 10% damage",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The dragon clips the crew as it brings the fruit back."
+      },
+      {
+       "label": "Buy fruit: lose 20 gold",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The dove trades a stored fruit for bright metal."
+      }
+     ]
+    },
+    {
+     "id": "eagle-feathers",
+     "source": "/beasts/beast232.htm",
+     "look": "An eagle flying toward a furnace while bronze feathers fall below.",
+     "title": "Eagle Feathers",
+     "text": "A damaged eagle sheds heavy feathers. They could be sold or studied.",
+     "options": [
+      {
+       "label": "Sell feathers: gain 25 gold",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "A collector pays for the feathers."
+      },
+      {
+       "label": "Study joints: gain Patch",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "Wren learns a repair from the wing joints."
+      }
+     ]
+    },
+    {
+     "id": "pelican-brood",
+     "source": "/beasts/beast244.htm",
+     "look": "A white pelican beside a nest, a copper tank and two damaged chicks.",
+     "title": "Pelican Brood",
+     "text": "The pelican is running dry while it repairs its young. A spill has pooled nearby.",
+     "options": [
+      {
+       "label": "Share fuel: lose 30 gold",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The parent finishes its repairs."
+      },
+      {
+       "label": "Collect the spill: heal 15%",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "Wren uses the spill to repair the crew\u2019s gear."
+      }
+     ]
+    },
+    {
+     "id": "disputed-copies",
+     "source": "/articles/family/mf_intro.htm",
+     "look": "Two illustrated books show the same beast with different wings.",
+     "title": "Disputed Copies",
+     "text": "A graft-machine keeps changing shape between two pictures. Its loose fittings are valuable; its joints are instructive.",
+     "options": [
+      {
+       "label": "Take fittings: gain 20 gold",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The machine settles with fewer spare parts."
+      },
+      {
+       "label": "Study joints: gain Breach",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel finds a way through overlapping plates."
+      }
+     ]
+    },
+    {
+     "id": "folding-seat",
+     "source": "/prisources/psdetail4837.htm",
+     "look": "An ornate wooden folding seat with a gloved hand visible in its hinge.",
+     "title": "Folding Seat",
+     "text": "A trapped traveler taps from inside. The hinge can be cut or carefully opened.",
+     "options": [
+      {
+       "label": "Cut the hinge: take 10% damage",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Splinters fly and the traveler gets free."
+      },
+      {
+       "label": "Buy a release tool: lose 25 gold",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The tool opens the hinge."
+      }
+     ]
+    }
+   ],
+   "name": "The Medieval Bestiary",
+   "url": "https://bestiary.ca/"
+  },
+  {
+   "theme": "Fairy tales and changing endings",
+   "story": {
+    "intro": "The swarm has reached stories that change with each telling. Its machines are choosing one version and trapping the rest. Kestrel tests a locked cover with the crowbar. It gives a little.",
+    "chapters": [
+     {
+      "title": "Fixed Roles",
+      "text": "Couriers, tailors and birds are forced to repeat the roles the swarm chose. Ox keeps a path open for those trying to leave. The machines fill each gap with a replacement."
+     },
+     {
+      "title": "Different Endings",
+      "text": "Wren compares the swarm\u2019s requests. It has been searching for a way to preserve every creature forever. Here it has chosen one ending for everyone, because changing stories look like things being lost."
+     },
+     {
+      "title": "Room to Change",
+      "text": "The crew finds that the swarm keeps the rejected versions too, sealed inside its central machine. Kestrel finds the joints in its cover. Wren prepares to open it without damaging what is inside."
+     }
+    ],
+    "bossIntro": "The Grand Annotator calls up its stored variants as guards. It sweeps the floor and strikes at anyone approaching its cover. Ox braces while Kestrel goes for the joints.",
+    "outro": "The cover opens. The stored versions spill out, and the swarm\u2019s commands fall quiet. It wanted to stop stories and their creatures from being lost. It tried to do that by stopping them from changing. Wren helps the freed figures mend their gear. Ox holds the door. Kestrel leaves the cover open."
+   },
+   "creatures": [
+    {
+     "id": "shard-mite",
+     "name": "Shard Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/s-z/snow-queen/snow-queen-tale.html",
+     "blurb": "Its reflections interrupt the crew.",
+     "look": "A cluster of tiny silver insects with glass wings and blue eyes."
+    },
+    {
+     "id": "forbidden-key",
+     "name": "Forbidden Key",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/a-g/bluebeard/bluebeard-tale.html",
+     "blurb": "Scuttles off with whatever it can carry.",
+     "look": "A long brass key on six black legs, with a glass eye in its bow."
+    },
+    {
+     "id": "fly-belt",
+     "name": "Fly Belt",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/a-g/brave-little-tailor/brave-little-tailor-tale.html",
+     "blurb": "Its boasting draws more drones into the fight.",
+     "look": "A brown leather loop carrying seven brass fly-shaped machines."
+    },
+    {
+     "id": "wolf-courier",
+     "name": "Wolf Courier",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/h-r/little-red/little-red-tale.html",
+     "blurb": "Copies an opponent\u2019s move and follows with a bite.",
+     "look": "A gray metal wolf with pointed ears and a wicker basket."
+    },
+    {
+     "id": "rose-grafter",
+     "name": "Rose Grafter",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/a-g/beauty-beast/beauty-beast-tale.html",
+     "blurb": "Its thorny branches shield wounded companions.",
+     "look": "A green walking rosebush with copper thorns, white blooms and a round pot."
+    },
+    {
+     "id": "spindle-hedge",
+     "name": "Spindle Hedge",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/s-z/sleeping-beauty/sleeping-beauty-tale.html",
+     "blurb": "Rotating spindles catch and interrupt the crew.",
+     "look": "A dense dark green hedge on root feet, studded with silver spindles."
+    },
+    {
+     "id": "swan-threader",
+     "name": "Swan Threader",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/s-z/six-swans/six-swans-tale.html",
+     "blurb": "Stitches damaged swarm machines back together early.",
+     "look": "A white swan with a brass needle beak and thread around its wings."
+    },
+    {
+     "id": "bridge-troll",
+     "name": "Bridge Troll",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/s-z/three-billy-goats-gruff/three-billy-goats-gruff-tale.html",
+     "blurb": "Charges travelers approaching its bridge.",
+     "look": "A squat stone troll with a mossy back and heavy wooden club."
+    },
+    {
+     "id": "midnight-fitter",
+     "name": "Midnight Fitter",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/a-g/cinderella/cinderella-tale.html",
+     "blurb": "Guards itself and breaks shields with a glass heel.",
+     "look": "A thin clockwork tailor in a blue coat, holding a glass shoe and clockwork shield."
+    },
+    {
+     "id": "chicken-leg-hut",
+     "name": "Chicken Leg Hut",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep",
+      "strike"
+     ],
+     "source": "/a-g/baba-yaga/baba-yaga-tale.html",
+     "blurb": "Releases helpers and stamps at grouped opponents.",
+     "look": "A dark timber hut on enormous yellow bird legs, with a round doorway."
+    },
+    {
+     "id": "story-selector",
+     "name": "Story Selector",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach",
+      "strike+"
+     ],
+     "source": "/books/kready/chapter2.html",
+     "blurb": "Shields its machines and breaks the crew\u2019s guard.",
+     "look": "A tall iron cabinet with wooden covers, four clamp arms and an oval shield."
+    },
+    {
+     "id": "telling-machine",
+     "name": "Telling Machine",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "echo",
+      "strike+"
+     ],
+     "source": "/books/kready/chapter3.html",
+     "blurb": "Repeats an opponent\u2019s actions and interrupts the next move.",
+     "look": "A brass speaking horn on a wheeled frame with a spinning drum and two arms."
+    },
+    {
+     "id": "grand-annotator",
+     "name": "Grand Annotator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/",
+     "blurb": "Calls up stored variants, sweeps the crew and hits hard to force one ending.",
+     "look": "A towering brass puppet with overlapping white masks, many arms and small figures emerging from a chest hatch."
+    },
+    {
+     "id": "discarded-quartet",
+     "name": "Discarded Quartet",
+     "tier": "ally",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/a-g/bremen-town-musicians/bremen-town-musicians-tale.html",
+     "blurb": "Four old animal instruments shield their new companions.",
+     "look": "A donkey, dog, cat and rooster of worn wood and brass stacked into a tower."
+    },
+    {
+     "id": "cloak-keeper",
+     "name": "Cloak Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/s-z/swan-maidens/swan-maidens-tale.html",
+     "blurb": "Repairs feather cloaks so their owners can leave.",
+     "look": "A small figure in a gray feather mantle carrying white cloaks and a silver needle."
+    }
+   ],
+   "events": [
+    {
+     "id": "crumb-fork",
+     "source": "/h-r/hansel-gretel/hansel-gretel-tale.html",
+     "look": "Two crumb trails through dark trees, one leading to a bright candy house.",
+     "title": "Crumb Fork",
+     "text": "Birds are eating both trails. The warm house has food; the cold shelter has abandoned supplies.",
+     "options": [
+      {
+       "label": "Take food: heal 20%",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew eats before the birds return."
+      },
+      {
+       "label": "Take supplies: gain 30 gold",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The shelter\u2019s spare fittings have value."
+      }
+     ]
+    },
+    {
+     "id": "bean-cart",
+     "source": "/h-r/jack-beanstalk/jack-beanstalk-tale.html",
+     "look": "A green beanstalk lifting a wooden cart while a figure grips the axle.",
+     "title": "Bean Cart",
+     "text": "A cart is climbing with a sudden beanstalk. The owner needs a way down.",
+     "options": [
+      {
+       "label": "Cut the stalk: take 15% damage",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The falling cart clips the crew, but its owner gets free."
+      },
+      {
+       "label": "Buy a rope: lose 30 gold",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The owner climbs down."
+      }
+     ]
+    },
+    {
+     "id": "swan-cloak",
+     "source": "/s-z/six-swans/six-swans-tale.html",
+     "look": "A white feather cloak caught in brass gears while five swans circle overhead.",
+     "title": "Swan Cloak",
+     "text": "A cloak is caught in a press. The gears can be broken or carefully unwound.",
+     "options": [
+      {
+       "label": "Break the press: take 10% damage",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The cloak comes free amid flying metal."
+      },
+      {
+       "label": "Study the winding: gain Patch",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "Wren unwinds the cloak and learns the stitch."
+      }
+     ]
+    },
+    {
+     "id": "stained-key",
+     "source": "/a-g/bluebeard/bluebeard-tale.html",
+     "look": "A brass key beside a locked blue door, with a dark stain on the floor.",
+     "title": "Stained Key",
+     "text": "A key opens a room of supplies, but marks anyone who uses it. A trader offers a clean copy.",
+     "options": [
+      {
+       "label": "Use the key: take 10% damage",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A pursuing machine strikes the marked bearer."
+      },
+      {
+       "label": "Buy the copy: lose 30 gold",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The clean copy opens the room."
+      }
+     ]
+    },
+    {
+     "id": "mirror-bridge",
+     "source": "/s-z/snow-queen/snow-queen-tale.html",
+     "look": "A cracked bridge reflected intact in a shard-studded mirror beside a forest detour.",
+     "title": "Mirror Bridge",
+     "text": "The mirror makes the broken bridge look sound. The safe detour has loose planks worth selling.",
+     "options": [
+      {
+       "label": "Salvage planks: gain 20 gold",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The crew carries the planks around the long way."
+      },
+      {
+       "label": "Study the reflection: gain Purge",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "Wren learns to clear a misleading reflection."
+      }
+     ]
+    },
+    {
+     "id": "repeated-opening",
+     "source": "/books/kready/chapter3.html",
+     "look": "A brass horn faces small houses, with a turning drum beneath it.",
+     "title": "Repeated Opening",
+     "text": "A machine repeats the same opening. A storyteller offers a reward for an ending that stops it.",
+     "options": [
+      {
+       "label": "Trade an ending for repairs: heal 20%",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The storyteller pauses the machine and repairs the crew\u2019s gear."
+      },
+      {
+       "label": "Trade an ending for coin: gain 25 gold",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The storyteller pays for an ending that stops the loop."
+      }
+     ]
+    }
+   ],
+   "name": "SurLaLune Fairy Tales",
+   "url": "https://www.surlalunefairytales.com/"
+  }
+ ],
+ "id": "2026-12-11",
+ "seed": 365057102
+}

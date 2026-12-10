@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.theoi.com",
+   "name": "Theoi Greek Mythology",
+   "url": "https://www.theoi.com/?%24NMW_TRANS%24=ext",
+   "file": "runs/2026-12-11/sites/www.theoi.com.json"
+  },
+  {
+   "host": "bestiary.ca",
+   "name": "The Medieval Bestiary",
+   "url": "https://bestiary.ca/",
+   "file": "runs/2026-12-11/sites/bestiary.ca.json"
+  },
+  {
+   "host": "www.surlalunefairytales.com",
+   "name": "SurLaLune Fairy Tales",
+   "url": "https://www.surlalunefairytales.com/",
+   "file": "runs/2026-12-11/sites/www.surlalunefairytales.com.json"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+  "reading": "The Medieval Bestiary is an independent scholarly collection about animals in medieval imagination and writing. It connects beast tales and their moral meanings with manuscripts, illustrations, authors, bibliographies, and hard-to-find digitized texts. Its vocabulary includes Physiologus, aviaries, bestiary families, folios, shelfmarks, vernacular translations, and moralized beasts. What distinguishes it is the meeting of fantastic animal behavior with careful evidence: a whale mistaken for an island sits beside manuscript lineages, picture-only folios, source comparisons, and stated confidence in bibliographic accuracy. The crawl preserves short excerpts, so its glimpses are sometimes incomplete.",
+  "enemies": [
+    {
+      "idea": "Coil-tail dragon: a segmented machine hides above a passage and tightens its tail around anything beneath it; its toothy head is a decoy.",
+      "source": "/beasts/beast262.htm",
+      "why": "The danger comes from the tail rather than the expected jaws, inviting a positioning puzzle."
+    },
+    {
+      "idea": "Dovecote sovereign: a red-plated dove tags other machines by color and calls them into a moving fortress, where they emerge as a coordinated flock.",
+      "source": "/beasts/beast253.htm",
+      "why": "Breaking the leader’s color hierarchy changes the entire encounter."
+    },
+    {
+      "idea": "False-island whale: a sand-covered carrier lets crews land on its back, then dives when their cooking fire warms its armor.",
+      "source": "/beasts/beast282.htm",
+      "why": "The crew can discover the trap through subtle movement before choosing whether to risk the crossing."
+    },
+    {
+      "idea": "Stoneproof crocodile: a plated ambusher shrugs off thrown stones, hunting on land by day and withdrawing to water after dark.",
+      "source": "/beasts/beast146.htm",
+      "why": "Time and terrain give the crew alternatives to brute force."
+    },
+    {
+      "idea": "Eagle of renewal: a failing scout climbs toward a blinding furnace-sun to shed its heavy wings and return with fresh ones.",
+      "source": "/beasts/beast232.htm",
+      "why": "The crew can interrupt its ascent or follow it to the source of its repair."
+    },
+    {
+      "idea": "Mercy pelican: a wounded brood-machine revives disabled swarm offspring with its own glowing fluid, then demands replacement fuel from anyone nearby.",
+      "source": "/beasts/beast244.htm",
+      "why": "A healer becomes a tactical priority whose self-sacrifice can be turned against the swarm."
+    },
+    {
+      "idea": "Hoopoe groomers: juvenile repair drones strip feathers from an elder machine and polish its fogged lenses, accidentally stripping the insulation and visors from nearby crews too.",
+      "source": "/beasts/beast243.htm",
+      "why": "Their protective family ritual becomes a hazardous, interruptible repair operation."
+    },
+    {
+      "idea": "Rootbound dragon ward: the swarm has reversed a peridexion tree’s shelter; its sweet fruit lures doves while its metal roots hold them for a waiting dragon.",
+      "source": "/beasts/beast263.htm",
+      "why": "Rescuing the flock means deciding when to disturb the baited tree."
+    },
+    {
+      "idea": "Moralizer: a Physiologus engine watches a crew act, assigns a rigid moral lesson, and deploys a beast to punish any deviation from its interpretation.",
+      "source": "/prisources/psdetail869.htm",
+      "why": "The crew can exploit the gap between an action and the lesson the machine expects."
+    },
+    {
+      "idea": "Family grafts: manuscript-lineage constructs borrow limbs from related versions whenever damaged, rebuilding themselves according to shared text and images.",
+      "source": "/articles/family/mf_intro.htm",
+      "why": "Identifying which versions are related lets the crew cut off their reinforcements."
+    },
+    {
+      "idea": "Golden-leaf sentinel: a luxury bestiary guardian flashes gold-backed illustrations into dazzling shields, leaving gaps wherever the leaf has worn away.",
+      "source": "/manuscripts/manu100.htm",
+      "why": "Its sumptuous surface is both a defense and a readable weakness."
+    },
+    {
+      "idea": "Margin stalkers: picture-only beasts creep along the edges of walls and floors, attacking from the margins while avoiding the central field.",
+      "source": "/manuscripts/manu973.htm",
+      "why": "A battlefield normally treated as background becomes the danger zone."
+    },
+    {
+      "idea": "Aviary chorus: a luxury bestiary’s bird-machine flock coordinates attacks by call; separating its aviary voices breaks the formation.",
+      "source": "/manuscripts/manu1010.htm",
+      "why": "Listening and interference matter as much as damage."
+    },
+    {
+      "idea": "Abbreviator: a beast from the shortened bestiary compresses a long corridor into a few violent steps, skipping over barriers and anything standing between.",
+      "source": "/manuscripts/manu97.htm",
+      "why": "The crew must protect the endpoints and anticipate what gets skipped."
+    },
+    {
+      "idea": "Confidence assessor: a bibliography automaton stamps everything it encounters with a certainty rating, then directs heavier swarm forces at whatever it labels most reliable.",
+      "source": "/biblio.htm",
+      "why": "A system meant to signal uncertainty becomes a target-selection puzzle."
+    },
+    {
+      "idea": "Shelfmark hound: a locator machine sorts captured creatures by holding institution and shelfmark, dragging each toward an assigned vault.",
+      "source": "/manuscripts/manulocshelf.htm",
+      "why": "Changing or swapping a captured object’s designation can send the hound elsewhere."
+    },
+    {
+      "idea": "Type sorter: a machine classifies moving things as bestiary, encyclopedia, or miscellany, crushing anything that refuses to fit its sorting gates.",
+      "source": "/manuscripts/manutype.htm",
+      "why": "The crew can cross by confusing a classifier with mixed evidence."
+    },
+    {
+      "idea": "OCR cat: a non-lion feline built from mistranscribed letters changes shape when a crew reads its markings aloud incorrectly.",
+      "source": "/etexts/etext116903.htm",
+      "why": "Reading and correcting a corrupted transcription becomes a way to control the fight."
+    },
+    {
+      "idea": "Non-leonine pride: competing mechanical big cats shed lion-like features to evade a hunter that recognizes only lions.",
+      "source": "/etexts/etext117088.htm",
+      "why": "Recognizing different felids reveals why a supposedly safe detector keeps failing."
+    },
+    {
+      "idea": "Translation mimic: a Greek-origin beast tale has been rebuilt in multiple vernacular voices; each version gives the same machine a different attack cue.",
+      "source": "/articles/oe_physiologus/old_english_physiologus.htm",
+      "why": "Learning one version helps, but the crew must listen for which voice is active."
+    },
+    {
+      "idea": "Misericord clamp: a carved stall-seat machine offers a weary traveler support, then locks upright and refuses to release them.",
+      "source": "/prisources/psdetail4837.htm",
+      "why": "A tempting rest creates a rescue encounter with a mechanical release."
+    },
+    {
+      "idea": "Chimaera assembler: a lion-fronted drone bolts a goat head and snake tail onto broken swarm parts, each head pulling its body toward a different target.",
+      "source": "/chimaera/about",
+      "why": "The crew can exploit the competing heads instead of fighting a single coordinated monster."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Peridexion refuge: an uncorrupted fruit tree shelters dove scouts; they signal safe routes as long as the crew protects its roots from the dragon.",
+      "source": "/beasts/beast263.htm",
+      "why": "The safe haven has a concrete dependency and a reason to defend it."
+    },
+    {
+      "idea": "Hoopoe repair family: young birds restore dim optics and replace damaged feathers on a battered scout, and can similarly clear a crew’s obscured visor.",
+      "source": "/beasts/beast243.htm",
+      "why": "A gentle version of the same behavior turns recovery into a relationship."
+    },
+    {
+      "idea": "The uncertain bibliographer: a surviving cataloguer marks claims by confidence and warns when a beast’s behavior is supported only by a doubtful account.",
+      "source": "/biblio.htm",
+      "why": "The ally gives useful clues without pretending every legend is certain."
+    },
+    {
+      "idea": "Margin illustrators: surviving picture-beasts communicate without text and draw safe passages for anyone who follows their gestures.",
+      "source": "/manuscripts/manu973.htm",
+      "why": "A text-free source becomes a distinctive way to cooperate across languages."
+    },
+    {
+      "idea": "Old-text keepers: custodians of hard-to-find animal books preserve alternate accounts that can reveal a swarm beast’s original behavior.",
+      "source": "/etexts.htm",
+      "why": "Research becomes a practical tool for solving encounters."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Physiologus: a many-bodied engine converts every animal it consumes into a lesson, forcing the crew through a sequence of moralized beast trials; contradictory accounts jam its final verdict.",
+      "source": "/prisources/psdetail869.htm",
+      "why": "It embodies the whole collection’s animal stories and moral interpretation, with a weakness rooted in comparing sources."
+    },
+    {
+      "idea": "The Family of All Beasts: a sprawling manuscript-lineage machine grafts together shared illustrations and variant texts, rebuilding its heads from related copies until the crew separates the lineages.",
+      "source": "/articles/family/mf_intro.htm",
+      "why": "The boss turns the site’s scholarly relationships into a multi-stage encounter."
+    },
+    {
+      "idea": "The Composite Chimaera: a lion, goat, and snake machine consumes other beasts and adds their traits, becoming unstable when its heads receive incompatible commands.",
+      "source": "/chimaera/about",
+      "why": "A literal composite beast makes the swarm’s habit of wearing absorbed content visible."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A crew reaches a sandy island where a stranded stove is already lit; the ground begins to breathe as the whale prepares to dive.",
+      "source": "/beasts/beast282.htm",
+      "why": "A small rescue has a clear clock and a memorable reveal."
+    },
+    {
+      "idea": "Doves shelter beneath a fruit tree while a dragon circles beyond its branches; a fallen fruit has rolled just outside the safe shade.",
+      "source": "/beasts/beast263.htm",
+      "why": "A simple temptation creates a choice about risk and protection."
+    },
+    {
+      "idea": "Young hoopoes are polishing an elder’s cloudy eyes, but their repair tools have mistaken a crew member’s visor for another eye.",
+      "source": "/beasts/beast243.htm",
+      "why": "The misunderstanding can be solved gently or allowed to become chaotic."
+    },
+    {
+      "idea": "A damaged eagle circles toward a furnace-sun while scavengers wait below for the heavy feathers it sheds.",
+      "source": "/beasts/beast232.htm",
+      "why": "The crew can follow, intervene, or collect useful castoffs."
+    },
+    {
+      "idea": "A red dove tries to herd a mixed flock into a mobile dovecote; one differently colored bird refuses to enter.",
+      "source": "/beasts/beast253.htm",
+      "why": "Following the holdout can reveal how the flock is controlled."
+    },
+    {
+      "idea": "A parent pelican is draining itself to revive its young, while a swarm collector waits to harvest the fluid.",
+      "source": "/beasts/beast244.htm",
+      "why": "The crew can protect both parent and brood without needing to fight them."
+    },
+    {
+      "idea": "A stone-skinned crocodile blocks a ford during daylight; as evening falls it begins moving back toward the water.",
+      "source": "/beasts/beast146.htm",
+      "why": "Waiting changes the route and the threat."
+    },
+    {
+      "idea": "Two bestiary copies disagree about the same beast, and a graft-machine keeps swapping between their illustrations.",
+      "source": "/articles/family/mf_intro.htm",
+      "why": "Comparing the versions reveals a safe moment to pass."
+    },
+    {
+      "idea": "A picture-only beast in a wall’s lower margin gestures urgently toward a danger no written warning mentions.",
+      "source": "/manuscripts/manu973.htm",
+      "why": "The crew must interpret a visual clue under pressure."
+    },
+    {
+      "idea": "A locked vault contains an out-of-print animal text, but the key is being used as a nesting perch by a tiny mechanical bird.",
+      "source": "/etexts.htm",
+      "why": "Recovering knowledge requires a small, nonviolent problem to solve."
+    },
+    {
+      "idea": "A translation machine recites a beast tale in one language while an image-scanner reads a damaged extract differently; their conflicting commands have stalled a swarm patrol.",
+      "source": "/etexts/etext116903.htm",
+      "why": "The crew can preserve or resolve the disagreement to open a route."
+    },
+    {
+      "idea": "A shelfmark hound has taken a harmless creature to the wrong holding vault; its correct mark is still caught on a nearby branch.",
+      "source": "/manuscripts/manulocshelf.htm",
+      "why": "A quick reclassification can redirect the machine and free its captive."
+    },
+    {
+      "idea": "Gold leaf peels from an illuminated guardian, exposing a small opening to the chamber behind it whenever the light strikes just right.",
+      "source": "/manuscripts/manu100.htm",
+      "why": "Observing the decoration provides a stealth route."
+    },
+    {
+      "idea": "A carved stall offers a safe place to rest, but a trapped traveler taps a warning from inside its folded mechanism.",
+      "source": "/prisources/psdetail4837.htm",
+      "why": "A rest stop becomes a compact rescue puzzle."
+    },
+    {
+      "idea": "A little composite beast cannot agree with itself: its goat head wants fruit, its snake tail wants warmth, and its lion head guards the bridge.",
+      "source": "/chimaera/about",
+      "why": "Satisfying one head can open a path while another complicates it."
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "reading": "SurLaLune is a fairy-tale and folklore reference collection for curious readers, teachers, students, and researchers. It pairs 49 annotated tales with histories, cross-cultural relatives, bibliographies, illustrations and modern interpretations, alongside a much larger folklore database and books. It cares about how stories travel, change, are told and studied, including questions of childhood, gender, definition and historical context. Its vocabulary is annotations, variants, related tales, histories, illustrations and telling; its distinctive pleasure is seeing a familiar story surrounded by its many relatives and interpretations rather than treated as one fixed version. The crawl also includes historical educational writing and a Portuguese tale collection, although many tale excerpts provide only openings, not full plots.",
+  "enemies": [
+    {
+      "idea": "The Name Taker demands Cinderella’s real name, then steals every alias offered and uses it to impersonate its owner.",
+      "source": "/intro-pages/faq.html",
+      "why": "A familiar research question becomes a negotiation where an uncertain answer is safer than a confident one."
+    },
+    {
+      "idea": "Definition Hounds sniff out anything that fails their shifting definition of a fairy tale and try to expel it from the forest.",
+      "source": "/intro-pages/what-is-a-fairy-tale.html",
+      "why": "The crew can escape by changing a story’s traits faster than the hounds can classify it."
+    },
+    {
+      "idea": "The Chronology Stag grows antlers of dates and pins encounters into the wrong century; its victims must act out an older version until an antler is broken.",
+      "source": "/intro-pages/fairy-tale-timeline.html",
+      "why": "Time order becomes a physical hazard with a visible release mechanism."
+    },
+    {
+      "idea": "The Selection Engine sorts travelers into approved and unsuitable tales, sealing the rejected ones in iron covers.",
+      "source": "/books/kready/chapter2.html",
+      "why": "Its rigid selection rules can be discovered and tricked by an unlikely disguise."
+    },
+    {
+      "idea": "The Telling Machine repeats the last sentence it hears as an irresistible command, but loses its place when two people tell different versions together.",
+      "source": "/books/kready/chapter3.html",
+      "why": "Players can turn its storytelling compulsion against it through collaboration."
+    },
+    {
+      "idea": "The Worth Assayer weighs stories for usefulness and melts down any character it considers ornamental.",
+      "source": "/books/kready/chapter1.html",
+      "why": "A fight over what counts as useful gives supposedly minor characters surprising power."
+    },
+    {
+      "idea": "The Three Citron Press rolls through the Portuguese collection squeezing every round object for secrets, leaving bright acidic trails.",
+      "source": "/books/portugual/pedroso.html",
+      "why": "Its obsession with a single tale title creates a lively moving obstacle."
+    },
+    {
+      "idea": "A chicken-legged siege hut spins its doorway away from intruders while its iron legs stamp a maze of tracks.",
+      "source": "/a-g/baba-yaga/baba-yaga-tale.html",
+      "why": "The fight is about persuading or outmaneuvering a building that can walk."
+    },
+    {
+      "idea": "The Bargain Fur is a self-fastening coat that pays out glittering coins while making each wearer less recognizable to their companions.",
+      "source": "/a-g/bearskin/bearskin-tale.html",
+      "why": "The tempting reward directly complicates trust and identification."
+    },
+    {
+      "idea": "A rose-grafting automaton offers perfect blooms, then replaces a room’s exits with thorny promises until someone names the cost aloud.",
+      "source": "/a-g/beauty-beast/beauty-beast-tale.html",
+      "why": "A gift becomes a spatial puzzle about the terms attached to it."
+    },
+    {
+      "idea": "The Forbidden Key scuttles ahead of its armored keeper, unlocking enticing doors and marking anyone who looks inside for pursuit.",
+      "source": "/a-g/bluebeard/bluebeard-tale.html",
+      "why": "Curiosity opens useful routes while also creating a trail enemies can follow."
+    },
+    {
+      "idea": "A belt of seven brass fly-drones broadcasts a wildly exaggerated victory and attracts bigger machines to challenge its wearer.",
+      "source": "/a-g/brave-little-tailor/brave-little-tailor-tale.html",
+      "why": "A boast is both a weapon of intimidation and a beacon for trouble."
+    },
+    {
+      "idea": "The False Quartet stacks mismatched animal-shaped machines into a towering silhouette and produces a noise that scatters equipment.",
+      "source": "/a-g/bremen-town-musicians/bremen-town-musicians-tale.html",
+      "why": "Separating the stack changes both its shape and its attack."
+    },
+    {
+      "idea": "A spring-tending swarm salts water with transformation gears; whoever drinks sprouts mechanical deer legs that run toward its masters.",
+      "source": "/a-g/brother-sister/brother-sister-tale.html",
+      "why": "The crew must secure water while finding a way to stop a fast-moving friend safely."
+    },
+    {
+      "idea": "The Midnight Fitter forces glass shoes onto everything it catches, shrinking safe footing as the last chime approaches.",
+      "source": "/a-g/cinderella/cinderella-tale.html",
+      "why": "The countdown and fragile footwear make the terrain itself part of the encounter."
+    },
+    {
+      "idea": "A confectionery forge lays a trail of sweet-smelling bait to its oven and rebuilds eaten walls from scavenged supplies.",
+      "source": "/h-r/hansel-gretel/hansel-gretel-tale.html",
+      "why": "The crew can harvest its cover for resources but risks feeding the trap."
+    },
+    {
+      "idea": "Seven-league Pursuers overshoot every target in enormous strides, then double back along trails of stolen pebbles.",
+      "source": "/h-r/hop-o-thumb/hop-o-thumb-tale.html",
+      "why": "Their huge speed makes them dangerous in open ground and clumsy in cramped places."
+    },
+    {
+      "idea": "A beanstalk of telescoping pistons sprouts from discarded beans and hoists a raiding platform above the clouds.",
+      "source": "/h-r/jack-beanstalk/jack-beanstalk-tale.html",
+      "why": "Climbing, cutting and redirecting the stalk offer different ways to deal with the same threat."
+    },
+    {
+      "idea": "The Voice Collector trades smooth mechanical legs for a spoken password, then uses the stolen voice to lure allies underwater.",
+      "source": "/h-r/little-mermaid/little-mermaid-tale.html",
+      "why": "The tempting bargain gives the swarm a credible way to deceive the crew."
+    },
+    {
+      "idea": "A wolf-shaped courier imitates a familiar voice and asks for a destination, then reroutes the forest paths to reach it first.",
+      "source": "/h-r/little-red/little-red-tale.html",
+      "why": "A social encounter becomes a race whose route the enemy can alter."
+    },
+    {
+      "idea": "Six swan drones exchange feather-cloaks in flight; whichever carries the incomplete cloak dives low to snatch loose threads.",
+      "source": "/s-z/six-swans/six-swans-tale.html",
+      "why": "Tracking the vulnerable member becomes a moving visual puzzle."
+    },
+    {
+      "idea": "The Spindle Hedge stitches metal briars around anything that slows down, putting machinery into a long dormant cycle.",
+      "source": "/s-z/sleeping-beauty/sleeping-beauty-tale.html",
+      "why": "Standing still is hazardous, but a deliberately sleeping machine can jam the hedge."
+    },
+    {
+      "idea": "Mirror-shard mites make useful objects look broken and broken machines look harmless until their reflections are warmed.",
+      "source": "/s-z/snow-queen/snow-queen-tale.html",
+      "why": "A distorted view encourages careful observation and inventive light play."
+    },
+    {
+      "idea": "A one-legged tin sentinel holds its post through floods and fire, rebuilding its stance from whatever scrap washes past.",
+      "source": "/s-z/steadfast-tin-soldier/steadfast-tin-soldier-tale.html",
+      "why": "It is hard to dislodge but can be diverted if its post is moved."
+    },
+    {
+      "idea": "A bridge-troll machine listens to hoofbeats and strengthens itself for the next, larger traveler, charging a heavier toll each crossing.",
+      "source": "/s-z/three-billy-goats-gruff/three-billy-goats-gruff-tale.html",
+      "why": "The crew can manipulate the rhythm and order of crossings to defeat its expectations."
+    },
+    {
+      "idea": "The First-Version Excavator digs beneath later stories and buries their living variants as supposedly expendable layers.",
+      "source": "/intro-pages/earliest-fairy-tales.html",
+      "why": "Protecting the newer layers while redirecting its digging makes a rescue encounter out of literary history."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A cooperative band of discarded animal instruments can drown out swarm signals when the crew helps them assemble.",
+      "source": "/a-g/bremen-town-musicians/bremen-town-musicians-tale.html",
+      "why": "Their strength comes from combining overlooked parts rather than matching the swarm’s force."
+    },
+    {
+      "idea": "A finder of half-remembered tales follows fragments a traveler recalls and brings back several plausible leads.",
+      "source": "/intro-pages/faq.html",
+      "why": "A vague clue becomes an invitation to explore instead of a dead end."
+    },
+    {
+      "idea": "A fellowship of trickster heroines shares alternate ways through stories that try to assign them passive roles.",
+      "source": "/intro-pages/women-and-fairy-tales.html",
+      "why": "They offer clever solutions and challenge the swarm’s predictable scripts."
+    },
+    {
+      "idea": "A keeper of recovered feather garments helps captives reclaim their own means of flight.",
+      "source": "/s-z/swan-maidens/swan-maidens-tale.html",
+      "why": "A tangible rescue objective gives the ally agency and a useful escape route."
+    },
+    {
+      "idea": "A traveling collector of related tales knows alternate endings and can expose a machine’s dependence on just one version.",
+      "source": "/annotated-a-g.html",
+      "why": "The site’s comparative scholarship becomes practical resistance."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Annotator is a swarm intelligence with forty-nine shifting tale masks and a vast chorus of folklore variants; it tries to lock every living story into one definitive telling.",
+      "source": "/",
+      "why": "Each mask changes the rules of the encounter, while recovered alternatives can pry them apart."
+    },
+    {
+      "idea": "The Worldbinder compresses related tales from many places into a single armored volume and sends interchangeable motifs to capture anything that differs.",
+      "source": "/bookstore.html",
+      "why": "Freeing distinct variants weakens its armor and turns its own collected material against it."
+    },
+    {
+      "idea": "The Final Definition is a many-jointed judge that absorbs each proposed rule for fairy tales and weaponizes the exceptions.",
+      "source": "/intro-pages/what-is-a-fairy-tale.html",
+      "why": "The crew wins ground by keeping multiple incompatible answers alive rather than guessing one password."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A traveler remembers only a glass shoe and a tree; a finder needs help distinguishing several possible tales before the Name Taker arrives.",
+      "source": "/intro-pages/faq.html",
+      "why": "A small mystery rewards asking questions and preserving ambiguity."
+    },
+    {
+      "idea": "A breadcrumb trail forks toward a warm candy house and a cold safe shelter; metal birds are eating both trails.",
+      "source": "/h-r/hansel-gretel/hansel-gretel-tale.html",
+      "why": "The crew must choose what to follow and can make a more durable trail for others."
+    },
+    {
+      "idea": "A bean sprouts through a supply cart, lifting it toward a raiding platform while its owner clings to the axle.",
+      "source": "/h-r/jack-beanstalk/jack-beanstalk-tale.html",
+      "why": "A quick rescue can become an improvised ascent."
+    },
+    {
+      "idea": "Three increasingly heavy carts need a bridge crossing, but the troll machine adapts after each set of wheels.",
+      "source": "/s-z/three-billy-goats-gruff/three-billy-goats-gruff-tale.html",
+      "why": "The order of crossings and a decoy rhythm give the crew meaningful choices."
+    },
+    {
+      "idea": "A half-finished feather cloak is snagged in a gear press while five swan drones circle overhead.",
+      "source": "/s-z/six-swans/six-swans-tale.html",
+      "why": "The crew can rescue the garment, disable the press, or use the flock as cover."
+    },
+    {
+      "idea": "An unmarked key opens a locked room containing supplies, but also leaves an unmistakable stain on the bearer.",
+      "source": "/a-g/bluebeard/bluebeard-tale.html",
+      "why": "A useful reward comes with a visible pursuit risk and room for a clever cleanup."
+    },
+    {
+      "idea": "A tiny scout boasts of defeating seven giants; the evidence is seven dismantled fly-drones and one approaching giant machine.",
+      "source": "/a-g/brave-little-tailor/brave-little-tailor-tale.html",
+      "why": "The crew can help sustain the bluff, negotiate, or prepare an ambush."
+    },
+    {
+      "idea": "Briars have grown around a dormant repair machine whose tools could help nearby survivors.",
+      "source": "/s-z/sleeping-beauty/sleeping-beauty-tale.html",
+      "why": "The crew must extract the tools without waking the hedge or crushing the machine."
+    },
+    {
+      "idea": "Three bright citrons roll out of a broken carrier toward three different hazards, each rattling with an unknown mechanism.",
+      "source": "/books/portugual/pedroso.html",
+      "why": "A split-second chase offers a choice of which mystery to save first."
+    },
+    {
+      "idea": "Two story-processions from different eras meet at a narrow crossing and each insists the other came first.",
+      "source": "/intro-pages/fairy-tale-timeline.html",
+      "why": "The crew can untangle chronology or invent a shared route before the machines exploit the quarrel."
+    },
+    {
+      "idea": "A wolf courier offers to deliver a basket to a safe house but asks suspiciously precise questions about its route.",
+      "source": "/h-r/little-red/little-red-tale.html",
+      "why": "A simple delivery becomes a test of trust, deception and tracking."
+    },
+    {
+      "idea": "A storyteller’s repeating machine has trapped a settlement in the same opening sentence; it pauses whenever someone changes the ending.",
+      "source": "/books/kready/chapter3.html",
+      "why": "The crew can break a loop by telling a story together under pressure."
+    },
+    {
+      "idea": "A stranger offers a handful of coins from an enchanted coat to fund repairs, but their companions no longer recognize them.",
+      "source": "/a-g/bearskin/bearskin-tale.html",
+      "why": "The crew must reconcile an immediate need with the danger of mistaken identity."
+    },
+    {
+      "idea": "A shard-studded mirror makes a damaged bridge look sound and its intact detour look ruined.",
+      "source": "/s-z/snow-queen/snow-queen-tale.html",
+      "why": "Testing reflections or warming the glass reveals a safer route."
+    },
+    {
+      "idea": "Two related versions of a tale disagree about which path leads home, and the swarm is erasing one witness.",
+      "source": "/annotated-h-r.html",
+      "why": "Protecting both accounts gives the crew more than one route through the forest."
+    }
+  ]
+}

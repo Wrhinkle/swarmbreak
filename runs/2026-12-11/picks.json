@@ -1,0 +1,50 @@
+{
+  "thread": "Follow imagined creatures from the myths of ancient Greece into medieval bestiaries, then onward into the changing world of fairy tales. The swarm meets winged horses and many-headed monsters, strange beasts described in illuminated manuscripts, and clever animals and enchanted beings in stories told across generations.",
+  "candidates": [
+    {
+      "name": "Theoi Greek Mythology",
+      "url": "https://www.theoi.com/?%24NMW_TRANS%24=ext",
+      "why": "A richly linked bestiary, gods, heroes and ancient art give the swarm griffins, centaurs, nymphs and the many-headed Hydra to encounter."
+    },
+    {
+      "name": "The Medieval Bestiary",
+      "url": "https://bestiary.ca/",
+      "why": "Medieval accounts and manuscript images bring together real and imagined beasts, from the sweet-breathed panther to unicorns and strange hybrid animals."
+    },
+    {
+      "name": "SurLaLune Fairy Tales",
+      "url": "https://www.surlalunefairytales.com/",
+      "why": "Annotated tales, cross-cultural variants and illustrations offer enchanted animals, transformations, helpful strangers and creatures that change from one telling to another."
+    },
+    {
+      "name": "World of Tales",
+      "url": "https://www.worldoftales.com/",
+      "why": "Folktales from many regions sit alongside fables and fairy tales, with tricksters, talking animals and magical journeys to animate."
+    },
+    {
+      "name": "Mythicapedia",
+      "url": "https://mythicapedia.com/en/index.html",
+      "why": "Separate entries for creatures, heroes, places and traditions introduce dragons, shapeshifters and mythic beings from many cultures."
+    },
+    {
+      "name": "Mythopedia",
+      "url": "https://mythopedia.com/",
+      "why": "Its mythology guides and linked creature collections range across Greek, Norse, Japanese and other traditions, offering serpents, spirits and legendary animals."
+    },
+    {
+      "name": "Fairytalez",
+      "url": "https://fairytalez.com/",
+      "why": "Thousands of freely readable folktales and fairy tales grouped by region and author provide talking animals, magical objects and unlikely travelers."
+    },
+    {
+      "name": "Internet Sacred Text Archive",
+      "url": "https://sacred-texts.com/",
+      "why": "Its linked collections of legends, folklore and traditional texts contain tricksters, legendary creatures and voyages through imagined worlds."
+    },
+    {
+      "name": "Folklore and Mythology Electronic Texts",
+      "url": "https://sites.pitt.edu/~dash/folktexts.html",
+      "why": "A university-hosted collection groups variants by story and motif, revealing fairies, trolls, animal helpers and transformations across many traditions."
+    }
+  ]
+}
