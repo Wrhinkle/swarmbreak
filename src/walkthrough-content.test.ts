@@ -1,7 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { fightExplanation, orderExplanation } from './walkthrough';
+import { crewExplanation, fightExplanation, orderExplanation } from './walkthrough';
 
 describe('fight walkthrough', () => {
+  it('explains how to equip routines and how the first matching condition is used', () => {
+    expect(crewExplanation).toMatch(/Crew & routines.*equip.*reorder/i);
+    expect(crewExplanation).toMatch(/first.*condition.*true/i);
+    expect(crewExplanation).toMatch(/none.*Strike/i);
+  });
   it('explains timing, automatic targeting and how manual orders work', () => {
     expect(fightExplanation).toMatch(/speed/i);
     expect(fightExplanation).toMatch(/lowest.*HP/i);
