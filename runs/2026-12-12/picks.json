@@ -1,0 +1,45 @@
+{
+  "thread": "Follow an image from light entering a camera, through the processes that fix it on a plate or film, and into an archive of photographs. The swarm can become a folding camera, a silvered plate, or a scene preserved in a glass negative.",
+  "candidates": [
+    {
+      "name": "History of Science Museum, Oxford",
+      "url": "https://hsm.ox.ac.uk/",
+      "why": "Camera obscuras, early lenses, darkroom equipment and scientific instruments offer the swarm apertures, bellows and curious optical eyes."
+    },
+    {
+      "name": "George Eastman Museum",
+      "url": "https://www.eastman.org/",
+      "why": "Its photography, technology and moving-image collections follow cameras, photographic processes, film and the equipment used to make and preserve images."
+    },
+    {
+      "name": "McCord Stewart Museum",
+      "url": "https://www.musee-mccord-stewart.ca/en/",
+      "why": "The Notman Photographic Archives hold studio portraits, glass negatives and views of everyday life, giving the swarm a whole world of preserved scenes to inhabit."
+    },
+    {
+      "name": "Swiss Camera Museum",
+      "url": "https://www.cameramuseum.ch/en/",
+      "why": "Camera obscuras, magic lanterns, flashes, studio furniture and laboratory equipment suggest a menagerie of image-making contraptions."
+    },
+    {
+      "name": "Musée Nicéphore Niépce",
+      "url": "https://en.m.museeniepce.com/",
+      "why": "The museum explores early photographic inventions, color processes, cameras and photographs, from light-sensitive surfaces to images of distant places."
+    },
+    {
+      "name": "Science Museum Group",
+      "url": "https://www.sciencemuseumgroup.org.uk/",
+      "why": "Its collections include optical drawing aids, cameras and photographic equipment, with individual objects that can become inventive mechanical creatures."
+    },
+    {
+      "name": "Getty",
+      "url": "https://www.getty.edu/",
+      "why": "Early photographic works, research collections and conservation resources give the swarm unusual prints, images and ways of preserving them."
+    },
+    {
+      "name": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/",
+      "why": "Its photographs span early processes, albums and later images, offering the swarm a cabinet of pictures, surfaces and photographic experiments."
+    }
+  ]
+}

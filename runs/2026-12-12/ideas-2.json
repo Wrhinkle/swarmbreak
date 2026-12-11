@@ -1,0 +1,226 @@
+{
+  "reading": "The Swiss Camera Museum in Vevey, on Lake Geneva, preserves and interprets the history of photographers, photographic instruments, processes and images, from early optical devices through plates and film to digital photography. Its mission values the memory of practical gestures as well as objects, especially Swiss-made equipment; it connects conservation and archives with hands-on laboratories, school visits, a photographic suitcase, guided tours and a virtual museum for young people. Its vocabulary runs from camera obscura, lanternes magiques, photogrammes, negatives and tirage to flash, digital light and post-production. Five floors, old and contemporary architecture linked by a historic underground passage, a living darkroom, and thematic routes on artificial light and ecology give it a character beyond a cabinet of cameras: it is also about how images are made, taught, circulated and preserved. Temporary exhibitions and a network of photographic archives extend that story into contemporary visual culture and stewardship.",
+  "enemies": [
+    {
+      "idea": "Plate Wardens carry glass negatives that reverse whatever crosses their gaze: cover becomes a bright silhouette and safe passages turn into opaque walls. Crack a plate to restore its patch of space.",
+      "source": "/decouvrir/exposition-permanente/",
+      "why": "The plate era becomes a readable tactical reversal with a fragile target."
+    },
+    {
+      "idea": "Roll-film centipedes unwind themselves across corridors, recording a few seconds of movement and then looping it as a moving snare. Cut the reel before the scene reaches its end.",
+      "source": "/decouvrir/exposition-permanente/",
+      "why": "A film strip acts as both telegraph and trap, making timing matter."
+    },
+    {
+      "idea": "Triple-lantern projectors cast three mismatched scenes over the same room; their solid shadows attack only where the three beams overlap.",
+      "source": "/ressources/bdc/musee-virtuel/",
+      "why": "Players can read and interrupt overlapping beams instead of fighting an ordinary spotlight."
+    },
+    {
+      "idea": "Pigeon-camera scouts build a stitched aerial map of the crew. Each bird holds only a fragment; disrupt the flock before it assembles a complete route for the swarm.",
+      "source": "/ressources/bdc/musee-virtuel/",
+      "why": "An unusual historical camera platform becomes a distributed reconnaissance puzzle."
+    },
+    {
+      "idea": "Scanner sleds sweep a thin line along the floor, assembling anything that crosses it into a distorted duplicate that moves one strip at a time.",
+      "source": "/ressources/bdc/musee-virtuel/",
+      "why": "A scanner’s sequential image-making creates a distinctive slow-building pursuer."
+    },
+    {
+      "idea": "Photogram Presses flatten loose objects into silhouettes on light-sensitive sheets, then peel the shadows off as obedient cutout hunters. Remove an object before exposure to change the hunter.",
+      "source": "/lesactivitedumusee/",
+      "why": "The hands-on photogram process gives the crew a way to shape the threat."
+    },
+    {
+      "idea": "Print Enlargers project tiny flaws in a negative into enormous physical obstacles; a speck becomes a boulder until the crew reaches and cleans the source.",
+      "source": "/lesactivitedumusee/",
+      "why": "A small object and its huge projection create a satisfying cause-and-effect puzzle."
+    },
+    {
+      "idea": "Flash-cube skitterers fire one face at a time, then rotate to the next; after four flashes they must retreat to reload.",
+      "source": "/flash-et-lumiere-artificielle-nouveau-parcours-dans-lexposition-permanente/",
+      "why": "The cube gives the enemy a countable rhythm and a clear opening."
+    },
+    {
+      "idea": "Artificial-light surveyors pursue darkness instead of people, flooding every shadow with light and revealing hiding crews to other machines.",
+      "source": "/flash-et-lumiere-artificielle-nouveau-parcours-dans-lexposition-permanente/",
+      "why": "An indirect support enemy changes the value of cover."
+    },
+    {
+      "idea": "Resource prospectors strip silver, glass and metal from cameras to feed the swarm, leaving functional-looking hollow shells that collapse when handled.",
+      "source": "/photographie-et-ecologie-nouveau-parcours-dans-lexposition-permanente/",
+      "why": "The ecology route turns extraction into an observable threat to the collection."
+    },
+    {
+      "idea": "The Archive Sorter demands a perfect category for every image; uncertain photographs are seized and shredded into labelled fragments by its sorting claws.",
+      "source": "/ou-confier-ses-archives-photo/",
+      "why": "A useful search for the right repository becomes a tense classification rescue."
+    },
+    {
+      "idea": "A photographic suitcase unfolds into a portable classroom that teaches the wrong process: each demonstrated step assembles another small swarm machine.",
+      "source": "/visiter/ecoles/",
+      "why": "The travelling teaching kit can be interrupted by rearranging its lesson."
+    },
+    {
+      "idea": "A kaleidoscope drone splits one beam into a rotating lattice of reflected copies; only the beam that casts a shadow can damage its target.",
+      "source": "/evenement/le-kaleidoscope-un-nouvel-espace-a-decouvrir-au-musee/",
+      "why": "Pattern recognition cuts through a visually rich swarm ambush."
+    },
+    {
+      "idea": "The Capsule Collector builds tiny vitrines around anything that resembles a photographer at work, trying to add the crew to its collection of decorative figures.",
+      "source": "/evenement/le-fonds-massimo-pedrazzini-collectionner-les-photographes/",
+      "why": "A collection of photographer ornaments becomes a capture device with an absurdly specific appetite."
+    },
+    {
+      "idea": "Gesture Keepers preserve the motions of photography so literally that they seize passing hands and force them through an endless winding and focusing routine.",
+      "source": "/le-musee/mission/",
+      "why": "Preservation of intangible technique becomes a physical, interruptible menace."
+    },
+    {
+      "idea": "Swiss-process assemblers graft mismatched locally made accessories onto themselves, changing function whenever the crew knocks a component loose.",
+      "source": "/le-musee/fondation/",
+      "why": "The emphasis on Swiss instruments and accessories gives modular enemies a local identity."
+    },
+    {
+      "idea": "Virtual Museum interpreters turn explanations into commands: a mechanical guide demonstrates a reflex mirror by flipping the room’s sightlines every few seconds.",
+      "source": "/ressources/bdc/musee-virtuel/",
+      "why": "A lesson about an actual camera mechanism becomes a spatial hazard."
+    },
+    {
+      "idea": "The Tunnel Stitcher fills the historic underground passage with overlapping strips of photographic paper, sealing gaps as fast as light reaches them.",
+      "source": "/le-musee/",
+      "why": "A specific architectural connection becomes a contested route with a light-based weakness."
+    },
+    {
+      "idea": "The Six-Cahier Binder dispatches paper automatons from six eras; each folds itself into a different instrument and carries a page needed to close the binding.",
+      "source": "/boutique/les-yeux-des-photographes/",
+      "why": "The six-volume history supplies a varied enemy family and a collection objective."
+    },
+    {
+      "idea": "Digital Retouchers erase inconvenient details from live scenes, making doors, tools and allies fade until someone marks their outlines on an untouched print.",
+      "source": "/ressources/bdc/centre-de-documentation/",
+      "why": "Post-production becomes a legible environmental danger that analog evidence can counter."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A darkroom collective makes photograms of objects the swarm cannot classify; their blank-edged prints briefly conceal a route from its scouts.",
+      "source": "/lesactivitedumusee/",
+      "why": "A real workshop technique becomes a useful, cooperative countermeasure."
+    },
+    {
+      "idea": "Friends of the museum pass copies of Le Petit Révélateur between safe rooms, sharing corrections to the swarm’s false catalogue.",
+      "source": "/le-musee/association/",
+      "why": "The support association becomes a resilient information network."
+    },
+    {
+      "idea": "A travelling photographic suitcase unfolds into a field teaching station; its intact tools help the crew repair a damaged camera and identify its process.",
+      "source": "/visiter/ecoles/",
+      "why": "A portable educational resource provides practical help away from the museum."
+    },
+    {
+      "idea": "Archive-network volunteers find a safe repository for rescued images when the local vault is compromised, provided the crew can describe what they have saved.",
+      "source": "/ou-confier-ses-archives-photo/",
+      "why": "Stewardship becomes a concrete rescue objective rather than a generic healer."
+    },
+    {
+      "idea": "A patient lantern demonstrator projects hand-made signals through the underground passage to guide crews around patrols.",
+      "source": "/le-musee/",
+      "why": "The historic passage gives a guide a useful and distinctive role."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Total Exposure: a five-floor camera obscura assembled from plate holders, film reels and digital sensors. It tries to fix the whole museum as one perfect image, locking each floor in a different photographic era; the crew must interrupt each exposure to free the building.",
+      "source": "/decouvrir/exposition-permanente/",
+      "why": "The permanent exhibition’s full historical sweep becomes a multi-stage encounter with a clear shared aim."
+    },
+    {
+      "idea": "The Conservator Engine: a vast archive machine that believes preserving the memory of every photographic gesture means stopping everyone mid-motion. It captures poses, catalogues equipment and seals living scenes in vitrines; rescued techniques can be used to loosen its hold.",
+      "source": "/le-musee/mission/",
+      "why": "The museum’s central mission becomes a coherent adversary whose tools are also its weaknesses."
+    },
+    {
+      "idea": "The Universal Image: an immense composite assembled from lantern projections, photographic prints and digital screens, continually replacing the museum with its preferred version. Its blind spot is the unrecorded space between exposures.",
+      "source": "/en/visit/",
+      "why": "Photography as a universal language and memory becomes a site-wide struggle over what gets seen."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A guided group has been divided between the permanent and temporary exhibitions by a guide machine that refuses to finish either tour. Reunite them by giving it a new route through both.",
+      "source": "/evenement/visite-guidee-gratuite-des-expositions-permanente-et-temporaire-3-janvier-2027/",
+      "why": "A familiar visit becomes a rescue and route-planning problem."
+    },
+    {
+      "idea": "A black-and-white print slowly reveals a passage that is invisible in the room itself; the crew has until the exposure finishes to compare the two.",
+      "source": "/lesactivitedumusee/",
+      "why": "Developing a print creates suspense and a useful clue."
+    },
+    {
+      "idea": "The free first weekend has drawn a crowd of harmless visitor automatons; among them a scout is taking a group photograph to inventory everyone present.",
+      "source": "/visiter/infos-pratiques/",
+      "why": "An actual access tradition makes a crowded identification challenge."
+    },
+    {
+      "idea": "Construction on the market square has opened a shaft into the old underground passage. A crate of rescued instruments is stuck between the two entrances.",
+      "source": "/le-musee/",
+      "why": "The passage and the nearby works make a plausible, location-specific salvage scene."
+    },
+    {
+      "idea": "A birthday lantern show projects a friendly moving animal, but its shadow has wandered into another room. Return the shadow to the beam before the show ends.",
+      "source": "/visiter/",
+      "why": "A young-audience activity makes a playful noncombat chase."
+    },
+    {
+      "idea": "Two archive couriers disagree over which institution can care for a box of photographs; inspect the contents and help them choose before the sorter arrives.",
+      "source": "/ou-confier-ses-archives-photo/",
+      "why": "The collection’s character matters to an immediate decision."
+    },
+    {
+      "idea": "A suitcase lesson is missing its final tool. Students have left a trail of experimental images that shows where it was last used.",
+      "source": "/visiter/ecoles/",
+      "why": "The crew solves a trail through the evidence of learning."
+    },
+    {
+      "idea": "A flickering flash route alternates safe darkness and blinding light. An ally needs help crossing while carrying an exposed sheet of photographic paper.",
+      "source": "/flash-et-lumiere-artificielle-nouveau-parcours-dans-lexposition-permanente/",
+      "why": "Timing and light sensitivity make a simple escort distinctive."
+    },
+    {
+      "idea": "A resource prospector has taken apart an old camera for its materials. Choose which salvaged part to recover first as the machine returns for the rest.",
+      "source": "/photographie-et-ecologie-nouveau-parcours-dans-lexposition-permanente/",
+      "why": "The ecological cost of equipment becomes an immediate tradeoff."
+    },
+    {
+      "idea": "Six loose cahiers have mixed their eras together. Put lantern, plate, film and digital examples back in order to open a locked reference cabinet.",
+      "source": "/boutique/les-yeux-des-photographes/",
+      "why": "The museum’s historical sequence becomes a tactile sorting puzzle."
+    },
+    {
+      "idea": "A kaleidoscope chamber is reflecting a single exit into many. Dust drifting through the true opening reveals which reflection has depth.",
+      "source": "/evenement/le-kaleidoscope-un-nouvel-espace-a-decouvrir-au-musee/",
+      "why": "A visual clue rewards observation without requiring combat."
+    },
+    {
+      "idea": "A photographer ornament has been mistaken for a missing curator by the swarm. Return it to its display or use the mistake to draw a patrol away.",
+      "source": "/evenement/le-fonds-massimo-pedrazzini-collectionner-les-photographes/",
+      "why": "The odd subject of the collection creates a small tactical opportunity."
+    },
+    {
+      "idea": "An old negative and a new digital image disagree about the same doorway. Comparing their capture times reveals that a moving partition is cycling between two positions.",
+      "source": "/decouvrir/",
+      "why": "Analog and digital records become complementary evidence."
+    },
+    {
+      "idea": "The documentation centre has a damaged technical archive and a working instrument with an unknown control. Recover a matching instruction from the shelves before trying the mechanism.",
+      "source": "/ressources/bdc/centre-de-documentation/",
+      "why": "Technical archives become useful in play and discourage blind guessing."
+    },
+    {
+      "idea": "A projected pigeon photograph shows a route over a blocked gallery, but its viewpoint is upside down. Rotate the image to find the safe path.",
+      "source": "/ressources/bdc/musee-virtuel/",
+      "why": "An aerial photograph becomes a concrete navigation puzzle."
+    }
+  ]
+}

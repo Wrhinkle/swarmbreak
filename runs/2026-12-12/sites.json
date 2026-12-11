@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "hsm.ox.ac.uk",
+   "name": "History of Science Museum, Oxford",
+   "url": "https://hsm.ox.ac.uk/",
+   "file": "runs/2026-12-12/sites/hsm.ox.ac.uk.json"
+  },
+  {
+   "host": "www.cameramuseum.ch",
+   "name": "Swiss Camera Museum",
+   "url": "https://www.cameramuseum.ch/en/",
+   "file": "runs/2026-12-12/sites/www.cameramuseum.ch.json"
+  },
+  {
+   "host": "www.sciencemuseumgroup.org.uk",
+   "name": "Science Museum Group",
+   "url": "https://www.sciencemuseumgroup.org.uk/",
+   "file": "runs/2026-12-12/sites/www.sciencemuseumgroup.org.uk.json"
+  }
+ ]
+}

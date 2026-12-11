@@ -1,0 +1,1145 @@
+{
+ "title": "The Held Image",
+ "swarm": {
+  "name": "The Stillframe",
+  "blurb": "A swarm of instruments and storage machines trying to hold a disappearing moment in place."
+ },
+ "arc": "The Stillframe gathers lenses to reconstruct an image, making the crew suspect a weapon. At the camera museum the crew discovers that the swarm is trying to preserve a photograph of a person who walked away, and its longer exposures are trapping people nearby. It carries the plate to a collection store and begins treating living people as objects to be archived. The crew opens its mobile store and frees them, leaving the original plate and shareable copies in the collection. The swarm wanted to prevent loss, but its attempt to hold a moment still endangered the people around it.",
+ "acts": [
+  {
+   "theme": "Light and measurement",
+   "story": {
+    "intro": "The swarm is carrying lenses out of the galleries. Wren wants to know why. Kestrel suspects the machines are building a weapon.",
+    "chapters": [
+     {
+      "title": "Aperture",
+      "text": "Loose lenses face the same way. Ox holds a shield over one and its scouts lose their bearings. The swarm seems to be collecting light."
+     },
+     {
+      "title": "Alignment",
+      "text": "Clocks and star plates turn toward an empty frame. Wren finds a scratch on the frame that has been carefully left intact. Something about it matters to the swarm."
+     },
+     {
+      "title": "The frame",
+      "text": "The instruments keep making the same inverted image. Kestrel finds a seam in the frame, but the swarm repairs it each time. Whatever it wants, it needs the image steady."
+     }
+    ],
+    "bossIntro": "The Grand Measure turns its lenses on the crew. Its guard plates close around the empty frame. Break through before the image settles.",
+    "outro": "The frame opens. Inside is an image of an empty street and a second frame marked for a photographic plate. The swarm leaves with the image; the crew follows."
+   },
+   "creatures": [
+    {
+     "id": "paper-cutter",
+     "name": "Paper Cutter",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/library-and-archives",
+     "blurb": "Folded scouts interrupt anyone who approaches the frame.",
+     "look": "A cream folded-paper moth with needle legs and a brass pivot."
+    },
+    {
+     "id": "moth-counter",
+     "name": "Difference Moth",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/the-babbage-archive",
+     "blurb": "A fluttering counter takes loose supplies for its calculations.",
+     "look": "A copper moth with squared gear wings and a narrow counting-wheel body."
+    },
+    {
+     "id": "shadow-sentinel",
+     "name": "Shadow Sentinel",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/collections",
+     "blurb": "Its sundial blade points at moving shadows.",
+     "look": "A tall brass sundial on jointed black legs, with a triangular blade."
+    },
+    {
+     "id": "horn-relay",
+     "name": "Horn Relay",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/making-waves",
+     "blurb": "Its signal calls more machines to the frame. Silence it early.",
+     "look": "A green wheeled receiver with a wide brass horn and thin antennae."
+    },
+    {
+     "id": "repair-polisher",
+     "name": "Repair Polisher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/conservation",
+     "blurb": "It patches the machines holding the frame together.",
+     "look": "A squat ivory machine with soft round brushes and a dangling tool arm."
+    },
+    {
+     "id": "astrolabe-bailiff",
+     "name": "Astrolabe Bailiff",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/collections",
+     "blurb": "Its revolving plates shield the frame builders.",
+     "look": "A bronze disc with nested rings, four jointed legs and a pointed arm."
+    },
+    {
+     "id": "symmetry-mason",
+     "name": "Symmetry Mason",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/islamicmetalwork",
+     "blurb": "It repeats the crew\u2019s moves across its polished surface.",
+     "look": "A silver angular figure with paired arms and an inset blue mirrored diamond."
+    },
+    {
+     "id": "orrery-herder",
+     "name": "Orrery Herder",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/animate-it-0",
+     "blurb": "It swings orbiting weights through the crew.",
+     "look": "A brass sphere on three legs, ringed by small iron balls on long rods."
+    },
+    {
+     "id": "packing-conservator",
+     "name": "Packing Conservator",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/conservation",
+     "blurb": "It wraps itself and damaged allies in heavy packing.",
+     "look": "A boxy green machine with padded arms and rolls of cream wrapping."
+    },
+    {
+     "id": "obscura-stalker",
+     "name": "Obscura Stalker",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/animate-it-0",
+     "blurb": "Its inverted image guides scouts to the crew.",
+     "look": "A black folding camera on long insect legs with a bright glass lens."
+    },
+    {
+     "id": "coherer-chorus",
+     "name": "Coherer Chorus",
+     "tier": "elite",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/making-waves",
+     "blurb": "Broken receivers split apart and relay the same bad signal.",
+     "look": "A cluster of small copper cylinders with wire legs and blue sparks."
+    },
+    {
+     "id": "grand-measure",
+     "name": "Grand Measure",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/collections-areas",
+     "blurb": "A ring of instruments guards the frame and punches through shields.",
+     "look": "A towering brass clockwork ring around an empty dark frame, with lens eyes and plated arms."
+    },
+    {
+     "id": "meeting-guide",
+     "name": "Meeting Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/multaka-oxford",
+     "blurb": "A guide knows more than one route through the galleries.",
+     "look": "A fictional guide in a teal coat carrying a folding shield and a brass compass."
+    },
+    {
+     "id": "gentle-repairer",
+     "name": "Gentle Repairer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/conservation",
+     "blurb": "A careful repairer keeps old marks and crew members intact.",
+     "look": "A fictional repairer in a grey apron with a canvas kit and fine silver tools."
+    }
+   ],
+   "events": [
+    {
+     "id": "receiver-choice",
+     "source": "/making-waves",
+     "look": "A brass receiver with two glowing dials beside a coil of wire.",
+     "title": "Two signals",
+     "text": "The receiver picks up two patrol signals. Tuning it takes time. Following one risks a close pass.",
+     "options": [
+      {
+       "label": "Tune the receiver",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "The crew learns a jamming rhythm."
+      },
+      {
+       "label": "Follow the patrol",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew finds a dropped pouch."
+      }
+     ]
+    },
+    {
+     "id": "paper-drawer",
+     "source": "/library-and-archives",
+     "look": "A shallow wooden drawer pinches a folded cream instrument.",
+     "title": "Stuck fold",
+     "text": "A paper instrument is caught in a drawer. The hinges are under strain.",
+     "options": [
+      {
+       "label": "Pull it free",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The unfolded instrument shows the crew how to clear a faulty signal."
+      },
+      {
+       "label": "Salvage the hinges",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The hinges come away; the paper stays put."
+      }
+     ]
+    },
+    {
+     "id": "faint-mark",
+     "source": "/conservation",
+     "look": "A small brass plate under a revolving white brush.",
+     "title": "Faint mark",
+     "text": "A polishing machine is erasing an old scratch. Wren can stop it or take its useful spare parts.",
+     "options": [
+      {
+       "label": "Stop the brush",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "Wren uses its clean bandages after saving the mark."
+      },
+      {
+       "label": "Take the spare parts",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The mark fades while the crew collects the parts."
+      }
+     ]
+    },
+    {
+     "id": "orrery-weight",
+     "source": "/animate-it-0",
+     "look": "A brass orrery with one empty arm and a loose iron weight.",
+     "title": "Missing planet",
+     "text": "The orrery grinds without a counterweight. A spare weight could fix it or be traded.",
+     "options": [
+      {
+       "label": "Fit the weight",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The crew learns the mechanism\u2019s bracing motion."
+      },
+      {
+       "label": "Keep the weight",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew pockets the iron weight."
+      }
+     ]
+    },
+    {
+     "id": "paired-stories",
+     "source": "/multaka-oxford",
+     "look": "Two folded route maps beside a small brass instrument.",
+     "title": "Two accounts",
+     "text": "Two guides recall different routes around a patrol. One has supplies; the other knows a defensive trick.",
+     "options": [
+      {
+       "label": "Take the supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren shares the guides\u2019 supplies."
+      },
+      {
+       "label": "Learn the trick",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox practises the guides\u2019 covering move."
+      }
+     ]
+    },
+    {
+     "id": "magnet-duct",
+     "source": "/african-families-uk",
+     "look": "A horseshoe magnet points into a narrow metal duct.",
+     "title": "Key in the duct",
+     "text": "A magnet holds a key out of reach. A hard pull will work, or the crew can dismantle the magnet.",
+     "options": [
+      {
+       "label": "Pull the key",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "The key opens a cabinet holding a guide to breaking guards."
+      },
+      {
+       "label": "Dismantle the magnet",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The crew recovers saleable metal."
+      }
+     ]
+    }
+   ],
+   "name": "History of Science Museum, Oxford",
+   "url": "https://hsm.ox.ac.uk/"
+  },
+  {
+   "theme": "Exposure and preservation",
+   "story": {
+    "intro": "The swarm carries the street image into a museum of cameras. Plate holders and reels gather around it. Kestrel still expects a weapon.",
+    "chapters": [
+     {
+      "title": "The negative",
+      "text": "The empty street appears on glass negatives. Each copy has a blank patch where a figure once stood. Wren finds the same careful scratch beside it."
+     },
+     {
+      "title": "The turn",
+      "text": "An intact print shows the missing figure walking away. The swarm is not aiming the image at anyone. It is trying to keep that person from leaving."
+     },
+     {
+      "title": "Held still",
+      "text": "The machines fix each exposure for longer than the last. Nearby people are caught in the process. Ox makes room for them while Wren looks for the plate holder."
+     }
+    ],
+    "bossIntro": "The Total Exposure closes its shutters around the street. It calls in more machinery and lashes out when the crew approaches. The plate must come free.",
+    "outro": "The plate survives, but the person in it remains a photograph. On its reverse is a record of a damaged image archive at the next site. The swarm takes the plate there, still trying to keep the scene from changing."
+   },
+   "creatures": [
+    {
+     "id": "flash-skitter",
+     "name": "Flash Skitter",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/flash-et-lumiere-artificielle-nouveau-parcours-dans-lexposition-permanente/",
+     "blurb": "A flash interrupts the crew while a plate is exposed.",
+     "look": "A squat chrome beetle with four square white flash panels."
+    },
+    {
+     "id": "pigeon-scout",
+     "name": "Pigeon Scout",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/ressources/bdc/musee-virtuel/",
+     "blurb": "The scout snatches supplies as it maps movement.",
+     "look": "A grey mechanical pigeon with a box camera belly and folding metal wings."
+    },
+    {
+     "id": "film-centipede",
+     "name": "Film Centipede",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/decouvrir/exposition-permanente/",
+     "blurb": "Cut film strips keep moving after the reel breaks.",
+     "look": "A black segmented film ribbon with tiny silver legs and a round reel head."
+    },
+    {
+     "id": "plate-warden",
+     "name": "Plate Warden",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/decouvrir/exposition-permanente/",
+     "blurb": "It guards the machines holding the negative in place.",
+     "look": "A narrow steel figure carrying a large dark glass plate like a shield."
+    },
+    {
+     "id": "suitcase-teacher",
+     "name": "Suitcase Teacher",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/visiter/ecoles/",
+     "blurb": "Its demonstration assembles more little machines.",
+     "look": "An open brown suitcase on wheels with jointed arms and tiny camera parts."
+    },
+    {
+     "id": "darkroom-stitcher",
+     "name": "Tunnel Stitcher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/le-musee/",
+     "blurb": "It patches torn strips that hold the exposure together.",
+     "look": "A long black sewing machine on spider legs trailing pale photographic paper."
+    },
+    {
+     "id": "resource-prospector",
+     "name": "Resource Prospector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/photographie-et-ecologie-nouveau-parcours-dans-lexposition-permanente/",
+     "blurb": "It strips useful metal to feed the exposure machinery.",
+     "look": "A rust-brown crawler with silver pincers and a glass jar on its back."
+    },
+    {
+     "id": "kaleidoscope-drone",
+     "name": "Kaleidoscope Drone",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/evenement/le-kaleidoscope-un-nouvel-espace-a-decouvrir-au-musee/",
+     "blurb": "Its rotating reflections repeat the crew\u2019s moves.",
+     "look": "A silver flying tube with three blue glass fins and a faceted lens."
+    },
+    {
+     "id": "photogram-press",
+     "name": "Photogram Press",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/lesactivitedumusee/",
+     "blurb": "The press shields itself while turning silhouettes into attackers.",
+     "look": "A heavy black flatbed press with white rollers and thin cutout arms."
+    },
+    {
+     "id": "gesture-keeper",
+     "name": "Gesture Keeper",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/le-musee/mission/",
+     "blurb": "It traps hands in the motions of winding and focusing.",
+     "look": "A tall ivory mechanism with multiple articulated hands and a circular lens head."
+    },
+    {
+     "id": "digital-retoucher",
+     "name": "Digital Retoucher",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/ressources/bdc/centre-de-documentation/",
+     "blurb": "It repairs the exposure and obscures the crew\u2019s view.",
+     "look": "A black box on four legs with a pale screen face and broad brush arms."
+    },
+    {
+     "id": "total-exposure",
+     "name": "Total Exposure",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/decouvrir/exposition-permanente/",
+     "blurb": "It calls plate machines and sweeps the crew away from its held image.",
+     "look": "A huge black bellows camera with glass plates for ribs, a white shutter and long steel arms."
+    },
+    {
+     "id": "darkroom-worker",
+     "name": "Darkroom Worker",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/lesactivitedumusee/",
+     "blurb": "A darkroom worker uses fresh paper and a steady hand to help.",
+     "look": "A fictional worker in a dark green apron carrying a shallow tray and tongs."
+    },
+    {
+     "id": "lantern-guide",
+     "name": "Lantern Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/le-musee/",
+     "blurb": "A patient guide signals safe passages through the tunnel.",
+     "look": "A fictional guide in a navy coat holding a brass lantern and a square shield."
+    }
+   ],
+   "events": [
+    {
+     "id": "developing-print",
+     "source": "/lesactivitedumusee/",
+     "look": "A white print darkens in a shallow black tray.",
+     "title": "The developing print",
+     "text": "A passage appears slowly on a print. The crew can study it or salvage the developing supplies.",
+     "options": [
+      {
+       "label": "Study the print",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The crew learns to clear a corrupted image."
+      },
+      {
+       "label": "Take the supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren packs the clean supplies."
+      }
+     ]
+    },
+    {
+     "id": "tunnel-crate",
+     "source": "/le-musee/",
+     "look": "A wooden crate hangs between a stone shaft and a dark passage.",
+     "title": "Crate in the shaft",
+     "text": "A crate of instruments is wedged in a shaft. The rope will hold only one approach.",
+     "options": [
+      {
+       "label": "Haul it up",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren finds clean medical supplies inside the crate."
+      },
+      {
+       "label": "Cut off the fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The crew takes the fittings; the crate stays wedged."
+      }
+     ]
+    },
+    {
+     "id": "archive-couriers",
+     "source": "/ou-confier-ses-archives-photo/",
+     "look": "Two padded boxes and a glass negative rest on a wooden table.",
+     "title": "Where it belongs",
+     "text": "Two couriers offer different help for a box of photographs.",
+     "options": [
+      {
+       "label": "Help pack the box",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "A courier shares a first-aid kit."
+      },
+      {
+       "label": "Carry a spare case",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The other courier pays for the spare case."
+      }
+     ]
+    },
+    {
+     "id": "flash-crossing",
+     "source": "/flash-et-lumiere-artificielle-nouveau-parcours-dans-lexposition-permanente/",
+     "look": "A white sheet crosses a corridor between two square flash lamps.",
+     "title": "Between flashes",
+     "text": "An ally needs to cross with a light-sensitive sheet. The lamps cycle quickly.",
+     "options": [
+      {
+       "label": "Shield the sheet",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The ally crosses safely and shares medical supplies."
+      },
+      {
+       "label": "Redirect a lamp",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The ally crosses and shows Ox a covering technique."
+      }
+     ]
+    },
+    {
+     "id": "camera-salvage",
+     "source": "/photographie-et-ecologie-nouveau-parcours-dans-lexposition-permanente/",
+     "look": "A dismantled camera lies beside a silver reel and a black bellows.",
+     "title": "One part",
+     "text": "A prospector is returning for its dismantled camera. There is time to recover one part.",
+     "options": [
+      {
+       "label": "Take the reel",
+       "effect": {
+        "type": "gold",
+        "amount": 50
+       },
+       "result": "The silver reel goes into the pack."
+      },
+      {
+       "label": "Take the bellows",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The crew studies its sturdy braces."
+      }
+     ]
+    },
+    {
+     "id": "two-doorways",
+     "source": "/decouvrir/",
+     "look": "A glass negative and a small screen show a doorway in different positions.",
+     "title": "Two doorways",
+     "text": "An old negative and a recent image disagree. A partition is moving between the two positions.",
+     "options": [
+      {
+       "label": "Time the crossing",
+       "effect": {
+        "type": "routine",
+        "id": "charge"
+       },
+       "result": "The crew learns to charge through the opening."
+      },
+      {
+       "label": "Strip the mechanism",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew takes a valuable gear."
+      }
+     ]
+    }
+   ],
+   "name": "Swiss Camera Museum",
+   "url": "https://www.cameramuseum.ch/en/"
+  },
+  {
+   "theme": "The open collection",
+   "story": {
+    "intro": "The swarm brings the plate to a vast collection store. Drawers open and machines begin gathering more than photographs. The crew follows the trail of packed objects.",
+    "chapters": [
+     {
+      "title": "The record",
+      "text": "The store holds copies of the street image alongside damaged records. The swarm has been using them to rebuild one lost scene. It cannot tell a record from the thing it records."
+     },
+     {
+      "title": "The cost",
+      "text": "The swarm starts filing people and tools with the images. Ox keeps a path clear. Wren finds intact recordings that can be shared without locking their sources away."
+     },
+     {
+      "title": "A place to keep things",
+      "text": "Kestrel traces the sorting cables to a mobile store. Its catalogue links the original plate to everything it has captured. Opening the store will free the people inside."
+     }
+    ],
+    "bossIntro": "The Total Collection rolls forward with the plate at its centre. It summons packers, shields its cargo and strikes across the crew. Kestrel points to the seam between the store and its catalogue.",
+    "outro": "The store opens and the captured people walk out. The plate stays, with copies that others can study. The swarm wanted to keep a person and a moment from being lost; neither can be kept alive by locking them in a picture. Wren repairs the torn catalogue. Ox holds the door, and Kestrel makes sure it stays open."
+   },
+   "creatures": [
+    {
+     "id": "postcard-glider",
+     "name": "Postcard Glider",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/projects/send-a-postcard-to-space",
+     "blurb": "It takes loose supplies back to the sorter.",
+     "look": "A white paper glider with a small silver rocket body and blue fins."
+    },
+    {
+     "id": "ink-crawler",
+     "name": "Ink Crawler",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/learning",
+     "blurb": "Its ink ribbons mark targets for the store.",
+     "look": "A cluster of black beetles trailing thin blue and yellow ribbons."
+    },
+    {
+     "id": "object-hound",
+     "name": "Object Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/learning/resources/climate-resources-and-activities",
+     "blurb": "It charges toward powered tools.",
+     "look": "A low iron hound with a round lamp eye and jointed copper legs."
+    },
+    {
+     "id": "loan-crane",
+     "name": "Loan Crane",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/our-services/object-loans",
+     "blurb": "It reels in anything it considers overdue.",
+     "look": "A yellow wheeled crane with a hooked cable and a square counterweight."
+    },
+    {
+     "id": "store-revealer",
+     "name": "Store Revealer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/projects/collection",
+     "blurb": "It shields other machines while scanning their cargo.",
+     "look": "A grey gantry on wheels with a long blue glass scanner and flat side plates."
+    },
+    {
+     "id": "mute-conservator",
+     "name": "Mute Conservator",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/projects/time-loops",
+     "blurb": "It repairs collectors while sealing sound in jars.",
+     "look": "A glass-bodied machine with brass arms, three empty jars and a horn head."
+    },
+    {
+     "id": "accession-centipede",
+     "name": "Accession Centipede",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/our-work/our-collection",
+     "blurb": "Its linked drawers separate into smaller collectors.",
+     "look": "A long train of green metal drawers with many small wheels and brass handles."
+    },
+    {
+     "id": "sign-mimic",
+     "name": "Signal Mimic",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/projects/signs-for-science",
+     "blurb": "Its mistaken gestures send more drones into the fight.",
+     "look": "A blue steel figure with broad hinged hands and a round lamp head."
+    },
+    {
+     "id": "blueprint-packer",
+     "name": "Blueprint Packer",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "breach"
+     ],
+     "source": "/our-services/touring-exhibitions",
+     "blurb": "It folds into a shielded crate and breaks through the crew\u2019s guard.",
+     "look": "A large wooden crate unfolding into angular grey panels and two heavy arms."
+    },
+    {
+     "id": "attribution-spider",
+     "name": "Attribution Spider",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/creative-commons",
+     "blurb": "It sends out copies tethered to its central body.",
+     "look": "A black metal spider with a white spool abdomen and thin silver cables."
+    },
+    {
+     "id": "looping-phonograph",
+     "name": "Looping Phonograph",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "jam",
+      "strike"
+     ],
+     "source": "/projects/time-loops",
+     "blurb": "Its skipping needle repeats moves and interrupts the crew.",
+     "look": "A dark wooden phonograph on jointed legs with a brass horn and spinning disc."
+    },
+    {
+     "id": "total-collection",
+     "name": "Total Collection",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "sweep+"
+     ],
+     "source": "/our-work/our-collection",
+     "blurb": "Its packers protect the cargo while its great arms sweep the crew away.",
+     "look": "A locomotive-sized green cabinet on iron wheels, with sorting arms, a central glass plate and stacked drawers."
+    },
+    {
+     "id": "quiet-ensemble",
+     "name": "Quiet Ensemble",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/projects/time-loops",
+     "blurb": "A sound conservator uses recordings to draw machines away and tend the crew.",
+     "look": "A fictional conservator in a brown coat carrying a compact brass sound player and a satchel."
+    },
+    {
+     "id": "signal-volunteer",
+     "name": "Signal Volunteer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/volunteering-science-museum-group",
+     "blurb": "A signal-box volunteer keeps a route clear.",
+     "look": "A fictional volunteer in a navy work coat carrying a round signal paddle and a steel shield."
+    }
+   ],
+   "events": [
+    {
+     "id": "recorded-sound",
+     "source": "/projects/time-loops",
+     "look": "A brass horn and a small black recording disc sit behind glass.",
+     "title": "Sound behind glass",
+     "text": "A recording fools a drone into searching for an escaped instrument.",
+     "options": [
+      {
+       "label": "Use the distraction",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "The crew learns the rhythm that interrupts the drone."
+      },
+      {
+       "label": "Recover the disc",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The disc is valuable, and the drone resumes its patrol."
+      }
+     ]
+    },
+    {
+     "id": "packed-gallery",
+     "source": "/our-services/touring-exhibitions",
+     "look": "A wooden crate unfolds into grey walls around a narrow passage.",
+     "title": "Unpacking",
+     "text": "Moving exhibition walls are closing a passage. There is time to squeeze through or remove a brace.",
+     "options": [
+      {
+       "label": "Squeeze through",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew reaches a dropped pouch beyond the moving walls."
+      },
+      {
+       "label": "Remove a brace",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The crew studies the brace after taking it out."
+      }
+     ]
+    },
+    {
+     "id": "loan-bridge",
+     "source": "/our-services/object-loans",
+     "look": "Two yellow crane hooks pull opposite ends of a small machine over a narrow bridge.",
+     "title": "Two claims",
+     "text": "Two cranes pull on the same machine above a fragile bridge.",
+     "options": [
+      {
+       "label": "Hold the bridge",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "A grateful courier shares medical supplies."
+      },
+      {
+       "label": "Recover the machine",
+       "effect": {
+        "type": "gold",
+        "amount": 60
+       },
+       "result": "The crew takes the machine as the bridge gives way."
+      }
+     ]
+    },
+    {
+     "id": "weighted-dice",
+     "source": "/learning",
+     "look": "A wooden balance holds one heavy die and several light ones.",
+     "title": "Loaded result",
+     "text": "A drone has weighted a classroom experiment. The weight is useful either way.",
+     "options": [
+      {
+       "label": "Study its balance",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "The crew learns where to put force against a guard."
+      },
+      {
+       "label": "Take the weight",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The dense weight joins the crew\u2019s supplies."
+      }
+     ]
+    },
+    {
+     "id": "stalled-lift",
+     "source": "/projects/collection",
+     "look": "A sealed wooden crate hangs in a lift beside an open shaft.",
+     "title": "Between floors",
+     "text": "A lift has stalled with a crate inside. Its paperwork sits across the shaft.",
+     "options": [
+      {
+       "label": "Retrieve the record",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The record explains how to clear a faulty sorting signal."
+      },
+      {
+       "label": "Recover lift fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew salvages the fittings while the crate stays put."
+      }
+     ]
+    },
+    {
+     "id": "signal-box",
+     "source": "/volunteering-science-museum-group",
+     "look": "A small signal box overlooks two diverging iron tracks.",
+     "title": "Wrong points",
+     "text": "The track and the signal-box diagram disagree. The points need checking before a train arrives.",
+     "options": [
+      {
+       "label": "Check the track",
+       "effect": {
+        "type": "routine",
+        "id": "sweep"
+       },
+       "result": "The volunteer teaches the crew a wide clearing motion."
+      },
+      {
+       "label": "Work the levers",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The volunteer shares supplies while the crew holds the levers."
+      }
+     ]
+    }
+   ],
+   "name": "Science Museum Group",
+   "url": "https://www.sciencemuseumgroup.org.uk/"
+  }
+ ],
+ "id": "2026-12-12",
+ "seed": 530764555
+}
