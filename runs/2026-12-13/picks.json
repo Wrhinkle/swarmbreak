@@ -1,0 +1,13 @@
+{
+  "thread": "Follow discarded things from the curb to the sorting floor and into new lives. The swarm meets collection trucks and bins, separating machines and bales, then worms and other small creatures turning scraps into compost.",
+  "candidates": [
+    {"name": "New York City Department of Sanitation", "url": "https://www.nyc.gov/site/dsny/index.page", "why": "Street sweepers, collection trucks, curbside containers, recycling rules and the daily choreography of a city's discarded things start the journey."},
+    {"name": "Rhode Island Resource Recovery Corporation", "url": "https://rirrc.org/", "why": "A state's materials recovery facility, landfill, composting operations and many streams of discarded objects offer a sprawling sorting yard for the swarm."},
+    {"name": "Cornell Composting", "url": "https://compost.css.cornell.edu/", "why": "Compost food webs, worms, invertebrates, temperature curves and experimental bins turn the last stop into a busy miniature ecosystem."},
+    {"name": "Solid Waste Authority of Central Ohio", "url": "https://www.swaco.org/", "why": "Transfer stations, a landfill, recycling programs and an extensive collection of material-specific resources trace many routes through the waste stream."},
+    {"name": "Housatonic Resources Recovery Authority", "url": "https://hrra.org/", "why": "Glass, batteries, electronics, mattresses and food scraps each follow their own route, with education resources explaining the material recovery facility."},
+    {"name": "Recycle Utah", "url": "https://recycleutah.org/", "why": "Follow specific materials through a community recycling center, from glass bins and collection to the surprising places recovered materials go."},
+    {"name": "StopWaste", "url": "https://www.stopwaste.org/", "why": "Alameda County's public agency explores reuse, recycling, food scraps and compost, with plenty of objects and processes to reshape into creatures."},
+    {"name": "Eureka Recycling", "url": "https://eurekarecycling.org/", "why": "A nonprofit recycler opens a window onto a working materials recovery facility, its sorting process, collection services and the different materials passing through it."}
+  ]
+}

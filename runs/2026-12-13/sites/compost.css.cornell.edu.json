@@ -1,0 +1,1103 @@
+{
+  "host": "compost.css.cornell.edu",
+  "url": "https://compost.css.cornell.edu/",
+  "crawledAt": "2026-12-12T22:08:13.034Z",
+  "pages": [
+    {
+      "path": "/",
+      "title": "CORNELL Composting",
+      "section": "home",
+      "excerpt": "This section outlines the basic science and engineering principles involved in the composting process. There are a number of calculations and experiments you can try out on your own. A special section",
+      "headings": [
+        "Welcome to . . . CORNELL Composting",
+        "Science and Engineering",
+        "Composting in Schools",
+        "Composting Fact Sheets"
+      ],
+      "links": [
+        "/index.html",
+        "/science.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/index.html",
+      "title": "CORNELL Composting",
+      "section": "index.html",
+      "excerpt": "This section outlines the basic science and engineering principles involved in the composting process. There are a number of calculations and experiments you can try out on your own. A special section",
+      "headings": [
+        "Welcome to . . . CORNELL Composting",
+        "Science and Engineering",
+        "Composting in Schools",
+        "Composting Fact Sheets"
+      ],
+      "links": [
+        "/index.html",
+        "/science.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/science.html",
+      "title": "The Science and Engineering of Composting",
+      "section": "science.html",
+      "excerpt": "A Note to Casual Composters Background Information Getting the Right Mix Composting Experiments Compost Engineering Fundamentals Cornell Waste Management Institute © 1996 Cornell University Ithaca, NY",
+      "headings": [
+        "The Science and Engineering of Composting"
+      ],
+      "links": [
+        "/Note.html",
+        "/science.html",
+        "/invertebrates.html",
+        "/microorg.html",
+        "/chemistry.html",
+        "/physics.html",
+        "/calc/rightmix.html",
+        "/calc/moisture_content.html",
+        "/calc/cn_ratio.html",
+        "/calc/bioavail.html",
+        "/calc/fertnit.html",
+        "/calc/lignin.html",
+        "/lignin.table.html",
+        "/calc/partsize.html",
+        "/calc/carbon.html",
+        "/calc/simultaneous.html",
+        "/download.html",
+        "/ResearchIdeas.html",
+        "/monitor/monitoring.html",
+        "/monitor/monitormoisture.html",
+        "/monitor/monitortemp.html",
+        "/monitor/monitorph.html",
+        "/monitor/monitorodor.html",
+        "/macroinvertebrates.html",
+        "/observingmicro.html",
+        "/calc/vs_moistureloss.html",
+        "/oxygen/oxygen.transport.html",
+        "/oxygen/oxygen.diff.html",
+        "/oxygen/oxygen.diff.air.html",
+        "/oxygen/oxygen.diff.water.html",
+        "/oxygen/capillary.html",
+        "/odors/odor.html",
+        "/odors/ammonia.html",
+        "/odors/factors.html",
+        "/odors/excess.moisture.html",
+        "/odors/inadeq.porosity.html",
+        "/odors/degrading.substrate.html",
+        "/odors/excessive.pile.size.html",
+        "/odors/odortreat.html",
+        "/waterqual.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/schools.html",
+      "title": "Composting in Schools - Cornell Composting",
+      "section": "schools.html",
+      "excerpt": "For more information, see our online book Composting in the Classroom or view the video It's Gotten Rotten . To learn about other topics for student environmental science research, visit Cornell's Env",
+      "headings": [
+        "Composting in Schools"
+      ],
+      "links": [
+        "/index.html",
+        "/why.html",
+        "/resources.html",
+        "/ResearchIdeas.html",
+        "/quiz1.html",
+        "/science.html",
+        "/indoors.html",
+        "/outdoors.html",
+        "/weird.html",
+        "/faq.html",
+        "/glossary.html",
+        "/schools.html",
+        "/credits.html",
+        "/awards.html"
+      ]
+    },
+    {
+      "path": "/Note.html",
+      "title": "A Note to Casual Composters",
+      "section": "Note.html",
+      "excerpt": "Composting can be pursued at many different levels, from the gardener who likes to produce \"black gold\" to the operator of a multi-acre commercial composting facility. Gardeners who compost their own ",
+      "headings": [
+        "A Note to Casual Composters"
+      ],
+      "links": [
+        "/invertebrates.html",
+        "/microorg.html",
+        "/monitor/monitortemp.html",
+        "/monitor/monitorph.html",
+        "/monitor/monitormoisture.html",
+        "/calc/rightmix.html",
+        "/index.html",
+        "/science.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/invertebrates.html",
+      "title": "Invertebrates of the Compost Pile - Cornell Composting",
+      "section": "invertebrates.html",
+      "excerpt": "In small-scale outdoor composting systems, such as backyard compost piles, soil invertebrates are likely to contribute to the decomposition process. Together with bacteria, fungi, and other microbes, ",
+      "headings": [
+        "Invertebrates of the Compost Pile"
+      ],
+      "links": [
+        "/science.html",
+        "/monitor/macroinvertebrates.html",
+        "/invertebrates.html",
+        "/index.html",
+        "/schools.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/microorg.html",
+      "title": "CORNELL Composting - Compost Microorganisms",
+      "section": "microorg.html",
+      "excerpt": "In the process of composting, microorganisms break down organic matter and produce carbon dioxide, water, heat, and humus, the relatively stable organic end product. Under optimal conditions, composti",
+      "headings": [
+        "Compost Microorganisms",
+        "The Phases of Composting",
+        "Bacteria",
+        "Actinomycetes",
+        "Fungi",
+        "Protozoa",
+        "Rotifers"
+      ],
+      "links": [
+        "/science.html",
+        "/observingmicro.html",
+        "/index.html",
+        "/schools.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/chemistry.html",
+      "title": "Compost Chemistry - Cornell Composting",
+      "section": "chemistry.html",
+      "excerpt": "Of the many elements required for microbial decomposition, carbon and nitrogen are the most important. Carbon provides both an energy source and and the basic building block making up about 50 percent",
+      "headings": [
+        "Compost Chemistry"
+      ],
+      "links": [
+        "/science.html",
+        "/calc/cn_ratio.html",
+        "/index.html",
+        "/schools.html",
+        "/credits.html",
+        "/chemistry.html"
+      ]
+    },
+    {
+      "path": "/physics.html",
+      "title": "Compost Physics - Cornell Composting",
+      "section": "physics.html",
+      "excerpt": "The rate at which composting occurs depends on physical as well as chemical factors. Temperature is a key parameter determining the success of composting operations. Physical characteristics of the co",
+      "headings": [
+        "Compost Physics"
+      ],
+      "links": [
+        "/science.html",
+        "/monitor/monitortemp.html",
+        "/calc/moisture_content.html",
+        "/Composting_homepage.html",
+        "/schools.html",
+        "/",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/calc/rightmix.html",
+      "title": "Getting the Right Mix - Calculations for Thermophilic Composting - Cornell Composting",
+      "section": "calc",
+      "excerpt": "One of the first tasks in developing a successful composting program is getting the right combination of ingredients. Two parameters are particularly important in this regard: moisture content and the",
+      "headings": [
+        "Getting the Right Mix",
+        "Calculations for Thermophilic Composting"
+      ],
+      "links": [
+        "/science.html",
+        "/odors/factors.html",
+        "/oxygen/oxygen.transport.html",
+        "/calc/moisture_content.html",
+        "/calc/cn_ratio.html",
+        "/index.html",
+        "/schools.html",
+        "/Compost_Resources.html"
+      ]
+    },
+    {
+      "path": "/calc/moisture_content.html",
+      "title": "Moisture Content - Cornell Composting",
+      "section": "calc",
+      "excerpt": "When deciding what proportions of various materials to mix together in making compost, the moisture of the resulting mixture is one of the critical factors to consider. The following steps outline how",
+      "headings": [
+        "Moisture Content",
+        "by Nancy Trautmann and Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/calc/1a.html",
+        "/calc/1b.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/calc/cn_ratio.html",
+      "title": "C/N Ratio - CORNELL Composting",
+      "section": "calc",
+      "excerpt": "Once you have calculated the moisture content of your compost mixture, the other important calculation is the carbon-to-nitrogen ratio (C/N). Grass clippings and other green vegetation tend to have a ",
+      "headings": [
+        "C/N Ratio",
+        "Tom Richard and Nancy Trautmann"
+      ],
+      "links": [
+        "/science.html",
+        "/calc/moisture_content.html",
+        "/calc/bioavail.html",
+        "/calc/lignin.table.html",
+        "/calc/lignin.noframes.html",
+        "/calc/carbon.html",
+        "/calc/2.html",
+        "/calc/simultaneous.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/calc/bioavail.html",
+      "title": "Bioavailability of Carbon and Nitrogen - Cornell Composting",
+      "section": "calc",
+      "excerpt": "Carbon-to-nitrogen ratios may need to be adjusted depending on the bioavailability of these elements. This is commonly an issue with high carbon materials, which are often derived from wood and other ",
+      "headings": [
+        "Bioavailability of Carbon and Nitrogen"
+      ],
+      "links": [
+        "/science.html",
+        "/calc/lignin.html",
+        "/calc/partsize.html",
+        "/calc/fertnit.html",
+        "/odors/ammonia.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/calc/fertnit.html",
+      "title": "Use of Fertilizer Nitrogen to balance C/N Ratios",
+      "section": "calc",
+      "excerpt": "When composting high carbon materials such as leaves, additional nitrogen may be required to reduce the C/N ratio to the optimal range. If considering using fertilizer as an N source, one needs to pro",
+      "headings": [
+        "Use of Fertilizer Nitrogen to balance C/N Ratios"
+      ],
+      "links": [
+        "/science.html",
+        "/calc/cn_ratio.html",
+        "/odors/ammonia.html",
+        "/",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/calc/lignin.html",
+      "title": "The Effect of Lignin on Biodegradability - Cornell Composting",
+      "section": "calc",
+      "excerpt": "Plant cell wall material is composed of three important constituents: cellulose, lignin, and hemicellulose. Lignin is particularly difficult to biodegrade, and reduces the bioavailability of the other",
+      "headings": [
+        "The Effect of Lignin on Biodegradability",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/calc/lignin.html",
+        "/lignin.table.html",
+        "/calc/lignin.noframes.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/lignin.table.html",
+      "title": "Substrate Compostition Table",
+      "section": "lignin.table.html",
+      "excerpt": "Back to Science and Engineering of Composting For specific comments related to this page, please contact the Cornell Waste Management Institute (format and style), or Tom Richard (technical content). ",
+      "headings": [],
+      "links": [
+        "/science.html",
+        "/Composting_homepage.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/calc/partsize.html",
+      "title": "The Effect of Particle Size on Bioavailability",
+      "section": "calc",
+      "excerpt": "Decomposition occurs primarily on or near the surfaces of particles, where oxygen diffusion into the aqueous films covering the particle is adequate for aerobic metabolism, and the substrate itself is",
+      "headings": [
+        "The Effect of Particle Size on Bioavailability"
+      ],
+      "links": [
+        "/science.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/calc/carbon.html",
+      "title": "Estimating Carbon content",
+      "section": "calc",
+      "excerpt": "If you know the nitrogen content for an ingredient, but not the carbon content or the C/N ratio, you can estimate the % C based on the volatile solids content if that value is known or can be measured",
+      "headings": [
+        "Estimating Carbon Content"
+      ],
+      "links": [
+        "/science.html",
+        "/calc/cn_ratio.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/download.html",
+      "title": "Compost Mixture Calculation Spreadsheets",
+      "section": "download.html",
+      "excerpt": "You can download spreadsheets with built in equations to solve compost mixture calculations for up to 4 ingredients. Cornell Waste Management Institute © 1996 Cornell University Ithaca, NY 14853 607-2",
+      "headings": [
+        "Compost Mixture Calculation Spreadsheet"
+      ],
+      "links": [
+        "/science.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/ResearchIdeas.html",
+      "title": "Compost Research Possibilities - Cornell Composting",
+      "section": "ResearchIdeas.html",
+      "excerpt": "Garden supply stores and catalogs often sell compost \"starters,\" which supposedly speed up the composting process. Develop a recipe for a compost starter and design a research project to test its effe",
+      "headings": [
+        "Ideas for Student Research Projects",
+        "Compost Ingredients",
+        "Microorganisms",
+        "Compost Physics",
+        "Worm Composting",
+        "Effects of Compost on Plant Growth"
+      ],
+      "links": [
+        "/schools.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/monitor/monitoring.html",
+      "title": "Monitoring the Composting Process",
+      "section": "monitor",
+      "excerpt": "As composting proceeds, a number of changes occur in its physical, chemical, and biological characteristics. Monitoring some of these variables will help you to assess the status of your compost and t",
+      "headings": [
+        "Monitoring the Composting Process"
+      ],
+      "links": [
+        "/science.html",
+        "/monitor/monitormoisture.html",
+        "/monitor/monitortemp.html",
+        "/monitor/monitorph.html",
+        "/monitor/monitorodor.html",
+        "/monitor/macroinvertebrates.html",
+        "/monitor/observingmicro.html",
+        "/calc/vs_moistureloss.html",
+        "/index.html",
+        "/schools.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/monitor/monitormoisture.html",
+      "title": "Monitoring Compost Moisture - Cornell Composting",
+      "section": "monitor",
+      "excerpt": "Composting proceeds best at a moisture content of 40-60% by weight. At lower moisture levels, microbial activity is limited. At higher levels, the process is likely to become anaerobic and foul-smelli",
+      "headings": [
+        "Monitoring Compost Moisture"
+      ],
+      "links": [
+        "/science.html",
+        "/calc/moisture_content.html",
+        "/odors/factors.html",
+        "/index.html",
+        "/schools.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/monitor/monitortemp.html",
+      "title": "Monitoring Compost Temperature",
+      "section": "monitor",
+      "excerpt": "Temperature is one of the key indicators in composting. Is the system heating up? How hot does it get? How long does it remain hot? How does mixing affect the temperature profile? Heat is generated as",
+      "headings": [
+        "Monitoring Compost Temperature"
+      ],
+      "links": [
+        "/science.html",
+        "/physics.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/monitor/monitorph.html",
+      "title": "Monitoring Compost pH - Cornell Composting",
+      "section": "monitor",
+      "excerpt": "If anaerobic conditions develop during composting, organic acids may accumulate rather than break down. Aerating or mixing the system should reduce this acidity. Adding lime (calcium carbonate) genera",
+      "headings": [
+        "Monitoring Compost pH"
+      ],
+      "links": [
+        "/schools.html",
+        "/odors/factors.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/monitor/monitorodor.html",
+      "title": "Monitoring Compost Odors",
+      "section": "monitor",
+      "excerpt": "A well-constructed compost system should not produce offensive odors, although it will not be odor-free. You can use your nose to detect potential problems as your composting progresses. For example, ",
+      "headings": [
+        "Monitoring Compost Odors"
+      ],
+      "links": [
+        "/science.html",
+        "/odors/odor.html",
+        "/index.html",
+        "/schools.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/macroinvertebrates.html",
+      "title": "Observing Compost Macroinvertebrates",
+      "section": "macroinvertebrates.html",
+      "excerpt": "In outdoor compost piles, a wide range of invertebrates take part in the decompostion of organic matter. Try monitoring invertebrate life in the pile over the course of the compost process. How long i",
+      "headings": [
+        "Observing Compost Invertebrates",
+        "Background",
+        "Materials",
+        "Procedure"
+      ],
+      "links": [
+        "/schools.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/observingmicro.html",
+      "title": "CORNELL Composting - Observing Compost Microorganisms",
+      "section": "observingmicro.html",
+      "excerpt": "Observe the microbial communities in your compost over the course of several weeks or months as the compost heats up and then later returns to ambient temperature. Can you identify differences in micr",
+      "headings": [
+        "Observing Compost Microorganisms",
+        "Introduction",
+        "Materials",
+        "Procedure"
+      ],
+      "links": [
+        "/schools.html",
+        "/AdvancedMicrobes.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/oxygen/oxygen.transport.html",
+      "title": "Oxygen Transport - Cornell Composting",
+      "section": "oxygen",
+      "excerpt": "Convection and diffusion are the two mechanisms by which oxygen moves from the open air into a composting matrix and ultimately to the microorganisms themselves. Oxygen transport is intimately related",
+      "headings": [
+        "Oxygen Transport",
+        "Tom Richard"
+      ],
+      "links": [
+        "/oxygen/capillary.html",
+        "/oxygen/oxygen.diff.html",
+        "/oxygen/oxygen.diff.air.html",
+        "/oxygen/oxygen.diff.water.html",
+        "/index.html"
+      ]
+    },
+    {
+      "path": "/oxygen/oxygen.diff.html",
+      "title": "Oxygen Diffusion - Cornell Composting",
+      "section": "oxygen",
+      "excerpt": "Diffusion is a reflection of the fact that molecules, as they vibrate with random motion in a gas or liquid, move toward an equilibrium where all the molecular species in the mixture are uniformly dis",
+      "headings": [
+        "Oxygen Diffusion",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/oxygen/oxygen.diff.html",
+        "/oxygen/oxygen.diff.air.html",
+        "/oxygen/oxygen.diff.water.html",
+        "/oxygen/oxygen.transport.html",
+        "/odors/factors.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/oxygen/oxygen.diff.air.html",
+      "title": "Oxygen Diffusion/Air - Cornell Composting",
+      "section": "oxygen",
+      "excerpt": "This discussion is part of a section on oxygen transport and oxygen diffusion in compost, which provides background on the general concepts and equations. Diffusion theory for gases is based on the ki",
+      "headings": [
+        "Calculating the Oxygen Diffusion Coefficient in Air",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/oxygen/oxygen.transport.html",
+        "/oxygen/oxygen.diff.html",
+        "/oxygen/oxygen.diff.air.html",
+        "/oxygen/oxygen.diff.water.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/oxygen/oxygen.diff.water.html",
+      "title": "Oxygen Diffusion/Water",
+      "section": "oxygen",
+      "excerpt": "This discussion is part of a section on oxygen transport and oxygen diffusion in compost, which provides background on the general concepts and equations. Estimates of the diffusion coefficient in liq",
+      "headings": [
+        "Calculating the Oxygen Diffusion Coefficient in Water",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/oxygen/oxygen.transport.html",
+        "/oxygen/oxygen.diff.html",
+        "/oxygen/oxygen.diff.water.html",
+        "/oxygen/oxygen.diff.air.html",
+        "/odors/factors.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/oxygen/capillary.html",
+      "title": "Capillary Theory and Matric Potential - Cornell Composting",
+      "section": "oxygen",
+      "excerpt": "Moisture content affects oxygen transport in several ways. The first effect of moisture content on oxygen diffusion is the increase in aqueous film thickness around individual particles in the mixture",
+      "headings": [
+        "Capillary Theory and Matric Potential",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/oxygen/oxygen.transport.html",
+        "/oxygen/capillary.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/odors/odor.html",
+      "title": "Odor Management - Cornell Composting",
+      "section": "odors",
+      "excerpt": "Odor is perhaps the most common problem associated with composting, and the failure to adequately address it has led to numerous neighbor complaints and the closure of many large scale facilities. For",
+      "headings": [
+        "Odor Management",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/odors/ammonia.html",
+        "/oxygen/oxygen.transport.html",
+        "/odors/factors.html",
+        "/odors/odortreat.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/odors/ammonia.html",
+      "title": "Ammonia Odors",
+      "section": "odors",
+      "excerpt": "Ammonia is among the most common odors found at composting facilities. Fortunately, ammonia is not a pervasive odor, so it does not require a large number of dilutions to reduce concentrations below t",
+      "headings": [
+        "Ammonia Odors",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/calc/cn_ratio.html",
+        "/odors/ammonia.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/odors/factors.html",
+      "title": "Factors Leading to Anaerobic Conditions - Cornell Composting",
+      "section": "odors",
+      "excerpt": "Significant release of anaerobic odors from a composting system is usually a symptom that some important management factor has been neglected or misunderstood. This discussion is an attempt to enhance",
+      "headings": [
+        "Factors Leading to Anaerobic Conditions",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/odors/excess.moisture.html",
+        "/odors/inadeq.porosity.html",
+        "/odors/degrading.substrate.html",
+        "/odors/excessive.pile.size.html",
+        "/oxygen/oxygen.transport.html",
+        "/odors/factors.html",
+        "/oxygen/oxygen.diff.air.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/odors/excess.moisture.html",
+      "title": "Excess Moisture - Cornell Composting",
+      "section": "odors",
+      "excerpt": "Because oxygen diffuses so much slower in water than in air, excess moisture reduces oxygen penetration. This reduction occurs in two ways. First, because moist compost is hydrophilic (it loves water)",
+      "headings": [
+        "Excess Moisture",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/oxygen/capillary.html",
+        "/odors/inadeq.porosity.html",
+        "/Composting_homepage.html",
+        "/schools.html",
+        "/"
+      ]
+    },
+    {
+      "path": "/odors/inadeq.porosity.html",
+      "title": "Inadequate Porosity - Cornell Composting",
+      "section": "odors",
+      "excerpt": "The particle size distribution, bulk density, and porosity of a compost mixture are the second group of factors that can lead to anaerobic conditions. These physical characteristics of the compost mix",
+      "headings": [
+        "Inadequate Porosity",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/odors/inadeq.porosity.html",
+        "/oxygen/oxygen.diff.air.html",
+        "/odors/degrading.substrate.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/odors/degrading.substrate.html",
+      "title": "Rapidly Degrading Substrate - Cornell Composting",
+      "section": "odors",
+      "excerpt": "The oxygen content at any location in a composting pile reflects a balance between oxygen supply and oxygen consumption. Rapidly degrading substrates like grass clippings or food scraps consume oxygen",
+      "headings": [
+        "Rapidly Degrading Substrate",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/odors/degrading.substrate.html",
+        "/odors/excessive.pile.size.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/odors/excessive.pile.size.html",
+      "title": "Excessive Pile Size - Cornell Composting",
+      "section": "odors",
+      "excerpt": "Composting comes in many shapes and sizes, from 1 liter vacuum bottles to warehouse sized industrial systems. In all of these systems, the correct pile size balances the heat generated by microbial de",
+      "headings": [
+        "Excessive Pile Size",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/physics.html",
+        "/oxygen/oxygen.transport.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/odors/odortreat.html",
+      "title": "Odor Treatment - Biofiltration - Cornell University",
+      "section": "odors",
+      "excerpt": "Odor control is one of the primary concerns of large scale composting facilities, especially those located near residential areas. While good process management and careful housekeeping can greatly re",
+      "headings": [
+        "Odor Treatment - Biofiltration",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/waterqual.html",
+      "title": "Water Quality Protection - Cornell Composting",
+      "section": "waterqual.html",
+      "excerpt": "Composting has long been viewed as an environmentally beneficial activity. To maintain that positive reputation it is essential that compost facilities consider and mitigate any adverse environmental ",
+      "headings": [
+        "Water Quality Protection",
+        "Tom Richard"
+      ],
+      "links": [
+        "/science.html",
+        "/calc/rightmix.html",
+        "/index.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/why.html",
+      "title": "Why Composting? - Cornell Composting",
+      "section": "why.html",
+      "excerpt": "Composting is a topic of growing interest in schools throughout the country. Why composting? There are a number of reasons. Composting provides a partial solution to an issue of great concern in many ",
+      "headings": [
+        "Why Composting?"
+      ],
+      "links": [
+        "/schools.html",
+        "/science.html",
+        "/worms/wormhome.html",
+        "/invertebrates.html",
+        "/microorg.html",
+        "/physics.html",
+        "/chemistry.html",
+        "/garbagecans.html",
+        "/soda.html",
+        "/plantgrowth.html",
+        "/index.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/resources.html",
+      "title": "Teacher's Page",
+      "section": "resources.html",
+      "excerpt": "Cornell Waste Management Institute © 1996 Department of Crop and Soil Sciences Bradfield Hall, Cornell University Ithaca, NY 14853 607-255-1187 cwmi@cornell.edu",
+      "headings": [
+        "Teacher's Page"
+      ],
+      "links": [
+        "/schools.html",
+        "/technique.html",
+        "/student.html",
+        "/macroinvertebrates.html",
+        "/observingmicro.html",
+        "/AdvancedMicrobes.html",
+        "/monitor/monitoring.html",
+        "/health.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/quiz1.html",
+      "title": "Compost Quiz Game - Cornell Composting",
+      "section": "quiz1.html",
+      "excerpt": "Click on True or False and the answer will appear below. 1. Composting requires a lot of time and expensive equipment. next question Cornell Waste Management Institute © 1996 Department of Crop and So",
+      "headings": [
+        "Compost Quiz Game - a set of 13 questions beginning with #1 below."
+      ],
+      "links": [
+        "/schools.html",
+        "/quiz2.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/indoors.html",
+      "title": "Composting Indoors - Cornell Composting",
+      "section": "indoors.html",
+      "excerpt": "When you think of composting, chances are you envision one of a variety of bins or holding systems that are used for composting outdoors. For fastest composting, these bins need to provide adequate mo",
+      "headings": [
+        "Composting Indoors"
+      ],
+      "links": [
+        "/schools.html",
+        "/garbagecans.html",
+        "/soda.html",
+        "/bioreactors.html",
+        "/worms/wormhome.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/outdoors.html",
+      "title": "Composting Outdoors - Cornell Composting",
+      "section": "outdoors.html",
+      "excerpt": "Cornell Waste Management Institute ©1996 Department of Crop and Soil Sciences Bradfield Hall, Cornell University Ithaca, NY 14853 607-255-1187 cwmi@cornell.edu",
+      "headings": [
+        "Composting Outdoors"
+      ],
+      "links": [
+        "/schools.html",
+        "/outdoorbest.html",
+        "/Outdoorcomposting.html",
+        "/trouble.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/weird.html",
+      "title": "Weird and Unusual Composting - Cornell Composting",
+      "section": "weird.html",
+      "excerpt": "Cornell Waste Management Institute ©1996 Soil and Crop Sciences Bradfield Hall, Cornell University Ithaca, NY 14853 607-255-1187 cwmi@cornell.edu",
+      "headings": [
+        "Weird and Unusual Composting"
+      ],
+      "links": [
+        "/schools.html",
+        "/birds.html",
+        "/turkeys.html",
+        "/zebra.html",
+        "/tnt.html",
+        "/yourself.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/faq.html",
+      "title": "Frequently Asked Questions - Cornell Composting",
+      "section": "faq.html",
+      "excerpt": "The answer to this question ranges widely, depending on the process used, the compost ingredients, and how the system is managed. Perhaps most importantly, it depends on the intended use of the compos",
+      "headings": [
+        "Frequently Asked Questions"
+      ],
+      "links": [
+        "/schools.html",
+        "/faq.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/glossary.html",
+      "title": "Glossary of Composting Terms - Cornell Composting",
+      "section": "glossary.html",
+      "excerpt": "AERATED STATIC PILE - composting system that uses a series of perforated pipes as an air distribution system running under the compost pile and connected to a blower. The pile is not turned. AERATION ",
+      "headings": [
+        "Glossary of Composting Terms"
+      ],
+      "links": [
+        "/schools.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/credits.html",
+      "title": "Credits",
+      "section": "credits.html",
+      "excerpt": "Cornell Waste Management Institute ©1996 Department of Crop and Soil Sciences Bradfield Hall, Cornell University Ithaca, NY 14853 607-255-1187 cwmi@cornell.edu",
+      "headings": [],
+      "links": [
+        "/index.html",
+        "/science.html",
+        "/schools.html",
+        "/Compost_Resources.html"
+      ]
+    },
+    {
+      "path": "/awards.html",
+      "title": "Awards",
+      "section": "awards.html",
+      "excerpt": "Cornell's composting web pages have gotten citations from these sites:",
+      "headings": [],
+      "links": [
+        "/index.html",
+        "/science.html",
+        "/schools.html",
+        "/Compost_Resources.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/monitor/macroinvertebrates.html",
+      "title": "CORNELL Composting - Observing Compost Macroinvertebrates",
+      "section": "monitor",
+      "excerpt": "In outdoor compost piles, a wide range of invertebrates take part in the decompostion of organic matter. Try monitoring invertebrate life in the pile over the course of the compost process. How long i",
+      "headings": [
+        "Observing Compost Invertebrates",
+        "Background",
+        "Materials",
+        "Procedure"
+      ],
+      "links": [
+        "/schools.html",
+        "/Composting_homepage.html",
+        "/science.html",
+        "/",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/Composting_homepage.html",
+      "title": "CORNELL Composting",
+      "section": "Composting_homepage.html",
+      "excerpt": "Cornell Waste Management Institute © 1996 Dept of Crop and Soil Sciences 101 Rice Hall, Cornell University Ithaca, NY 14853-5601 607-255-1187 cwmi@cornell.edu",
+      "headings": [
+        "Sorry, this page has moved to: http://compost.css.cornell.edu",
+        "Please update your bookmark.",
+        "Welcome to . . . CORNELL Composting"
+      ],
+      "links": [
+        "/index.html",
+        "/science.html",
+        "/schools.html"
+      ]
+    },
+    {
+      "path": "/Compost_Resources.html",
+      "title": "Cornell Composting Resources",
+      "section": "Compost_Resources.html",
+      "excerpt": "Additional composting resources from the Cornell Waste Management Institute",
+      "headings": [
+        "The contents on this page have moved to Resources"
+      ],
+      "links": [
+        "/index.html"
+      ]
+    },
+    {
+      "path": "/monitor/observingmicro.html",
+      "title": "Observing Compost Microorganisms",
+      "section": "monitor",
+      "excerpt": "Observe the microbial communities in your compost over the course of several weeks or months as the compost heats up and then later returns to ambient temperature. Can you identify differences in micr",
+      "headings": [
+        "Observing Compost Microorganisms",
+        "Introduction",
+        "Materials",
+        "Procedure"
+      ],
+      "links": [
+        "/monitor/AdvancedMicrobes.html",
+        "/Composting_homepage.html",
+        "/science.html",
+        "/schools.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/AdvancedMicrobes.html",
+      "title": "Techniques for Detailed Study of Compost Microorganisms",
+      "section": "AdvancedMicrobes.html",
+      "excerpt": "Microorganisms are not distributed uniformly throughout compost; they commonly occur in clumps or colonies ranging from few to thousands of individual cells. The populations vary greatly depending upo",
+      "headings": [
+        "Techniques for Detailed Study of Compost Microorganisms"
+      ],
+      "links": [
+        "/schools.html",
+        "/AdvancedMicrobes.html",
+        "/culturing.html",
+        "/preparing.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/worms/wormhome.html",
+      "title": "Worm Bins - Cornell Composting",
+      "section": "worms",
+      "excerpt": "Cornell Waste Management Institute © 1996 Department of Crop and Soil Sciences Bradfield Hall, Cornell University Ithaca, NY 14853 607-255-1187 cwmi@cornell.edu",
+      "headings": [
+        "Worm Bins"
+      ],
+      "links": [
+        "/schools.html",
+        "/worms/basics.html",
+        "/worms/steps.html",
+        "/worms/moreworms.html",
+        "/worms/curriculum.html",
+        "/worms/troubleshoot.html",
+        "/worms/faq.html",
+        "/Composting_homepage.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/garbagecans.html",
+      "title": "Building a Two-Can Bioreactor - Cornell Composting",
+      "section": "garbagecans.html",
+      "excerpt": "Two-can bioreactors are designed to be used as small-scall indoor composting units for families, and for composting as an educational tool in the classroom. Note: A system of 10-gallon plastic garbage",
+      "headings": [
+        "Building a Two-Can Bioreactor",
+        "Purpose"
+      ],
+      "links": [
+        "/schools.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/soda.html",
+      "title": "Building a Soda Bottle Bioreactor - Cornell Composting",
+      "section": "soda.html",
+      "excerpt": "Soda bottle bioreactors are designed to be used as tools for composting research. They are small and inexpensive enough to enable students to design and carry out individualized research projects, com",
+      "headings": [
+        "Building a Soda Bottle Bioreactor",
+        "Purpose",
+        "Materials (per student or group of students)",
+        "Construction"
+      ],
+      "links": [
+        "/schools.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    },
+    {
+      "path": "/plantgrowth.html",
+      "title": "Plant Growth Experiments - Cornell Waste Management Institute",
+      "section": "plantgrowth.html",
+      "excerpt": "The instructions below outline a protocol for conducting plant growth experiments in the laboratory. You may want to make adaptations for use in a greenhouse or outdoors. Purpose: To determine the eff",
+      "headings": [
+        "Plant Growth Experiments"
+      ],
+      "links": [
+        "/schools.html",
+        "/index.html",
+        "/science.html",
+        "/credits.html"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "reading": "Rhode Island Resource Recovery is a public-serving waste and resource organization: it runs a Johnston campus with recycling, household hazardous waste, composting, residential drop-off and a landfill, while helping residents, schools, municipalities and haulers prevent, sort and manage waste. It cares about safety, environmental compliance, affordability, keeping materials in use, public education and accountability. Its language is practical and specific: mixed recycling, bin/cart, special programs, Eco-Depot, leaf and yard debris, tipping fees, municipal caps, producer responsibility and Recycle RIght. What makes this place distinctive is the meeting of intimate decisions about a broken zipper or a paper cup with statewide laws, municipal accounting and a physical destination for everything thrown ‘away’; even wildlife tracking and school art share the grounds with industrial operations.",
+  "enemies": [
+    {
+      "idea": "The Mixed-Recycling Examiner sorts anything it sees into paper, metal, glass or plastic, clamping a different colored collar on each target; a wrong classification jams its arms.",
+      "source": "/recycling-composting-disposal/what-to-recycle-in-your-bin-cart",
+      "why": "The crew can exploit the same material distinctions the machine enforces."
+    },
+    {
+      "idea": "Bag-of-Bags snags loose recyclables and wraps them in nested plastic film, growing harder to move with each captured load.",
+      "source": "/recycling-composting-disposal/what-to-recycle-in-your-bin-cart",
+      "why": "Its layers turn rescue into a quick unwrapping puzzle."
+    },
+    {
+      "idea": "The Zipper Mendicant repairs every tear it finds, including the openings in backpacks and the exits in clothing, sewing equipment shut with salvaged fasteners.",
+      "source": "/reducing-reusing/buy-use-less/getting-things-repaired",
+      "why": "A helpful repair habit becomes a nonlethal but escalating trap."
+    },
+    {
+      "idea": "The Bulk Wrapper strips packaging from its own armor and folds it around intruders, making a protective cocoon that is very hard to leave.",
+      "source": "/reducing-reusing/buy-use-less/reducing-packaging",
+      "why": "The protection that packaging provides becomes the obstacle."
+    },
+    {
+      "idea": "The To-Go Collector stacks reusable mugs, bottles and food containers into a rolling shell, demanding each vessel back before it will let anyone pass.",
+      "source": "/reducing-reusing/buy-use-less/switching-to-reusables",
+      "why": "Borrowing a useful piece of its armor creates a playful chase."
+    },
+    {
+      "idea": "The Smart Storage Keeper seals useful provisions away in perfectly organized compartments, then relocates them whenever someone gets close.",
+      "source": "/reducing-reusing/buy-use-less/preventing-food-waste",
+      "why": "A preservation system creates a moving supply puzzle without making light of hunger."
+    },
+    {
+      "idea": "The Household Gatekeeper measures containers against its five-gallon limit and redirects anything oversized with a telescoping barrier, including the crew’s vehicles.",
+      "source": "/recycling-composting-disposal/hazardous-waste/household-hazardous-waste",
+      "why": "Its visible measuring routine gives the crew a timing and size puzzle."
+    },
+    {
+      "idea": "The Producer-Responsibility Retriever hunts discarded screens and towers, claiming every nearby machine as its manufacturer’s obligation and towing it away.",
+      "source": "/recycling-composting-disposal/electronic-waste",
+      "why": "The crew must protect or disguise useful equipment from a relentless recovery route."
+    },
+    {
+      "idea": "A leaf-pile Shredder mulches loose material in place, covering tracks and obscuring paths; its intake clogs if fed an intact branch.",
+      "source": "/recycling-composting-disposal/do-it-yourself-composting/leaf-yard-composting",
+      "why": "It changes the terrain and telegraphs a way to stop it."
+    },
+    {
+      "idea": "The Battery Assessor tests each cell for single-use or rechargeable status, then drains anything it cannot classify into a bank of jolting capacitors.",
+      "source": "/items/batteries",
+      "why": "Power management becomes a tense trade between bait and supplies."
+    },
+    {
+      "idea": "The Hardcover Press clamps shut around rigid covers while a second jaw sweeps up softcovers, forcing book-carrying crews to choose what to protect.",
+      "source": "/items/books",
+      "why": "Two different sorting motions make a readable encounter."
+    },
+    {
+      "idea": "The Textile Bailiff gathers clothes into donation bundles and pulls at loose sleeves to add to its collection.",
+      "source": "/items/textiles",
+      "why": "Its grabbing behavior can be defeated by unfastening the bundle or offering spare cloth."
+    },
+    {
+      "idea": "The Furniture Separator sorts wood, stuffed, metal and plastic furniture with four mismatched limbs, dismantling any shelter it mistakes for a mixed-material chair.",
+      "source": "/items/furniture",
+      "why": "The crew can redirect individual arms with different materials."
+    },
+    {
+      "idea": "The Cap Counter marks each load against a municipality’s annual allowance and closes its armored gate when the imagined quota is full.",
+      "source": "/municipal-officials-haulers/municipal-officials/caps",
+      "why": "A public accounting rule becomes a spatial obstacle with a readable meter."
+    },
+    {
+      "idea": "The Rebate Auditor counts only the tonnage that improves its benchmark, repeatedly weighing the same pile and seizing anything that lowers the rate.",
+      "source": "/municipal-officials-haulers/municipal-officials/tip-fee-rebate",
+      "why": "Players can manipulate a measuring loop to open a route."
+    },
+    {
+      "idea": "The Vest Spotter searches for high-visibility clothing but has reversed its safety rule: it pursues the brightest moving shape.",
+      "source": "/about/facility-policies",
+      "why": "Reflective decoys can lure it away from a work party."
+    },
+    {
+      "idea": "The Freon Forklift separates appliances by whether they contain refrigerant, hoisting unknown machines to a high inspection rack.",
+      "source": "/items/appliances",
+      "why": "The question of which appliance is which becomes a rescue and positioning challenge."
+    },
+    {
+      "idea": "The Foam Sifter expands a barricade of light polystyrene pieces, then sends a gust through it to hide its own approach.",
+      "source": "/items/foam",
+      "why": "A fragile barrier can suddenly become cover for either side."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A stubborn repair bench and its little tool drones restore broken gear with scavenged zipper pulls and laptop parts; they insist on saving an item before replacing it.",
+      "source": "/reducing-reusing/buy-use-less/getting-things-repaired",
+      "why": "Repair provides an ongoing reason to retrieve odd parts."
+    },
+    {
+      "idea": "A compost tender tends a small leaf pile outside swarm control, turning and harvesting it to grow a safe patch of cover for the crew.",
+      "source": "/recycling-composting-disposal/do-it-yourself-composting/leaf-yard-composting",
+      "why": "Its slow work makes a sanctuary visibly change over repeated visits."
+    },
+    {
+      "idea": "A surviving wildlife radio receiver detects passing tagged animals and warns the crew when the swarm’s interference disrupts their route.",
+      "source": "/node/1073",
+      "why": "A real monitoring purpose becomes a subtle early-warning system."
+    },
+    {
+      "idea": "A waste-assessment guide studies a pile and points out which material stream the swarm will try to take next.",
+      "source": "/education-program-support/help-starting-improving-program",
+      "why": "Its advice helps players anticipate encounters through observation."
+    },
+    {
+      "idea": "A network of municipal contacts trades local route knowledge and points crews toward neighboring safe drop-off locations.",
+      "source": "/municipal-officials-haulers/municipal-officials/municipal-contacts",
+      "why": "A network built for collaboration becomes a source of local leads."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Away Engine joins the recycling facility, residential drop-off, Eco-Depot, compost operation and landfill into one sprawling machine. It sends each captured object along a different route; the crew must interrupt all five before its central conveyor can be reached.",
+      "source": "/education-program-support/virtual-tours",
+      "why": "The site’s five real destinations become distinct phases of one encounter."
+    },
+    {
+      "idea": "The Everyday Mission has fused safe, clean, affordable and compliant into four competing directives. Its shields pass control between the directives, so satisfying one can expose another until the crew restores their balance.",
+      "source": "/about/who-we-are/mission-by-laws",
+      "why": "The organization’s whole mission becomes a boss with understandable shifting rules."
+    },
+    {
+      "idea": "The Resource Ledger combines municipal caps, contracts and incoming material streams into a calculating crane that tries to balance the entire campus by moving everything, including the crew, from pile to pile.",
+      "source": "/about/operations",
+      "why": "Its campus-scale reach makes sorting and movement the heart of the finale."
+    }
+  ],
+  "events": [
+    {
+      "idea": "At a drop-off, an unmanned cart will accept a computer but keeps rejecting the crew’s other equipment. A passing retriever is closing in on the pile.",
+      "source": "/recycling-composting-disposal/electronic-waste",
+      "why": "The crew can sort, hide or abandon gear under pressure."
+    },
+    {
+      "idea": "A pile of leaves has been neatly shredded but never turned; a friendly tender asks the crew to free its stuck turning tool before the pile is buried by fresh debris.",
+      "source": "/recycling-composting-disposal/do-it-yourself-composting/leaf-yard-composting",
+      "why": "A modest repair changes a useful local resource."
+    },
+    {
+      "idea": "A set of mugs rolls down a slope toward a compactor. Returning them to their rack opens a safe shortcut, but collecting them draws the attention of a To-Go Collector.",
+      "source": "/reducing-reusing/buy-use-less/switching-to-reusables",
+      "why": "An optional retrieval has a clear benefit and cost."
+    },
+    {
+      "idea": "A gate displays two municipal allowances, one for solid waste and one for leaf and yard debris; a mixed load blocks the scale until the crew separates it.",
+      "source": "/municipal-officials-haulers/municipal-officials/caps",
+      "why": "The distinction between streams becomes a physical sorting puzzle."
+    },
+    {
+      "idea": "A radio receiver falls silent as an antenna made of scavenged metal swivels across its signal. Realign it while avoiding the patrolling machines.",
+      "source": "/node/1073",
+      "why": "A small intervention restores a useful warning system."
+    },
+    {
+      "idea": "An abandoned school art project made from reused materials is being dismantled by collectors. Its pieces can be rescued and reassembled as a decoy.",
+      "source": "/node/1024",
+      "why": "A creative reuse exercise becomes an improvised tool."
+    },
+    {
+      "idea": "A hazardous-waste drop-off robot refuses a container too large for its gauge, blocking a narrow lane with its inspection arm. The crew can move the container or find another route.",
+      "source": "/recycling-composting-disposal/hazardous-waste/household-hazardous-waste",
+      "why": "The page’s size limit gives a concrete obstacle and several responses."
+    },
+    {
+      "idea": "A broken zipper has sealed a supply bag. A nearby repair station can open it quietly if the crew finds a matching pull among the scrap.",
+      "source": "/reducing-reusing/buy-use-less/getting-things-repaired",
+      "why": "An everyday repair becomes a small scavenger hunt."
+    },
+    {
+      "idea": "A sorting machine stops at a choice between hardcover and softcover books while a conveyor advances; the crew can sort the stack or stop the belt.",
+      "source": "/items/books",
+      "why": "A simple material distinction creates a timed choice."
+    },
+    {
+      "idea": "A residential drop-off lane is filled with four furniture piles; the swarm has hidden a useful part inside a stuffed chair and is sorting toward it.",
+      "source": "/items/furniture",
+      "why": "Searching a familiar object competes with a visible countdown."
+    },
+    {
+      "idea": "A touring guide drone still follows its route through the five operations, but one stop is overrun. Escort it or use its predictable route to slip past a patrol.",
+      "source": "/education-program-support/virtual-tours",
+      "why": "The same moving guide can be protected or used tactically."
+    },
+    {
+      "idea": "A bin-order machine will release a compost bin only when its municipal order tray is filled. The crew finds a salvaged order form and has to get it past a patrolling sorter.",
+      "source": "/municipal-officials-haulers/municipal-officials/bin-requests",
+      "why": "A small piece of municipal procedure becomes a practical errand."
+    },
+    {
+      "idea": "A heap of donated textiles is caught on a moving hook; freeing it yields clean fabric for repairs, but the hook also holds up a walkway.",
+      "source": "/items/textiles",
+      "why": "The crew must decide how to stabilize the walkway before taking supplies."
+    },
+    {
+      "idea": "A compost loading station is dispensing its finished product into the wrong pile. Redirecting the chute can create a soft ramp to a previously unreachable ledge.",
+      "source": "/recycling-composting-disposal/get-compost",
+      "why": "A mundane product becomes useful terrain."
+    }
+  ]
+}

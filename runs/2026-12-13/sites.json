@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.nyc.gov",
+   "name": "New York City Department of Sanitation",
+   "url": "https://www.nyc.gov/site/dsny/index.page",
+   "file": "runs/2026-12-13/sites/www.nyc.gov.json"
+  },
+  {
+   "host": "rirrc.org",
+   "name": "Rhode Island Resource Recovery Corporation",
+   "url": "https://rirrc.org/",
+   "file": "runs/2026-12-13/sites/rirrc.org.json"
+  },
+  {
+   "host": "compost.css.cornell.edu",
+   "name": "Cornell Composting",
+   "url": "https://compost.css.cornell.edu/",
+   "file": "runs/2026-12-13/sites/compost.css.cornell.edu.json"
+  }
+ ]
+}

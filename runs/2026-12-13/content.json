@@ -1,0 +1,1182 @@
+{
+ "title": "The Long Way to Soil",
+ "swarm": {
+  "name": "The Collectors",
+  "blurb": "A swarm of machines follows discarded material, gathering and sorting it for a final, hurried attempt to make soil."
+ },
+ "arc": "The crew first believes the swarm is hoarding everything it takes from the curb. At the sorting yard, Wren finds a living worm in a protected food-scrap load, revealing that the swarm is routing organic matter onward rather than simply storing it. At the compost site, the crew learns its aim is to make soil fast; its sealed, overheated heap is choking the living workers it needs. They break the Superintendent\u2019s shell, let air in, and leave the worms room to turn the scraps.",
+ "acts": [
+  {
+   "theme": "Collection",
+   "story": {
+    "intro": "Bins are moving before the trucks arrive. Wren finds a sealed food parcel among the cans. Ox holds the street while Kestrel follows the collection line.",
+    "chapters": [
+     {
+      "title": "At the curb",
+      "text": "The collectors take cans, leaves and food together. The crew assumes the swarm wants everything it can carry."
+     },
+     {
+      "title": "A clear lane",
+      "text": "Sweepers keep the road open for loaded carts. Ox notices they pass up loose tools to protect the sealed loads."
+     },
+     {
+      "title": "The same seal",
+      "text": "Wren finds matching seals on several containers. Kestrel finds a seam in one, but the load inside is already on its way to the sorting yard."
+     }
+    ],
+    "bossIntro": "The Service Engine blocks the collection route. Its lid shields the loads while its brush clears the street.",
+    "outro": "The engine stops. Its remaining loads are marked for different lanes at the yard. The crew follows before the next truck leaves."
+   },
+   "creatures": [
+    {
+     "id": "a1-lid-crab",
+     "name": "Lid Crab",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/mayors-office/news/2026/12/trash-gone-in-a-flash--sanitation-foundation-launches-free-tatto",
+     "blurb": "It folds its lid over a load and snaps at anyone who approaches.",
+     "look": "A squat blue wheeled bin on six metal legs, with a hinged lid and square claws."
+    },
+    {
+     "id": "a1-ticket-hound",
+     "name": "Ticket Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/main/services/parking-and-camera-tickets",
+     "blurb": "It follows a marked piece of scrap even when its owner has moved on.",
+     "look": "A low yellow mechanical hound with a square snout and narrow roller feet."
+    },
+    {
+     "id": "a1-directory-hornet",
+     "name": "Directory Hornet",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/main/your-government/agency-directory",
+     "blurb": "Its buzzing calls more collectors to the street.",
+     "look": "A small brass insect with four translucent wings and a boxy abdomen."
+    },
+    {
+     "id": "a1-lane-sweeper",
+     "name": "Lane Sweeper",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/mayors-office/news/2026/12/fast-buses--mayor-mamdani-completes-long-delayed-fordham-road-of",
+     "blurb": "It sweeps sideways across the road, pushing the crew into its collection lane.",
+     "look": "A low orange road machine with broad rotating brushes and sideways wheels."
+    },
+    {
+     "id": "a1-notice-spider",
+     "name": "Notice Spider",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/main/services/rent-increase-guide",
+     "blurb": "Its strands catch tools and interrupt a carefully timed move.",
+     "look": "A pale grey spider with long wire legs and folded paper shapes on its back."
+    },
+    {
+     "id": "a1-pantry-moth",
+     "name": "Pantry Moth",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/main/services/snap-benefits",
+     "blurb": "It mends nearby collectors while they hold supplies out of reach.",
+     "look": "A cream moth with broad rectangular wings and a spool-shaped body."
+    },
+    {
+     "id": "a1-boundary-beetle",
+     "name": "Boundary Beetle",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/main/your-government",
+     "blurb": "Its overlapping plates shelter damaged collectors.",
+     "look": "A dark green beetle with five overlapping curved plates and thick legs."
+    },
+    {
+     "id": "a1-lot-inspector",
+     "name": "Lot Inspector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/site/dsny/news/26-047/nyc-sanitation-takes-action-compel-property-owners-maintain-vacant-lots",
+     "blurb": "It calls fence drones to close the path around the crew.",
+     "look": "A tall tan walking frame carrying coils of wire and short fence panels."
+    },
+    {
+     "id": "a1-compost-turner",
+     "name": "Compost Turner",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/site/dsny/",
+     "blurb": "It charges warm piles and drags their contents toward the collection line.",
+     "look": "A squat green machine with a rotating drum and two shovel arms."
+    },
+    {
+     "id": "a1-penalty-clamp",
+     "name": "Penalty Clamp",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/main/services/parking-and-camera-tickets",
+     "blurb": "It builds a hard shell before forcing its way through shields.",
+     "look": "A large black clamp on thick wheels, with interlocking jaws and an amber dial."
+    },
+    {
+     "id": "a1-survey-strider",
+     "name": "Survey Strider",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/mayors-office/news/2026/12/mayor-mamdani-unveils-transformational-redesign-of-manhattan-s-i",
+     "blurb": "Its measuring arms halt the crew before sweeping the street clear.",
+     "look": "A tall silver tripod with long jointed measuring arms and flat circular feet."
+    },
+    {
+     "id": "a1-queue-cutter",
+     "name": "Queue Cutter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "sweep+"
+     ],
+     "source": "/main/services/snap-benefits",
+     "blurb": "It accelerates toward anything blocking the collection route.",
+     "look": "A broad blue conveyor on treads with a pointed front and a raised hopper."
+    },
+    {
+     "id": "a1-service-engine",
+     "name": "Service Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/main/services",
+     "blurb": "It shields the collection line and sweeps everything into it. The sealed loads all point toward the sorting yard.",
+     "look": "A towering grey truck fused to a square sorting tower, with hinged bin lids and a broad rotating brush."
+    },
+    {
+     "id": "a1-pantry-courier",
+     "name": "Pantry Courier",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/main/services/snap-benefits",
+     "blurb": "It carries food through narrow gaps and patches up the crew.",
+     "look": "A small figure in a green canvas coat with a square food basket and stitched satchel."
+    },
+    {
+     "id": "a1-board-lantern",
+     "name": "Board Lantern",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/main/your-government",
+     "blurb": "Its steady light helps the crew hold a crossing open.",
+     "look": "A brass lantern on three jointed legs with a wide warm glass chamber."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-mixed-at-the-curb",
+     "source": "/main",
+     "look": "Three open blue, green and grey bins with scattered cans and leaves.",
+     "title": "Mixed at the curb",
+     "text": "Three bins have spilled together. A collector is approaching.",
+     "options": [
+      {
+       "label": "Sort the cans",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The cans are recovered, but the food scraps go with the collector."
+      },
+      {
+       "label": "Pull out the food",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren finds usable supplies. The cans disappear down the street."
+      }
+     ]
+    },
+    {
+     "id": "a1-a-stuck-clamp",
+     "source": "/main/services/parking-and-camera-tickets",
+     "look": "A yellow clamp around a cart wheel beside a box of coins.",
+     "title": "A stuck clamp",
+     "text": "A clamp holds a cart. Its release takes either force or a small payment.",
+     "options": [
+      {
+       "label": "Pry it open",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Kestrel frees the cart and takes a knock from the spring."
+      },
+      {
+       "label": "Pay the release",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The clamp opens. The crew keeps its hands clear."
+      }
+     ]
+    },
+    {
+     "id": "a1-long-staircase",
+     "source": "/main/services/rent-increase-guide",
+     "look": "A narrow staircase bending around a brick wall and a small lantern.",
+     "title": "Long staircase",
+     "text": "A warped staircase offers a risky shortcut. A keeper has a safer route for a fee.",
+     "options": [
+      {
+       "label": "Take the stairs",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The stairs shift underfoot, but the crew reaches the landing."
+      },
+      {
+       "label": "Follow the keeper",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The keeper leads the crew around the shifting steps."
+      }
+     ]
+    },
+    {
+     "id": "a1-pantry-delivery",
+     "source": "/main/services/snap-benefits",
+     "look": "A canvas basket with a wrapped bundle and a spool of thread.",
+     "title": "Pantry delivery",
+     "text": "A courier can spare medicine or teach a useful repair. There is time for one.",
+     "options": [
+      {
+       "label": "Take the medicine",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren shares the supplies."
+      },
+      {
+       "label": "Learn the repair",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "Wren learns a quick field patch."
+      }
+     ]
+    },
+    {
+     "id": "a1-crossing-lights",
+     "source": "/main/your-government",
+     "look": "Two brass lanterns shining across a street between shifting metal panels.",
+     "title": "Crossing lights",
+     "text": "Two lanterns offer different routes through a moving boundary.",
+     "options": [
+      {
+       "label": "Carry the heavy lantern",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Ox holds the panels apart and strains his shoulder."
+      },
+      {
+       "label": "Hire a cart",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The cart carries the lantern through the gap."
+      }
+     ]
+    },
+    {
+     "id": "a1-warm-barricade",
+     "source": "/site/dsny/",
+     "look": "A steaming mound of leaves and scraps beside a low green container.",
+     "title": "Warm barricade",
+     "text": "A food pile blocks the road. The crew can move it or take a longer paid route.",
+     "options": [
+      {
+       "label": "Shift the pile",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew clears a gap and gets singed by the hot pile."
+      },
+      {
+       "label": "Take the cart road",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "A cart operator leads the crew around the heat."
+      }
+     ]
+    }
+   ],
+   "name": "New York City Department of Sanitation",
+   "url": "https://www.nyc.gov/site/dsny/index.page"
+  },
+  {
+   "theme": "Sorting",
+   "story": {
+    "intro": "The yard has separate paths for different loads. Kestrel expects a stockpile. The belts keep moving instead.",
+    "chapters": [
+     {
+      "title": "Separate lanes",
+      "text": "Sorters pull metal, paper and food apart. Ox sees them protect the belts even when a bale rolls away."
+     },
+     {
+      "title": "A living load",
+      "text": "Wren finds a living worm in a sealed scrap bundle. The swarm is carrying organic material onward, not simply collecting it for storage."
+     },
+     {
+      "title": "Past the bales",
+      "text": "The food lane leads toward a compost pile. Kestrel opens a jammed chute and finds it packed shut to keep the load warm."
+     }
+    ],
+    "bossIntro": "The Away Engine sends the last loads down its chutes. Its sorters close in as the crew tries to reach the food lane.",
+    "outro": "The engine stops and a bundle falls open. Wren returns its worm to damp leaves. The crew follows the remaining scraps to the compost site."
+   },
+   "creatures": [
+    {
+     "id": "a2-film-snare",
+     "name": "Film Snare",
+     "tier": "easy",
+     "bodyPlan": "blob",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/recycling-composting-disposal/what-to-recycle-in-your-bin-cart",
+     "blurb": "It wraps loose loads in clinging film and fouls equipment.",
+     "look": "A translucent pale blue knot of plastic film with small hooked limbs."
+    },
+    {
+     "id": "a2-battery-assessor",
+     "name": "Battery Assessor",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/items/batteries",
+     "blurb": "It drains unattended power cells and pockets loose gold.",
+     "look": "A squat copper testing box on four legs with two padded probes."
+    },
+    {
+     "id": "a2-foam-sifter",
+     "name": "Foam Sifter",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/items/foam",
+     "blurb": "A cloud of foam pieces interrupts the crew while the sorter closes in.",
+     "look": "A loose cloud of white angular pieces around a small grey fan."
+    },
+    {
+     "id": "a2-mixed-examiner",
+     "name": "Mixed Examiner",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/recycling-composting-disposal/what-to-recycle-in-your-bin-cart",
+     "blurb": "It shields fellow sorters behind overlapping material trays.",
+     "look": "A blue sorting frame with four square trays, jointed arms, and thick wheels."
+    },
+    {
+     "id": "a2-zipper-mendicant",
+     "name": "Zipper Mendicant",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/reducing-reusing/buy-use-less/getting-things-repaired",
+     "blurb": "It repairs damaged sorters and sews exits shut.",
+     "look": "A slim brown figure made of folded cloth, with a large zipper pull and needle arms."
+    },
+    {
+     "id": "a2-screen-retriever",
+     "name": "Screen Retriever",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/recycling-composting-disposal/electronic-waste",
+     "blurb": "It charges after machines and drags them toward the electronics lane.",
+     "look": "A low steel hound with a broad hook, cable tail, and dark glass plates."
+    },
+    {
+     "id": "a2-leaf-shredder",
+     "name": "Leaf Shredder",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/recycling-composting-disposal/do-it-yourself-composting/leaf-yard-composting",
+     "blurb": "It scatters leaves across the yard and clears a path with its drum.",
+     "look": "A green box on tracks with a toothed front drum and a fan of brown leaves."
+    },
+    {
+     "id": "a2-textile-bailiff",
+     "name": "Textile Bailiff",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/items/textiles",
+     "blurb": "Its bundle comes apart into smaller attackers when damaged.",
+     "look": "A bulky figure wrapped in blue and tan fabric bundles, with long hooked arms."
+    },
+    {
+     "id": "a2-furniture-separator",
+     "name": "Furniture Separator",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/items/furniture",
+     "blurb": "Its mismatched arms pull useful shelters apart and pin the crew.",
+     "look": "A four-armed machine built from a chair frame, a metal cabinet, and wooden slats."
+    },
+    {
+     "id": "a2-cap-counter",
+     "name": "Cap Counter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/municipal-officials-haulers/municipal-officials/caps",
+     "blurb": "Its armored gate protects the sorting line until the crew breaks through.",
+     "look": "A massive yellow gate on treads with a round dial and overlapping steel shutters."
+    },
+    {
+     "id": "a2-rebate-auditor",
+     "name": "Rebate Auditor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/municipal-officials-haulers/municipal-officials/tip-fee-rebate",
+     "blurb": "It calls scale drones while weighing the same pile over and over.",
+     "look": "A tall iron crane with two hanging scale pans and a cluster of tiny wheeled boxes."
+    },
+    {
+     "id": "a2-freon-forklift",
+     "name": "Freon Forklift",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach",
+      "strike"
+     ],
+     "source": "/items/appliances",
+     "blurb": "It lifts unknown machines onto a rack and drives through shields.",
+     "look": "A broad orange forklift with insulated white panels and an oversized lifting fork."
+    },
+    {
+     "id": "a2-away-engine",
+     "name": "Away Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/education-program-support/virtual-tours",
+     "blurb": "It sends loads down separate lanes and summons sorters to keep them moving. Beneath the bales, a living worm is still breathing.",
+     "look": "A huge steel conveyor tower with five branching chutes, wheels, and tightly bound bales."
+    },
+    {
+     "id": "a2-repair-bench",
+     "name": "Repair Bench",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/reducing-reusing/buy-use-less/getting-things-repaired",
+     "blurb": "Its little tools mend damaged equipment before it is thrown away.",
+     "look": "A wooden workbench on short wheels with brass pincers and a cloth roll of tools."
+    },
+    {
+     "id": "a2-leaf-tender",
+     "name": "Leaf Tender",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/recycling-composting-disposal/do-it-yourself-composting/leaf-yard-composting",
+     "blurb": "It shelters the crew behind a rake while turning a leaf pile.",
+     "look": "A small green barrel-shaped machine with a rake and a wide leaf-covered shield."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-rejected-load",
+     "source": "/recycling-composting-disposal/electronic-waste",
+     "look": "A dark screen on a low cart beside a small repair kit.",
+     "title": "Rejected load",
+     "text": "A drop-off cart will take a broken screen. The crew can salvage it or trade it for a repair.",
+     "options": [
+      {
+       "label": "Salvage the screen",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers a few valuable parts."
+      },
+      {
+       "label": "Trade it for a patch",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The attendant takes the screen and treats the crew."
+      }
+     ]
+    },
+    {
+     "id": "a2-stuck-turner",
+     "source": "/recycling-composting-disposal/do-it-yourself-composting/leaf-yard-composting",
+     "look": "A green rake caught beneath a brown leaf pile.",
+     "title": "Stuck turner",
+     "text": "A leaf tender needs its tool freed. It offers supplies or a lesson.",
+     "options": [
+      {
+       "label": "Take the supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The tender shares its repair supplies."
+      },
+      {
+       "label": "Learn to brace",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox learns how the tender holds a load steady."
+      }
+     ]
+    },
+    {
+     "id": "a2-rolling-mugs",
+     "source": "/reducing-reusing/buy-use-less/switching-to-reusables",
+     "look": "Several plain steel mugs rolling down a sloped concrete floor.",
+     "title": "Rolling mugs",
+     "text": "Mugs roll toward a compactor. A shortcut past them costs a toll.",
+     "options": [
+      {
+       "label": "Catch the mugs",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew saves the mugs but takes a tumble."
+      },
+      {
+       "label": "Use the shortcut",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The crew pays the lane attendant and avoids the slope."
+      }
+     ]
+    },
+    {
+     "id": "a2-blocked-scale",
+     "source": "/municipal-officials-haulers/municipal-officials/caps",
+     "look": "Two low piles of branches and scrap beside a wide metal scale.",
+     "title": "Blocked scale",
+     "text": "A mixed load blocks the scale. Sorting it takes effort; a cart can move it for a fee.",
+     "options": [
+      {
+       "label": "Sort the load",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew clears the scale and strains its arms."
+      },
+      {
+       "label": "Rent the cart",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The cart moves the load without a struggle."
+      }
+     ]
+    },
+    {
+     "id": "a2-conveyor-books",
+     "source": "/items/books",
+     "look": "A stack of plain hard and soft books on a moving black belt.",
+     "title": "Conveyor books",
+     "text": "A belt carries books toward two chutes. A salvage buyer wants the covers; a repairer wants the paper.",
+     "options": [
+      {
+       "label": "Sell the covers",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The buyer pays for the rigid covers."
+      },
+      {
+       "label": "Give the paper to the repairer",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The repairer trades clean bandages for the paper."
+      }
+     ]
+    },
+    {
+     "id": "a2-hanging-bundle",
+     "source": "/items/textiles",
+     "look": "A bundle of blue cloth hanging from a hook under a narrow walkway.",
+     "title": "Hanging bundle",
+     "text": "A hook holds both a fabric bundle and a walkway. The crew can cut the fabric loose or hire a brace.",
+     "options": [
+      {
+       "label": "Cut it free",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The walkway drops as the crew catches the cloth."
+      },
+      {
+       "label": "Hire a brace",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "A yard worker props the walkway while the bundle comes free."
+      }
+     ]
+    }
+   ],
+   "name": "Rhode Island Resource Recovery Corporation",
+   "url": "https://rirrc.org/"
+  },
+  {
+   "theme": "Composting",
+   "story": {
+    "intro": "The swarm has packed the scraps into a hot mound. The living workers beneath it cannot get enough air. Ox starts opening a path.",
+    "chapters": [
+     {
+      "title": "The hot core",
+      "text": "Probes show heat building inside the mound. The swarm keeps adding material and closing the vents."
+     },
+     {
+      "title": "Room to breathe",
+      "text": "Wren finds worms alive at the cool edge. They can work through loose material, but the packed center holds them out."
+     },
+     {
+      "title": "A bad recipe",
+      "text": "Kestrel finds the control seam. The swarm is trying to make new soil quickly, but its sealed heap is starving the workers that make it."
+     }
+    ],
+    "bossIntro": "The Superintendent braces its shell and pulls in more scraps. The crew must open the heap before the core gets hotter.",
+    "outro": "The shell breaks and air reaches the pile. Worms work into the loose scraps. Wren leaves them room; Ox and Kestrel turn the next load instead of sealing it."
+   },
+   "creatures": [
+    {
+     "id": "a3-diffusion-mites",
+     "name": "Diffusion Mites",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/oxygen/oxygen.diff.html",
+     "blurb": "They spread through air gaps and split when disturbed.",
+     "look": "A cluster of tiny silver mites with round bodies and thin translucent legs."
+    },
+    {
+     "id": "a3-ratio-hound",
+     "name": "Ratio Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/calc/cn_ratio.html",
+     "blurb": "It charges anything it mistakes for a missing ingredient.",
+     "look": "A lean brown mechanical hound with twig-like ribs and a green leaf tail."
+    },
+    {
+     "id": "a3-surface-skimmer",
+     "name": "Surface Skimmer",
+     "tier": "easy",
+     "bodyPlan": "blob",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/calc/partsize.html",
+     "blurb": "It spreads a wet film over exposed equipment.",
+     "look": "A glossy dark teal puddle with small grinding wheels visible inside."
+    },
+    {
+     "id": "a3-lignin-armorer",
+     "name": "Lignin Armorer",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/calc/lignin.html",
+     "blurb": "It wraps damaged swarm units in tough plant-wall plates.",
+     "look": "A walking bundle of brown woody plates with hooked branch arms."
+    },
+    {
+     "id": "a3-phase-colony",
+     "name": "Phase Colony",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/microorg.html",
+     "blurb": "It repairs hot-core machines as the temperature rises.",
+     "look": "A cluster of orange bead-shaped bodies with thin jointed legs and heat vents."
+    },
+    {
+     "id": "a3-moisture-auditor",
+     "name": "Moisture Auditor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/calc/moisture_content.html",
+     "blurb": "Its squeezing arms stop the crew while it weighs the pile.",
+     "look": "A blue metal scale with two sponge-lined jaws and a round glass chamber."
+    },
+    {
+     "id": "a3-porosity-compactor",
+     "name": "Porosity Compactor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "strike"
+     ],
+     "source": "/odors/inadeq.porosity.html",
+     "blurb": "It packs air channels shut and breaks through shields.",
+     "look": "A heavy brown roller with ridged wheels and a flat square pressing plate."
+    },
+    {
+     "id": "a3-nitrogen-dispenser",
+     "name": "Nitrogen Dispenser",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/calc/fertnit.html",
+     "blurb": "It sends sniffing drones after the excess it scatters.",
+     "look": "A green tank on legs with a narrow spray nozzle and small yellow drones."
+    },
+    {
+     "id": "a3-temperature-profiler",
+     "name": "Temperature Profiler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/monitor/monitortemp.html",
+     "blurb": "It drives a long probe into anything warmer than its target.",
+     "look": "A narrow copper machine on wheels with a long silver probe and a glass bulb."
+    },
+    {
+     "id": "a3-capillary-weaver",
+     "name": "Capillary Weaver",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "jam",
+      "strike"
+     ],
+     "source": "/oxygen/capillary.html",
+     "blurb": "It clogs breathing passages with water film and interrupts anyone reopening them.",
+     "look": "A long dark blue segmented tube with clear droplets and fine wire feelers."
+    },
+    {
+     "id": "a3-static-sentinel",
+     "name": "Static Sentinel",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/glossary.html",
+     "blurb": "It shields itself under a mound and sweeps the crew with its pipe arms.",
+     "look": "A wide brown mound with a steel core and several perforated silver pipe arms."
+    },
+    {
+     "id": "a3-colony-counter",
+     "name": "Colony Counter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike+"
+     ],
+     "source": "/AdvancedMicrobes.html",
+     "blurb": "It gathers small units into dense clusters and calls replacements.",
+     "look": "A black circular frame with a large glass lens, many pincers, and tiny wheeled boxes."
+    },
+    {
+     "id": "a3-thermophilic-superintendent",
+     "name": "Thermophilic Superintendent",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/science.html",
+     "blurb": "It seals the heap, then sweeps fresh scraps into its overheated core. Break its shell so air and the living workers can reach the pile.",
+     "look": "A towering rust-orange compost drum with thick wooden armor, shovel arms, vents, and a glowing hot core."
+    },
+    {
+     "id": "a3-tunnel-workers",
+     "name": "Tunnel Workers",
+     "tier": "ally",
+     "bodyPlan": "swarm",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/invertebrates.html",
+     "blurb": "These small living workers reopen air passages and help the crew recover.",
+     "look": "A cluster of brown worms and tiny pale beetles among loose leaf fragments."
+    },
+    {
+     "id": "a3-worm-keeper",
+     "name": "Worm Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/worms/wormhome.html",
+     "blurb": "It tends a worm bin and helps the whole crew when they are hurt.",
+     "look": "A small figure in a green apron carrying a shallow wooden bin of dark soil and worms."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-hot-center",
+     "source": "/monitor/monitoring.html",
+     "look": "A steaming brown mound with two long metal probes.",
+     "title": "Hot center",
+     "text": "A pile has a cool edge and a very hot core. A probe could be retrieved or left for the workers.",
+     "options": [
+      {
+       "label": "Retrieve the probe",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew salvages the probe through the heat."
+      },
+      {
+       "label": "Leave it for the workers",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The workers trade a healing bundle for the probe."
+      }
+     ]
+    },
+    {
+     "id": "a3-blocked-air",
+     "source": "/indoors.html",
+     "look": "A small grey machine curled against a round vent in a wooden bin.",
+     "title": "Blocked air",
+     "text": "A sleeping machine blocks a bin vent. Waking it is rough; a replacement vent costs gold.",
+     "options": [
+      {
+       "label": "Move the machine",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "It wakes and bumps the crew before moving aside."
+      },
+      {
+       "label": "Buy a vent",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The keeper opens a second air route."
+      }
+     ]
+    },
+    {
+     "id": "a3-sour-pocket",
+     "source": "/monitor/monitorodor.html",
+     "look": "A dark wet mound under a flat metal plate with thin green shoots nearby.",
+     "title": "Sour pocket",
+     "text": "A sealed pocket smells sharp. Break it open or buy a tool to lift the cover.",
+     "options": [
+      {
+       "label": "Break it open",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The plate springs loose and the trapped workers escape."
+      },
+      {
+       "label": "Buy the lifting tool",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The cover comes off slowly and safely."
+      }
+     ]
+    },
+    {
+     "id": "a3-rain-soaked-pile",
+     "source": "/odors/excess.moisture.html",
+     "look": "A rain-dark leaf pile with a shallow channel and a small worm.",
+     "title": "Rain-soaked pile",
+     "text": "Water fills the air spaces. The workers offer medicine or a lesson in exchange for a drainage channel.",
+     "options": [
+      {
+       "label": "Take the medicine",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "The workers share their supplies."
+      },
+      {
+       "label": "Learn to clear corruption",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The workers show the crew how to clean fouled equipment."
+      }
+     ]
+    },
+    {
+     "id": "a3-measured-addition",
+     "source": "/calc/fertnit.html",
+     "look": "A green tank beside a pile of leaves and a small measuring cup.",
+     "title": "Measured addition",
+     "text": "A dispenser is set too high. The crew can reset it by hand or pay a tender to do it.",
+     "options": [
+      {
+       "label": "Reset it by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The nozzle kicks as the setting comes down."
+      },
+      {
+       "label": "Pay the tender",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The tender adjusts the nozzle without a spill."
+      }
+     ]
+    },
+    {
+     "id": "a3-whistling-pipe",
+     "source": "/glossary.html",
+     "look": "A perforated silver pipe crossing a brown pile toward a small wooden shelter.",
+     "title": "Whistling pipe",
+     "text": "A buried air pipe whistles as its holes close. One end has salvage; the other reaches a shelter.",
+     "options": [
+      {
+       "label": "Salvage the loose end",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers a valuable fitting."
+      },
+      {
+       "label": "Open the shelter end",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Fresh air reaches the shelter, where the crew can rest."
+      }
+     ]
+    }
+   ],
+   "name": "Cornell Composting",
+   "url": "https://compost.css.cornell.edu/"
+  }
+ ],
+ "id": "2026-12-13",
+ "seed": 1762852271
+}
