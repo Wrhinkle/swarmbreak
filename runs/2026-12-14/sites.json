@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "en.eurovelo.com",
+   "name": "EuroVelo",
+   "url": "https://en.eurovelo.com/",
+   "file": "runs/2026-12-14/sites/en.eurovelo.com.json"
+  },
+  {
+   "host": "www.ibike.org",
+   "name": "International Bicycle Fund",
+   "url": "https://www.ibike.org/",
+   "file": "runs/2026-12-14/sites/www.ibike.org.json"
+  },
+  {
+   "host": "www.cmm.bike",
+   "name": "Cycling Museum of Minnesota",
+   "url": "https://www.cmm.bike/",
+   "file": "runs/2026-12-14/sites/www.cmm.bike.json"
+  }
+ ]
+}

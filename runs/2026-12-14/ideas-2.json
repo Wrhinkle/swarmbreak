@@ -1,0 +1,231 @@
+{
+  "reading": "The International Bicycle Fund is a volunteer-and-donation-supported nonprofit advocating bicycle transport, safety education, economic development and international understanding. It treats a bicycle as practical infrastructure, livelihood, learning tool and way to meet people, not just sporting equipment. Its vocabulary ranges from non-motorized planning, land use, multimodal facilities and parking specifications to earn-a-bike, pedal power, people-to-people programs and responsible travel. This unusually sprawling resource brings engineering glossaries and laws together with recycled bikes, prototype cargo trailers, regional advocacy, statistics, student essays, travelogues and cultural tours. It acknowledges the limits of a US-centered glossary, celebrates many cycle configurations and treats local knowledge and slow travel as valuable. Several programs are historical or suspended; the archive preserves their ideas without implying they still operate.",
+  "enemies": [
+    {
+      "idea": "The Proprietor: a share-station crawler seizes any nonstandard bicycle and rebuilds it as one of its identical comfort bikes.",
+      "source": "/engineering/parking-systems.htm",
+      "why": "Rescue a distinctive ride before the assembly line makes it indistinguishable."
+    },
+    {
+      "idea": "Locker crabs adjust their shells to satisfy every imagined security specification, locking passengers inside as carefully as bicycles.",
+      "source": "/engineering/parking-specifications.htm",
+      "why": "Their adjustable armor is also a puzzle of latches and clearances."
+    },
+    {
+      "idea": "Bus-rack mantises fold flat until a vehicle arrives, then scoop up every wheeled object in reach as temporary parking.",
+      "source": "/engineering/parking-equipment.htm",
+      "why": "A moving ambush becomes a chase across a shifting rack."
+    },
+    {
+      "idea": "The Livability Surveyor draws zones for parks, walking and cycling, then shuffles them apart so no one can reach any of them.",
+      "source": "/engineering/landuse.htm",
+      "why": "The crew can turn its own planning instruments into connected routes."
+    },
+    {
+      "idea": "A state-code centipede changes the rules of the road at every seam in its body and fines anyone who follows the previous segment.",
+      "source": "/education/laws.htm",
+      "why": "Reading its moving jurisdictions gives the crew a way through."
+    },
+    {
+      "idea": "Summons drones detect the slightest puff of dust and issue pollution tickets that physically pin their targets in place.",
+      "source": "/environment/theater.htm",
+      "why": "Street theater becomes an absurd pursuit where airflow can redirect the paper barrage."
+    },
+    {
+      "idea": "A statistics beetle counts production and imports but deletes a bicycle from its ledger whenever someone actually rides it.",
+      "source": "/library/statistics.htm",
+      "why": "The crew can overload its certainty by keeping several bikes moving at once."
+    },
+    {
+      "idea": "The Counterforce is a bearing-studded wheel that stores every push as momentum and returns it from an unexpected direction.",
+      "source": "/library/science.htm",
+      "why": "A fight about timing, friction and redirecting force rather than hitting harder."
+    },
+    {
+      "idea": "A tandem hydra sprouts extra seats and demands perfectly synchronized pedaling; anyone who falls out of rhythm powers its grabbing arms.",
+      "source": "/library/tech.htm",
+      "why": "Its own coordination can be disrupted by changing the beat."
+    },
+    {
+      "idea": "Trailer prototypes assemble into a freight train and compulsively load useful supplies aboard, leaving only their wheels behind.",
+      "source": "/library/grants.htm",
+      "why": "Uncoupling the right trailer can return the supplies without wrecking them."
+    },
+    {
+      "idea": "An earn-a-bike collector sets an endless sequence of repairs and community chores, repossessing each nearly finished bike at the last bolt.",
+      "source": "/encouragement/youth.htm",
+      "why": "The crew can break the loop by completing several repairs together."
+    },
+    {
+      "idea": "A glossary warden treats every planning term as a literal command, making a misunderstood definition reshape the street.",
+      "source": "/engineering/glossary.htm",
+      "why": "Words become environmental hazards that clever redefinition can undo."
+    },
+    {
+      "idea": "A regional-coordination spider knots cycle routes from neighboring districts into one impossible interchange.",
+      "source": "/engineering/landuse.htm",
+      "why": "Its web is a navigable traffic puzzle with several possible exits."
+    },
+    {
+      "idea": "The Route Curator takes the Andes-to-Amazon itinerary literally, stacking switchbacks and river channels into a single vertical obstacle course.",
+      "source": "/ibike/ecuador/index.htm",
+      "why": "An encounter changes terrain as the crew climbs through the itinerary."
+    },
+    {
+      "idea": "A many-waters skimmer switches between boat and bicycle, damming a river crossing with the wheels it has collected.",
+      "source": "/ibike/guyana/index.htm",
+      "why": "The crew can fight on either bank or free the wheels to reopen the channel."
+    },
+    {
+      "idea": "The Four-Rivers Auditor patrols four branching channels and insists each traveler cross every one before proceeding.",
+      "source": "/ibike/korea/index.htm",
+      "why": "Choosing when to divert the streams creates a route through the patrol."
+    },
+    {
+      "idea": "A deadline mill repeatedly restarts a suspended essay contest, trapping unfinished bicycle stories in gears before their writers can end them.",
+      "source": "/essays/index.htm",
+      "why": "Freeing the stories changes the terrain as fragments of imagined rides spill out."
+    },
+    {
+      "idea": "A cycle-and-recycle calendar roller loops old months, collecting discarded metal each time the date turns.",
+      "source": "/calendar/index.htm",
+      "why": "The crew can exploit the repeating collection route to reach its core."
+    },
+    {
+      "idea": "An arm-powered crank hunter pulls itself along overhead cables, shifting its grip whenever it meets a ground obstacle.",
+      "source": "/library/tech.htm",
+      "why": "Its elevated path and hand-cranked movement create a distinctive chase."
+    },
+    {
+      "idea": "A volunteer scheduler machine assigns every available hand to simultaneous tasks, tangling helpers together in ribbons of conflicting shifts.",
+      "source": "/jobs.htm",
+      "why": "Freeing one helper at a time can turn its coordination against it."
+    },
+    {
+      "idea": "A multimodal island ferry drone refuses to carry both riders and bikes on the same crossing, separating crews and equipment.",
+      "source": "/ibike/salish/index.htm",
+      "why": "The party must reunite across water using the drone’s alternating trips."
+    },
+    {
+      "idea": "A tour-speed governor accelerates visitors past every encounter, mistaking distance covered for understanding gained.",
+      "source": "/encouragement/travel/index.htm",
+      "why": "Slowing it down exposes details and routes that were invisible at speed."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Patch Guild uses the emergency inner-tube patch idea to mend punctures and seal small leaks in swarm machinery.",
+      "source": "/library/africa.htm",
+      "why": "A modest repair skill becomes useful in both travel and sabotage."
+    },
+    {
+      "idea": "Earn-a-bike workshop volunteers rebuild abandoned machines into individual rides and teach the crew to maintain them.",
+      "source": "/encouragement/youth.htm",
+      "why": "Each recovered part becomes a practical new capability."
+    },
+    {
+      "idea": "A nonprofessional planning collective sketches connected walking and cycling routes around occupied streets.",
+      "source": "/engineering/planning.htm",
+      "why": "Their local knowledge offers alternatives to the swarm’s imposed routes."
+    },
+    {
+      "idea": "A pedal-power cooperative brings a hand-cranked tricycle and a cargo trailer to carry people and supplies through a blackout.",
+      "source": "/library/tech.htm",
+      "why": "Different cycle forms give the crew options when terrain or mobility needs change."
+    },
+    {
+      "idea": "Travelogue keepers preserve observations from many journeys and trade first-hand route notes for fresh reports.",
+      "source": "/ibike/travelogue.htm",
+      "why": "Exploration feeds a growing, human-scale map."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Mobility Planner is a city-sized swarm that absorbed engineering, safety, development and international exchange, then optimized every street for the movement of its own identical machines. Its planning, enforcement and transport limbs must be reconnected to serve people.",
+      "source": "/about.htm",
+      "why": "The whole mission returns as a multi-stage encounter where changing the network matters as much as disabling the boss."
+    },
+    {
+      "idea": "The People-to-People Engine believes understanding means making everyone follow the same prescribed tour; it compresses landscapes, encounters and stories into an endlessly circling route.",
+      "source": "/encouragement/travel/index.htm",
+      "why": "The crew wins ground by reopening paths and allowing different journeys to coexist."
+    },
+    {
+      "idea": "The Eternal Bicycle Economy converts every trip, repair and cargo load into a production quota, consuming its own transport network to keep the numbers rising.",
+      "source": "/economics/index.htm",
+      "why": "Interrupting its supply loops reveals how transport and livelihood depend on one another."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A locker has sealed a much-needed bicycle inside; its shell keeps changing size as it searches for the perfect security setting.",
+      "source": "/engineering/parking-specifications.htm",
+      "why": "A quick mechanical rescue can yield a ride or a useful latch."
+    },
+    {
+      "idea": "A damaged cargo trailer is stranded beside a workshop with enough mismatched parts to rebuild it in several configurations.",
+      "source": "/library/grants.htm",
+      "why": "The crew chooses what kind of load to carry next."
+    },
+    {
+      "idea": "A patrol’s pollution summonses have plastered a windy intersection; turning a fan could send the next batch back over the machines.",
+      "source": "/environment/theater.htm",
+      "why": "A small environmental trick turns a nuisance into an opening."
+    },
+    {
+      "idea": "A counting beetle offers a safe crossing if the crew can make its usage tally agree with its production tally.",
+      "source": "/library/statistics.htm",
+      "why": "Moving and hiding bikes makes a playful accounting puzzle."
+    },
+    {
+      "idea": "An old cycle-and-recycle month rolls through the street gathering scrap; inside is a part the local workshop needs.",
+      "source": "/calendar/index.htm",
+      "why": "The crew can intercept the moving collection or trade scrap for the part."
+    },
+    {
+      "idea": "A repaired tandem waits at the bottom of a hill, but its two cranks are out of phase and shake violently when pedaled.",
+      "source": "/library/tech.htm",
+      "why": "A small repair leads directly into a cooperative ride."
+    },
+    {
+      "idea": "A planner’s walking route ends at a cycle route across an unreachable strip of ground. Nearby materials could connect them.",
+      "source": "/engineering/landuse.htm",
+      "why": "Building a short link makes a lasting shortcut."
+    },
+    {
+      "idea": "At a river crossing a swarm skimmer has hoarded boat oars and bicycle wheels in separate piles.",
+      "source": "/ibike/guyana/index.htm",
+      "why": "Restoring either mode opens a different way across."
+    },
+    {
+      "idea": "A student’s unfinished bicycle story is caught in a machine’s gears; extracting its pages reveals a child’s imagined safe route.",
+      "source": "/essays/index.htm",
+      "why": "A quiet rescue rewards attention with a lead to explore."
+    },
+    {
+      "idea": "A share station offers a uniform replacement for a rider’s unusual bike while quietly drawing the original into its workshop.",
+      "source": "/engineering/parking-systems.htm",
+      "why": "The crew can spot the exchange and interrupt the conversion."
+    },
+    {
+      "idea": "Two neighboring route-planning groups have drawn incompatible detours around a swarm nest and need someone to ride both.",
+      "source": "/engineering/planning.htm",
+      "why": "First-hand observation can join the best parts of each plan."
+    },
+    {
+      "idea": "A traveling repair group needs an inner tube patched before its supply bicycle can continue.",
+      "source": "/library/africa.htm",
+      "why": "A tiny repair creates a new friendly contact and a moving source of help."
+    },
+    {
+      "idea": "A festival gathering is approaching while an automated rack keeps folding away every bicycle parked on it.",
+      "source": "/encouragement/events.htm",
+      "why": "A temporary parking solution lets the gathering go ahead."
+    },
+    {
+      "idea": "A guide offers the fastest route through a district, but an older travel diary describes a slower passage where a useful local workshop may still be operating.",
+      "source": "/ibike/travelogue.htm",
+      "why": "The crew chooses between speed and a chance discovery."
+    }
+  ]
+}

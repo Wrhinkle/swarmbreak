@@ -1,0 +1,13 @@
+{
+  "thread": "Follow the bicycle from an array of ingenious old machines into the workshop where its wheels and gears come together, then pedal out across a continent. The swarm can become a cargo cycle, a spinning hub, or a route winding from coast to coast.",
+  "candidates": [
+    {"name": "Estonian Bicycle Museum", "url": "https://www.velomuseum.ee/en/", "why": "Historic bicycles from several countries include children's cycles, cargo carriers and railway bicycles, alongside the stories of Estonia's own makers."},
+    {"name": "Bike Collectives Network", "url": "https://bikecollectives.org/", "why": "Its community workshop wiki opens onto repair manuals, wheels, brakes, tools and inventive ways to give old bicycle parts new lives."},
+    {"name": "EuroVelo", "url": "https://en.eurovelo.com/", "why": "Seventeen long-distance cycle routes and their country sections lead past coasts, rivers and cities, giving a newly assembled bicycle somewhere to roam."},
+    {"name": "International Bicycle Fund", "url": "https://www.ibike.org/", "why": "Bicycle history, alternative cycle technology, pedal power, urban design and routes around the world offer many ways for a bicycle creature to evolve and travel."},
+    {"name": "Cycling Museum of Minnesota", "url": "https://www.cmm.bike/", "why": "Its collection and exhibitions explore historic bicycles, clothing, banners and the cycling culture of a city shaped by bikes."},
+    {"name": "Walk Wheel Cycle Trust", "url": "https://www.walkwheelcycletrust.org.uk/", "why": "The National Cycle Network's individual routes, greenways, bridges and signs invite the swarm to explore Britain on wheels."},
+    {"name": "Adventure Cycling Association", "url": "https://www.adventurecycling.org/", "why": "Long-distance routes cross mountains and plains, while touring resources introduce the gear and practical details of a bicycle journey."},
+    {"name": "Transport Scotland", "url": "https://www.transport.gov.scot/", "why": "Its Cycling by Design guidance describes cycle tracks, junctions, crossings and parking: a landscape of paths and structures for the swarm to navigate."}
+  ]
+}

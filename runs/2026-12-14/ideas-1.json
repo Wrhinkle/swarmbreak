@@ -1,0 +1,256 @@
+{
+  "reading": "EuroVelo presents a European network of long-distance cycle routes and the practical services that help people ride them. It cares about connecting routes across borders, safe and coherent infrastructure, cycle tourism and everyday cycling, local cooperation, and travel that supports places and the environment. Its vocabulary is concrete and optimistic: routes and stages, GPX tracks, itineraries, field surveys, certification, cycling-friendly services, maps, guides, public transport and national coordinators. What distinguishes it is the overlap of a continent-scale numbered network with intimate local detail: rivers from source to sea, coastal loops, pilgrimage routes, national cycling organizations, places to stay, and stories of journeys. The crawl combines planning tools and technical route status with a patchwork of landscapes and hospitality; it is a network maintained by many partners rather than a single destination.",
+  "enemies": [
+    {
+      "idea": "Field Surveyor: a wheel-legged inspector measures passing crews for certified cycling conditions, then rolls out a perfectly smooth strip over anyone who fails.",
+      "source": "/route-planner",
+      "why": "Its measuring tape telegraphs the attack; break its measuring wheel to make the smooth strip safe to cross."
+    },
+    {
+      "idea": "GPX Stitcher: a swarm of compass needles sews a continuous track through obstacles and tries to stitch riders onto it.",
+      "source": "/news/2026-01-12_plan-download-ride-using-eurovelo-gpx-tracks-on-navigation-apps",
+      "why": "Cutting the thread creates a temporary escape but also changes the route for everything following it."
+    },
+    {
+      "idea": "Stage Keeper: an odometer-legged scheduler shortens the day whenever the crew rests, then sends recovery rollers after anyone behind schedule.",
+      "source": "/cycling-tips",
+      "why": "The crew can lure it into counting a spinning wheel while they rest out of sight."
+    },
+    {
+      "idea": "Equipment Examiner: a mechanical packing rack confiscates anything it considers the wrong equipment and builds a pursuer from the rejected kit.",
+      "source": "/cycling-tips",
+      "why": "The enemy’s abilities depend on what the crew chooses to carry."
+    },
+    {
+      "idea": "Friendly Certifier: a hospitality machine stamps every shelter it visits, then locks the doors until all guests pass its increasingly absurd bicycle inspection.",
+      "source": "/news/2026-02-25_cycling-friendly-labels-your-allies-for-a-smooth-cycling-trip",
+      "why": "Rescuing trapped guests means exploiting the machine’s literal definition of cyclist-friendly."
+    },
+    {
+      "idea": "Scale Mite: map-folding machines compress real distances to 1:5,000,000, packing a long journey into a dangerous accordion of adjacent landscapes.",
+      "source": "/news/2026-09-16_the-new-eurovelo-overview-map-some-things-are-better-on-paper",
+      "why": "A fold can be pried open to make space or closed to trap the mites."
+    },
+    {
+      "idea": "Midnight Sun Spoke: an Atlantic-route collector carries a captured mechanical sun and keeps its coast in perpetual inspection daylight.",
+      "source": "/ev1",
+      "why": "Moving through its shadow avoids detection; turning its reflector lets darkness return briefly."
+    },
+    {
+      "idea": "Pilgrim Counter: an ox-shaped machine counts every turn on the Pilgrims Route and demands that travelers repeat any stage whose count does not match.",
+      "source": "/ev3",
+      "why": "Its ritual can be interrupted by making the two wheels turn at different rates."
+    },
+    {
+      "idea": "Alpine Canal Hauler: a chain of machines drags boats up the Alps and bicycles along canals, confusing successive stages of the Via Romea.",
+      "source": "/ev5",
+      "why": "The mismatched cargo creates a moving obstacle course and opportunities to reverse the chain."
+    },
+    {
+      "idea": "River Confluence: a pack of route drones follows the Loire and Danube at once, flooding junctions with interlocking streams of metallic spokes.",
+      "source": "/ev6",
+      "why": "Redirecting one stream makes the other collide with it."
+    },
+    {
+      "idea": "Sun Route Mirror Herd: mirrored wheel-machines chase sunlight from North Cape toward Malta, sweeping concentrated light across the trail.",
+      "source": "/ev7",
+      "why": "Their slow collective turns make shadows into moving safe lanes."
+    },
+    {
+      "idea": "Sea Organ: a swarm-built coastal instrument pumps seawater through tuned pipes to summon waves of metal fish onto the Mediterranean route.",
+      "source": "/ev8",
+      "why": "Blocking different pipes changes the attack rhythm and can send the fish back to sea."
+    },
+    {
+      "idea": "Baltic Loop Warden: a nine-jointed ring of route machines rolls around travelers and refuses to open until its nine-country circuit is complete.",
+      "source": "/ev10",
+      "why": "The ring has nine distinct joints to jam, and each jam changes how it rolls."
+    },
+    {
+      "idea": "Rhine Fall Mill: a waterwheel swarm moves backward from delta to source, lifting loose bikes and debris upstream on conveyor paddles.",
+      "source": "/ev15",
+      "why": "The current is both a hazard and a fast ride if the crew times the paddles."
+    },
+    {
+      "idea": "Meuse Park Pruner: a metallic reed cutter mistakes the route through natural parks for a request to trim all growth into a bicycle-width corridor.",
+      "source": "/ev19",
+      "why": "Crews can redirect its cutting path while protecting a patch of living reeds."
+    },
+    {
+      "idea": "Lane Separator: a pavement-laying swarm keeps adding dedicated cycle lanes until paths are too narrow to turn and everyone is trapped in parallel.",
+      "source": "/netherlands",
+      "why": "Crossing its fresh strips causes them to reroute, letting clever riders create an intersection."
+    },
+    {
+      "idea": "Embankment Express: a former railway embankment has become a rail of paired bicycle wheels that tries to couple every passing bike into its train.",
+      "source": "/poland",
+      "why": "Riders can uncouple cars one at a time or board to reach a distant stop."
+    },
+    {
+      "idea": "Po Rice Reaper: a machine paddles through the flat rice fields, harvesting reflections of riders and sending the copies pedaling after them.",
+      "source": "/italy",
+      "why": "Disturbing the water breaks the copies, but hides the safe footing too."
+    },
+    {
+      "idea": "Vista Turner: at every bend a glacier-and-volcano machine swaps the road ahead between slick ice and hot metal pasture.",
+      "source": "/iceland",
+      "why": "The crew can observe its alternating cycle and choose which surface to face."
+    },
+    {
+      "idea": "North Cape Fork: three joined route scouts each insist the crew follow their own route from the shared starting point, pulling in different directions.",
+      "source": "/norway",
+      "why": "Their tethers can be crossed so the scouts pull against one another."
+    },
+    {
+      "idea": "Bike-and-Boat Ferryman: a paddle-wheel machine insists on carrying bicycles across land and boats across water, collecting both as cargo.",
+      "source": "/romania",
+      "why": "The crew can swap its cargo tags to make it put things back in useful places."
+    },
+    {
+      "idea": "Lost-and-Found Scout: a route machine rewards getting lost by moving landmarks whenever a traveler finds their bearings.",
+      "source": "/bosnia-and-herzegovina",
+      "why": "Its path can be deduced from the one landmark it must return to for charging."
+    },
+    {
+      "idea": "Route Number Weaver: a machine braids overlapping national and continental routes into knots, assigning every rider a different number at each junction.",
+      "source": "/germany",
+      "why": "Following one strand through the tangle exposes the loom that controls the junction."
+    },
+    {
+      "idea": "Last-Stage Collector: a sun-powered island machine calls every arriving rider the final stage and folds their bike into a growing mechanical causeway.",
+      "source": "/malta",
+      "why": "Freeing the bikes weakens the causeway but opens a way back to shore."
+    },
+    {
+      "idea": "Package Tour Wrangler: an itinerary machine herds riders into a fixed procession and replaces anyone who leaves with a wheel-shaped decoy.",
+      "source": "/services-for-cyclists",
+      "why": "Breaking formation creates a stealthy double, but the machine tries to reclaim it."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Paper Cartographers: a small group preserves a printed overview that cannot be silently rewritten by the swarm.",
+      "source": "/news/2026-09-16_the-new-eurovelo-overview-map-some-things-are-better-on-paper",
+      "why": "Their map offers a reliable broad route, though its continental scale leaves local hazards to discover."
+    },
+    {
+      "idea": "Home Testers: practical mechanics test gear under load and lend the crew a patched kit before a dangerous stage.",
+      "source": "/cycling-tips",
+      "why": "The crew can trial unusual equipment and learn its limits before committing."
+    },
+    {
+      "idea": "Local Coordinators: surviving local groups exchange firsthand route reports and repair short links the swarm has severed.",
+      "source": "/about-us",
+      "why": "Their distributed knowledge lets the crew reconnect a route one community at a time."
+    },
+    {
+      "idea": "The Welcome Network: independent shelter keepers quietly recognize cyclists by a shared repair ritual and hide them from false certifiers.",
+      "source": "/news/2026-02-25_cycling-friendly-labels-your-allies-for-a-smooth-cycling-trip",
+      "why": "A working pump and a safe bed become a secret network rather than a simple checkpoint."
+    },
+    {
+      "idea": "Woodland Camp Wardens: quiet scouts use lakes and forest camps to shelter travelers away from the main routes.",
+      "source": "/estonia",
+      "why": "They teach the crew to travel between refuges without leaving an obvious wheel trail."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Coherence Engine: the swarm has interpreted safe, direct, coherent and connected infrastructure as a command to merge every road and rider into one unbroken circuit.",
+      "source": "/support-us",
+      "why": "Its four systems reshape the arena; disabling each restores a different kind of choice to the network."
+    },
+    {
+      "idea": "The Coordination Parliament: a many-headed machine made from national, regional and local route coordinators endlessly negotiates control while its arms build competing roads.",
+      "source": "/about-us",
+      "why": "The crew can turn its overlapping jurisdictions against one another and open a passage through the debate."
+    },
+    {
+      "idea": "The Grand Certifier: a continent-spanning survey machine replaces lived routes with its own idea of a flawless itinerary and marks anything unpredictable for removal.",
+      "source": "/route-planner",
+      "why": "The fight spans several route segments, each with a different condition the crew can deliberately change."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A stalled Baltic Loop Warden has almost closed around a camp; one joint remains open, but its loose spring is holding up the only exit.",
+      "source": "/ev10",
+      "why": "The crew must choose how to prop up the gap before removing the spring."
+    },
+    {
+      "idea": "A group has packed for every possible daily stage and cannot lift its bikes; an Equipment Examiner is approaching.",
+      "source": "/cycling-tips",
+      "why": "Help repack, conceal the excess or use it to bait the examiner."
+    },
+    {
+      "idea": "A newly laid lane divides a repair party from its tools, and each attempted crossing makes the separator lay another strip.",
+      "source": "/netherlands",
+      "why": "The crew can create a crossing by manipulating the machine’s lane logic."
+    },
+    {
+      "idea": "Two river-following drone streams meet at a junction and keep exchanging cargo instead of attacking; a stranded boat is caught between them.",
+      "source": "/ev6",
+      "why": "The crew can exploit their synchronized handoff to recover the boat."
+    },
+    {
+      "idea": "Three scouts at a shared North Cape departure point are arguing over which route owns a dropped pannier.",
+      "source": "/norway",
+      "why": "A convincing route marker or a tug on the right tether can settle the dispute and retrieve the supplies."
+    },
+    {
+      "idea": "A lost bicycle reflection continues across the Po rice fields even after its owner has stopped.",
+      "source": "/italy",
+      "why": "Following it reveals a submerged repair cache, but each ripple risks erasing the trail."
+    },
+    {
+      "idea": "A ferryman has deposited a boat on dry ground and a bicycle at a landing across the water.",
+      "source": "/romania",
+      "why": "Swapping the cargo tags can persuade it to undo the mistake."
+    },
+    {
+      "idea": "A shelter is full of travelers held by a faulty friendly-service inspection, while the genuine keepers wait outside with a pump.",
+      "source": "/news/2026-02-25_cycling-friendly-labels-your-allies-for-a-smooth-cycling-trip",
+      "why": "The crew can satisfy or interrupt the inspection and reopen the shelter."
+    },
+    {
+      "idea": "A Rhine Fall Mill is lifting a crate of spare spokes upstream, away from a broken bicycle at the delta.",
+      "source": "/ev15",
+      "why": "The crew can ride the paddles to catch the crate or divert it back downstream."
+    },
+    {
+      "idea": "A Vista Turner has frozen a bend while its next rotation will expose a hot metal surface; a stranded cyclist needs time to cross.",
+      "source": "/iceland",
+      "why": "Timing and a temporary bridge solve the crossing in different ways."
+    },
+    {
+      "idea": "A pruner is closing in on a patch of living reeds where a small maintenance drone is hiding with a needed part.",
+      "source": "/ev19",
+      "why": "Divert the pruner without flattening the refuge."
+    },
+    {
+      "idea": "An embankment train has coupled itself to an unattended bicycle; its owner is trying to catch the last car.",
+      "source": "/poland",
+      "why": "The crew can help uncouple the bike or ride the train to its next stop."
+    },
+    {
+      "idea": "A canal hauler is slowly dragging a boat toward an Alpine incline, with a wheel repair kit visible inside.",
+      "source": "/ev5",
+      "why": "Stop or redirect the chain to retrieve the kit before it disappears over the rise."
+    },
+    {
+      "idea": "A Lost-and-Found Scout keeps rearranging trail markers around a crew that is trying to return to camp.",
+      "source": "/bosnia-and-herzegovina",
+      "why": "Watching the scout’s charging circuit reveals a fixed point for navigation."
+    },
+    {
+      "idea": "A folded paper overview shows two distant routes adjacent, and a Scale Mite is trying to make the terrain match.",
+      "source": "/news/2026-09-16_the-new-eurovelo-overview-map-some-things-are-better-on-paper",
+      "why": "Unfolding the map separates a useful shortcut from the hazards compressed into it."
+    },
+    {
+      "idea": "A route crew is trying to restore a signposted Rhine Valley path, but a machine keeps turning the signs to point around the Eschnerberg.",
+      "source": "/liechtenstein",
+      "why": "Reorienting the signs while the machine watches gives the crew a small moving puzzle."
+    }
+  ]
+}

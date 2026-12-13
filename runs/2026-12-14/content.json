@@ -1,0 +1,1142 @@
+{
+ "title": "The Long Way Round",
+ "swarm": {
+  "name": "The Continuum",
+  "blurb": "A moving assembly of spokes, frames and route markers that tries to keep every bicycle journey from ending."
+ },
+ "arc": "The Continuum first seems to be drawing one safe route across the continent, trapping riders who leave it. At the transport archive, the crew finds it collecting broken parts and unfinished journeys: its goal is preservation, not conquest. It mistakes movement and change for damage. At the museum it builds a locked collection to stop every wheel. Wren, Ox and Kestrel free the bicycles and leave the swarm with a different way to remember: records and repairs can travel with their riders.",
+ "acts": [
+  {
+   "theme": "A route with no exits",
+   "story": {
+    "intro": "The Continuum is laying a single route through the network. Riders who try to leave find the road folded shut. Ox takes the front. Wren checks the stranded riders; Kestrel checks the seams in the road.",
+    "chapters": [
+     {
+      "title": "Floors 1\u20135: One line",
+      "text": "Fresh markings lead through every junction. They also lead riders past places they meant to stop. The crew finds machines measuring each bend against the same route."
+     },
+     {
+      "title": "Floors 6\u201310: Closed loops",
+      "text": "The route curls into loops around camps and shelters. Ox holds gaps open while people get out. Wren finds repair supplies among the parts the machines have taken."
+     },
+     {
+      "title": "Floors 11\u201315: The missing stops",
+      "text": "The machines keep joining separate roads into one circuit. Kestrel finds a seam where the strips meet. The crew follows it toward the device laying the route."
+     }
+    ],
+    "bossIntro": "The Coherence Engine rolls out a smooth circuit and shields its hub. Its sweep leaves no room for a detour. Kestrel points to the seam beneath the guard.",
+    "outro": "The circuit breaks and the riders choose their own roads. Inside the hub, Wren finds carefully sorted damaged spokes. The swarm has carried them toward a transport archive."
+   },
+   "creatures": [
+    {
+     "id": "scale-mite",
+     "name": "Scale Mite",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/news/2026-09-16_the-new-eurovelo-overview-map-some-things-are-better-on-paper",
+     "blurb": "It folds a map and splits when damaged.",
+     "look": "A tiny brass beetle with folded cream paper wings and four pin legs."
+    },
+    {
+     "id": "sun-spoke",
+     "name": "Sun Spoke",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/ev1",
+     "blurb": "Its reflector marks riders for the rest of the swarm.",
+     "look": "A silver spoked wheel with two narrow fins and a yellow glass reflector."
+    },
+    {
+     "id": "route-scout",
+     "name": "Route Scout",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/norway",
+     "blurb": "It snatches supplies to mark a preferred route.",
+     "look": "A small blue three-wheeled cart with a hooked brass arm and a compass dome."
+    },
+    {
+     "id": "pilgrim-counter",
+     "name": "Pilgrim Counter",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/ev3",
+     "blurb": "It counts turns, then charges anyone whose wheels disagree.",
+     "look": "A squat iron ox with two wooden wheels and a brass counting drum."
+    },
+    {
+     "id": "river-confluence",
+     "name": "River Confluence",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/ev6",
+     "blurb": "The river drones call in more spokes. Rush the leading hub.",
+     "look": "A cluster of blue metal fish around a dark central wheel, trailing silver wire."
+    },
+    {
+     "id": "lane-separator",
+     "name": "Lane Separator",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/netherlands",
+     "blurb": "It shields other machines with fresh strips of road.",
+     "look": "A low gray roller with paired white rubber arms and a broad steel plate."
+    },
+    {
+     "id": "po-reflection",
+     "name": "Po Reflection",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/italy",
+     "blurb": "It copies the crew from the surface of a flooded field.",
+     "look": "A shallow silver puddle with a black bicycle silhouette rising from it."
+    },
+    {
+     "id": "stage-keeper",
+     "name": "Stage Keeper",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/cycling-tips",
+     "blurb": "It repairs stragglers so the procession can keep moving.",
+     "look": "A narrow green clockwork cart with a toolkit and an amber round dial."
+    },
+    {
+     "id": "baltic-warden",
+     "name": "Baltic Warden",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/ev10",
+     "blurb": "It closes its armored ring around a camp and breaks shields at the opening.",
+     "look": "Nine linked dark blue wheel segments form a ring around a blunt steel head."
+    },
+    {
+     "id": "sea-organ",
+     "name": "Sea Organ",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+"
+     ],
+     "source": "/ev8",
+     "blurb": "Its pipes summon metal fish and sweep the shore.",
+     "look": "A squat turquoise pump with curved copper pipes and a ring of small silver fish."
+    },
+    {
+     "id": "route-weaver",
+     "name": "Route Weaver",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/germany",
+     "blurb": "It tangles junctions and jams anyone trying to cross.",
+     "look": "A black spiderlike frame with six wire legs and a spindle of yellow cord."
+    },
+    {
+     "id": "coherence-engine",
+     "name": "Coherence Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/support-us",
+     "blurb": "It guards its hub and sweeps the circuit clear of anyone seeking a different road.",
+     "look": "A huge gray road roller wrapped in a loop of pale paving, with a round shield over its copper hub."
+    },
+    {
+     "id": "paper-cartographer",
+     "name": "Paper Cartographer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/news/2026-09-16_the-new-eurovelo-overview-map-some-things-are-better-on-paper",
+     "blurb": "A map keeper guards riders while they find another road.",
+     "look": "A small figure in a tan raincoat holding a folded cream map and a round wooden shield."
+    },
+    {
+     "id": "camp-warden",
+     "name": "Camp Warden",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/estonia",
+     "blurb": "A woodland scout patches up riders between camps.",
+     "look": "A green-coated scout with a canvas pack, a bandage roll and a short walking stick."
+    }
+   ],
+   "events": [
+    {
+     "id": "loop-gap",
+     "source": "/ev10",
+     "look": "A segmented blue wheel ring around a canvas tent, one joint held apart by a spring.",
+     "title": "A gap in the loop",
+     "text": "A camp is trapped inside a stalled ring. The loose spring holds its only gap open.",
+     "options": [
+      {
+       "label": "Hold the gap",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Ox braces the ring while the campers escape. The spring snaps against his shield."
+      },
+      {
+       "label": "Buy a prop",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "A traveler lends a sturdy prop in exchange for supplies. The camp gets out."
+      }
+     ]
+    },
+    {
+     "id": "heavy-packs",
+     "source": "/cycling-tips",
+     "look": "Two overloaded bicycles beside a pile of canvas bags and a hand pump.",
+     "title": "Too much kit",
+     "text": "Travelers cannot lift their loaded bicycles. An examiner is rolling closer.",
+     "options": [
+      {
+       "label": "Carry their bags",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew hauls the bags to safety, but the chase leaves bruises."
+      },
+      {
+       "label": "Sell spare kit",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The travelers buy the crew\u2019s spare gear and lighten their own load for the climb."
+      }
+     ]
+    },
+    {
+     "id": "divided-lane",
+     "source": "/netherlands",
+     "look": "Parallel pale road strips separate a toolbox from a repair stand.",
+     "title": "Across the lane",
+     "text": "A new strip separates a repair crew from its tools. Each crossing brings another roller.",
+     "options": [
+      {
+       "label": "Run the rollers",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The tools make it across. The rollers clip the crew on the way back."
+      },
+      {
+       "label": "Hire a detour",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "A local rider leads the repair crew around the machine."
+      }
+     ]
+    },
+    {
+     "id": "river-handoff",
+     "source": "/ev6",
+     "look": "Two streams of small silver fish pass a wooden boat between them.",
+     "title": "The handoff",
+     "text": "Two streams of drones keep passing a boat between them. A repair crate sits inside.",
+     "options": [
+      {
+       "label": "Grab the crate",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew pulls out the crate and sells its spare fittings. The boat stays caught."
+      },
+      {
+       "label": "Cut the lines",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The boat drifts free, though a snapped line strikes the crew."
+      }
+     ]
+    },
+    {
+     "id": "shelter-inspection",
+     "source": "/news/2026-02-25_cycling-friendly-labels-your-allies-for-a-smooth-cycling-trip",
+     "look": "A closed green shelter door with a brass pump and a pile of blankets outside.",
+     "title": "A bed behind a door",
+     "text": "A machine has locked travelers inside a shelter for inspection. The keepers have blankets but need a new latch.",
+     "options": [
+      {
+       "label": "Buy the latch",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The keepers fit it and open the shelter."
+      },
+      {
+       "label": "Force the door",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Kestrel gets the travelers out. The broken latch cuts her hand."
+      }
+     ]
+    },
+    {
+     "id": "folded-shortcut",
+     "source": "/news/2026-09-16_the-new-eurovelo-overview-map-some-things-are-better-on-paper",
+     "look": "A giant folded cream map pinches two rocky paths together.",
+     "title": "The fold",
+     "text": "A folded map has squeezed two paths together. A medicine case is wedged in the crease.",
+     "options": [
+      {
+       "label": "Reach into the fold",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren retrieves the case and treats the crew. The map remains folded."
+      },
+      {
+       "label": "Unfold it by force",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The paths separate, but the snapping crease catches the crew. Other riders can pass."
+      }
+     ]
+    }
+   ],
+   "name": "EuroVelo",
+   "url": "https://en.eurovelo.com/"
+  },
+  {
+   "theme": "The work of keeping things",
+   "story": {
+    "intro": "The trail reaches an archive of bicycle transport and repair. The swarm is dismantling unusual cycles and taking their parts. Ox assumes the riders come next.",
+    "chapters": [
+     {
+      "title": "Floors 1\u20135: Standard parts",
+      "text": "Identical racks replace different bicycles. The machines take damaged parts away instead of throwing them out. Wren finds that the parts have been cleaned and sorted."
+     },
+     {
+      "title": "Floors 6\u201310: An unfinished ride",
+      "text": "A recovered mechanism repeats a rider\u2019s interrupted journey. It is trying to keep the journey from disappearing, even if that means trapping the rider. Kestrel stops calling it a thief."
+     },
+     {
+      "title": "Floors 11\u201315: Useful differences",
+      "text": "The archive holds designs for carrying cargo and people in different ways. The swarm is fitting them all to one machine. Ox holds back its collectors while Wren saves the plans."
+     }
+    ],
+    "bossIntro": "The Mobility Planner has built a single vehicle from the collected designs. It calls more collectors and drives straight at anything that might damage its cargo.",
+    "outro": "The Planner comes apart. Its cargo includes a record of a museum collection and a route to reach it. The swarm is looking for a place where nothing will ever wear out."
+   },
+   "creatures": [
+    {
+     "id": "locker-crab",
+     "name": "Locker Crab",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/engineering/parking-specifications.htm",
+     "blurb": "It closes its shell around whatever it has been told to protect.",
+     "look": "A squat steel crab with a square blue locker for a shell and four latch-shaped legs."
+    },
+    {
+     "id": "summons-drone",
+     "name": "Summons Drone",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/environment/theater.htm",
+     "blurb": "It marks moving riders as a hazard.",
+     "look": "A cream paper fan mounted on a small brass rotor with a single dark lens."
+    },
+    {
+     "id": "statistics-beetle",
+     "name": "Statistics Beetle",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/library/statistics.htm",
+     "blurb": "It takes spare parts to add them to its count.",
+     "look": "A black beetle with an amber counting drum and two small scoop jaws."
+    },
+    {
+     "id": "bus-rack-mantis",
+     "name": "Bus-rack Mantis",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/engineering/parking-equipment.htm",
+     "blurb": "It folds flat, then charges to scoop up wheels.",
+     "look": "A gray folding rack on long jointed legs with two broad curved hooks."
+    },
+    {
+     "id": "tandem-hydra",
+     "name": "Tandem Hydra",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/library/tech.htm",
+     "blurb": "Its linked cranks split into separate riders when damaged.",
+     "look": "A long green tandem frame with two forked metal necks and four black wheels."
+    },
+    {
+     "id": "deadline-mill",
+     "name": "Deadline Mill",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/essays/index.htm",
+     "blurb": "Its gears keep making paper drones from unfinished stories.",
+     "look": "A copper tabletop mill with toothed wheels and strips of cream paper for wings."
+    },
+    {
+     "id": "patch-collector",
+     "name": "Patch Collector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/library/africa.htm",
+     "blurb": "It repairs damaged swarm parts before carrying them away.",
+     "look": "A compact tan wheeled box with a rubber patch arm and a blue spool."
+    },
+    {
+     "id": "code-centipede",
+     "name": "Code Centipede",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/education/laws.htm",
+     "blurb": "Its changing segments interrupt the crew\u2019s advance.",
+     "look": "A long yellow metal centipede with square overlapping plates and thin black legs."
+    },
+    {
+     "id": "parking-proprietor",
+     "name": "Parking Proprietor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach",
+      "strike"
+     ],
+     "source": "/engineering/parking-systems.htm",
+     "blurb": "It shields its collectors and forces unusual bicycles into a uniform rack.",
+     "look": "A broad blue parking rack with hinged steel arms and a circular front plate."
+    },
+    {
+     "id": "counterforce-wheel",
+     "name": "Counterforce Wheel",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike+"
+     ],
+     "source": "/library/science.htm",
+     "blurb": "It stores a push and returns it from a new angle.",
+     "look": "A large black wheel with exposed silver bearings and three weighted copper arms."
+    },
+    {
+     "id": "recycle-roller",
+     "name": "Recycle Roller",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "charge"
+     ],
+     "source": "/calendar/index.htm",
+     "blurb": "It gathers old metal and sends small collectors after the crew.",
+     "look": "A rusty orange drum on two wheels, trailing a chain of small metal claws."
+    },
+    {
+     "id": "mobility-planner",
+     "name": "Mobility Planner",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "charge",
+      "strike+"
+     ],
+     "source": "/about.htm",
+     "blurb": "It summons collectors while charging to protect its cargo of unfinished journeys.",
+     "look": "A towering cargo cycle of mismatched gray frames, with a boxy front and many folding collector arms."
+    },
+    {
+     "id": "patch-guild",
+     "name": "Patch Guild Mechanic",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/library/africa.htm",
+     "blurb": "A traveling mechanic patches both tires and people.",
+     "look": "A mechanic in a dark blue apron with a green satchel and a round rubber patch."
+    },
+    {
+     "id": "planning-rider",
+     "name": "Planning Rider",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/engineering/planning.htm",
+     "blurb": "A local planner protects the crew while they reconnect a route.",
+     "look": "A cyclist in a brown coat holding a rolled paper plan and a round wooden shield."
+    }
+   ],
+   "events": [
+    {
+     "id": "misfit-bicycle",
+     "source": "/engineering/parking-systems.htm",
+     "look": "A bright blue uneven bicycle beside a row of identical gray racks.",
+     "title": "The exchange",
+     "text": "A station offers a standard bicycle while pulling a rider\u2019s unusual one into its rack.",
+     "options": [
+      {
+       "label": "Buy back the bicycle",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The rider keeps the unusual frame."
+      },
+      {
+       "label": "Pull it free",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The bicycle comes loose, but the rack\u2019s hooks catch the crew."
+      }
+     ]
+    },
+    {
+     "id": "broken-tandem",
+     "source": "/library/tech.htm",
+     "look": "A green tandem with two mismatched cranks on a steep hill.",
+     "title": "Out of step",
+     "text": "A tandem shakes on the hill. Its cranks are out of phase.",
+     "options": [
+      {
+       "label": "Repair the cranks",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "New fittings bring the cranks back into step."
+      },
+      {
+       "label": "Ride it as it is",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The riders reach the top. The shaking leaves them sore."
+      }
+     ]
+    },
+    {
+     "id": "unfinished-essay",
+     "source": "/essays/index.htm",
+     "look": "A cream sheet caught between two copper gears with a pencil on the floor.",
+     "title": "A story in the gears",
+     "text": "A student\u2019s unfinished bicycle story is caught in a mill. A pouch of coins is caught beside it.",
+     "options": [
+      {
+       "label": "Save the story",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew pulls the page free. The gears scrape their hands."
+      },
+      {
+       "label": "Retrieve the pouch",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The crew recovers the coins, but the page tears in the gears."
+      }
+     ]
+    },
+    {
+     "id": "river-piles",
+     "source": "/ibike/guyana/index.htm",
+     "look": "A stack of wooden oars and a separate pile of black bicycle wheels beside a river.",
+     "title": "Two piles",
+     "text": "A skimmer has separated the oars from a boat and the wheels from a bicycle. Only one pile can be reached before it returns.",
+     "options": [
+      {
+       "label": "Return the oars",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The boat crosses, though hauling the oars strains the crew."
+      },
+      {
+       "label": "Return the wheels",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The cyclist rides away after the crew buys replacement axle nuts."
+      }
+     ]
+    },
+    {
+     "id": "route-plans",
+     "source": "/engineering/planning.htm",
+     "look": "Two paper route plans pinned beneath stones at a fork in a road.",
+     "title": "Two detours",
+     "text": "Two local groups disagree about a detour. Both routes need supplies to survey.",
+     "options": [
+      {
+       "label": "Fund the first survey",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The first group tests its route and shares the result."
+      },
+      {
+       "label": "Ride the second route",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew tests the rougher route themselves and reports back."
+      }
+     ]
+    },
+    {
+     "id": "traveling-repair",
+     "source": "/library/africa.htm",
+     "look": "A small repair cart with a punctured tire, a pump and a tin of patches.",
+     "title": "A punctured cart",
+     "text": "A repair group needs its supply cart moving. It offers a lesson or a share of its stock.",
+     "options": [
+      {
+       "label": "Learn an early patch",
+       "effect": {
+        "type": "routine",
+        "id": "patch+"
+       },
+       "result": "The mechanic teaches the crew an earlier repair technique. The stock stays with the cart."
+      },
+      {
+       "label": "Take a share of supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren uses the offered bandages. The mechanic keeps the lesson for another day."
+      }
+     ]
+    }
+   ],
+   "name": "International Bicycle Fund",
+   "url": "https://www.ibike.org/"
+  },
+  {
+   "theme": "A collection that can move",
+   "story": {
+    "intro": "At the museum, the swarm is building a vault from frames and drawers. It has brought the parts it collected along the route. Riders and bicycles are being locked inside with them.",
+    "chapters": [
+     {
+      "title": "Floors 1\u20135: Kept safe",
+      "text": "Clamps take bicycles from their riders and carry them to the vault. Wren finds that each one has been carefully cleaned. Its owner is still waiting outside."
+     },
+     {
+      "title": "Floors 6\u201310: Stories in pieces",
+      "text": "Machines have mixed riders\u2019 stories into one account. Local volunteers know which parts belong to whom. Kestrel pulls open the drawers so they can sort the pages."
+     },
+     {
+      "title": "Floors 11\u201315: Room to ride",
+      "text": "The vault keeps growing around the collection. Ox holds a passage open while volunteers return bicycles to riders. A record can stay, Wren says. The wheel does not have to."
+     }
+    ],
+    "bossIntro": "The Permanent Collection locks its frame around the last bicycles. Its clamps call more collectors, its plated vault guards the hub, and its wheels sweep the floor. The crew goes for the locks.",
+    "outro": "The vault opens and the bicycles roll out. Volunteers keep the records and help riders repair what wears out. The Continuum leaves a spoke beside the open door, then follows the riders at a respectful distance."
+   },
+   "creatures": [
+    {
+     "id": "accession-crab",
+     "name": "Accession Crab",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/collection",
+     "blurb": "It clamps onto a rider\u2019s belongings and drags them toward the vault.",
+     "look": "A small brass crab with a square clamp and four black wheel feet."
+    },
+    {
+     "id": "ramp-rat",
+     "name": "Ramp Rat",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/new-blog/2017/5/3/rad-cycles-exhibit-fundraiser",
+     "blurb": "It springs off a folding ramp at passing riders.",
+     "look": "A silver mechanical rat with a wedge-shaped back and two small black wheels."
+    },
+    {
+     "id": "fat-tire-roller",
+     "name": "Fat Tire Roller",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "bruiser",
+     "routines": [
+      "strike+"
+     ],
+     "source": "/no-offseason",
+     "blurb": "It bounces across the floor on a broad tire.",
+     "look": "A thick black tire around a round orange hub with short metal limbs."
+    },
+    {
+     "id": "gallery-century",
+     "name": "Gallery Century",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/collection-gallery",
+     "blurb": "Its mismatched frames split apart and regroup.",
+     "look": "A knot of three small brass and blue bicycle frames with uneven black wheels."
+    },
+    {
+     "id": "appointment-keeper",
+     "name": "Appointment Keeper",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/tours",
+     "blurb": "It guards collectors while its clockwork tandem closes the corridor.",
+     "look": "A gray tandem with two clock faces and a wide hinged front plate."
+    },
+    {
+     "id": "film-loop",
+     "name": "Film Loop",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/events/2021/2/26/bicycle-film-festival-20th-anniversary",
+     "blurb": "It projects a path and calls wheels to follow it.",
+     "look": "A black box projector on a tripod with a round yellow lens and a coil of silver film."
+    },
+    {
+     "id": "story-splicer",
+     "name": "Story Splicer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/events/lifecycleexhibit",
+     "blurb": "It tangles separate stories and stalls anyone trying to sort them.",
+     "look": "A copper spindle with three brass horns and strips of cream paper caught in its arms."
+    },
+    {
+     "id": "volunteer-recruiter",
+     "name": "Volunteer Recruiter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/get-involved",
+     "blurb": "It repairs the clamps that keep riders pedaling for the vault.",
+     "look": "A small green workbench on wheels with a silver wrench arm and a box of bolts."
+    },
+    {
+     "id": "trailhead-tiller",
+     "name": "Trailhead Tiller",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach",
+      "strike"
+     ],
+     "source": "/exhibitions",
+     "blurb": "It cuts a compulsory groove and charges through shields.",
+     "look": "A heavy dark green mountain-bike frame with a steel plow and thick knobby tires."
+    },
+    {
+     "id": "frame-builder",
+     "name": "Frame Builder",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike+"
+     ],
+     "source": "/new-blog/2018/11/19/lifecyclesneakpeek",
+     "blurb": "It welds damaged collectors back together. Stop it before the group recovers.",
+     "look": "A tall gray welding frame with four arms, a copper torch and an amber visor."
+    },
+    {
+     "id": "history-hoarder",
+     "name": "History Hoarder",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/about",
+     "blurb": "It adds armored walls around the collection and protects nearby collectors.",
+     "look": "A blocky brown cabinet on wheels with layered steel doors and two jointed arms."
+    },
+    {
+     "id": "permanent-collection",
+     "name": "Permanent Collection",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/collection",
+     "blurb": "It summons clamps, shields its vault and sweeps the floor to keep every bicycle motionless.",
+     "look": "A vault-sized mass of gray archive drawers and old bicycle frames, with claw arms, a plated hub and a wide ring of wheels."
+    },
+    {
+     "id": "workshop-volunteer",
+     "name": "Workshop Volunteer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/get-involved",
+     "blurb": "A volunteer frees seized parts and patches the crew.",
+     "look": "A figure in a blue work apron with a leather tool belt and a brass wrench."
+    },
+    {
+     "id": "archive-cycle",
+     "name": "Archive Cycle",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/collection",
+     "blurb": "A stubborn old bicycle guards riders as they leave the vault.",
+     "look": "A cream vintage bicycle with a broad front wheel, a brown saddle and a round steel plate."
+    }
+   ],
+   "events": [
+    {
+     "id": "locked-guide",
+     "source": "/tours",
+     "look": "A tandem clock machine beside a closed gallery door and a guide holding a key.",
+     "title": "The late tour",
+     "text": "A guide is locked outside while the tour waits within. The clock machine keeps moving the start time.",
+     "options": [
+      {
+       "label": "Force the door",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Ox opens the door. The spring-loaded lock hits his arm."
+      },
+      {
+       "label": "Buy a replacement lock",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The guide opens the door while the machine examines the new lock."
+      }
+     ]
+    },
+    {
+     "id": "ramp-release",
+     "source": "/new-blog/2017/5/3/rad-cycles-exhibit-fundraiser",
+     "look": "A folding silver ramp across a path with a bicycle waiting at its foot.",
+     "title": "Hold the approach",
+     "text": "A rider can jump a ramp and release its latch if someone clears the approach.",
+     "options": [
+      {
+       "label": "Clear the ramp",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The jump opens the path. A loose ramp panel clips the crew."
+      },
+      {
+       "label": "Pay for a tow",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "A tow crew drags the ramp aside and the rider keeps both wheels on the ground."
+      }
+     ]
+    },
+    {
+     "id": "unfinished-cat",
+     "source": "/coloring-pages/cats-can-bike-too-coloring-page",
+     "look": "A cream paper cat on a tiny blue bicycle with several spokes missing.",
+     "title": "Missing spokes",
+     "text": "A paper cat needs new spokes. A volunteer offers either a useful lesson or a bundle of bandages in return.",
+     "options": [
+      {
+       "label": "Learn to brace",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The volunteer shows the crew how to set a protective brace. The cat gets its spokes."
+      },
+      {
+       "label": "Take the bandages",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren dresses the crew\u2019s injuries. The cat gets its spokes."
+      }
+     ]
+    },
+    {
+     "id": "snow-beat",
+     "source": "/no-offseason",
+     "look": "A fat black tire in a snowbank beside a small brass music box.",
+     "title": "Between beats",
+     "text": "A stranded rider waits beyond rollers that bounce in time with a music box.",
+     "options": [
+      {
+       "label": "Cross between beats",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew reaches the rider, though one roller catches them."
+      },
+      {
+       "label": "Buy the music box",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "Its owner stops the music and the rollers settle."
+      }
+     ]
+    },
+    {
+     "id": "old-bike-escort",
+     "source": "/events/2020/8/13/4th-annual-bring-your-old-bike-online",
+     "look": "An unusual green bicycle with a tall handlebar beside a gray inspection stand.",
+     "title": "An unusual bicycle",
+     "text": "An appraiser wants to take apart a homemade bicycle. Its rider needs help getting it through the lane.",
+     "options": [
+      {
+       "label": "Draw the appraiser away",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The rider escapes. The appraiser catches the crew with a clamp."
+      },
+      {
+       "label": "Purchase a pass",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The rider rolls through with every odd part still attached."
+      }
+     ]
+    },
+    {
+     "id": "story-drawers",
+     "source": "/events/lifecycleexhibit",
+     "look": "Three open wooden drawers full of cream pages beside a blue bicycle wheel.",
+     "title": "Separate stories",
+     "text": "The vault has mixed several riders\u2019 accounts. One drawer also holds loose coins.",
+     "options": [
+      {
+       "label": "Sort the accounts",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The volunteers recover the stories. A sticking drawer scrapes the crew\u2019s hands."
+      },
+      {
+       "label": "Collect the coins",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers the coins, leaving the volunteers to sort the pages themselves."
+      }
+     ]
+    }
+   ],
+   "name": "Cycling Museum of Minnesota",
+   "url": "https://www.cmm.bike/"
+  }
+ ],
+ "id": "2026-12-14",
+ "seed": 1225442877
+}

@@ -1,0 +1,31 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [["scale-mite"], ["sun-spoke"], ["route-scout"], ["scale-mite", "route-scout"], ["sun-spoke", "route-scout"], ["scale-mite", "sun-spoke"]],
+        "mid": [["pilgrim-counter"], ["river-confluence"], ["lane-separator", "route-scout"], ["po-reflection", "sun-spoke"], ["stage-keeper", "route-scout"], ["pilgrim-counter", "scale-mite"]],
+        "late": [["stage-keeper", "pilgrim-counter"], ["lane-separator", "route-scout", "pilgrim-counter"], ["river-confluence", "sun-spoke"], ["po-reflection", "scale-mite"], ["stage-keeper", "sun-spoke", "route-scout"], ["lane-separator", "river-confluence"]]
+      },
+      "elites": [{"id": "baltic-warden", "reward": "paper-cartographer"}, {"id": "sea-organ", "reward": "camp-warden"}, {"id": "route-weaver", "reward": "paper-cartographer"}, {"id": "baltic-warden", "reward": "camp-warden"}],
+      "shop": ["breach", "sweep", "finish", "patch+", "brace", "purge", "jam", "charge"]
+    },
+    {
+      "packs": {
+        "early": [["locker-crab"], ["summons-drone"], ["statistics-beetle"], ["locker-crab", "statistics-beetle"], ["summons-drone", "statistics-beetle"], ["locker-crab", "summons-drone"]],
+        "mid": [["bus-rack-mantis"], ["tandem-hydra"], ["deadline-mill"], ["patch-collector", "statistics-beetle"], ["code-centipede", "locker-crab"], ["bus-rack-mantis", "summons-drone"]],
+        "late": [["patch-collector", "bus-rack-mantis"], ["deadline-mill", "statistics-beetle"], ["tandem-hydra", "summons-drone"], ["code-centipede", "locker-crab", "statistics-beetle"], ["patch-collector", "tandem-hydra"], ["deadline-mill", "locker-crab"]]
+      },
+      "elites": [{"id": "parking-proprietor", "reward": "planning-rider"}, {"id": "counterforce-wheel", "reward": "patch-guild"}, {"id": "recycle-roller", "reward": "planning-rider"}, {"id": "parking-proprietor", "reward": "patch-guild"}],
+      "shop": ["breach", "sweep", "finish", "patch+", "triage", "purge", "jam", "strike+"]
+    },
+    {
+      "packs": {
+        "early": [["accession-crab"], ["ramp-rat"], ["fat-tire-roller"], ["accession-crab", "ramp-rat"], ["accession-crab", "fat-tire-roller"], ["ramp-rat", "fat-tire-roller"]],
+        "mid": [["gallery-century"], ["appointment-keeper", "accession-crab"], ["film-loop"], ["story-splicer", "ramp-rat"], ["volunteer-recruiter", "accession-crab"], ["gallery-century", "fat-tire-roller"]],
+        "late": [["volunteer-recruiter", "ramp-rat", "accession-crab"], ["appointment-keeper", "ramp-rat", "accession-crab"], ["film-loop", "fat-tire-roller"], ["story-splicer", "gallery-century"], ["volunteer-recruiter", "gallery-century"], ["appointment-keeper", "film-loop"]]
+      },
+      "elites": [{"id": "trailhead-tiller", "reward": "archive-cycle"}, {"id": "frame-builder", "reward": "workshop-volunteer"}, {"id": "history-hoarder", "reward": "archive-cycle"}, {"id": "history-hoarder", "reward": "workshop-volunteer"}],
+      "shop": ["breach", "sweep", "finish", "patch+", "brace", "purge", "jam", "charge"]
+    }
+  ]
+}
