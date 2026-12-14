@@ -1,0 +1,45 @@
+{
+  "thread": "Follow a symbol from the shapes and creatures on a shield to the emblems of towns and institutions, then watch it take flight on a flag. The swarm can become a striped field, a crowned animal, a seal, or a banner carrying a place’s identity.",
+  "candidates": [
+    {
+      "name": "The Heraldry Society",
+      "url": "https://www.theheraldrysociety.com/",
+      "why": "Articles and image collections explore shields, crests, heraldic beasts, colors, and the visual grammar that assembles them."
+    },
+    {
+      "name": "Society for Creative Anachronism College of Arms",
+      "url": "https://heraldry.sca.org/",
+      "why": "Guides and armory articles show how devices, badges, divisions, and charges fit together, with examples drawn from historical heraldry."
+    },
+    {
+      "name": "FlagDB",
+      "url": "https://www.flagdb.com/",
+      "why": "Hundreds of flags and articles reveal striking patterns and emblems, from birds and suns to stripes, crosses, and unusual flag shapes."
+    },
+    {
+      "name": "Heraldry Society of Scotland",
+      "url": "https://heraldry-scotland.co.uk/",
+      "why": "Illustrated articles, galleries, and rolls of arms bring Scottish heraldic animals, civic shields, crests, and flying banners into view."
+    },
+    {
+      "name": "Heraldry Society of New Zealand",
+      "url": "https://heraldry.nz/",
+      "why": "National, civic, and educational arms show heraldic forms adapted to local plants, animals, and landscapes."
+    },
+    {
+      "name": "Croatian History Museum",
+      "url": "https://www.hismus.hr/en/",
+      "why": "Its heraldry and seal collection holds coats of arms, seal stamps, and emblems associated with towns, guilds, and institutions."
+    },
+    {
+      "name": "North American Vexillological Association",
+      "url": "https://www.nava.org/content.aspx",
+      "why": "Flag design studies, resources, and histories explore how colors, symbols, and patterns turn into recognizable banners."
+    },
+    {
+      "name": "Governor General of Canada",
+      "url": "https://www.gg.ca/",
+      "why": "The public register of arms, flags, and badges describes and illustrates emblems with inventive animals, plants, tools, and patterns."
+    }
+  ]
+}

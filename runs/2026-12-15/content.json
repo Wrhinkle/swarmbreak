@@ -1,0 +1,1144 @@
+{
+ "title": "The Shape of a Place",
+ "swarm": {
+  "name": "The Keepers",
+  "blurb": "A swarm of copying machines that gathers symbols, records and pieces of places. It repairs what it can find, even when its repairs do harm."
+ },
+ "arc": "The Keepers strip names and shapes from shields, suggesting a campaign to collect identities. In the flag collection, the crew discovers that the swarm is using variations to mend a damaged master pattern, which turns out to be a map of a district. The swarm was made to preserve a record of an earlier district lost to damage, but it cannot reconcile later changes. It tears apart the living district to rebuild the old one. Wren, Ox and Kestrel stop the Grand Roll and preserve the records so the people who live there can decide what to rebuild.",
+ "acts": [
+  {
+   "theme": "Names and shields",
+   "story": {
+    "intro": "A shield has been stripped of its markings. The swarm carries the pieces away in neat bundles. Wren treats the owner while Ox checks the road. Kestrel follows the scrape marks.",
+    "chapters": [
+     {
+      "title": "A missing name",
+      "text": "The swarm takes names as well as shapes. Its couriers return any shield they cannot match to a name. Ox holds a gate while Wren helps its owner gather the pieces."
+     },
+     {
+      "title": "The same verdict",
+      "text": "Machines compare shields and reject differences they cannot file. Kestrel finds a seam in a comparison plate. Behind it, a line of copied shields points toward a single destination."
+     },
+     {
+      "title": "A crowded archive",
+      "text": "The swarm has been sorting its haul into records, not melting it down. Some records are damaged, and the machines keep rebuilding them from the nearest match. Wren suspects the mistakes are getting copied too."
+     }
+    ],
+    "bossIntro": "The Archive of Decisions rolls forward on stacked shields. It shields itself with old rulings and calls more copies from its shelves. Kestrel finds the join between its filing plates.",
+    "outro": "The archive breaks open. Inside is a route marked on strips of cloth. The swarm has carried its copied records onward. Ox folds a strip into his pack."
+   },
+   "creatures": [
+    {
+     "id": "packet-mite",
+     "name": "Packet Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/Submissions_checklist.htm",
+     "blurb": "Steals loose pieces from a packet before the crew can sort it.",
+     "look": "A cluster of brass beetles with paper-white shell plates and tiny gripping legs."
+    },
+    {
+     "id": "return-courier",
+     "name": "Return Courier",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/loar/",
+     "blurb": "Rushes a target with a bundle of rejected shields.",
+     "look": "A narrow tin runner with long legs, a square satchel and a round wooden shield."
+    },
+    {
+     "id": "errata-moth",
+     "name": "Errata Moth",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/jobs.html",
+     "blurb": "Spoils a target\u2019s markings before it attacks.",
+     "look": "A grey metal moth with torn cream wings and a pointed ink-black snout."
+    },
+    {
+     "id": "boing-snail",
+     "name": "Boing Snail",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/armory/boing.html",
+     "blurb": "Tucks into its shell before bouncing a shield back at its owner.",
+     "look": "A silver mechanical snail with a coiled shell and a spring beneath its broad foot."
+    },
+    {
+     "id": "conflict-examiner",
+     "name": "Conflict Examiner",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/sena.html",
+     "blurb": "Copies a tactic while comparing anything in reach.",
+     "look": "A squat bronze frame with three glass eyes and two overlapping shield-shaped arms."
+    },
+    {
+     "id": "precedent-leech",
+     "name": "Precedent Leech",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/precedents.html",
+     "blurb": "Tangling strips of old rulings slow the crew at regular intervals.",
+     "look": "A segmented black metal leech trailing long curled strips of cream paper."
+    },
+    {
+     "id": "pigment-mill",
+     "name": "Pigment Mill",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/kwhss/2020/",
+     "blurb": "Grinds pigment into new swarm bodies. Stop it before the floor fills.",
+     "look": "A wheeled ochre mill with a funnel, grinding teeth and a cloud of blue grains."
+    },
+    {
+     "id": "petition-collector",
+     "name": "Petition Collector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/FAQs/forms-group-petitions.html",
+     "blurb": "Breaks into grasping hands when damaged.",
+     "look": "A tall jointed brass frame covered in small detachable hands and blank paper strips."
+    },
+    {
+     "id": "permission-binder",
+     "name": "Permission Binder",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/FAQs.html",
+     "blurb": "Wraps damaged allies in stolen cloth.",
+     "look": "A wide blue canvas cloak stretched over a bronze frame, with many stitched shield shapes."
+    },
+    {
+     "id": "purple-reviser",
+     "name": "Purple Reviser",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/paperwork/scanningtips.html",
+     "blurb": "Makes corrupted copies from a scanning frame.",
+     "look": "A violet box on spindly legs, with a flat glass eye and rolls of purple cloth.",
+     "key": "green"
+    },
+    {
+     "id": "name-loom",
+     "name": "Name Loom",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/kwhss/2024/",
+     "blurb": "Knots names into chains and disrupts the crew.",
+     "look": "A wooden loom with brass jaws, dangling cream threads and a long chain of blank tags."
+    },
+    {
+     "id": "archive-decisions",
+     "name": "Archive of Decisions",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/library.html",
+     "blurb": "Its guarded shelves release copies of damaged records. Break through before they crowd the fight.",
+     "look": "A towering stack of blue and cream shields on iron legs, with a revolving brass shelf at its center."
+    },
+    {
+     "id": "listening-herald",
+     "name": "Listening Herald",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/heraldic_consultation.html",
+     "blurb": "Listens first and keeps injured travelers moving.",
+     "look": "A small figure in a green hood and tan coat carrying a satchel and a folded blank shield."
+    },
+    {
+     "id": "sign-herald",
+     "name": "Sign Herald",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/signheraldry.html",
+     "blurb": "Signals a safe route and covers anyone who falls behind.",
+     "look": "A figure in a dark blue coat with pale gloves, a round shield and a compact lantern."
+    }
+   ],
+   "events": [
+    {
+     "id": "shield-and-name",
+     "source": "/armory/boing.html",
+     "look": "A silver snail beside a blank shield at a narrow gate.",
+     "title": "A shield without a name",
+     "text": "A shield keeps bouncing off the gate. Its owner needs help before the patrol returns.",
+     "options": [
+      {
+       "label": "Carry it through the long way",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The shield gets through. The detour leaves bruises."
+      },
+      {
+       "label": "Buy a gate tool",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The owner gets through with the tool. The crew pays for it."
+      }
+     ]
+    },
+    {
+     "id": "scanner-colors",
+     "source": "/paperwork/scanningtips.html",
+     "look": "A purple scanner and trays of blue and yellow cloth.",
+     "title": "The wrong purple",
+     "text": "A scanner has turned a workshop\u2019s colors purple. The repair kit and its spare parts are both useful.",
+     "options": [
+      {
+       "label": "Repair the scanner",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The workshop shares a way to clear corruption."
+      },
+      {
+       "label": "Sell the spare parts",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The scanner stays purple. The parts fetch a fair price."
+      }
+     ]
+    },
+    {
+     "id": "split-petition",
+     "source": "/FAQs/forms-group-petitions.html",
+     "look": "Two torn sheets under a brass hand at a crowded table.",
+     "title": "A split petition",
+     "text": "A guardian grips half a petition. The other half is caught beneath its base.",
+     "options": [
+      {
+       "label": "Pull the sheet free",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The petition is whole. The guardian catches a wrist."
+      },
+      {
+       "label": "Trade for the sheet",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The guardian releases it for a handful of coins."
+      }
+     ]
+    },
+    {
+     "id": "quiet-camp",
+     "source": "/voice.html",
+     "look": "A brass horn beside a dark camp and a covered lantern.",
+     "title": "The interrupted cry",
+     "text": "A herald must warn the camp. A loud call will bring a patrol; a quiet route takes supplies.",
+     "options": [
+      {
+       "label": "Run the quiet route",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The camp hears the warning by lantern. The crew spends its oil money."
+      },
+      {
+       "label": "Call from the gate",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The warning carries. The patrol arrives before the crew escapes."
+      }
+     ]
+    },
+    {
+     "id": "second-hearing",
+     "source": "/appeal.html",
+     "look": "An open wooden box with two blank shields and a wax seal.",
+     "title": "A second hearing",
+     "text": "A keeper offers either a lesson in defense or a payment for carrying evidence to safety.",
+     "options": [
+      {
+       "label": "Learn the defense",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The keeper shows the crew how to set a guard."
+      },
+      {
+       "label": "Carry the evidence",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The evidence reaches safety. The keeper pays the crew."
+      }
+     ]
+    },
+    {
+     "id": "packet-choice",
+     "source": "/Submissions_checklist.htm",
+     "look": "A stack of cream folders beside a small iron cash box.",
+     "title": "The missing packet",
+     "text": "A packet holds medical supplies and a purse. There is time to recover only one before the conveyor starts.",
+     "options": [
+      {
+       "label": "Take the supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren uses the supplies on the crew."
+      },
+      {
+       "label": "Take the purse",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew recovers the purse. The supplies disappear into the machine."
+      }
+     ]
+    }
+   ],
+   "name": "Society for Creative Anachronism College of Arms",
+   "url": "https://heraldry.sca.org/"
+  },
+  {
+   "theme": "Flags and variations",
+   "story": {
+    "intro": "The cloth route leads to a field of flags. The swarm is measuring each one and hauling away the versions that do not match its pattern. Kestrel assumes it is making a single banner.",
+    "chapters": [
+     {
+      "title": "Near matches",
+      "text": "The machines sort flags by shade, ratio and shape. Ox finds two almost identical pieces in separate bins. Both have been mended with the same thread."
+     },
+     {
+      "title": "The turn",
+      "text": "A keeper shows Wren the swarm\u2019s damaged master pattern. The machines are collecting variations to repair it, not to replace every flag with their own. Their rough methods are still ruining the collection."
+     },
+     {
+      "title": "A pattern with gaps",
+      "text": "The master pattern has holes where several versions overlap. Kestrel pulls a strip from a loom and finds a drawing of a district beneath it. The swarm is trying to reconstruct a place."
+     }
+    ],
+    "bossIntro": "The Revision Loom draws its threads tight. It makes copies whenever a gap opens and sweeps the crew away from its frame. Wren sees the district drawing woven through every layer.",
+    "outro": "The loom stops. Its incomplete map points to a district of records, workshops and streets. The swarm flies ahead with the remaining pieces. The crew follows."
+   },
+   "creatures": [
+    {
+     "id": "border-mite",
+     "name": "Border Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/vexillology-terms",
+     "blurb": "Splits into smaller pieces when its border is broken.",
+     "look": "Small brass mites joined by narrow white strips, with square blue backs."
+    },
+    {
+     "id": "sun-drone",
+     "name": "Sun Drone",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/bangladesh",
+     "blurb": "Darts from an off-center position.",
+     "look": "A flying dark green disc with one off-center orange circle and short silver wings."
+    },
+    {
+     "id": "ring-scavenger",
+     "name": "Ring Scavenger",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/anguilla",
+     "blurb": "Snatches supplies while its partners circle.",
+     "look": "Three small orange mechanical swimmers with curved backs and round silver eyes."
+    },
+    {
+     "id": "indigo-adjudicator",
+     "name": "Indigo Adjudicator",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/similar-flags",
+     "blurb": "Marks a target as the wrong shade before attacking.",
+     "look": "A blue scanning frame on thin legs with a circular glass eye and a pale measuring arm."
+    },
+    {
+     "id": "ratio-press",
+     "name": "Ratio Press",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/belgium",
+     "blurb": "Sets a rigid frame around itself before pressing forward.",
+     "look": "Two rectangular brass frames on wheels, one tall and one wide, with a padded central jaw."
+    },
+    {
+     "id": "ornament-loom",
+     "name": "Ornament Loom",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/belarus",
+     "blurb": "Weaves small drones from its repeating band.",
+     "look": "A squat cream loom on six black legs trailing a narrow red geometric ribbon."
+    },
+    {
+     "id": "constellation-trawler",
+     "name": "Constellation Trawler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/alaska",
+     "blurb": "Drags its star chain across groups.",
+     "look": "A navy crawler pulling seven gold star-shaped weights on a long chain."
+    },
+    {
+     "id": "two-headed-spotter",
+     "name": "Two-Headed Spotter",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/albania",
+     "blurb": "Watches both approaches and copies a move.",
+     "look": "A black mechanical bird with two long necks, spread angular wings and small gold feet."
+    },
+    {
+     "id": "redesign-engine",
+     "name": "Redesign Engine",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/articles/peru-flag-four-designs-1820-1825-flamingo-legend",
+     "blurb": "Splits its rotating patterns and sweeps the field.",
+     "look": "A wheeled frame of alternating white and red triangular panels around a bronze hub."
+    },
+    {
+     "id": "color-census",
+     "name": "Color Census",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/stats",
+     "blurb": "Repaints damaged machines and corrupts the crew.",
+     "look": "A tall grey sorting machine with blue and yellow bins, articulated brushes and a round glass gauge."
+    },
+    {
+     "id": "dragon-sorter",
+     "name": "Dragon Sorter",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach",
+      "strike"
+     ],
+     "source": "/bhutan",
+     "blurb": "Shields allies and breaks through the crew\u2019s guard.",
+     "look": "A white segmented dragon with orange horns, four clawed feet and a belt of bright glass beads."
+    },
+    {
+     "id": "revision-loom",
+     "name": "Revision Loom",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/tools/timeline",
+     "blurb": "It fills gaps with copies and sweeps the whole crew as its cloth tightens.",
+     "look": "A huge upright wooden loom on six iron legs, woven with blue, cream and gold strips around a broken circular frame."
+    },
+    {
+     "id": "comparison-scout",
+     "name": "Comparison Scout",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/tools/compare",
+     "blurb": "Spots small differences and interrupts a machine\u2019s work.",
+     "look": "A small scout in a tan coat with paired round lenses and a blue shoulder bag."
+    },
+    {
+     "id": "flag-restorer",
+     "name": "Flag Restorer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/argentina",
+     "blurb": "Mends both versions instead of choosing one.",
+     "look": "A figure in a pale blue apron carrying a needle, a rolled cream cloth and a compact tool case."
+    }
+   ],
+   "events": [
+    {
+     "id": "two-crates",
+     "source": "/similar-flags",
+     "look": "Two blue crates beneath a lamp and a round scanner.",
+     "title": "Two blue crates",
+     "text": "One crate holds medicine. The other holds saleable tools. The scanner will let one through.",
+     "options": [
+      {
+       "label": "Take medicine",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren opens the medicine crate."
+      },
+      {
+       "label": "Take tools",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The tools sell quickly. The medicine stays behind."
+      }
+     ]
+    },
+    {
+     "id": "off-center-sun",
+     "source": "/bangladesh",
+     "look": "A green test sail with an orange disc and a wooden workbench.",
+     "title": "The shifting disc",
+     "text": "A sailmaker needs a hand setting a disc off center. The crew can help or take a paying delivery.",
+     "options": [
+      {
+       "label": "Help the sailmaker",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The sailmaker teaches a useful way to shield an ally."
+      },
+      {
+       "label": "Take the delivery",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The delivery pays. The sailmaker continues alone."
+      }
+     ]
+    },
+    {
+     "id": "star-map",
+     "source": "/alaska",
+     "look": "Seven small gold lights around an empty socket in a blue panel.",
+     "title": "The missing beacon",
+     "text": "A star map lacks its large guiding light. A replacement costs money; climbing for the old one risks a fall.",
+     "options": [
+      {
+       "label": "Buy a replacement",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The map lights up and the route is clear."
+      },
+      {
+       "label": "Climb for the beacon",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The beacon is recovered. The climb leaves the crew sore."
+      }
+     ]
+    },
+    {
+     "id": "ornament-knot",
+     "source": "/belarus",
+     "look": "A red and cream woven band wrapped around a trapped tool case.",
+     "title": "A tight knot",
+     "text": "A courier is caught in a woven band. The crew can cut through it or buy a release tool.",
+     "options": [
+      {
+       "label": "Cut the band",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The courier is free. A sharp edge catches the crew."
+      },
+      {
+       "label": "Buy the tool",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The band comes loose without a struggle."
+      }
+     ]
+    },
+    {
+     "id": "two-suns",
+     "source": "/argentina",
+     "look": "Two pale blue cloths, one with a gold disc, on a wooden table.",
+     "title": "Two versions",
+     "text": "A restorer has two valid versions of a design. She offers either a lesson or payment for packing them.",
+     "options": [
+      {
+       "label": "Learn the repair",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "The restorer shows Wren a quick repair stitch."
+      },
+      {
+       "label": "Pack the cloths",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "Both versions are packed. The restorer pays for the work."
+      }
+     ]
+    },
+    {
+     "id": "ratio-gauges",
+     "source": "/belgium",
+     "look": "Two brass rectangular gauges with a pile of metal scraps between them.",
+     "title": "Two frames",
+     "text": "A workshop is stuck between two incompatible gauges. An adapter needs either bought parts or a risky salvage climb.",
+     "options": [
+      {
+       "label": "Buy the parts",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The adapter fits both frames."
+      },
+      {
+       "label": "Salvage the parts",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The adapter works. The salvage climb hurts."
+      }
+     ]
+    }
+   ],
+   "name": "FlagDB",
+   "url": "https://www.flagdb.com/"
+  },
+  {
+   "theme": "A place to return to",
+   "story": {
+    "intro": "The swarm reaches a district of streets, workshops and records. Its machines stamp doors and lift pieces of buildings into a growing roll. Ox keeps a path open for the people leaving.",
+    "chapters": [
+     {
+      "title": "Claimed streets",
+      "text": "A boundary machine has marked shared tools as its own. Wren helps neighbors recover what they can carry. The swarm keeps adding outlines of the district to its roll."
+     },
+     {
+      "title": "Conflicting copies",
+      "text": "Old records show the district changed many times. Kestrel compares two copies and finds neither matches the swarm\u2019s reconstruction. The machines keep revising their model to force a match."
+     },
+     {
+      "title": "What was lost",
+      "text": "The oldest surviving plans show an earlier district lost to damage. The swarm was built to preserve a record of it. It cannot accept that the place changed, so it is taking the present district apart to rebuild the old one."
+     }
+    ],
+    "bossIntro": "The Grand Roll unfolds across the street. It sends out copies, sweeps the street and strikes through the crew\u2019s defenses. Ox braces the escape route. Kestrel goes for the seam while Wren keeps them moving.",
+    "outro": "The roll comes apart. Wren saves the surviving plans, including the newer ones. The people of the district can repair their streets without surrendering them to the past. Ox returns a borrowed shield. Kestrel leaves the broken frame where it fell."
+   },
+   "creatures": [
+    {
+     "id": "identity-moth",
+     "name": "Identity Moth",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/modernuse.html",
+     "blurb": "Copies a tactic along with the colors it sees.",
+     "look": "A grey moth with broad blue and cream wings and small mirrored eyes."
+    },
+    {
+     "id": "april-collector",
+     "name": "April Collector",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/society-membership.html",
+     "blurb": "Takes a fee whenever it can reach the crew.",
+     "look": "A small brass clock on thin legs with a circular calendar wheel and an open coin box."
+    },
+    {
+     "id": "oared-galley",
+     "name": "Oared Galley",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/westhigh2.html",
+     "blurb": "Sweeps the crew with its paired oars.",
+     "look": "A low black metal boat with four silver oars and a folded cream sail."
+    },
+    {
+     "id": "matriculator",
+     "name": "Matriculator",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/acquiring-arms.html",
+     "blurb": "Marks the crew with conflicting identities.",
+     "look": "A bronze figure with a square stamp arm, a round shield and a stack of blank tags."
+    },
+    {
+     "id": "facsimilist",
+     "name": "Facsimilist",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/bibliography.html",
+     "blurb": "Peels copies from its manuscript frame.",
+     "look": "A wooden walking frame with a cream sheet stretched over it and several small brass hands."
+    },
+    {
+     "id": "boundary-engine",
+     "name": "Boundary Engine",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/civic.html",
+     "blurb": "Guards its stamped territory and breaks opposing shields.",
+     "look": "A broad iron roller with a blue housing, a square stamp and heavy yellow wheels."
+    },
+    {
+     "id": "bookplate-binder",
+     "name": "Bookplate Binder",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/bookpldesign.html",
+     "blurb": "Reels loose equipment toward its marching shelf.",
+     "look": "A dark wooden shelf on four brass legs trailing fine gold cords and blank cream labels."
+    },
+    {
+     "id": "truce-jouster",
+     "name": "Truce Jouster",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "finish"
+     ],
+     "source": "/joust.html",
+     "blurb": "Makes a long pass and finishes a weakened target.",
+     "look": "A jointed steel rider on a wheeled wooden horse, carrying a long blue lance."
+    },
+    {
+     "id": "three-piles",
+     "name": "Three Piles",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/office-holders.html",
+     "blurb": "Separates into wedges and sweeps around the crew.",
+     "look": "Three interlocking violet metal wedges with gold edges and small jointed legs.",
+     "key": "green"
+    },
+    {
+     "id": "melee-marshal",
+     "name": "Melee Marshal",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "strike"
+     ],
+     "source": "/tourna.html",
+     "blurb": "Recruits more machines and shields its damaged allies.",
+     "look": "A broad bronze figure with a blue tabard, a round horn and a rack of small shield drones."
+    },
+    {
+     "id": "systematist",
+     "name": "Systematist",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "jam",
+      "strike"
+     ],
+     "source": "/nisbets.html",
+     "blurb": "Repairs the formation and interrupts the crew as its jaws turn.",
+     "look": "A tall iron cabinet with three rotating circular jaws, blue glass lenses and copper arms."
+    },
+    {
+     "id": "grand-roll",
+     "name": "Grand Roll",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "breach",
+      "sweep+"
+     ],
+     "source": "/mitchell-rolls.html",
+     "blurb": "Its copies crowd the street while its teeth break shields and sweep the crew.",
+     "look": "A massive crawling roll of cream shields and dark iron plates, with a blue central drum and many jointed legs."
+    },
+    {
+     "id": "shield-tutor",
+     "name": "Shield Tutor",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/beginners.html",
+     "blurb": "Points out patterns and covers a wounded ally.",
+     "look": "A small wooden teaching frame on brass legs holding a plain blue and cream shield."
+    },
+    {
+     "id": "copy-conservator",
+     "name": "Copy Conservator",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/bibliography.html",
+     "blurb": "Keeps damaged copies and people in one piece.",
+     "look": "A figure in a grey work coat carrying two rolled cream sheets, a needle case and a small lamp."
+    }
+   ],
+   "events": [
+    {
+     "id": "contradictory-patents",
+     "source": "/ancient.html",
+     "look": "Two wax seals on cream sheets beside a brass press.",
+     "title": "Two patents",
+     "text": "A traveler is pursued whenever a press changes its mind. The crew can break the press or buy the traveler a safe passage.",
+     "options": [
+      {
+       "label": "Break the press",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The traveler escapes. A spring catches the crew."
+      },
+      {
+       "label": "Buy safe passage",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The traveler leaves with a guide."
+      }
+     ]
+    },
+    {
+     "id": "stowed-galley",
+     "source": "/westhigh2.html",
+     "look": "A black metal boat with folded silver oars over a wooden chest.",
+     "title": "Under the galley",
+     "text": "A cache lies under a silent galley. The crew can pull it free or rest in the shelter beside it.",
+     "options": [
+      {
+       "label": "Pull the chest free",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The chest contains coins. The galley rows away."
+      },
+      {
+       "label": "Take shelter",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew rests while the galley remains still."
+      }
+     ]
+    },
+    {
+     "id": "facsimile-routes",
+     "source": "/bibliography.html",
+     "look": "Two cream maps on a table beside a worn stone floor.",
+     "title": "Two routes",
+     "text": "Two copies show different routes. One crosses a dangerous stair; the other passes a toll gate.",
+     "options": [
+      {
+       "label": "Take the stair",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The worn stair leads through, at a cost in bruises."
+      },
+      {
+       "label": "Pay the toll",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The toll gate opens."
+      }
+     ]
+    },
+    {
+     "id": "pump-boundary",
+     "source": "/civic.html",
+     "look": "A blue iron pump with a brass stamp attached to its handle.",
+     "title": "The shared pump",
+     "text": "A boundary stamp has locked a shared pump. Neighbors offer a lesson or a small purse if the crew frees it.",
+     "options": [
+      {
+       "label": "Learn from the neighbors",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "The neighbors show how to force a locked guard."
+      },
+      {
+       "label": "Accept the purse",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The pump is free and the neighbors pay the crew."
+      }
+     ]
+    },
+    {
+     "id": "missing-shield",
+     "source": "/marys.html",
+     "look": "A long chain of small shields with one empty link.",
+     "title": "One short",
+     "text": "A roll of shields is missing one piece. An improvised replacement costs supplies; retrieving the original is dangerous.",
+     "options": [
+      {
+       "label": "Make a replacement",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The roll accepts the substitute and moves on."
+      },
+      {
+       "label": "Retrieve the original",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The original fits. Its sharp edge cuts the crew."
+      }
+     ]
+    },
+    {
+     "id": "monument-hollow",
+     "source": "/monument.html",
+     "look": "An empty stone plinth with a sheltered hollow and a brass mechanism.",
+     "title": "The empty plinth",
+     "text": "A walking monument left a hollow behind. The mechanism is valuable, but the hollow is a good place to rest.",
+     "options": [
+      {
+       "label": "Salvage the mechanism",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The crew sells the mechanism."
+      },
+      {
+       "label": "Rest in the hollow",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "The crew rests while the mechanism ticks."
+      }
+     ]
+    }
+   ],
+   "name": "Heraldry Society of Scotland",
+   "url": "https://heraldry-scotland.co.uk/"
+  }
+ ],
+ "id": "2026-12-15",
+ "seed": 1978048789
+}

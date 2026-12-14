@@ -1,0 +1,246 @@
+{
+  "reading": "The SCA College of Arms supports historical recreation through heraldry: researching and registering personal and group names, devices and badges, and helping heralds serve at courts, tournaments and events. It cares about historically grounded names and armory, distinguishing registrations, careful documentation, consistent decisions, accessibility, education and a community spread across kingdoms. Its vocabulary joins blazon, charges, tinctures, bynames, precedence, heralds and scribes to submissions, commentary, returns, appeals, precedents and Letters of Acceptances and Returns (LoARs). What makes it distinctive is that creative identity passes through a living, collaborative bureaucracy: consulting heralds, kingdom colleges, specialist officers, old decisions, scholarly articles and symposia all help turn a person's idea into a documented registration. The crawl spans multilingual naming traditions, visual and spoken heraldry, sign heraldry, scribal craft and the practical machinery of keeping those traditions usable.",
+  "enemies": [
+    {
+      "idea": "The Default Arranger: A swarm of articulated charges snaps every loose object into its prescribed orientation and formation; disrupting its pattern makes the pieces fight each other.",
+      "source": "/coagloss.html",
+      "why": "The battlefield keeps rearranging itself according to heraldic defaults."
+    },
+    {
+      "idea": "The Reserved Charge Hound: This metal beast sniffs out anyone carrying a restricted motif and clamps the motif onto its own armored body, gaining a new attack for each one.",
+      "source": "/coagloss.html",
+      "why": "Players must choose whether to hide, surrender or reclaim useful symbols."
+    },
+    {
+      "idea": "The Conflict Examiner: A many-eyed machine compares every shield it sees, declaring a conflict whenever two things share a color or shape, then tries to erase the later arrival.",
+      "source": "/sena.html",
+      "why": "Its overzealous comparison can be misdirected with deliberately similar decoys."
+    },
+    {
+      "idea": "The Insta-Boing Snail: A silver mechanical snail bounces unnamed armor back at its wearer; giving the armor a name briefly makes the creature hesitate.",
+      "source": "/armory/boing.html",
+      "why": "A simple registration dependency becomes a physical puzzle."
+    },
+    {
+      "idea": "The Return Courier: A swift letter-bearing automaton stamps living things RETURNED and sends them sliding back along the route they came.",
+      "source": "/loar/",
+      "why": "Its attack turns retreat routes into a resource or a hazard."
+    },
+    {
+      "idea": "The Precedent Leech: It attaches old rulings to new situations until the target cannot move without obeying contradictory instructions; removing the oldest precedent changes its behavior.",
+      "source": "/precedents.html",
+      "why": "The crew can untangle a stack of rules in different orders."
+    },
+    {
+      "idea": "The Errata Moth: This machine eats a detail from a name or design and replaces it with a plausible correction, causing friendly defenses to mistake their owners for strangers.",
+      "source": "/jobs.html",
+      "why": "Small changes create identity puzzles instead of simple damage."
+    },
+    {
+      "idea": "The Redraw Engine: A jointed draftsman repeatedly redraws opponents as heraldic silhouettes, flattening depth until they are trapped in two dimensions.",
+      "source": "/jobs.html",
+      "why": "Breaking its line of sight lets a flattened ally peel free."
+    },
+    {
+      "idea": "The Purple Reviser: A scanning machine drains every color toward purple, then sends its monochrome copies to hunt the originals.",
+      "source": "/paperwork/scanningtips.html",
+      "why": "Color becomes both an environmental threat and a way to identify copies."
+    },
+    {
+      "idea": "The Packet Mite: Tiny collectors steal one supporting document from each submission packet and grow into a larger machine whenever incomplete packets pile up.",
+      "source": "/Submissions_checklist.htm",
+      "why": "Recovering missing pieces prevents a swarm from assembling a stronger foe."
+    },
+    {
+      "idea": "The Permission Binder: A mechanical blanket unfurls over nearby people and treats their silence as permission to claim their designs, stitching stolen charges into its lining.",
+      "source": "/FAQs.html",
+      "why": "Rescuing the stolen designs unravels its armor."
+    },
+    {
+      "idea": "The Holding Name: A faceless construct offers a temporary name to anyone in danger, then insists they cannot leave until they answer to it.",
+      "source": "/FAQs/forms-name-individual.html",
+      "why": "Accepting help buys time but creates a negotiable complication."
+    },
+    {
+      "idea": "The Petition Collector: A machine demands more and more signatures for a branch, turning each collected signature into another grasping metal hand.",
+      "source": "/FAQs/forms-group-petitions.html",
+      "why": "The crew can free hands and weaken it without destroying the petition."
+    },
+    {
+      "idea": "The Camp-Cry Echo: A stolen announcement repeats through a flock of brass throats, drawing patrols toward anyone who answers aloud.",
+      "source": "/voice.html",
+      "why": "Sound and silence become tactical choices."
+    },
+    {
+      "idea": "The False Commentator: A swarm critic covers a proposed design in confident but incompatible commentary, conjuring a different hazard from each objection.",
+      "source": "/loicommenting.html",
+      "why": "Identifying the useful objection collapses the distractions."
+    },
+    {
+      "idea": "The Locative Tracker: A machine made from occupational and place-based bynames assigns a new location or trade to each traveler and pursues them when they stray from it.",
+      "source": "/kwhss/2023/",
+      "why": "Players can exploit a wrong assignment or change their apparent occupation."
+    },
+    {
+      "idea": "The Pigment Mill: A scribal engine grinds inks and pigments into a drifting cloud that paints whatever it touches with moving heraldic creatures.",
+      "source": "/kwhss/2020/",
+      "why": "The enemies emerge from the colors on the scene and can be washed away."
+    },
+    {
+      "idea": "The Outdated Form Bailiff: It forces every traveler through a template shaped for a different era; anyone who does not fit is folded into a compact rectangle.",
+      "source": "/FAQs/forms-outdated.html",
+      "why": "Rotating or changing the template offers a route past brute force."
+    },
+    {
+      "idea": "The Ten-Step Host: An event-planning automaton constructs nine preparations around intruders and will not allow them to leave until it invents a tenth.",
+      "source": "/kwhss/bid-steps.html",
+      "why": "The crew can improvise a plausible final step to escape its loop."
+    },
+    {
+      "idea": "The Misanswer: An echoing oracle dispenses confident wrong answers and manifests the consequences when anyone acts on them.",
+      "source": "/wrong.html",
+      "why": "Doubt and cross-checking become an active defense."
+    },
+    {
+      "idea": "The Precedence Ladder: A ceremonial machine ranks everyone in sight and physically raises or lowers the floor under them, separating the crew by invented precedence.",
+      "source": "/protocol.html",
+      "why": "Its shifting tiers make a fight into a moving climbing problem."
+    },
+    {
+      "idea": "The Timely Reminder: A flock of notification machines pursues a recipient with the same decision, escalating its volume and numbers every time the message goes unanswered.",
+      "source": "/oscar_notifications/",
+      "why": "One accurate delivery can stop a rapidly multiplying pursuit."
+    },
+    {
+      "idea": "The Name Pattern Loom: It stitches given names and patronymic elements into endlessly extending chains that bind anyone who answers to a link.",
+      "source": "/kwhss/2024/",
+      "why": "The crew can sever or redirect a chain by identifying its repeated construction."
+    },
+    {
+      "idea": "The Protected-Item Warden: A handbook automaton expands its definition of protected items until it locks away the tools needed to reach its vault.",
+      "source": "/admin.html",
+      "why": "Its own hoarding creates the route to disarm it."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Listening Herald: A surviving consultant asks what a traveler cares most about, then finds a documented route through a swarm checkpoint that preserves it.",
+      "source": "/heraldic_consultation.html",
+      "why": "The ally solves problems by listening and tailoring a plan."
+    },
+    {
+      "idea": "The Sign Herald: A resourceful herald communicates through signed warnings and coordinates a quiet evacuation past the camp-cry machines.",
+      "source": "/signheraldry.html",
+      "why": "A practical silent route makes communication a strength."
+    },
+    {
+      "idea": "The Appeal Keeper: A patient keeper helps recover evidence for a returned design and opens a second hearing where a swarm verdict can be challenged.",
+      "source": "/appeal.html",
+      "why": "A setback becomes a mission with a real route to reversal."
+    },
+    {
+      "idea": "The Traveling Symposium: A small circle of heralds and scribes shares research and teaches crews to recognize swarm tricks in exchange for rescued knowledge.",
+      "source": "/kwhss/",
+      "why": "Its members turn recovered information into useful skills."
+    },
+    {
+      "idea": "The Armorial Researcher: An archivist compares a captured design with the Ordinary and Armorial to identify the swarm unit that made it.",
+      "source": "/library.html",
+      "why": "Research gives the crew actionable intelligence."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Sovereign of Endless Returns: A vast machine wearing a crown of rejected names and moving shields demands that the entire world be evaluated. Its name and armory engines must be interrupted together, or each rebuilds the other.",
+      "source": "/sena.html",
+      "why": "The whole registration system becomes a coordinated multi-part encounter."
+    },
+    {
+      "idea": "The College Unbound: A mobile assembly of kingdom heralds, archivists, commentators and redraw engines processes every person as a submission. The crew can persuade or liberate its specialist stations to strip away its powers before confronting its central verdict.",
+      "source": "/college.html",
+      "why": "The site’s collaborative structure becomes a boss with several routes to dismantle it."
+    },
+    {
+      "idea": "The Archive of All Decisions: A towering armorial creature builds itself from acceptances, returns and precedents, changing shape with each ruling it recites. Contradictory evidence forces it to pause and reconsider.",
+      "source": "/library.html",
+      "why": "Research and timing matter as much as combat."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A shield without a name: A stranded animated shield keeps bouncing off a gate because its name is missing. Help its owner present a name alongside it before the snail patrol returns.",
+      "source": "/armory/boing.html",
+      "why": "A small rescue turns a registration dependency into a scene."
+    },
+    {
+      "idea": "The wrong purple: A workshop’s colorful devices have all come out purple after passing through a corrupted scanner. Restore the colors while the copies patrol outside.",
+      "source": "/paperwork/scanningtips.html",
+      "why": "A visible mistake leads to a repair and a stealth opportunity."
+    },
+    {
+      "idea": "A split petition: A branch’s petition has been torn in two; its mechanical guardian recognizes neither half. Reunite the description and signatures while rival collectors close in.",
+      "source": "/FAQs/forms-group-petitions.html",
+      "why": "The crew handles a concrete object under pressure."
+    },
+    {
+      "idea": "The interrupted camp cry: A herald needs to announce a safe route, but a hostile echo will summon a patrol. Devise a way to reach the camp quietly.",
+      "source": "/voice.html",
+      "why": "A public announcement becomes a communication challenge."
+    },
+    {
+      "idea": "A second hearing: Someone whose device was returned has new evidence but cannot reach the appeal keeper. Escort the evidence through a corridor of self-repeating verdicts.",
+      "source": "/appeal.html",
+      "why": "A return starts a hopeful follow-up rather than ending the story."
+    },
+    {
+      "idea": "The borrowed motif: A guardian has confiscated a restricted charge from a traveler and attached it to the wrong shield. Work out which design it came from before the guardian marches away.",
+      "source": "/coagloss.html",
+      "why": "A moving identification puzzle rewards observation."
+    },
+    {
+      "idea": "A symposium in hiding: Scholars are trying to hold a tiny interkingdom gathering while a host machine keeps moving the venue. Find a stable meeting place and get everyone there.",
+      "source": "/kwhss/about.html",
+      "why": "Community-building becomes a lively escort problem."
+    },
+    {
+      "idea": "The contradictory commentators: Two mechanical commentators give incompatible objections to a submission while a newcomer waits. Find a useful piece of evidence that cuts through the argument.",
+      "source": "/commenting.html",
+      "why": "The crew participates in collaborative research under swarm pressure."
+    },
+    {
+      "idea": "Lost in the monthly packet: A vital piece of documentation has slipped into a pile of other submissions. Find the matching design before packet mites carry the pile away.",
+      "source": "/Submissions_checklist.htm",
+      "why": "A crowded archive becomes a timed matching game."
+    },
+    {
+      "idea": "The title exchange: A translation machine assigns travelers titles from different language groups, and the doors respond to the wrong addresses. Find the right sequence to let everyone through.",
+      "source": "/titles.html",
+      "why": "Language and ceremony produce a solvable spatial puzzle."
+    },
+    {
+      "idea": "A legacy record wakes: An old decision has been detached from its date and is being applied everywhere. Return it to the correct place in the archive before its rule spreads.",
+      "source": "/loar/",
+      "why": "The date of a decision matters in a physical chase."
+    },
+    {
+      "idea": "The unfinished consultation: A consultant has listened to a traveler but the swarm has stolen the notes before the documentation can be checked. Reconstruct what matters from the traveler’s own account.",
+      "source": "/heraldic_consultation.html",
+      "why": "Listening to a person matters more than retrieving paperwork."
+    },
+    {
+      "idea": "The silent evacuation: A sign herald is guiding people past sound-sensitive patrols, but one route is blocked. Clear a passage and relay the warning without attracting the machines.",
+      "source": "/signheraldry.html",
+      "why": "Different communication methods make the rescue playable."
+    },
+    {
+      "idea": "The ten-step trap: A meeting site is surrounded by preparations for a symposium that no one intended to host. Complete or creatively redirect the final preparation to open a passage.",
+      "source": "/kwhss/bid-steps.html",
+      "why": "A procedural loop invites improvisation."
+    },
+    {
+      "idea": "A heraldic will goes astray: A transfer machine has mistaken an old heraldic will for permission to seize a living group’s badge. Retrieve the document and return the badge to its proper keeper.",
+      "source": "/FAQs.html",
+      "why": "A specific administrative misunderstanding creates a clear recovery mission."
+    }
+  ]
+}

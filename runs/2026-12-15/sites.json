@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "heraldry.sca.org",
+   "name": "Society for Creative Anachronism College of Arms",
+   "url": "https://heraldry.sca.org/",
+   "file": "runs/2026-12-15/sites/heraldry.sca.org.json"
+  },
+  {
+   "host": "www.flagdb.com",
+   "name": "FlagDB",
+   "url": "https://www.flagdb.com/",
+   "file": "runs/2026-12-15/sites/www.flagdb.com.json"
+  },
+  {
+   "host": "heraldry-scotland.co.uk",
+   "name": "Heraldry Society of Scotland",
+   "url": "https://heraldry-scotland.co.uk/",
+   "file": "runs/2026-12-15/sites/heraldry-scotland.co.uk.json"
+  }
+ ]
+}

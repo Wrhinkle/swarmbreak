@@ -1,0 +1,231 @@
+{
+  "reading": "FlagDB is a flag database and popular history reference covering countries, cities, territories, movements, organizations and historical symbols. It cares about the exact construction of flags, their colors and meanings, competing origin stories, legal status, changes over time and the differences between similar designs. Its vocabulary includes hoist and fly, field, canton, charge, ensign, saltire, fimbriation, proportions and adoption. What makes it distinctive is the collision of precise visual classification with messy history: a shade distinguishes near twins, an off-center disc appears centered in motion, official and everyday versions differ, and an appealing legend can outlive its evidence. Its comparisons, timelines, quizzes and statistics turn those details into ways to explore a collection wider than nation-states.",
+  "enemies": [
+    {
+      "idea": "Indigo adjudicator scans every blue object and arrests anything whose shade falls between the Romania and Chad standards.",
+      "source": "/similar-flags",
+      "why": "A near-impossible color distinction becomes a stealth puzzle with changing light."
+    },
+    {
+      "idea": "Fimbriation mite grows narrow contrasting borders around doors, tools and people until nothing fits through anything else.",
+      "source": "/vexillology-terms",
+      "why": "A small design detail turns familiar spaces into progressively tighter obstacles."
+    },
+    {
+      "idea": "Ratio press measures travelers against two incompatible official proportions and stretches its corridors to make them comply.",
+      "source": "/belgium",
+      "why": "Two competing specifications become a shifting geometry hazard."
+    },
+    {
+      "idea": "Hoist-biased sun drone deliberately flies off center; when its fabric wings billow it appears centered, hiding its actual attack line.",
+      "source": "/bangladesh",
+      "why": "The optical correction makes its apparent position a useful deception."
+    },
+    {
+      "idea": "Serrated-edge cutter turns every boundary into five interlocking triangular teeth that close like a zipper.",
+      "source": "/bahrain",
+      "why": "The edge itself moves, letting a crew escape by interrupting its sequence."
+    },
+    {
+      "idea": "Constellation trawler drags seven articulated stars into a dipper and uses the eighth as a fixed navigation beacon for hunting.",
+      "source": "/alaska",
+      "why": "Displace the guiding star and the whole formation loses its bearings."
+    },
+    {
+      "idea": "Ornament loom crawls along a wall weaving a red geometric band that binds whatever crosses its repeating pattern.",
+      "source": "/belarus",
+      "why": "Players can read and break a repeat to make a safe gap."
+    },
+    {
+      "idea": "Dolphin-ring scavengers swim through the air in a circle, passing stolen gear around faster than any one unit can be caught.",
+      "source": "/anguilla",
+      "why": "The circular formation offers a coordinated chase and a chance to break the relay."
+    },
+    {
+      "idea": "Trident-head burrower has no shaft; its three prongs emerge separately and rejoin beneath a target.",
+      "source": "/barbados",
+      "why": "The broken implement produces an attack players can anticipate from three points."
+    },
+    {
+      "idea": "The two-headed eagle spotter watches opposite approaches at once, but its heads disagree about which direction is forward.",
+      "source": "/albania",
+      "why": "Coordinated distractions can turn its vigilance into confusion."
+    },
+    {
+      "idea": "Quartermaster of two halves stitches mismatched sections into one merchant ensign and forces passing vehicles to obey conflicting rules on each side.",
+      "source": "/austria-hungary",
+      "why": "A split design becomes a moving border with exploitable contradictions."
+    },
+    {
+      "idea": "The unending redesign engine rotates a diagonal, horizontal bands and vertical bands through four mechanical configurations, each changing its defenses.",
+      "source": "/articles/peru-flag-four-designs-1820-1825-flamingo-legend",
+      "why": "The sequence of actual designs gives the fight readable phases."
+    },
+    {
+      "idea": "Rice-sheaf collector insists on ten stalks even as an eleventh bundle arrives, cutting anything extra down to restore its count.",
+      "source": "/asean",
+      "why": "A mismatch between membership and emblem becomes a count-based distraction."
+    },
+    {
+      "idea": "Half-gear harvester rolls on a cogwheel while a machete arm trims any obstacle into teeth for its next wheel.",
+      "source": "/angola",
+      "why": "Its industrial and agricultural tools let the battlefield feed its movement."
+    },
+    {
+      "idea": "Three-cross surveyor stamps a repeating row of white crosses onto surfaces and treats every marked intersection as its own territory.",
+      "source": "/amsterdam",
+      "why": "The crew can redirect its patrol by changing the pattern."
+    },
+    {
+      "idea": "The thirteen-ray shutter sweeps alternating red and gold blades over the ground around a central metal star.",
+      "source": "/arizona",
+      "why": "A countable rotation creates safe beats and dangerous gaps."
+    },
+    {
+      "idea": "Blue-and-white atlas machine cuts a continent-shaped patch out of every map it finds and carries the detached shapes away.",
+      "source": "/antarctica",
+      "why": "Recovering the cutouts can restore routes through the area."
+    },
+    {
+      "idea": "The color census sorts objects into bins by hue, repainting rare colors to increase the common ones.",
+      "source": "/stats",
+      "why": "Rare-colored equipment becomes bait and repainting changes what the machine pursues."
+    },
+    {
+      "idea": "Twin bear automata share one silhouette but patrol separate halves of a room, handing targets across their dividing line.",
+      "source": "/berlin",
+      "why": "A two-part encounter rewards crossing the boundary at the right moment."
+    },
+    {
+      "idea": "Chevron plow wedges its pointed front into groups and splits them toward opposite walls.",
+      "source": "/design-patterns",
+      "why": "Its easily read geometry makes positioning more important than armor."
+    },
+    {
+      "idea": "Star-ring sentry rotates thirteen independent points around a blue center, closing the gaps when it detects movement.",
+      "source": "/betsy-ross-flag",
+      "why": "The rotating ring creates a timing challenge without relying on the disputed origin story."
+    },
+    {
+      "idea": "A dragon-shaped jewel sorter hoards bright objects, locking each one inside a separate claw until the claws are opened in sequence.",
+      "source": "/bhutan",
+      "why": "Its treasure can be used as lure, cover or a way to disable individual grips."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A skeptical records keeper tags attractive origin stories as unconfirmed and leads crews to the surviving evidence before a rumor machine can overwrite it.",
+      "source": "/articles/peru-flag-four-designs-1820-1825-flamingo-legend",
+      "why": "The distinction between legend and record becomes a practical defense."
+    },
+    {
+      "idea": "A field vexillologist marks hoist, fly and reverse on salvaged cloth, revealing which way the swarm has secretly flipped a route.",
+      "source": "/vexillology-terms",
+      "why": "Specialist vocabulary becomes a tool for navigation."
+    },
+    {
+      "idea": "A pair of comparison scouts can spot tiny differences between near-identical machines and identify the harmless unit in a hostile formation.",
+      "source": "/tools/compare",
+      "why": "Careful observation gives the crew a noncombat advantage."
+    },
+    {
+      "idea": "A restoration crew keeps both official versions of a sun-bearing design intact, supplying interchangeable decoys when the swarm expects only one.",
+      "source": "/argentina",
+      "why": "Variants become resources instead of errors to erase."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Classifier is a walking sorting foundry that compresses every banner, place and movement into a single color and layout; its bins jam when the crew feeds it overlapping categories and near-identical designs.",
+      "source": "/glossary",
+      "why": "The whole database becomes a battle over categories, with multiple ways to overload its certainty."
+    },
+    {
+      "idea": "The Revision Loom advances through adoption dates while weaving old and new designs together, treating every later change as permission to erase the earlier one. Saved fragments let the crew pull its chronological threads out of order.",
+      "source": "/tools/timeline",
+      "why": "The site’s long history becomes a multi-stage fight about preserving change rather than picking one permanent version."
+    },
+    {
+      "idea": "The Perfect Standard enforces one fixed ratio, shade and arrangement across the entire collection, rebuilding itself from whatever it successfully standardizes. Contradictory specifications and legitimate variants interrupt its repair cycle.",
+      "source": "/belgium",
+      "why": "Precision becomes an escalating adversary whose weakness is the site’s real complexity."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A salvager offers a supposedly ancient flamingo sketch as a route map; a second fragment dates the bird story later, and the crew must decide which trail to follow.",
+      "source": "/articles/peru-flag-four-designs-1820-1825-flamingo-legend",
+      "why": "A mystery has a material clue and rewards checking the story."
+    },
+    {
+      "idea": "Two identical-looking supply crates are guarded by a shade scanner; one blue is slightly darker, and the ambient light keeps changing.",
+      "source": "/similar-flags",
+      "why": "A mundane retrieval becomes an observation puzzle."
+    },
+    {
+      "idea": "A repair station keeps centering a red disc, causing its billowing test sail to look wrong; a craftsperson needs help setting it off center.",
+      "source": "/bangladesh",
+      "why": "An optical detail becomes a tactile fix."
+    },
+    {
+      "idea": "A corridor’s yellow cross is almost hidden by a red cross growing over it; clearing the narrow border reveals a route beneath.",
+      "source": "/aland-islands",
+      "why": "Layered colors make a concealed path legible."
+    },
+    {
+      "idea": "A moving star map has lost its larger guiding point, leaving seven smaller lights circling without direction. Find the missing beacon before the patrol returns.",
+      "source": "/alaska",
+      "why": "The crew can restore navigation under time pressure."
+    },
+    {
+      "idea": "A loose ornamental band catches tools in repeating knots. A trapped courier points out one mismatch in the pattern that can be pulled safely.",
+      "source": "/belarus",
+      "why": "Pattern recognition rescues someone without a fight."
+    },
+    {
+      "idea": "A machine insists a cloth must be both square and rectangular and keeps folding its own cargo. A crew can redirect its hands by presenting a different frame.",
+      "source": "/alabama",
+      "why": "An underspecified shape becomes a comic mechanical stalemate."
+    },
+    {
+      "idea": "Three orange mechanical swimmers pass a key in a circle above a flooded passage; stop one relay or persuade them to trade for a bright substitute.",
+      "source": "/anguilla",
+      "why": "The encounter supports timing or improvisation."
+    },
+    {
+      "idea": "A collector displays two versions of a sun-centered design and asks which is genuine. Both are official; accepting both unlocks the cache.",
+      "source": "/argentina",
+      "why": "The solution rewards resisting a false either-or choice."
+    },
+    {
+      "idea": "A tally machine has room for ten bundles but receives eleven; the extra bundle is blocking an emergency exit.",
+      "source": "/asean",
+      "why": "A counting discrepancy creates a small physical problem."
+    },
+    {
+      "idea": "A length of cloth turns over on a gust, exposing its reverse; a scavenger has marked the wrong side as the safe route through a rotating gate.",
+      "source": "/vexillology-terms",
+      "why": "Obverse and reverse change the interpretation of a spatial clue."
+    },
+    {
+      "idea": "A workshop is trapped between two ratio gauges that each reject the other’s frame. The crew can build an adapter from scrap without destroying either gauge.",
+      "source": "/belgium",
+      "why": "Conflicting proportions become a cooperative construction challenge."
+    },
+    {
+      "idea": "An incomplete green wreath rolls downhill around a blue cargo drum, collecting loose metal until it blocks the road.",
+      "source": "/belize",
+      "why": "The central wreath becomes a recoverable rolling hazard."
+    },
+    {
+      "idea": "A diagonal dragon-shaped weather vane points away from its pivot, but a magnetic swarm keeps rotating its jeweled claws; reset them to read the wind.",
+      "source": "/bhutan",
+      "why": "A decorative detail provides a hands-on navigation task."
+    },
+    {
+      "idea": "A pile of discarded design entries contains a half-finished sun, sea and soil motif that a stranded maker wants to finish before the loom consumes it.",
+      "source": "/antigua-and-barbuda",
+      "why": "A design competition inspires a quiet creative task amid the chaos."
+    }
+  ]
+}
