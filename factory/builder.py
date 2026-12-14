@@ -6,14 +6,14 @@ Anything else is saved on the issue's branch and the pass fails, for the foreman
 Usage: python3 factory/builder.py <issue> [--dry-run]
 Prints the PR number on the last line when it opens one. Only issues filed by the repo owner qualify for now.
 """
-import hashlib, json, re, subprocess, sys, urllib.request
+import errno, hashlib, json, re, subprocess, sys, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'factory'))
 from pr_team import QODO, HostVerificationError, PROTECTED, REPO, bot, hold, sh, verified  # noqa: E402
-from manager import effective  # noqa: E402
+from manager import capacity_detail, effective  # noqa: E402
 
 OWNER, SITE = 'Wrhinkle', 'https://swarmbreak-game.web.app'
 LOCKED = (*PROTECTED, '.gitignore', 'vite.config')
@@ -26,6 +26,21 @@ CRITERIA_MAX = 30000
 PR_BODY_MAX = 65536
 INVESTIGATION_TIMEOUT = 60
 TEXT_KEYS = {'name', 'blurb', 'title', 'theme', 'intro', 'outro', 'bossIntro', 'text', 'label', 'result'}
+
+
+def add_worktree(tree, *args):
+    """Report capacity failures without removing or retrying a partial checkout."""
+    try:
+        return sh('git', 'worktree', 'add', *args)
+    except (SystemExit, OSError) as error:
+        if not (isinstance(error, OSError) and error.errno == errno.ENOSPC or
+                'no space left on device' in str(error).lower()):
+            raise
+        sys.exit(f'{error}\nWorktree creation stopped: failing filesystem unknown; '
+                 f'checkout candidate: {capacity_detail(tree.parent)}; '
+                 f'repository candidate: {capacity_detail(ROOT)}. '
+                 f'No work was reclaimed. Inspect {tree} and Git worktree metadata for an incomplete '
+                 'checkout, preserve any work, and restore capacity before a host-directed retry.')
 
 
 def protected_runs(manifest):
@@ -299,7 +314,7 @@ def main():
         # Dry runs get a throwaway detached copy, so their edits never reach the real branch or worktree.
         if tree.exists():
             sh('git', 'worktree', 'remove', '--force', tree)
-        sh('git', 'worktree', 'add', '-q', '--detach', tree, branch if saved else 'origin/main')
+        add_worktree(tree, '-q', '--detach', tree, branch if saved else 'origin/main')
     elif tree.exists():
         current = sh('git', 'symbolic-ref', '-q', '--short', 'HEAD', cwd=tree, check=False)
         common = sh('git', 'rev-parse', '--path-format=absolute', '--git-common-dir', cwd=tree, check=False)
@@ -307,9 +322,9 @@ def main():
         if not saved or current.returncode or current.stdout.strip() != branch or common.returncode or common.stdout.strip() != root_common.stdout.strip():
             sys.exit(f'{tree} is not the worktree for {branch}; leaving it untouched.')
     elif saved:
-        sh('git', 'worktree', 'add', '-q', tree, branch)
+        add_worktree(tree, '-q', tree, branch)
     else:
-        sh('git', 'worktree', 'add', '-q', '-B', branch, tree, 'origin/main')
+        add_worktree(tree, '-q', '-B', branch, tree, 'origin/main')
     conflicts = []
     if saved and sh('git', 'merge', '-q', '--no-edit', 'origin/main', cwd=tree, check=False).returncode:
         conflicts = sh('git', 'diff', '--name-only', '--diff-filter=U', cwd=tree).stdout.split()
