@@ -1,0 +1,31 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [["kingpost-clamp"], ["rod-tensioner"], ["roof-scout"], ["kingpost-clamp", "roof-scout"], ["rod-tensioner", "roof-scout"], ["kingpost-clamp", "rod-tensioner"]],
+        "mid": [["loop-runner"], ["census-abacus"], ["double-howe", "roof-scout"], ["facade-weaver", "kingpost-clamp"], ["county-collector"], ["loop-runner", "rod-tensioner"]],
+        "late": [["double-howe", "roof-scout", "loop-runner"], ["census-abacus", "kingpost-clamp"], ["county-collector", "rod-tensioner"], ["facade-weaver", "loop-runner"], ["double-howe", "census-abacus"], ["county-collector", "roof-scout"]]
+      },
+      "elites": [{"id": "detour-engine", "reward": "vote-keeper"}, {"id": "truss-sorter", "reward": "timber-rebuilder"}, {"id": "relocator", "reward": "vote-keeper"}, {"id": "relocator", "reward": "timber-rebuilder"}],
+      "shop": ["breach", "sweep", "jam", "purge", "patch+", "cover", "finish", "strike+"]
+    },
+    {
+      "packs": {
+        "early": [["arch-prowler"], ["girder-fisher"], ["ramp-loop"], ["arch-prowler", "girder-fisher"], ["ramp-loop", "girder-fisher"], ["arch-prowler", "ramp-loop"]],
+        "mid": [["lock-bailiff", "girder-fisher"], ["scrap-appraiser"], ["branch-hauler"], ["spandrel-nest"], ["tunnel-timetaker", "arch-prowler"], ["scrap-appraiser", "ramp-loop"]],
+        "late": [["lock-bailiff", "branch-hauler"], ["spandrel-nest", "girder-fisher"], ["tunnel-timetaker", "branch-hauler"], ["scrap-appraiser", "arch-prowler", "ramp-loop"], ["spandrel-nest", "lock-bailiff"], ["branch-hauler", "girder-fisher"]]
+      },
+      "elites": [{"id": "pratt-lastmaker", "reward": "trailkeeper"}, {"id": "wicket-raker", "reward": "lock-tender"}, {"id": "lock-supervisor", "reward": "trailkeeper"}, {"id": "pratt-lastmaker", "reward": "lock-tender"}],
+      "shop": ["breach", "sweep", "jam", "patch+", "brace", "corrupt", "finish", "strike+"]
+    },
+    {
+      "packs": {
+        "early": [["coordinate-hound"], ["quota-collector"], ["inclusion-inspector"], ["coordinate-hound", "quota-collector"], ["inclusion-inspector", "quota-collector"], ["coordinate-hound", "inclusion-inspector"]],
+        "mid": [["beam-centipede"], ["interstate-clamp", "quota-collector"], ["length-engine"], ["antiquarian", "inclusion-inspector"], ["inventory-bailiff", "coordinate-hound"], ["length-engine", "quota-collector"]],
+        "late": [["interstate-clamp", "quota-collector", "length-engine"], ["beam-centipede", "coordinate-hound"], ["antiquarian", "length-engine"], ["inventory-bailiff", "quota-collector"], ["interstate-clamp", "beam-centipede"], ["antiquarian", "inclusion-inspector"]]
+      },
+      "elites": [{"id": "powder-ram", "reward": "unplotted-guide"}, {"id": "timber-mill", "reward": "correction-courier"}, {"id": "eddy-wheel", "reward": "unplotted-guide"}, {"id": "powder-ram", "reward": "correction-courier"}],
+      "shop": ["breach", "sweep", "jam", "purge", "patch+", "cover", "finish", "charge"]
+    }
+  ]
+}

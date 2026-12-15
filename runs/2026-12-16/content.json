@@ -1,0 +1,1145 @@
+{
+ "title": "The Road to the Register",
+ "swarm": {
+  "name": "The Tally",
+  "blurb": "A swarm of bridge-shaped machines that moves crossings to make a faulty register complete."
+ },
+ "arc": "The Tally first seems to be collecting covered bridges for safekeeping, leaving their users stranded. At the metal spans the crew discovers it is building a single road to carry those crossings toward a destination. The destination is a register whose outdated count treats missing entries as missing structures. Wren identifies the fault, Ox keeps routes open, and Kestrel finds the machine\u2019s weak points. They stop the register and leave the crossings available to the people who use them.",
+ "acts": [
+  {
+   "theme": "Shelter and the collection",
+   "story": {
+    "intro": "Roofed crossings have vanished from their banks. Ox finds fresh drag marks. Wren checks the people left waiting on either side.",
+    "chapters": [
+     {
+      "title": "Empty banks",
+      "text": "The swarm carries bridges away intact. Kestrel finds clamps where the approaches used to be. It looks like a collector taking anything with a roof."
+     },
+     {
+      "title": "The count",
+      "text": "Collectors compare each stolen span with a moving tally. Wren finds travelers stranded by a bridge that was saved. Ox helps them cross without it."
+     },
+     {
+      "title": "The collection",
+      "text": "The stored bridges are being sorted by truss and packed for transport. Kestrel finds a seam in the carrying frame. The collection is ready to move."
+     }
+    ],
+    "bossIntro": "The Grand Conservator carries whole crossings on its back. Ox raises his shield as a timber span swings toward the bank.",
+    "outro": "The crew frees the stored spans. Among the clamps is a route diagram leading onward. The swarm was gathering parts for something larger."
+   },
+   "creatures": [
+    {
+     "id": "kingpost-clamp",
+     "name": "Kingpost Clamp",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/blog/kingpost-queenpost-truss/",
+     "blurb": "It closes a triangular frame around the crew. Break its brace before it can hold the line.",
+     "look": "A squat timber triangle on two jointed legs, with a dark iron hinge and a square wooden shield."
+    },
+    {
+     "id": "rod-tensioner",
+     "name": "Rod Tensioner",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/blog/the-howe-truss-how-a-few-iron-rods-changed-the-covered-bridge/",
+     "blurb": "It tightens iron rods around anything that moves.",
+     "look": "A narrow brown timber tripod with a winding spool and long black iron rods for arms."
+    },
+    {
+     "id": "roof-scout",
+     "name": "Roof Scout",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/listings/cedar-crossing-bridge/",
+     "blurb": "It slips under cover and carries loose supplies away.",
+     "look": "A small grey flying roof with four shingles for wings and a hooked brass claw."
+    },
+    {
+     "id": "loop-runner",
+     "name": "Loop Runner",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/pages/ashtabula-county-covered-bridges/",
+     "blurb": "It circles until it has room to charge down the route.",
+     "look": "A low wooden hound with wheel feet, a peaked roof back, and a red-brown plank muzzle."
+    },
+    {
+     "id": "census-abacus",
+     "name": "Census Abacus",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/pages/how-many-covered-bridges-are-left/",
+     "blurb": "It calls collectors when its tally falls short. Rush the counter.",
+     "look": "A boxy oak abacus on iron spider legs, with cream beads and a hatch in its side."
+    },
+    {
+     "id": "double-howe",
+     "name": "Double Howe",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/listings/sandy-creek-bridge/",
+     "blurb": "Its paired frames shield damaged collectors.",
+     "look": "Two interlocked brown truss frames on stout legs, each with a round iron plate."
+    },
+    {
+     "id": "facade-weaver",
+     "name": "Facade Weaver",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/listings/cedar-crossing-bridge/",
+     "blurb": "It drops a false roof over the path to interrupt the crew.",
+     "look": "A tan plank spider with a folded grey roof on its back and four hinged timber legs."
+    },
+    {
+     "id": "county-collector",
+     "name": "County Collector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/pages/parke-county-covered-bridges/",
+     "blurb": "Its roof breaks into smaller collectors when damaged.",
+     "look": "A broad timber cart with a segmented green-grey roof and six peg-jointed legs."
+    },
+    {
+     "id": "detour-engine",
+     "name": "Detour Engine",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "brace",
+      "strike"
+     ],
+     "source": "/blog/taftsville-bridge-vermonts-two-year-detour/",
+     "blurb": "It braces a stolen span, then drives it toward the crew.",
+     "look": "A heavy brown wooden bridge on iron wheels, with a square ram and two stone-grey braces."
+    },
+    {
+     "id": "truss-sorter",
+     "name": "Truss Sorter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "jam",
+      "strike"
+     ],
+     "source": "/pages/covered-bridges-by-truss-type/",
+     "blurb": "It pulls mixed trusses apart and tangles the crew in the pieces.",
+     "look": "A tall timber frame with three iron grabbing arms and a tangled stack of diagonal beams."
+    },
+    {
+     "id": "relocator",
+     "name": "Relocator",
+     "tier": "elite",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/pages/covered-bridge-guides/",
+     "blurb": "It protects the collectors carrying away a whole crossing.",
+     "look": "A broad four-legged machine carrying a small roofed bridge, with brown planks and iron feet."
+    },
+    {
+     "id": "grand-conservator",
+     "name": "Grand Conservator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/pages/covered-bridge-guides/",
+     "blurb": "It shields the collectors and sweeps the banks with its stolen spans. Its collection preserves bridges but cuts off their users.",
+     "look": "A colossal brown covered-bridge frame on six iron legs, with nested roof sections and a long timber beam that swings across its front."
+    },
+    {
+     "id": "vote-keeper",
+     "name": "Vote Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/listings/ritner-creek-bridge/",
+     "blurb": "A local defender holds the bank while neighbors keep the crossing open.",
+     "look": "A stocky figure in a blue work coat holding a plank shield and a short mallet."
+    },
+    {
+     "id": "timber-rebuilder",
+     "name": "Timber Rebuilder",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/listings/jordan-bridge/",
+     "blurb": "A volunteer mends what the collectors leave behind.",
+     "look": "A worker in a tan coat carrying a tool roll, a wooden peg and a small hammer."
+    }
+   ],
+   "events": [
+    {
+     "id": "timber-vote",
+     "source": "/listings/ritner-creek-bridge/",
+     "look": "A weathered brown bridge, a stack of planks, and a blue canvas supply bag.",
+     "title": "The vote",
+     "text": "Neighbors are keeping a damaged crossing open. They can spare a medical bundle or pay for the crew\u2019s salvage.",
+     "options": [
+      {
+       "label": "Take the bundle",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren uses the bundle to patch the crew."
+      },
+      {
+       "label": "Sell the salvage",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The neighbors buy the salvage for their repairs."
+      }
+     ]
+    },
+    {
+     "id": "differing-counts",
+     "source": "/pages/how-many-covered-bridges-are-left/",
+     "look": "Two wooden counting frames with unequal cream beads beside a bridge.",
+     "title": "Two counts",
+     "text": "Two surveyors offer different help for checking their tallies. One has supplies; the other knows a bracing technique.",
+     "options": [
+      {
+       "label": "Take supplies",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The first surveyor pays for the check."
+      },
+      {
+       "label": "Learn the brace",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox practices the second surveyor\u2019s brace."
+      }
+     ]
+    },
+    {
+     "id": "narrowing-posts",
+     "source": "/blog/kingpost-queenpost-truss/",
+     "look": "Two tall brown posts tilt inward over a small cart on a timber deck.",
+     "title": "Closing posts",
+     "text": "A cart is caught between two tightening posts. Hold the posts by hand or use a costly jack.",
+     "options": [
+      {
+       "label": "Hold the posts",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The cart escapes, but the straining posts bruise the crew."
+      },
+      {
+       "label": "Use the jack",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The cart escapes and the rented jack is bent."
+      }
+     ]
+    },
+    {
+     "id": "wrong-loop",
+     "source": "/pages/ashtabula-county-covered-bridges/",
+     "look": "A wooden bridge above a winding river with a discarded supply crate on the bank.",
+     "title": "The long way",
+     "text": "A convoy needs directions around a loop. A riverside shortcut has a supply crate; the safer high path has a sheltered rest stop.",
+     "options": [
+      {
+       "label": "Take the river path",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The crew recovers the crate and guides the convoy."
+      },
+      {
+       "label": "Take the high path",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The convoy rests with the crew before moving on."
+      }
+     ]
+    },
+    {
+     "id": "mirror-truss",
+     "source": "/listings/jordan-bridge/",
+     "look": "Two timber frames on trestles, one with its diagonal beam reversed.",
+     "title": "A panel backwards",
+     "text": "Rebuilders offer either a repair lesson or their spare medical kit for help setting a truss straight.",
+     "options": [
+      {
+       "label": "Learn the repair",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "Wren learns a quick field patch."
+      },
+      {
+       "label": "Take the kit",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren uses the spare kit on the crew."
+      }
+     ]
+    },
+    {
+     "id": "closed-crossing",
+     "source": "/blog/taftsville-bridge-vermonts-two-year-detour/",
+     "look": "A roofed wooden span above a stream and a small ferry pulled up on shore.",
+     "title": "Across the detour",
+     "text": "A supply party needs a way across. Hire the ferry or wade through cold water with the cargo.",
+     "options": [
+      {
+       "label": "Hire the ferry",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The ferry carries everyone over."
+      },
+      {
+       "label": "Wade with the cargo",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The cargo gets across, but the cold takes its toll."
+      }
+     ]
+    }
+   ],
+   "name": "Covered Bridges in the USA",
+   "url": "https://uscoveredbridges.com/"
+  },
+  {
+   "theme": "A road with one destination",
+   "story": {
+    "intro": "The route diagram leads to steel spans, locks and old rail grades. The swarm is joining them into one road.",
+    "chapters": [
+     {
+      "title": "Salvage",
+      "text": "Roadbuilders pull beams from working crossings. Ox holds a path open while Wren tends the stranded. The crew expects another collection."
+     },
+     {
+      "title": "The turn",
+      "text": "Kestrel follows the new road and finds empty carriers heading back for more bridges. The swarm is moving the crossings toward a single destination. It is building a route, not a museum."
+     },
+     {
+      "title": "One route",
+      "text": "The road takes every useful approach and leaves no room for a detour. A damaged counter on a carrier repeats a demand for missing entries. Wren keeps the broken part."
+     }
+    ],
+    "bossIntro": "The National Road advances with roadbuilders in its hatches. Kestrel points out the joints between its arches. Ox steps in front as the deck begins to swing.",
+    "outro": "The crew breaks the road apart and opens the approaches. Wren fits the broken counter to a recovered mechanism. It points to a register still demanding its missing bridges."
+   },
+   "creatures": [
+    {
+     "id": "arch-prowler",
+     "name": "Arch Prowler",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/location/neet-covered-bridge/",
+     "blurb": "It bows low before charging along the deck.",
+     "look": "A rust-brown quadruped with an arched timber spine, iron feet and a pointed plank head."
+    },
+    {
+     "id": "girder-fisher",
+     "name": "Girder Fisher",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/2025/11/18/from-canal-boats-to-interstates-the-life-of-a-rusty-lockland-bridge/",
+     "blurb": "It fishes supplies up from the road below.",
+     "look": "A narrow grey steel girder on jointed legs with a hanging magnet and a coiled cable."
+    },
+    {
+     "id": "ramp-loop",
+     "name": "Ramp Loop",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/2023/09/01/akrons-innerbelt/",
+     "blurb": "Its curling ramp leaves the crew disoriented.",
+     "look": "A segmented charcoal roadway serpent with pale lane-like strips and small wheels along its belly."
+    },
+    {
+     "id": "lock-bailiff",
+     "name": "Lock Bailiff",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/location/muskingum-river-lock-no-10/",
+     "blurb": "Its gates shield it as it closes the channel.",
+     "look": "A square green-grey lock gate on stout metal legs with a round wheel and two hinged panels."
+    },
+    {
+     "id": "scrap-appraiser",
+     "name": "Scrap Appraiser",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/2026/08/12/scrapped-not-saved-why-historic-bridges-keep-losing/",
+     "blurb": "It steals material for the swarm road.",
+     "look": "A rust-orange crane with a small box body, a hanging claw and two caterpillar tracks."
+    },
+    {
+     "id": "branch-hauler",
+     "name": "Branch Hauler",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/2026/02/18/rails-to-recreation-the-baltimore-ohio-railroads-lake-branch-in-geauga-county/",
+     "blurb": "It rushes down the old rail grade with a cargo of metal.",
+     "look": "A black iron locomotive beetle with six short legs and a low coal-filled wagon shell."
+    },
+    {
+     "id": "spandrel-nest",
+     "name": "Spandrel Nest",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/2024/06/21/the-bridges-of-hamburg-pennsylvania/",
+     "blurb": "It launches skitters from the gaps above its arch.",
+     "look": "A grey stone arch on small wheels, with open rectangular slots and bronze insect shapes inside."
+    },
+    {
+     "id": "tunnel-timetaker",
+     "name": "Tunnel Timetaker",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/location/chapline-hill-tunnel/",
+     "blurb": "It shuts its portal on a fixed rhythm.",
+     "look": "A dark stone tunnel mouth on iron feet, with two sliding grey doors and a brass wheel."
+    },
+    {
+     "id": "pratt-lastmaker",
+     "name": "Pratt Lastmaker",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/2024/05/21/unassuming-bridge-a-rare-survivor-of-motherwells-legacy/",
+     "blurb": "It protects the roadbuilders while stripping diagonals from other spans.",
+     "look": "A tall rust-red iron truss with diagonal limbs and a heavy rectangular plate held in front.",
+     "key": "green"
+    },
+    {
+     "id": "wicket-raker",
+     "name": "Wicket Raker",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "sweep"
+     ],
+     "source": "/2023/09/08/from-wicket-dams-to-a-super-dam-a-history-of-the-greenup-locks-and-dam/",
+     "blurb": "Its hinged barriers split apart under pressure and rake the whole crew.",
+     "look": "A long row of dark green hinged dam panels with iron teeth, jointed into a low river serpent."
+    },
+    {
+     "id": "lock-supervisor",
+     "name": "Lock Supervisor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/location/muskingum-river-lock-no-10/",
+     "blurb": "It repairs damaged roadbuilders from behind its gates.",
+     "look": "A wide blue-grey lock machine with a brass pump, a tool arm and a square reservoir on its back."
+    },
+    {
+     "id": "national-road",
+     "name": "National Road",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/2026/04/22/along-the-national-road-bridges-and-landmarks-in-ohio-west-virginia-and-pennsylvania/",
+     "blurb": "It summons roadbuilders and sweeps the banks with its arched deck. Its single route is built to carry the collected crossings somewhere.",
+     "look": "A huge articulated grey roadway on iron legs, with rust-red truss arches, a curving deck and small hatches along its sides."
+    },
+    {
+     "id": "trailkeeper",
+     "name": "Trailkeeper",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/2026/02/18/rails-to-recreation-the-baltimore-ohio-railroads-lake-branch-in-geauga-county/",
+     "blurb": "A small trolley interrupts haulers on the old grade.",
+     "look": "A compact green rail trolley on four wheels with a brass bell and a short hinged arm."
+    },
+    {
+     "id": "lock-tender",
+     "name": "Lock Tender",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/location/muskingum-river-lock-no-10/",
+     "blurb": "A patient gatekeeper patches the crew and keeps the channel usable.",
+     "look": "A figure in a blue oilskin coat carrying a brass spanner and a canvas repair bag."
+    }
+   ],
+   "events": [
+    {
+     "id": "jammed-lock",
+     "source": "/location/muskingum-river-lock-no-10/",
+     "look": "A blue-grey lock gate, a low skiff, and a brass handwheel.",
+     "title": "The stuck gate",
+     "text": "A skiff is pinned in a lock. Rent a winch or force the gate by hand.",
+     "options": [
+      {
+       "label": "Rent the winch",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The rented winch frees the skiff."
+      },
+      {
+       "label": "Force the gate",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The skiff gets out, and the crew takes some knocks."
+      }
+     ]
+    },
+    {
+     "id": "old-rail-trail",
+     "source": "/2026/02/18/rails-to-recreation-the-baltimore-ohio-railroads-lake-branch-in-geauga-county/",
+     "look": "A green hand trolley on rusty rails beside a path through trees.",
+     "title": "The old grade",
+     "text": "Trailkeepers offer their medical supplies or their lesson in interrupting a hauler in return for clearing the track.",
+     "options": [
+      {
+       "label": "Take supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren distributes the trailkeepers\u2019 supplies."
+      },
+      {
+       "label": "Learn the signal",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "Kestrel learns the signal that interrupts a machine."
+      }
+     ]
+    },
+    {
+     "id": "scrap-or-brace",
+     "source": "/2026/08/12/scrapped-not-saved-why-historic-bridges-keep-losing/",
+     "look": "A rusted truss with a loose diagonal beam and a small pile of metal.",
+     "title": "One good beam",
+     "text": "A salvage crew can buy the loose beam, or show Ox how to use it as a guard.",
+     "options": [
+      {
+       "label": "Sell the beam",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The salvage crew pays for the beam."
+      },
+      {
+       "label": "Learn to guard",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox learns to use a brace to cover a companion."
+      }
+     ]
+    },
+    {
+     "id": "river-arches",
+     "source": "/2024/06/21/the-bridges-of-hamburg-pennsylvania/",
+     "look": "Three grey stone arches over a river with a canvas medical roll on one bank.",
+     "title": "Under the arches",
+     "text": "A repair party can share its medical roll or pay for recovered tools. Both are needed on the route ahead.",
+     "options": [
+      {
+       "label": "Take the medical roll",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren patches the crew."
+      },
+      {
+       "label": "Return the tools",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The repair party pays for its recovered tools."
+      }
+     ]
+    },
+    {
+     "id": "high-magnet",
+     "source": "/2025/11/18/from-canal-boats-to-interstates-the-life-of-a-rusty-lockland-bridge/",
+     "look": "A dark steel girder above a road, with a dangling cable and a supply cart.",
+     "title": "Two levels",
+     "text": "A magnet is lifting a cart. Cut its cable from the exposed road or hire a lift to reach the girder.",
+     "options": [
+      {
+       "label": "Cut from the road",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The cart drops free, but falling scrap hits the crew."
+      },
+      {
+       "label": "Hire the lift",
+       "effect": {
+        "type": "gold",
+        "amount": -40
+       },
+       "result": "The crew reaches the girder and frees the cart."
+      }
+     ]
+    },
+    {
+     "id": "curved-approach",
+     "source": "/2026/04/22/along-the-national-road-bridges-and-landmarks-in-ohio-west-virginia-and-pennsylvania/",
+     "look": "A pale S-shaped road curling around a green hill and an iron barrier.",
+     "title": "The old bend",
+     "text": "A surveyor offers either a map payment or a lesson in striking through a shield for help clearing the old approach.",
+     "options": [
+      {
+       "label": "Take the payment",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The surveyor pays for the cleared approach."
+      },
+      {
+       "label": "Learn the breach",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel learns where to strike a shield."
+      }
+     ]
+    }
+   ],
+   "name": "Bridges and Tunnels",
+   "url": "https://bridgestunnels.com/"
+  },
+  {
+   "theme": "The record and the crossing",
+   "story": {
+    "intro": "The crew reaches a network of covered crossings and counting machines. The register is sending collectors down the road they just broke.",
+    "chapters": [
+     {
+      "title": "Missing entries",
+      "text": "The register treats a missing record as a missing bridge. It takes working spans to fill empty slots. Wren checks the counter against reports from the banks."
+     },
+     {
+      "title": "Old information",
+      "text": "Some records describe a road differently from the people using it now. Ox helps travelers around a barrier. Kestrel finds the same old figures feeding the collector hatches."
+     },
+     {
+      "title": "A correction",
+      "text": "The swarm was trying to make every recorded crossing present and accounted for. It built a road to bring them to its register. The crew can stop the counter without taking the bridges apart."
+     }
+    ],
+    "bossIntro": "The Register opens its collector hatches. Its beams sweep the approaches while the counter turns. Wren points out the shaft that connects the counter to the hatches.",
+    "outro": "The Register falls quiet. Its collectors stop taking bridges. Ox helps reopen an approach, Wren tends the workers, and Kestrel leaves the disconnected counter on the bank."
+   },
+   "creatures": [
+    {
+     "id": "coordinate-hound",
+     "name": "Coordinate Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/map/",
+     "blurb": "It marks travelers with survey stakes for the register.",
+     "look": "A lean grey metal hound with three pointed brass stakes on its back and a square snout."
+    },
+    {
+     "id": "quota-collector",
+     "name": "Quota Collector",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/alabama/",
+     "blurb": "It takes beams and supplies to fill an empty slot.",
+     "look": "A tan plank cart on four iron legs, with a square empty rack and two grabbing claws."
+    },
+    {
+     "id": "inclusion-inspector",
+     "name": "Inclusion Inspector",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/about/",
+     "blurb": "It unfolds a roof around itself before it advances.",
+     "look": "A small brown box on spindly legs with a hinged grey roof and a round iron face."
+    },
+    {
+     "id": "beam-centipede",
+     "name": "Beam Centipede",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/pennsylvania/",
+     "blurb": "Its detached segments keep trying to complete the count.",
+     "look": "A long brown segmented timber creature with tiny peaked roofs and many iron peg legs."
+    },
+    {
+     "id": "interstate-clamp",
+     "name": "Interstate Clamp",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/new-hampshire/cornish-windsor-covered-bridge/",
+     "blurb": "Two hinged ends shield the machines between them.",
+     "look": "A wide iron frame with two opposing brass clamps and a brown roofed deck between them."
+    },
+    {
+     "id": "length-engine",
+     "name": "Length Engine",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/ohio/riverview-covered-bridge/",
+     "blurb": "It extends toward the next crossing and charges anything in the way.",
+     "look": "A telescoping tan truss on black wheels, with a long pointed beam projecting forward."
+    },
+    {
+     "id": "antiquarian",
+     "name": "Antiquarian",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "jam",
+      "strike"
+     ],
+     "source": "/vermont/halpin-covered-bridge/",
+     "blurb": "It dusts targets and jams the crew while it checks their age.",
+     "look": "A bronze box on thin wheels with a grey bellows, a round gauge and a puff of pale dust."
+    },
+    {
+     "id": "inventory-bailiff",
+     "name": "Inventory Bailiff",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/indiana/baker-s-camp-covered-bridge/",
+     "blurb": "It closes a barrier wherever its old list says there is no road.",
+     "look": "A squat blue-grey machine holding a striped timber gate across its broad metal body."
+    },
+    {
+     "id": "powder-ram",
+     "name": "Powder Ram",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach",
+      "strike"
+     ],
+     "source": "/california/california-powder-works-bridge/",
+     "blurb": "Its pneumatic ram breaks through shields after a long windup.",
+     "look": "A black iron cylinder on four heavy legs with a copper pump and a broad silver piston."
+    },
+    {
+     "id": "timber-mill",
+     "name": "Timber Mill",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/alabama/kymulga-mill-and-covered-bridge/",
+     "blurb": "It feeds spare planks into new collectors. Rush the mill.",
+     "look": "A squat ochre wooden mill on iron feet with a toothed wheel and a chute full of small plank machines."
+    },
+    {
+     "id": "eddy-wheel",
+     "name": "Eddy Wheel",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "sweep",
+      "strike"
+     ],
+     "source": "/vermont/great-eddy-covered-bridge/",
+     "blurb": "It gathers damaged collectors into its wake and repairs them.",
+     "look": "A large dark-brown paddlewheel on jointed legs, with silver repair arms around its hub."
+    },
+    {
+     "id": "the-register",
+     "name": "The Register",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/",
+     "blurb": "Its counter calls collectors while its roof beams sweep the crew. Break the machine enforcing the count and the crossings can stay where people use them.",
+     "look": "A towering brown covered-bridge machine with overlapping trusses, rotating brass counting wheels, roof-beam arms and small collector hatches."
+    },
+    {
+     "id": "unplotted-guide",
+     "name": "Unplotted Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/map/",
+     "blurb": "A keeper without a marked route disrupts the hounds.",
+     "look": "A slender traveler in a slate cloak with a wooden staff and a small brass compass."
+    },
+    {
+     "id": "correction-courier",
+     "name": "Correction Courier",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/contact/",
+     "blurb": "A courier carries field corrections and helps repair damaged gear.",
+     "look": "A cyclist in a green coat with a brown satchel, a rolled blank sheet and a small repair kit."
+    }
+   ],
+   "events": [
+    {
+     "id": "unplotted-crossing",
+     "source": "/map/",
+     "look": "A brown covered bridge in mist, a brass compass and a canvas medical bag.",
+     "title": "No coordinates",
+     "text": "A keeper can share medical supplies or pay for a careful survey. The crossing stays unmarked until someone checks it.",
+     "options": [
+      {
+       "label": "Take supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren uses the keeper\u2019s supplies."
+      },
+      {
+       "label": "Survey the banks",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The keeper pays for the field survey."
+      }
+     ]
+    },
+    {
+     "id": "tied-lengths",
+     "source": "/ohio/riverview-covered-bridge/",
+     "look": "Two long tan trusses pulling at opposite ends of a temporary wooden deck.",
+     "title": "The same length",
+     "text": "Two machines are pulling a deck apart. Cut their cables under strain or hire a crane to hold the deck.",
+     "options": [
+      {
+       "label": "Cut the cables",
+       "effect": {
+        "type": "damage",
+        "amount": 0.2
+       },
+       "result": "The deck is freed, but a recoiling cable hits the crew."
+      },
+      {
+       "label": "Hire the crane",
+       "effect": {
+        "type": "gold",
+        "amount": -50
+       },
+       "result": "The crane holds the deck while the cables are removed."
+      }
+     ]
+    },
+    {
+     "id": "two-counts",
+     "source": "/new-hampshire/cornish-windsor-covered-bridge/",
+     "look": "Two brass counting wheels facing one wagon on a timber bridge.",
+     "title": "Counted twice",
+     "text": "A wagon is caught between two counters. Its driver offers payment or a lesson in cutting through a crowd.",
+     "options": [
+      {
+       "label": "Take payment",
+       "effect": {
+        "type": "gold",
+        "amount": 50
+       },
+       "result": "The driver pays after the wagon gets through."
+      },
+      {
+       "label": "Learn the sweep",
+       "effect": {
+        "type": "routine",
+        "id": "sweep"
+       },
+       "result": "The driver shows the crew how to clear space."
+      }
+     ]
+    },
+    {
+     "id": "old-road-record",
+     "source": "/indiana/baker-s-camp-covered-bridge/",
+     "look": "A lowered grey barrier across a brown bridge, with a narrow path around it.",
+     "title": "The old record",
+     "text": "A barrier blocks a crossing on the strength of an old record. Pay for a local guide or scout the rough bank.",
+     "options": [
+      {
+       "label": "Hire the guide",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The guide leads the crew around the barrier."
+      },
+      {
+       "label": "Scout the bank",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew finds a way around after a rough climb."
+      }
+     ]
+    },
+    {
+     "id": "mill-conveyor",
+     "source": "/alabama/kymulga-mill-and-covered-bridge/",
+     "look": "An ochre mill, a sloping conveyor and a pile of brown repair planks.",
+     "title": "The wrong planks",
+     "text": "A mill is feeding a repair party\u2019s timber into the swarm. The party offers a medical bundle or a share of recovered scrap.",
+     "options": [
+      {
+       "label": "Take the bundle",
+       "effect": {
+        "type": "heal",
+        "amount": 0.3
+       },
+       "result": "Wren uses the bundle after the timber is recovered."
+      },
+      {
+       "label": "Take the scrap",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The party shares the scrap after the timber is recovered."
+      }
+     ]
+    },
+    {
+     "id": "correction-run",
+     "source": "/contact/",
+     "look": "A green satchel on a timber table beside a brass compass and a folded blank sheet.",
+     "title": "A correction",
+     "text": "A courier offers a field repair lesson or payment for carrying a correction past a checkpoint.",
+     "options": [
+      {
+       "label": "Learn field repair",
+       "effect": {
+        "type": "routine",
+        "id": "patch+"
+       },
+       "result": "Wren learns to patch injuries earlier."
+      },
+      {
+       "label": "Take payment",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The courier pays for the delivery."
+      }
+     ]
+    }
+   ],
+   "name": "Every Covered Bridge",
+   "url": "https://everycoveredbridge.com/"
+  }
+ ],
+ "id": "2026-12-16",
+ "seed": 1207571656
+}

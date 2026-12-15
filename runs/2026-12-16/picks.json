@@ -1,0 +1,45 @@
+{
+  "thread": "Cross from sheltered wooden bridges to the intricate metal spans that carry roads over wider gaps, then watch bridges swing and lift to let other travelers through. The swarm can become a lattice truss, an arched span, or a counterweight moving a whole roadway.",
+  "candidates": [
+    {
+      "name": "Covered Bridges in the USA",
+      "url": "https://uscoveredbridges.com/",
+      "why": "A state-by-state directory of wooden bridges with different truss designs, rooflines, lengths, and local histories gives the swarm a sheltered first crossing."
+    },
+    {
+      "name": "HistoricBridges.org",
+      "url": "https://historicbridges.org/",
+      "why": "Photographed bridges across many regions reveal bowstring arches, pin-connected trusses, riveted girders, and other striking structural creatures."
+    },
+    {
+      "name": "Movable Bridges in the British Isles",
+      "url": "https://movablebridges.org.uk/",
+      "why": "Swing, lift, rolling, transporter, and bascule bridges introduce counterweights and whole spans that turn or rise to open a passage."
+    },
+    {
+      "name": "Bridges and Tunnels",
+      "url": "https://bridgestunnels.com/",
+      "why": "A wide-ranging illustrated collection of bridges, tunnels, ferries, and highways offers covered crossings, steel arches, and movable spans in many states."
+    },
+    {
+      "name": "Every Covered Bridge",
+      "url": "https://everycoveredbridge.com/",
+      "why": "Hundreds of individually documented timber bridges grouped by state offer a rich menagerie of trusses, portals, roofs, and waterways."
+    },
+    {
+      "name": "Vermont Covered Bridge Society",
+      "url": "https://www.vermontbridges.org/",
+      "why": "County tours, bridge histories, and photographs introduce Vermont's wooden spans, from lattice trusses to multiple-kingpost designs."
+    },
+    {
+      "name": "New York State Covered Bridge Society",
+      "url": "https://www.nycoveredbridges.org/",
+      "why": "County-organized bridge galleries and preservation history offer distinctive wooden portals and trusses in real places."
+    },
+    {
+      "name": "Iowa Department of Transportation",
+      "url": "https://iowadot.gov/",
+      "why": "Its historic bridge project describes Iowa's timber, metal truss, arch, and suspension bridges, with structural details that can become new forms for the swarm."
+    }
+  ]
+}

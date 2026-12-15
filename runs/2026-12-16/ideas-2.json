@@ -1,0 +1,206 @@
+{
+  "reading": "Bridges & Tunnels documents historic and notable transportation infrastructure, especially American crossings: bridges, tunnels, ferries, locks, dams and roads. Its location records pair physical structure and design with construction, later history, current condition, photographs and citations; its journal follows routes and field trips as well as preservation, replacement and loss. It cares about ordinary working crossings as much as landmarks, and about what survives, is restored, repurposed, abandoned or scrapped. Its language is precise and geographic: spans, Burr arch and Pratt trusses, bascules, swing spans, spandrels, river miles, rail branches and named creeks. What distinguishes it is the blend of engineering inventory, on-the-ground exploration and the long afterlife of infrastructure, from canal and railroad routes to modern roads and recreation.",
+  "enemies": [
+    {
+      "idea": "Burr Arch Prowler: a 126-foot covered span folds its arch like a bow and fires its own truss diagonals across Little Raccoon Creek; a safe opening moves along its length.",
+      "source": "/location/neet-covered-bridge/",
+      "why": "Its structural geometry becomes a readable, moving attack pattern."
+    },
+    {
+      "idea": "The 155-Foot Clamp: a longer Burr arch machine straddles the creek and tightens around anything attempting to cross, but must loosen one end to crawl forward.",
+      "source": "/location/nevins-covered-bridge/",
+      "why": "The long single span creates a tactical window at either bank."
+    },
+    {
+      "idea": "Swing-Span Bailiff: the state-funded crossing rotates its deck to sweep intruders off the road, then demands a fictional right-of-way before it will align again.",
+      "source": "/2026/09/30/east-haddam-bridge-connecticuts-first-state-funded-crossing/",
+      "why": "A turning bridge makes the battlefield itself a clockwork weapon."
+    },
+    {
+      "idea": "Rapid Bypass Warden: a lock machine traps travelers in a chamber and raises the water until they surrender equipment as a passage fee; its gates can be worked against each other.",
+      "source": "/location/muskingum-river-lock-no-10/",
+      "why": "A device built to bypass rapids becomes a solvable hydraulic trap."
+    },
+    {
+      "idea": "Closed-Spandrel Examiner: an arch patrol taps everything for deterioration and seals sound routes with slabs when its false diagnosis finds them unsafe.",
+      "source": "/location/rich-street-bridge/",
+      "why": "An inspection can be interrupted before a usable escape route disappears."
+    },
+    {
+      "idea": "Bascule Snapper: a counterweighted drawbridge jaw rises for phantom canal traffic and bites down on the next road traveler; its counterweight exposes its weak point.",
+      "source": "/2026/03/31/northwest-indiana-bridge-tour-covered-bridges-trusses-and-bascules/",
+      "why": "Two traffic priorities make a predictable but dangerous rhythm."
+    },
+    {
+      "idea": "S-Bend Herder: a swarm-built S bridge slides its crooked approaches sideways, repeatedly steering a fleeing crew back toward the same toll collector.",
+      "source": "/2026/04/22/along-the-national-road-bridges-and-landmarks-in-ohio-west-virginia-and-pennsylvania/",
+      "why": "The road shape becomes a spatial puzzle rather than a generic obstacle."
+    },
+    {
+      "idea": "Scrap Appraiser: a dismantling machine assigns every old truss a metal value and cuts out whichever member it judges most profitable, even while the crew stands on it.",
+      "source": "/2026/08/12/scrapped-not-saved-why-historic-bridges-keep-losing/",
+      "why": "Players can redirect its greed with decoy metal while saving a crossing."
+    },
+    {
+      "idea": "Lake Branch Hauler: a coal-and-ore train of insect machines follows the old industrial rail alignment, trying to convert every recreational traveler into cargo.",
+      "source": "/2026/02/18/rails-to-recreation-the-baltimore-ohio-railroads-lake-branch-in-geauga-county/",
+      "why": "The route’s change from industry to recreation becomes a conflict over who belongs there."
+    },
+    {
+      "idea": "Plate-Girder Stalker: a rusty railroad girder climbs above a highway and drops magnetic plates to snare traffic below, then retracts them like fishing lines.",
+      "source": "/2025/11/18/from-canal-boats-to-interstates-the-life-of-a-rusty-lockland-bridge/",
+      "why": "The layers of railroad and interstate create threats above and below."
+    },
+    {
+      "idea": "Innerbelt Loop: a predatory freeway segment grows temporary ramps that return travelers to its partly demolished circuit, feeding on their fuel.",
+      "source": "/2023/09/01/akrons-innerbelt/",
+      "why": "A broken urban loop turns navigation into an escape puzzle."
+    },
+    {
+      "idea": "Wicket Raker: a dam machine raises rows of hinged wickets like teeth, dividing the river into channels that funnel boats into a waiting lock.",
+      "source": "/2023/09/08/from-wicket-dams-to-a-super-dam-a-history-of-the-greenup-locks-and-dam/",
+      "why": "Moving river barriers change the route through the encounter."
+    },
+    {
+      "idea": "Open-Spandrel Nest: small machines roost in the spaces above an arch and leap between its slender supports; blocking one opening flushes them out of another.",
+      "source": "/2024/06/21/the-bridges-of-hamburg-pennsylvania/",
+      "why": "The empty spaces in the structure become enemy cover and exits."
+    },
+    {
+      "idea": "Pratt Lastmaker: a through-truss machine copies the last surviving regional design by harvesting diagonal members from any structure it encounters.",
+      "source": "/2024/05/21/unassuming-bridge-a-rare-survivor-of-motherwells-legacy/",
+      "why": "Its urge to preserve a design paradoxically destroys useful crossings."
+    },
+    {
+      "idea": "Tunnel Timetaker: a rail-tunnel machine sends phantom trains between the former terminal railway endpoints and closes its portals around anyone off schedule.",
+      "source": "/location/chapline-hill-tunnel/",
+      "why": "Sound and timing let the crew predict a threat they cannot initially see."
+    },
+    {
+      "idea": "Twin Crossing Poacher: a machine shuttles between Auburn’s two abandoned river crossings, stripping one for parts to make the other impassable, then reversing.",
+      "source": "/2024/06/20/exploring-auburns-abandoned-river-crossings/",
+      "why": "Two routes create a choice and a chance to catch it in transit."
+    },
+    {
+      "idea": "Circle Freeway Surveyor: a roadbuilding crawler extends two river crossings into a closing ring around a settlement, insisting the circuit must be complete.",
+      "source": "/2025/12/08/completing-the-circle-freeway-the-two-river-bridges-that-made-it-possible/",
+      "why": "A familiar transport ambition becomes an encirclement with two vulnerable bridgeheads."
+    },
+    {
+      "idea": "Covered Walkway Mimic: beside the concrete road crossing, a swarm replica of Darlington’s pedestrian bridge offers shelter, then closes its timber sides around anyone inside.",
+      "source": "/location/darlington-covered-bridge/",
+      "why": "The adjacent crossings give observant crews a genuine alternate route."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Restoration Crew: independent repair machines prop up the pedestrian crossing and lend removable braces to travelers who bring back sound timber.",
+      "source": "/location/darlington-covered-bridge/",
+      "why": "Their repairs are practical tools and a reason to defend a place."
+    },
+    {
+      "idea": "Trailkeeper: a small rail-trolley ally protects the Lake Branch’s new recreational use, guiding crews along the old grade and warning of approaching haulers.",
+      "source": "/2026/02/18/rails-to-recreation-the-baltimore-ohio-railroads-lake-branch-in-geauga-county/",
+      "why": "The reclaimed route becomes a living resistance network."
+    },
+    {
+      "idea": "The Last Truss: a modest Pratt-truss guardian preserves the dimensions of its rare surviving design and teaches the crew how to brace a damaged span.",
+      "source": "/2024/05/21/unassuming-bridge-a-rare-survivor-of-motherwells-legacy/",
+      "why": "Its knowledge makes preservation mechanically useful."
+    },
+    {
+      "idea": "Lock Tender: a stubborn manual gatekeeper opens a calm bypass around the rapids when the crew helps free its seized gates.",
+      "source": "/location/muskingum-river-lock-no-10/",
+      "why": "A cooperative water-control puzzle earns a safe route."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The National Road: a colossal articulated procession of S bridges, arches and suspension cables advances across three states, joining every crossing it consumes into one compulsory route. Break its connections in sequence to free the roads it has claimed.",
+      "source": "/2026/04/22/along-the-national-road-bridges-and-landmarks-in-ohio-west-virginia-and-pennsylvania/",
+      "why": "The site’s many distinct structures combine into a changing, multi-stage network encounter."
+    },
+    {
+      "idea": "The Great Replacement: a mobile salvage yard wearing old trusses and new road decks declares every crossing obsolete, dismantling them to build an ever-expanding machine. Rescue braced spans before severing the conveyors feeding it.",
+      "source": "/2026/08/12/scrapped-not-saved-why-historic-bridges-keep-losing/",
+      "why": "The recurring tension between preservation, replacement and scrap becomes a boss with meaningful rescue choices."
+    },
+    {
+      "idea": "The Super Dam: a river-spanning swarm amalgam alternates wicket barriers, lock chambers and captured bridge decks to control every approach; crews can open competing channels to upset its water balance.",
+      "source": "/2023/09/08/from-wicket-dams-to-a-super-dam-a-history-of-the-greenup-locks-and-dam/",
+      "why": "Several types of infrastructure work together as one environmental opponent."
+    }
+  ],
+  "events": [
+    {
+      "idea": "At a fork in a snowy bridge circuit, machine tracks vanish beneath fresh snow while intact bootprints lead toward a covered span. The crew can follow either trail to find a stranded repair sled.",
+      "source": "/2026/01/29/after-the-snowfall-the-historic-bridges-of-putnam-and-owen-counties-indiana/",
+      "why": "A seasonal field trip turns into a tracking choice."
+    },
+    {
+      "idea": "A lock chamber is halfway full with a cargo skiff inside and its gates jammed by swarm scrap. Freeing the gate saves the cargo but sends a current toward a downstream barricade.",
+      "source": "/location/muskingum-river-lock-no-10/",
+      "why": "A small rescue has an immediate, visible water-control consequence."
+    },
+    {
+      "idea": "Two Big Walnut Creek crossings ask for help: one preserved span needs a watch while a second awaits repair. The crew can divide tools or choose which crossing opens first.",
+      "source": "/2025/01/15/a-tale-of-two-bridges-along-big-walnut-creek/",
+      "why": "Different preservation states create a practical allocation problem."
+    },
+    {
+      "idea": "At dusk three canal crossings throw overlapping shadows. Swarm scouts navigate only in shadow, so the crew has a brief chance to cross in the shrinking sunlit gap.",
+      "source": "/2026/08/18/six-hours-against-the-sun-the-cape-cod-canal-bridges/",
+      "why": "The documented evening trip becomes a time-sensitive stealth scene."
+    },
+    {
+      "idea": "A swing span turns for a phantom vessel just as a wagon reaches its midpoint. The crew can stop the rotation or guide the wagon to the pivot before it moves.",
+      "source": "/2026/09/30/east-haddam-bridge-connecticuts-first-state-funded-crossing/",
+      "why": "The movable span offers two distinct rescue solutions."
+    },
+    {
+      "idea": "A demolition crawler has tagged an abandoned truss for scrap; its motor is stalled. Travelers can salvage a portable brace before the machine restarts or use it to hold the bridge together.",
+      "source": "/2025/03/12/mcphersons-ford-bridge-a-forgotten-landmark-of-alleghany-county/",
+      "why": "The value of a single piece changes with the crew’s immediate need."
+    },
+    {
+      "idea": "A former rail freight route now carries walkers. A swarm cart loaded with coal insists on the old timetable, blocking a group trying to pass on the trail.",
+      "source": "/2026/02/18/rails-to-recreation-the-baltimore-ohio-railroads-lake-branch-in-geauga-county/",
+      "why": "Old and new uses of one corridor create a conflict to negotiate or solve."
+    },
+    {
+      "idea": "A low-flying repair drone offers to patch a closed arch, but its sensor mistakes loose cargo for structural cracks. The crew can clear the load and help it make a proper inspection.",
+      "source": "/location/rich-street-bridge/",
+      "why": "A false diagnosis becomes a quick hands-on repair problem."
+    },
+    {
+      "idea": "An abandoned freeway ramp ends in open air; across the gap a swarm surveyor is laying a new road straight toward a shelter. A detour can reach its controls before the last section locks in.",
+      "source": "/2023/09/01/akrons-innerbelt/",
+      "why": "A partial closure makes the approach as interesting as the objective."
+    },
+    {
+      "idea": "Three open-spandrel arches carry the same river traffic. A repair bell rings beneath one while swarm skitters sound beneath another; the crew must decide where to investigate first.",
+      "source": "/2024/06/21/the-bridges-of-hamburg-pennsylvania/",
+      "why": "Similar crossings make a compact mystery with competing signals."
+    },
+    {
+      "idea": "In a covered pedestrian bridge, loose restoration braces have become a makeshift shelter for travelers. A concrete crossing nearby is clear but exposed to a patrolling machine.",
+      "source": "/location/darlington-covered-bridge/",
+      "why": "The two adjacent crossings offer a grounded shelter-versus-exposure choice."
+    },
+    {
+      "idea": "A rusted railroad bridge casts a narrow shadow across the interstate. A swarm magnet is pulling a supply cart upward, and its cable can be severed from either level.",
+      "source": "/2025/11/18/from-canal-boats-to-interstates-the-life-of-a-rusty-lockland-bridge/",
+      "why": "The stacked routes offer different ways to reach the same rescue."
+    },
+    {
+      "idea": "A foggy morning hides the next crossing on a rural circuit. A friendly repair trolley rings from one bank while a swarm imitation answers from the other.",
+      "source": "/2024/12/26/a-late-autumn-excursion-in-south-central-indiana/",
+      "why": "Weather turns listening and verification into the encounter."
+    },
+    {
+      "idea": "A riverbank survey crew finds a sequence of S bridges being straightened by swarm roadbuilders. Releasing an old curved approach gives travelers a concealed detour.",
+      "source": "/2026/04/22/along-the-national-road-bridges-and-landmarks-in-ohio-west-virginia-and-pennsylvania/",
+      "why": "A distinctive historic road alignment becomes a useful secret route."
+    }
+  ]
+}

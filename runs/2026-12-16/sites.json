@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "uscoveredbridges.com",
+   "name": "Covered Bridges in the USA",
+   "url": "https://uscoveredbridges.com/",
+   "file": "runs/2026-12-16/sites/uscoveredbridges.com.json"
+  },
+  {
+   "host": "bridgestunnels.com",
+   "name": "Bridges and Tunnels",
+   "url": "https://bridgestunnels.com/",
+   "file": "runs/2026-12-16/sites/bridgestunnels.com.json"
+  },
+  {
+   "host": "everycoveredbridge.com",
+   "name": "Every Covered Bridge",
+   "url": "https://everycoveredbridge.com/",
+   "file": "runs/2026-12-16/sites/everycoveredbridge.com.json"
+  }
+ ]
+}

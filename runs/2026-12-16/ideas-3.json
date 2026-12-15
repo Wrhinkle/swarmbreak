@@ -1,0 +1,206 @@
+{
+  "reading": "Every Covered Bridge is a public-record register of standing covered bridges in the United States, published by Cabin Fever Media. It organizes one published count of 607 across 29 states, with bridge profiles, state and county groupings, a map and rankings by structure length and year built. It cares about traceable sources, inclusion rules, corrections, interstate counting, and distinguishing recorded road status from actual visitor access. Its vocabulary is precise: ‘of record,’ ‘standing,’ ‘structure length,’ ‘road inventory,’ ‘as recorded,’ and ‘not plotted or guessed.’ Its distinctive tension is that a real physical landscape is described through incomplete, sometimes tied records: 605 bridges can be mapped, two lack source coordinates, and even the oldest or longest can be shared titles.",
+  "enemies": [
+    {
+      "idea": "The Inclusion Inspector unfolds a roof over anything that crosses a gap, then tries to drag it into the standing-bridge register.",
+      "source": "/about/",
+      "why": "A rule for deciding what belongs becomes a physical trap that the crew can exploit by breaking its definition."
+    },
+    {
+      "idea": "Coordinate Hounds pin targets to the ground with surveying stakes; anything they cannot locate precisely escapes their senses.",
+      "source": "/map/",
+      "why": "The refusal to guess coordinates becomes both a dangerous marking attack and a reliable blind spot."
+    },
+    {
+      "idea": "The Count Collector strips beams from local bridges until its state quota matches its share of the 607.",
+      "source": "/alabama/",
+      "why": "A harmless state breakdown becomes a resource-hungry accounting machine with a visible quota to sabotage."
+    },
+    {
+      "idea": "A Pennsylvania Beam Centipede assembles 172 little covered spans into a long, many-jointed patrol. Severed segments keep trying to rejoin the count.",
+      "source": "/pennsylvania/",
+      "why": "The unusually large state total creates a modular enemy with a satisfying disassembly problem."
+    },
+    {
+      "idea": "The Interstate Customs Truss clamps the Cornish-Windsor crossing at both ends and demands each traveler be counted by both states.",
+      "source": "/new-hampshire/cornish-windsor-covered-bridge/",
+      "why": "A bridge reachable from two states becomes a two-ended encounter where each clamp must be dealt with."
+    },
+    {
+      "idea": "Riverview and Smolen–Gulf length engines race to extend their trusses, harvesting anything between them as material for a longer span.",
+      "source": "/ohio/riverview-covered-bridge/",
+      "why": "A shared longest-of-record title becomes a competitive pair that can be turned against itself."
+    },
+    {
+      "idea": "The Halpin Antiquarian sprays targets with artificial aging dust, then requisitions anything it declares older than 1824.",
+      "source": "/vermont/halpin-covered-bridge/",
+      "why": "The oldest bridge in the register inspires a measuring weapon whose false readings create opportunities for misdirection."
+    },
+    {
+      "idea": "The Twin Elders of Bath and West Swanzey both claim New Hampshire’s oldest title and lock together in a contest over who gets to seize a crossing.",
+      "source": "/new-hampshire/bath-covered-bridge/",
+      "why": "A real tie becomes a feud the crew can interrupt or redirect."
+    },
+    {
+      "idea": "The Road-Inventory Bailiff seals any crossing absent from its federal road list, even when the route is plainly there.",
+      "source": "/indiana/baker-s-camp-covered-bridge/",
+      "why": "A distinction between inventory status and physical existence becomes an absurd but tangible obstacle."
+    },
+    {
+      "idea": "The Powder Works Bridge has been fitted with pneumatic rams that blast intruders off its covered approach; its pumps must draw breath between bursts.",
+      "source": "/california/california-powder-works-bridge/",
+      "why": "The bridge’s industrial name suggests a readable pressure cycle and a chance to rush between blasts."
+    },
+    {
+      "idea": "The First-Listed Warden stamps rival spans with heavy metal plates and drags them behind its truss to preserve its priority.",
+      "source": "/alabama/horton-mill-covered-bridge/",
+      "why": "Being first in a county’s listing becomes a territorial ranking machine."
+    },
+    {
+      "idea": "A Crooked Creek span crawls sideways on hinged trestles, bending the road around the crew until they meet its jaws again.",
+      "source": "/alabama/clarkson-bridge/",
+      "why": "A named creek gives the bridge a route-warping movement pattern rather than a generic attack."
+    },
+    {
+      "idea": "The Great Eddy turns its covered deck like a paddlewheel, drawing loose equipment into a slow mechanical whirlpool.",
+      "source": "/vermont/great-eddy-covered-bridge/",
+      "why": "The bridge and river setting become a rotating arena with salvage to rescue."
+    },
+    {
+      "idea": "A swarm mill at Kymulga grinds salvaged timbers into precisely identical replacement planks and fires the rejects as splinters.",
+      "source": "/alabama/kymulga-mill-and-covered-bridge/",
+      "why": "The paired mill and bridge make a production-line fight with an exploitable reject chute."
+    },
+    {
+      "idea": "The Nectar carrier lays sticky golden cable across the Locust Fork and reels in anyone who mistakes it for a safe crossing.",
+      "source": "/alabama/nectar-covered-bridge/",
+      "why": "The bridge’s name and river location become a tempting, visible snare."
+    },
+    {
+      "idea": "The Only-One Sentinel patrols Cecil County, dismantling any improvised covered crossing it finds to keep its unique status.",
+      "source": "/maryland/gilpin-s-falls-covered-bridge/",
+      "why": "A sole county listing creates a predictable obsession the crew can bait."
+    },
+    {
+      "idea": "The Jericho gauge stretches a tape across Little Gunpowder Falls and constricts any vehicle longer than its current measurement.",
+      "source": "/maryland/jericho-covered-bridge/",
+      "why": "A longest-in-state distinction becomes an interactive size puzzle."
+    },
+    {
+      "idea": "The Third-Place Harpersfield crane steals lengths from nearby crossings to overtake the two leaders, leaving dangling gaps behind it.",
+      "source": "/ohio/harpersfield-covered-bridge/",
+      "why": "A third-place ranking gives the machine a concrete goal and makes its theft visible in the terrain."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Unplotted Pair are two elusive bridge-keepers who travel without coordinates and lead crews through gaps the survey machines cannot map.",
+      "source": "/map/",
+      "why": "The two missing coordinate records become an advantage without inventing their real locations."
+    },
+    {
+      "idea": "A correction courier carries verified field observations between surviving bridge crews and can expose a swarm machine’s outdated access order.",
+      "source": "/contact/",
+      "why": "The site’s correction process becomes an active way to change a dangerous local rule."
+    },
+    {
+      "idea": "An independent record keeper compares federal and county inventories, marking claims that need checking before a crew relies on them.",
+      "source": "/terms/",
+      "why": "Competing sources become practical intelligence instead of an all-knowing guide."
+    },
+    {
+      "idea": "A Vermont river pilot knows the interstate approach and can guide the crew to the other end of a locked crossing.",
+      "source": "/vermont/",
+      "why": "The separately acknowledged interstate approaches create a useful route around an occupied checkpoint."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Register: a vast covered-bridge machine that maintains exactly 607 numbered slots, taking whole crossings apart to replace any entry it judges missing. Its sheltered body contains the counter and its source-record machinery.",
+      "source": "/",
+      "why": "The single published count becomes a spectacular maintenance obsession; disabling the counter and freeing trapped spans are separate objectives."
+    },
+    {
+      "idea": "The Reliance Engine: a walking courthouse of overlapping trusses that turns inclusion, source and access claims into physical laws, while its conflicting record drums expose openings in its armor.",
+      "source": "/about/",
+      "why": "The site’s whole method becomes a boss whose rules can be challenged through evidence and movement."
+    },
+    {
+      "idea": "The Length Crown: a telescoping roof assembled from the two tied Ohio leaders, constantly extending over the battlefield to remain longest of record.",
+      "source": "/ohio/smolen-gulf-covered-bridge/",
+      "why": "A shared superlative becomes a changing arena: force it to overextend and its joints become vulnerable."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A survey crew has reached a bridge with no recorded coordinates. Help them recover a source or leave the location unplotted before a hound patrol arrives.",
+      "source": "/map/",
+      "why": "The crew chooses between a risky search and preserving uncertainty."
+    },
+    {
+      "idea": "Two rival length engines pull opposite ends of a temporary crossing while travelers are midway across. Cut their cables or lure them into measuring each other.",
+      "source": "/ohio/smolen-gulf-covered-bridge/",
+      "why": "A shared record creates a rescue with multiple physical solutions."
+    },
+    {
+      "idea": "At Cornish-Windsor, two counting machines each insist the same wagon belongs to their state. Get it through while keeping both machines from adding a duplicate.",
+      "source": "/new-hampshire/cornish-windsor-covered-bridge/",
+      "why": "An interstate counting issue becomes a checkpoint puzzle."
+    },
+    {
+      "idea": "A courier has an updated road-status record, but a bailiff is closing a crossing on the strength of an older inventory. Deliver the correction before its barrier locks.",
+      "source": "/contact/",
+      "why": "A correction is a timed delivery with a visible consequence."
+    },
+    {
+      "idea": "A covered walkway has been built in a park, and an inspector is trying to claim it as a registered bridge. Help the builders demonstrate what it actually crosses.",
+      "source": "/about/",
+      "why": "The inclusion question becomes a small investigation grounded in the physical structure."
+    },
+    {
+      "idea": "A truss thief is removing planks from one of Ashtabula County’s neighboring crossings to improve Harpersfield’s ranking. Decide which route to defend first.",
+      "source": "/ohio/harpersfield-covered-bridge/",
+      "why": "The nearby county network makes a ranking obsession a choice about connected routes."
+    },
+    {
+      "idea": "Two ancient-title machines at Bath and West Swanzey demand the crew settle their tie. Present matching dates or exploit the argument to slip past.",
+      "source": "/new-hampshire/west-swanzey-covered-bridge/",
+      "why": "The shared 1832 date gives the crew both a factual and a sneaky answer."
+    },
+    {
+      "idea": "A road-inventory machine has blocked Baker’s Camp despite admitting it has no public-road entry. Scout the surroundings for a safe route instead of assuming access.",
+      "source": "/indiana/baker-s-camp-covered-bridge/",
+      "why": "Uncertain access produces a navigation challenge with no invented promise that the bridge is open."
+    },
+    {
+      "idea": "At Kymulga, the swarm mill is processing a friendly crew’s repair timber. Reroute the conveyor before it becomes ammunition.",
+      "source": "/alabama/kymulga-mill-and-covered-bridge/",
+      "why": "A mill and bridge combine into a short rescue of useful materials."
+    },
+    {
+      "idea": "A county sentinel is dismantling a makeshift roofed crossing because it believes there can be only one listed bridge. Distract it while locals recover their planks.",
+      "source": "/alabama/coldwater-creek-covered-bridge/",
+      "why": "The county’s single listed bridge gives a patrol an exploitable fixation."
+    },
+    {
+      "idea": "A false aging machine tags the crew’s new bridge as older than Halpin and starts towing it away for preservation. Scrub the dust or jam the date gauge.",
+      "source": "/vermont/halpin-covered-bridge/",
+      "why": "A date-based distinction creates an immediate, reversible problem."
+    },
+    {
+      "idea": "A bridge-sized paddle is churning the Mad River near Great Eddy, trapping a supply crate in its wake. Time a retrieval between rotations.",
+      "source": "/vermont/great-eddy-covered-bridge/",
+      "why": "A named place becomes a compact timing challenge with a tangible reward."
+    },
+    {
+      "idea": "A single-state counter has lost one of its parts and is attempting to substitute the crew’s vehicle for its lone bridge. Return the part or lead it away.",
+      "source": "/south-carolina/",
+      "why": "A state with one listed bridge makes a missing count unusually easy to understand."
+    },
+    {
+      "idea": "An access placard and the actual crossing conditions disagree. A stranded traveler asks the crew to inspect the route before anyone proceeds.",
+      "source": "/maryland/jericho-covered-bridge/",
+      "why": "The distinction between recorded status and present conditions drives a practical scouting encounter."
+    }
+  ]
+}
