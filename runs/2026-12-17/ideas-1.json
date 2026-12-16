@@ -1,0 +1,226 @@
+{
+  "reading": "The Arizona-Sonora Desert Museum in Tucson brings a zoo, botanical garden, aquarium, natural history museum and art education together around the Sonoran Desert. It treats the desert as a living, interconnected region, including rivers and sea, rather than an empty landscape. Conservation, research, habitat protection, accessibility, stewardship and playful public education run through its work; memberships and gifts help sustain it. Its vocabulary moves between species names, saguaros, middens, monsoons, field trips, naturalists, saving species and the invitation to join the pack. Its distinctive texture is the meeting of hands-on encounters, science, art, children's songs and stories, and practical fights against invasive grasses.",
+  "enemies": [
+    {
+      "idea": "Buffel Looms spin metallic grass around young saguaros, linking their dry blades into a racing ignition fuse.",
+      "source": "/buffelgrass/",
+      "why": "Cutting gaps changes the battlefield and saves the shelter inside."
+    },
+    {
+      "idea": "Fountaingrass Sprinklers throw a glittering arc of seed drones that root wherever the crew takes cover.",
+      "source": "/buffelgrass/",
+      "why": "The safest position becomes a problem if held too long."
+    },
+    {
+      "idea": "Surveyor ticks flag native plants as invasive and dispatch uprooters to every false coordinate.",
+      "source": "/weedmapping/",
+      "why": "The crew can swap markers and redirect the machines."
+    },
+    {
+      "idea": "Calendar borers wait underground until their assigned weed season, then erupt in synchronized waves.",
+      "source": "/weedmapping/",
+      "why": "A visible seasonal sequence lets observant crews prepare an ambush."
+    },
+    {
+      "idea": "Midden Masons steal loose equipment and build it into a maze of interlocking scrap chambers.",
+      "source": "/packratplayhouse/",
+      "why": "Players can recover their own gear by navigating a nest that keeps rearranging."
+    },
+    {
+      "idea": "Treasure-jawed packrats trade a useful object for a dangerous decoy before scurrying into their midden.",
+      "source": "/packratplayhouse/",
+      "why": "The chase turns a small theft into a puzzle with multiple entrances."
+    },
+    {
+      "idea": "Spadefoot pumps burrow under dry ground and emerge when they sense a water bottle, draining it into hidden cisterns.",
+      "source": "/spadefootsplash/",
+      "why": "Water becomes a lure as well as a resource."
+    },
+    {
+      "idea": "Water-umbel wire spreads through streambeds, making a conductive net that shocks anything crossing.",
+      "source": "/spadefootsplash/",
+      "why": "Diverting the stream changes where the hazard lies."
+    },
+    {
+      "idea": "Gila chub decoys swim upstream through pipes, pulling crews toward a gartersnake-shaped constrictor.",
+      "source": "/spadefootsplash/",
+      "why": "Following the wrong rescue target triggers a lively reversal."
+    },
+    {
+      "idea": "Touchpool skates glide just beneath the surface and clamp onto hands, mistaking every touch for a feeding request.",
+      "source": "/stingrays/",
+      "why": "The crew must cross water without activating the responsive surface."
+    },
+    {
+      "idea": "Feeding-time rays circle on a strict schedule and fling bait that attracts smaller swarm creatures.",
+      "source": "/stingrays/",
+      "why": "The predictable clock offers both danger and a window to slip past."
+    },
+    {
+      "idea": "Monsoon choristers repeat a mechanical chorus that summons a localized rain of conductive debris on every refrain.",
+      "source": "/kids/music/",
+      "why": "Breaking the rhythm interrupts the attack."
+    },
+    {
+      "idea": "Packrat percussionists drum on stolen objects, each beat waking another scrap nest.",
+      "source": "/kids/music/",
+      "why": "Silencing or replacing instruments changes which nests wake."
+    },
+    {
+      "idea": "Chuckwalla conversationalists wedge themselves into cracks and keep asking questions while hidden serpent drones encircle the listener.",
+      "source": "/center/edu/dtdo/muzoom/",
+      "why": "A talkative distraction has a physical weak point."
+    },
+    {
+      "idea": "Macaw mimics repeat the crew’s last call from another direction, drawing rescuers into cactus-shaped traps.",
+      "source": "/center/edu/dtdo/muzoom/",
+      "why": "Recognizing an echo can turn a misleading sound into a warning."
+    },
+    {
+      "idea": "Replica pack hunters copy each other’s calls but cannot improvise when their formation is split.",
+      "source": "/wolves/",
+      "why": "The crew can exploit coordination rather than overpower the pack."
+    },
+    {
+      "idea": "River-to-sea siphons march downhill in linked sections, stealing fresh water and salting the pools behind them.",
+      "source": "/aquarium/",
+      "why": "Breaking the chain in the right order restores a route for water."
+    },
+    {
+      "idea": "Fact-sorter bats label everything as animal, plant or bat and attack anything that changes category.",
+      "source": "/kids/oz/long-fact-sheets/",
+      "why": "Changing a disguise or carrying a plant confuses their rigid taxonomy."
+    },
+    {
+      "idea": "Care collectors confiscate anything on their ever-changing list of supplies, including gear currently in use.",
+      "source": "/support/wishlist/",
+      "why": "A swapped list can send them scavenging for harmless scrap."
+    },
+    {
+      "idea": "Pack recruiters surround solitary travelers and herd them into a mechanical formation that moves only as a unit.",
+      "source": "/members/",
+      "why": "Staying together prevents a separation trap; disrupting formation frees captives."
+    },
+    {
+      "idea": "Statistic stalkers judge prey by size and speed, then pursue the largest moving silhouette regardless of what it is.",
+      "source": "/ml/",
+      "why": "A rolling decoy can pull a formidable hunter away."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Weed mappers mark genuine swarm growth and share safe routes through uninfested ground.",
+      "source": "/weedmapping/",
+      "why": "Their maps give the crew useful intelligence that can change after each incursion."
+    },
+    {
+      "idea": "Access route keepers clear rubble and maintain multiple ways through older buildings.",
+      "source": "/visit/mobilitydevices/",
+      "why": "Their adaptable routes give every crew a way around damaged terrain."
+    },
+    {
+      "idea": "Field educators teach crews to distinguish real desert life from swarm replicas.",
+      "source": "/center/edu/",
+      "why": "A quick observation lesson becomes a practical defense against decoys."
+    },
+    {
+      "idea": "Young naturalists track small changes in the habitat and warn when a familiar animal’s behavior is wrong.",
+      "source": "/kids/teens/",
+      "why": "Their patient observation reveals threats brute force misses."
+    },
+    {
+      "idea": "Collection caretakers repair shelters and exchange recovered supplies for safe passage.",
+      "source": "/support/wishlist/",
+      "why": "Rescuing ordinary materials has a visible payoff for living creatures."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Fusion Curator is a moving habitat assembled from garden, aquarium, animal enclosure and art studio; it traps living things inside its idea of a perfect exhibit.",
+      "source": "/",
+      "why": "Each habitat changes the rules of the fight, and freeing its occupants weakens it."
+    },
+    {
+      "idea": "The Conservation Engine measures success by immobilizing every organism it encounters, preserving an entire desert as a motionless specimen.",
+      "source": "/center/",
+      "why": "The crew must restore movement and ecological connections to dismantle its defenses."
+    },
+    {
+      "idea": "The Milestone Colossus rebuilds the museum as a succession of frozen eras, sweeping away anything that does not fit its current version.",
+      "source": "/about/",
+      "why": "The arena shifts between histories and rewards finding what survives across them."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A young saguaro is nearly buried under metal grass while a fuse approaches; clearing a ring reveals a nesting shelter.",
+      "source": "/buffelgrass/",
+      "why": "A short rescue makes the stakes of the fire visible."
+    },
+    {
+      "idea": "A stream is being diverted into a swarm cistern; a stranded chub and a dry patch of water-umbel need water on opposite sides of a fork.",
+      "source": "/spadefootsplash/",
+      "why": "The crew must improvise a split flow under pressure."
+    },
+    {
+      "idea": "A midden contains a needed tool and a clutch of harmless eggs; pulling the wrong piece collapses the chamber.",
+      "source": "/packratplayhouse/",
+      "why": "A careful salvage puzzle gives the nest a reason to remain intact."
+    },
+    {
+      "idea": "A saguaro grove answers a broken monsoon chorus with flashes that awaken dormant drones.",
+      "source": "/kids/music/",
+      "why": "The crew can change the rhythm or wait for a safe rest between refrains."
+    },
+    {
+      "idea": "A touchpool is due for feeding, but swarm decoys have mixed themselves among the rays.",
+      "source": "/stingrays/",
+      "why": "Observation and timing let the crew feed the animals without empowering the machines."
+    },
+    {
+      "idea": "Two survey flags disagree about a patch of plants while an uprooter approaches.",
+      "source": "/weedmapping/",
+      "why": "Identifying the real invasive growth prevents a destructive false positive."
+    },
+    {
+      "idea": "A remote animal encounter has been hijacked by a mimic; an educator’s clues are still coming through in fragments.",
+      "source": "/center/edu/dtdo/muzoom/",
+      "why": "A conversation becomes a small deduction game."
+    },
+    {
+      "idea": "A broken siphon is sending salt water toward a freshwater channel.",
+      "source": "/aquarium/",
+      "why": "Rerouting flow creates a tactile puzzle with consequences downstream."
+    },
+    {
+      "idea": "Caretakers need one missing supply to secure a habitat, but a collector machine has added it to its own list.",
+      "source": "/support/wishlist/",
+      "why": "A trade, diversion or stealthy retrieval can each solve the problem."
+    },
+    {
+      "idea": "A coati-shaped explorer has mixed up its Sonoran and Central Australian desert routes and is leading drones in circles.",
+      "source": "/kids/oz/",
+      "why": "Correcting its route turns a confused scout into a distraction."
+    },
+    {
+      "idea": "A surviving stewardship guide describes a habitat before the swarm altered it; the crew must match its observations to the landscape around them.",
+      "source": "/members/sonorensis/",
+      "why": "Past knowledge points to a hidden safe route."
+    },
+    {
+      "idea": "A fallen swarm chassis blocks one route through an older building while a second route is threatened by incoming drones.",
+      "source": "/visit/mobilitydevices/",
+      "why": "Clearing and defending access gives the crew a concrete cooperative objective."
+    },
+    {
+      "idea": "A water-themed gathering has left a rain-catching basin that the swarm is trying to drain before nightfall.",
+      "source": "/support/events/gala_2026/",
+      "why": "Protecting a modest water reserve creates a timed encounter under the stars."
+    },
+    {
+      "idea": "Young naturalists have spotted tracks that change from animal to machine halfway across a wash.",
+      "source": "/kids/teens/",
+      "why": "Following the transition reveals where a mimic shed its disguise."
+    }
+  ]
+}

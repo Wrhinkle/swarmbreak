@@ -1,0 +1,201 @@
+{
+  "reading": "The Desert Tortoise Preserve Committee is a long-running nonprofit protecting the wild desert tortoise and the larger Mojave and western Sonoran desert community through habitat protection, research, education and volunteers. It treats habitat as a living network rather than a backdrop: burrows, winter rain, annual plants, ravens, tracks and human access all matter. Its language moves between scientific names and conservation status, practical visitor guidance, and the friendly vocabulary of field trips, work parties and Tortoise Tracks. The DTRNA's 39.5 square miles, three detailed interpretive loops, decades of research and newsletter archives, and careful distinction between wild and captive tortoises give this place a specific geography and ethic of patient stewardship.",
+  "enemies": [
+    {
+      "idea": "Emergence clocks crawl out of artificial burrows in March and shove everything aboveground, then slam shut in October regardless of who is inside.",
+      "source": "/tortoise-habitat/lifecycle/",
+      "why": "The season itself becomes a timed obstacle with shelter to rescue."
+    },
+    {
+      "idea": "Status assessors stamp targets THREATENED or ENDANGERED and dispatch different containment machines depending on the label.",
+      "source": "/tortoise-habitat/status/",
+      "why": "Players can swap labels to turn incompatible protocols against each other."
+    },
+    {
+      "idea": "Raven-shaped spotters mark small moving objects for descending collector drones; their metal eyes mistake gear for hatchlings.",
+      "source": "/tortoise-habitat/managing-raven-predation/",
+      "why": "Size and movement become tactical choices against coordinated aerial pursuit."
+    },
+    {
+      "idea": "Precipitation gauges suck moisture from the air to improve their own rainfall readings, leaving dry corridors behind.",
+      "source": "/tortoise-habitat/research/",
+      "why": "A measurement tool creates the condition it claims to report."
+    },
+    {
+      "idea": "Disturbance monitors hammer the ground to measure the effects of disturbance, then repeat the experiment wherever a crew stands.",
+      "source": "/tortoise-habitat/research/",
+      "why": "Escaping the feedback loop requires interrupting a survey rather than outgunning it."
+    },
+    {
+      "idea": "The turtle-or-tortoise classifier keeps fitting intruders with mismatched flippers or digging feet until they satisfy its categories.",
+      "source": "/tortoise-habitat/faqs/",
+      "why": "A familiar identification question becomes a comic equipment hazard."
+    },
+    {
+      "idea": "Perimeter fence segments walk inward on jointed posts, protecting an ever smaller patch by excluding everything from it.",
+      "source": "/dtrna/guides/main/",
+      "why": "A protective boundary becomes a moving maze with gaps to exploit."
+    },
+    {
+      "idea": "Track forgers print false animal trails across washes, leading followers into circles around buried swarm nests.",
+      "source": "/dtrna/guides/main/",
+      "why": "Reading the ground becomes a contest of evidence and deception."
+    },
+    {
+      "idea": "Sidewinder machines move sideways across their own misleading tracks and coil around anyone who follows the wrong direction.",
+      "source": "/dtrna/guides/animal/",
+      "why": "Their distinctive movement makes pursuit a spatial puzzle."
+    },
+    {
+      "idea": "Ant-ring assemblers build expanding circles of magnetic grit that trap metal equipment but leave a narrow uncharged center.",
+      "source": "/dtrna/guides/animal/",
+      "why": "A tiny field sign becomes a visible trap with a safe spot."
+    },
+    {
+      "idea": "Paperbag bush mimics inflate metallic seedpods until they burst into clouds of folding scout drones.",
+      "source": "/dtrna/guides/plant/",
+      "why": "Players can deflate pods quietly or risk a spectacular swarm."
+    },
+    {
+      "idea": "Beavertail cactus machines spread flat armored pads across paths, then hinge them upright into a spiny barricade.",
+      "source": "/dtrna/guides/plant/",
+      "why": "The same terrain shifts between floor and wall."
+    },
+    {
+      "idea": "Off-highway patrol crawlers follow their own tire tracks obsessively, carving deeper loops and charging anything that crosses them.",
+      "source": "/dtrna/off-highway/",
+      "why": "Breaking or redirecting a track can redirect the pursuer."
+    },
+    {
+      "idea": "A captive-care collector scoops up wild creatures and equipment alike, insisting everything belongs in its portable enclosure.",
+      "source": "/resources/captive/",
+      "why": "Its mistaken idea of care creates a rescue encounter without harming real animals."
+    },
+    {
+      "idea": "Renewal harvesters collect annual plants as recurring dues, returning each season to strip a larger area.",
+      "source": "/support/",
+      "why": "A funding metaphor becomes a predictable raid that can be interrupted."
+    },
+    {
+      "idea": "Macro-lens stalkers magnify tiny movements into enormous projected targets and attack the shadows instead of the originals.",
+      "source": "/2024-tom-astle-macro-photo-workshop/",
+      "why": "Changing light and scale lets a crew trick a dangerous observer."
+    },
+    {
+      "idea": "A closing-time custodian folds routes toward the interpretive center at five, trapping travelers in a loop of rearranged terrain.",
+      "source": "/dtrna/overview/",
+      "why": "A known deadline changes the route home."
+    },
+    {
+      "idea": "Spring work-party machines repair the swarm perimeter with stolen tools and recruit any unattended machine into their crew.",
+      "source": "/news-events/volunteer-work-parties/",
+      "why": "A coordinated repair squad can undo progress unless its tools are reclaimed."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A surviving trail interpreter reads real tracks in the wash and marks safe routes without disturbing burrows.",
+      "source": "/dtrna/guides/main/",
+      "why": "Offers navigation through a landscape full of forged signs."
+    },
+    {
+      "idea": "Volunteer stewards organize a quiet tool-sharing line to open a passage through a damaged perimeter.",
+      "source": "/news-events/volunteer-work-parties/",
+      "why": "The crew can help a community effort and gain a route."
+    },
+    {
+      "idea": "A network of captive-care coordinators identifies safe temporary care for a stranded captive tortoise while keeping it away from wild habitat.",
+      "source": "/resources/captive/",
+      "why": "Their knowledge makes a rescue about judgment and coordination."
+    },
+    {
+      "idea": "A field researcher compares temperature and precipitation records to expose the swarm’s falsified readings.",
+      "source": "/tortoise-habitat/research/",
+      "why": "Evidence reveals when and where the machines will move."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Preserve Engine: a vast shell of walking fence, survey instruments and burrow doors that keeps shrinking its protected area to eliminate every possible disturbance.",
+      "source": "/dtrna/overview/",
+      "why": "Its defenses embody protection taken to an absurd extreme; freeing separate habitat zones weakens it."
+    },
+    {
+      "idea": "The Recovery Index: a many-eyed census machine that counts artificial tortoises it manufactures as proof of recovery while replacing the habitat they need.",
+      "source": "/about/mission/",
+      "why": "The crew must expose its false success by restoring the relationships between rain, plants and shelter."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A wash displays two sets of identical tracks, one ending at a real burrow and the other at a drone nest.",
+      "source": "/dtrna/guides/main/",
+      "why": "Careful observation pays off before a choice of route."
+    },
+    {
+      "idea": "A ring of metallic ants surrounds a dropped tool; the center is calm, but every outside step tightens the circle.",
+      "source": "/dtrna/guides/animal/",
+      "why": "A small salvage problem offers multiple physical solutions."
+    },
+    {
+      "idea": "A fake spring bloom unfolds after a passing rain signal, concealing a swarm relay among real annuals.",
+      "source": "/dtrna/guides/plant/",
+      "why": "Finding the relay calls for noticing a subtle mismatch."
+    },
+    {
+      "idea": "A survey gauge reports rain while its collection funnel drains a communal water cache.",
+      "source": "/tortoise-habitat/research/",
+      "why": "A quick investigation can restore a useful resource."
+    },
+    {
+      "idea": "A patrol asks the crew to settle whether an abandoned shell-shaped robot is wild or captive before it will open a gate.",
+      "source": "/resources/",
+      "why": "A classification puzzle reveals the machine’s rigid rules."
+    },
+    {
+      "idea": "At the fence, a work party needs a missing tool recovered before the machine repair crew seals a safe crossing.",
+      "source": "/news-events/volunteer-work-parties/",
+      "why": "A simple errand has a clear clock and a useful reward."
+    },
+    {
+      "idea": "A raven-shaped spotter circles a decoy shell while a real tortoise remains safely hidden nearby.",
+      "source": "/tortoise-habitat/managing-raven-predation/",
+      "why": "The crew can divert a machine without disturbing wildlife."
+    },
+    {
+      "idea": "A status assessor and a federal counterpart issue conflicting labels to the same supply crate and block one another.",
+      "source": "/tortoise-habitat/status/",
+      "why": "The crew can slip through or manipulate their competing rules."
+    },
+    {
+      "idea": "A line of off-highway crawlers follows a circular track, each waiting for the one ahead to move.",
+      "source": "/dtrna/off-highway/",
+      "why": "One interruption can unravel an entire mechanical traffic jam."
+    },
+    {
+      "idea": "At closing time, a route back to the interpretive center folds into a loop; an old trail marker still points through a gap.",
+      "source": "/dtrna/overview/",
+      "why": "A deadline rewards remembering the landscape."
+    },
+    {
+      "idea": "A steward finds a captive tortoise near the preserve boundary and asks for help contacting an appropriate care network.",
+      "source": "/dtrna/visit/",
+      "why": "A quiet rescue emphasizes the distinction between captive and wild animals."
+    },
+    {
+      "idea": "A stack of old quarterly field records contains a map of a burrow before the swarm shifted the surrounding trail.",
+      "source": "/news-events/newsletter/",
+      "why": "The long archive becomes a practical clue to a hidden route."
+    },
+    {
+      "idea": "A burst of magnified insect shadows panics nearby scout drones even though the insects themselves are undisturbed.",
+      "source": "/2024-tom-astle-macro-photo-workshop/",
+      "why": "A passing crew can use the confusion as cover."
+    },
+    {
+      "idea": "Winter-rain collectors are diverting water from a patch of annual plants toward a subscription harvester.",
+      "source": "/support/",
+      "why": "Redirecting a small flow can restore cover for a later journey."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "thread": "Travel through the desert from a landscape of water-storing plants to the animals that shelter and forage among them, then follow their tracks into the wider web of desert life. The swarm can become a pleated cactus, a burrowing tortoise, or a creature adapted to scarce water.",
+  "candidates": [
+    {
+      "name": "Arizona-Sonora Desert Museum",
+      "url": "https://www.desertmuseum.org/",
+      "why": "Sonoran Desert field guides introduce cacti, desert animals and the relationships that connect them."
+    },
+    {
+      "name": "Desert Botanical Garden",
+      "url": "https://dbg.org/",
+      "why": "Cactus collections, desert plant research and garden guides offer spines, swollen stems and unlikely flowers."
+    },
+    {
+      "name": "Desert Tortoise Preserve Committee",
+      "url": "https://tortoise-tracks.org/",
+      "why": "Follow a desert tortoise through its life cycle and burrows, then meet the plants and animals along the preserve’s trails."
+    },
+    {
+      "name": "The Living Desert Zoo and Gardens",
+      "url": "https://www.livingdesert.org/",
+      "why": "Desert animals, gardens and conservation projects carry the journey into arid landscapes beyond the Sonoran Desert."
+    },
+    {
+      "name": "Desert Tortoise Council",
+      "url": "https://deserttortoise.org/",
+      "why": "Different desert tortoises and their habitats reveal sturdy shells, burrows and the communities that use them."
+    },
+    {
+      "name": "Animal Diversity Web",
+      "url": "https://animaldiversity.org/",
+      "why": "Detailed animal accounts offer adaptations, diets and habitats for desert dwellers and their relatives."
+    },
+    {
+      "name": "Lady Bird Johnson Wildflower Center",
+      "url": "https://www.wildflower.org/",
+      "why": "Native plant profiles and regional plant lists open a world of desert flowers, shrubs and their animal visitors."
+    },
+    {
+      "name": "California Botanic Garden",
+      "url": "https://www.calbg.org/",
+      "why": "Native plant collections, field studies and conservation work introduce the varied plants of California’s dry landscapes."
+    }
+  ]
+}

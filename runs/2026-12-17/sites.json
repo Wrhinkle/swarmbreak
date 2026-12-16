@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.desertmuseum.org",
+   "name": "Arizona-Sonora Desert Museum",
+   "url": "https://www.desertmuseum.org/",
+   "file": "runs/2026-12-17/sites/www.desertmuseum.org.json"
+  },
+  {
+   "host": "dbg.org",
+   "name": "Desert Botanical Garden",
+   "url": "https://dbg.org/",
+   "file": "runs/2026-12-17/sites/dbg.org.json"
+  },
+  {
+   "host": "tortoise-tracks.org",
+   "name": "Desert Tortoise Preserve Committee",
+   "url": "https://tortoise-tracks.org/",
+   "file": "runs/2026-12-17/sites/tortoise-tracks.org.json"
+  }
+ ]
+}

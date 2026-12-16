@@ -1,0 +1,191 @@
+{
+  "reading": "Desert Botanical Garden is a Phoenix garden devoted to desert plants, especially the Sonoran Desert. It combines living collections, research and conservation with trails, horticulture advice, school visits, family play, art, seasonal night events and community support. Its language blends discovery, adaptation, growing, protection, trails, bloom and roots with practical care for heat, water and shade. Its distinctive character is the overlap of a working scientific collection and a social garden: agave and yucca forests, butterfly habitat, plant advice, desert art and luminaria nights share the same landscape.",
+  "enemies": [
+    {
+      "idea": "Adaptation docent machines graft spines, waxy armor and shade canopies onto themselves in response to each attack.",
+      "source": "/visit/tours/",
+      "why": "The crew must change tactics as the lesson adapts."
+    },
+    {
+      "idea": "Agave rosette harvesters fold their metal leaves around intruders and winch them into the yucca forest.",
+      "source": "/visit/explore-the-garden/",
+      "why": "A visible closing pattern makes positioning matter."
+    },
+    {
+      "idea": "Butterfly pavilion mimics use bright mechanical wings to lure pollinators into portable cages.",
+      "source": "/visit/explore-the-garden/",
+      "why": "Freeing the captives changes the encounter."
+    },
+    {
+      "idea": "Membership tier wardens rearrange barriers around a crew, separating individuals from pairs and families.",
+      "source": "/support/membership/",
+      "why": "The bureaucracy becomes a spatial puzzle."
+    },
+    {
+      "idea": "Matching-gift collectors duplicate every object offered to them, then demand both copies.",
+      "source": "/support/",
+      "why": "A tempting bargain escalates into a retrieval problem."
+    },
+    {
+      "idea": "Water-stress inspectors mistake metal for thirsty plants and pin machinery under pressurized irrigation.",
+      "source": "/blog/five-tips-to-care-for-your-plants-this-summer/",
+      "why": "Their useful water jets are also dangerous."
+    },
+    {
+      "idea": "Overzealous pruning machines lop anything casting a shadow, including their own allies.",
+      "source": "/blog/five-tips-to-care-for-your-plants-this-summer/",
+      "why": "Players can redirect their destructive attention."
+    },
+    {
+      "idea": "Shade trackers chase the smallest patch of cool ground and unfurl black screens to claim it.",
+      "source": "/blog/tracking-the-power-of-shade/",
+      "why": "The fight moves with the sun and the shade."
+    },
+    {
+      "idea": "Pressed-flower archivists flatten living plants and equipment between specimen plates to preserve them forever.",
+      "source": "/blog/dried-flower-bookmark/",
+      "why": "Their slow press telegraphs a rescue window."
+    },
+    {
+      "idea": "Cactus-box guitar strummers pluck spines as strings; each chord summons a different swarm formation.",
+      "source": "/blog/make-your-own-cactus-box-guitar/",
+      "why": "Disrupting the tune disrupts enemy coordination."
+    },
+    {
+      "idea": "Scrap-garden scavengers root severed machine pieces into the soil, where they sprout fresh grasping limbs.",
+      "source": "/blog/grow-a-kitchen-scrap-garden/",
+      "why": "Leaving debris behind changes the battlefield."
+    },
+    {
+      "idea": "Reused-material bird feeders dispense shining decoy seeds that draw real birds into a net of machine tendrils.",
+      "source": "/blog/bird-feeder-activity/",
+      "why": "The crew can swap the bait and save the birds."
+    },
+    {
+      "idea": "Birding-tour mimics echo calls from successive trails to lead travelers in circles.",
+      "source": "/visit/tours/birding-tour/",
+      "why": "Listening carefully reveals the repeated mechanical phrase."
+    },
+    {
+      "idea": "Happiness-tour regulators count breaths and trap anyone whose breathing does not match their rigid rhythm.",
+      "source": "/visit/tours/happiness-tour/",
+      "why": "Breaking the beat opens a path through their formation."
+    },
+    {
+      "idea": "Saguaro-guide grafting rigs attach a new arm to anything upright, weighing down equipment and sealing routes.",
+      "source": "/education/garden-and-landscape-guides/",
+      "why": "The growing obstacles can be turned against the rigs."
+    },
+    {
+      "idea": "Luminaria patrols carry wandering lights that mark living plants for the swarm to harvest after dark.",
+      "source": "/events/seasonal-events/",
+      "why": "Moving or shielding a light can save a patch of garden."
+    },
+    {
+      "idea": "Vehicle-pickup machines tow away any wheeled device as a donation to their growing chassis.",
+      "source": "/donate-your-vehicle/",
+      "why": "A chase becomes a battle over the crew’s mobility."
+    },
+    {
+      "idea": "Nature-play diggers tunnel beneath the clubhouse and erupt in fountains of sand when they sense footsteps.",
+      "source": "/events/cactus-clubhouse/2026-12-17/",
+      "why": "The crew can predict eruptions from moving sand."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Volunteer docents remember plant adaptations and point out which living specimens must be kept clear of the fight.",
+      "source": "/visit/tours/",
+      "why": "Their knowledge creates practical routes and noncombat solutions."
+    },
+    {
+      "idea": "Plant hotline keepers diagnose a damaged cactus from clues carried back by the crew and prescribe a rescue.",
+      "source": "/about-us/contact-us/",
+      "why": "A small field investigation earns expert help."
+    },
+    {
+      "idea": "Nature Rangers defend a hidden nursery with outdoor skills and guide visitors through safe routes.",
+      "source": "/summer-camps-2027/",
+      "why": "Protecting their nursery gives the crew a base."
+    },
+    {
+      "idea": "Shade gardeners move protective cloth over heat-stressed plants and offer a cool route past patrols.",
+      "source": "/blog/tracking-the-power-of-shade/",
+      "why": "Their moving shade doubles as cover."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Living Collection Engine assembles stolen desert adaptations into a colossal shifting garden: succulent armor stores water, agave blades close lanes and borrowed flowers call its scouts.",
+      "source": "/research-conservation/living-collections/",
+      "why": "Each adaptation is a distinct phase and freeing specimens removes its powers."
+    },
+    {
+      "idea": "The 2040 Compass Gardener tries to preserve the garden forever by organizing every living thing into a motionless exhibit, directing research drones and trail patrols from a rotating crown.",
+      "source": "/visit/faqs/",
+      "why": "Its grand vision ties conservation, trails and swarm control into one fight."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A line of luminarias has gone dark; relighting them guides stranded visitors out but also alerts patrols.",
+      "source": "/events/seasonal-events/",
+      "why": "A useful signal has a cost."
+    },
+    {
+      "idea": "A rescued bird keeps returning to a feeder full of machine bait; replace the bait before the trap closes.",
+      "source": "/blog/bird-feeder-activity/",
+      "why": "A small rescue rewards observation."
+    },
+    {
+      "idea": "Two gardeners disagree whether a wilting plant needs water or shade; inspect its surroundings before choosing supplies.",
+      "source": "/blog/five-tips-to-care-for-your-plants-this-summer/",
+      "why": "Careful diagnosis matters more than brute force."
+    },
+    {
+      "idea": "A mobile shade screen is drifting away from a vulnerable plant as the sun moves; anchor it without blocking the trail.",
+      "source": "/blog/tracking-the-power-of-shade/",
+      "why": "The crew must protect both plant and passage."
+    },
+    {
+      "idea": "A docent’s bird calls are being answered by a mimic somewhere along the trail; find the real bird before the patrol does.",
+      "source": "/visit/tours/birding-tour/",
+      "why": "A sound puzzle creates a gentle race."
+    },
+    {
+      "idea": "A pressed specimen contains the only clue to a missing plant’s identity, but the press is jammed.",
+      "source": "/blog/dried-flower-bookmark/",
+      "why": "Opening it carefully preserves the evidence."
+    },
+    {
+      "idea": "A cactus-box guitar is broadcasting the swarm’s marching rhythm; retune it to send a patrol the wrong way.",
+      "source": "/blog/make-your-own-cactus-box-guitar/",
+      "why": "A craft becomes an improvised tool."
+    },
+    {
+      "idea": "A kitchen-scrap planter sprouts around a lost tool; untangle the roots before the scavengers arrive.",
+      "source": "/blog/grow-a-kitchen-scrap-garden/",
+      "why": "A useful reward is caught in an awkward living knot."
+    },
+    {
+      "idea": "A self-guided field trip group is stranded between trails; escort them past a malfunctioning adaptation demonstration.",
+      "source": "/education/schools-and-educators/",
+      "why": "The crew must pick a safe route for others."
+    },
+    {
+      "idea": "A happiness-tour music stop repeats a broken chord that attracts drones; restore the sequence or silence the instrument.",
+      "source": "/visit/tours/happiness-tour/",
+      "why": "Two approaches offer different risks."
+    },
+    {
+      "idea": "A butterfly pavilion cage has blown open while a patrol approaches; guide the butterflies toward shelter before closing it.",
+      "source": "/visit/explore-the-garden/",
+      "why": "The crew must solve a problem without hurting fragile creatures."
+    },
+    {
+      "idea": "An abandoned pickup rig is towing a cart of nursery supplies away as a vehicle donation; intercept it before it reaches the swarm.",
+      "source": "/donate-your-vehicle/",
+      "why": "A moving objective makes the encounter urgent."
+    }
+  ]
+}

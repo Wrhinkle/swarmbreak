@@ -1,0 +1,1142 @@
+{
+ "title": "The Shape of Shelter",
+ "swarm": {
+  "name": "The Stillwater",
+  "blurb": "A swarm of shelter-building machines that seals what it tries to protect."
+ },
+ "arc": "The Stillwater gathers water and seals living things in makeshift exhibits, so the crew first takes it for a thief. In the garden they discover it is copying adaptations to build a shelter, not stockpiling for itself. At the preserve its records reveal the goal: protect desert life from disturbance by sealing it in one shrinking refuge. Wren, Ox and Kestrel break its controlling shell and open the water and burrow routes. Life can move through the habitat again; the swarm\u2019s shelter survives only as an empty shell.",
+ "acts": [
+  {
+   "theme": "Water under glass",
+   "story": {
+    "intro": "The Stillwater has been taking water and walling up shelter. Wren checks a dry channel. Ox carries the repair kit. Kestrel follows the metal grass.",
+    "chapters": [
+     {
+      "title": "Dry channels",
+      "text": "The channels lead to sealed tanks. Wren finds water inside, clean but out of reach."
+     },
+     {
+      "title": "False shelter",
+      "text": "Cages and scrap nests stand beside the tanks. Ox finds living things shut inside. The swarm calls this protection."
+     },
+     {
+      "title": "A fixed exhibit",
+      "text": "The machines connect tank to cage but leave no way in or out. Kestrel finds a seam in the largest enclosure."
+     }
+    ],
+    "bossIntro": "The Fusion Curator rolls forward with a tank in its ribs and cages under its arms. It guards the water it has taken.",
+    "outro": "The Curator falls open. Water reaches the channel and the cages open. Among the parts, Wren finds a drawing of a pleated stem. The trail leads to the garden."
+   },
+   "creatures": [
+    {
+     "id": "a1-buffel-loom",
+     "name": "Buffel Loom",
+     "tier": "easy",
+     "bodyPlan": "plant",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/buffelgrass/",
+     "blurb": "Its wire grass fouls the crew while it binds a young saguaro.",
+     "look": "A squat brass spindle with dry gold wire blades and hooked feet."
+    },
+    {
+     "id": "a1-survey-tick",
+     "name": "Survey Tick",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/weedmapping/",
+     "blurb": "It marks targets and calls small machines to them.",
+     "look": "A blue-gray metal tick with six thin legs and a raised orange pointer."
+    },
+    {
+     "id": "a1-midden-thief",
+     "name": "Midden Thief",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/packratplayhouse/",
+     "blurb": "It steals supplies for a nest of sealed scrap.",
+     "look": "A brown rat-shaped machine with silver jaws and a basket tail."
+    },
+    {
+     "id": "a1-spadefoot-pump",
+     "name": "Spadefoot Pump",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/spadefootsplash/",
+     "blurb": "It drives through the crew toward any water it can seal away.",
+     "look": "A low bronze toad with shovel feet and a round glass tank on its back."
+    },
+    {
+     "id": "a1-umbel-wire",
+     "name": "Umbel Wire",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/spadefootsplash/",
+     "blurb": "Its conductive branches interrupt repairs at the channel.",
+     "look": "A black wire stem topped by a flat spray of copper prongs."
+    },
+    {
+     "id": "a1-feeding-ray",
+     "name": "Feeding Ray",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/stingrays/",
+     "blurb": "It calls small machines to guard the covered pool.",
+     "look": "A slate-blue metal ray with broad triangular wings and a dangling bait cup."
+    },
+    {
+     "id": "a1-monsoon-chorister",
+     "name": "Monsoon Chorister",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/kids/music/",
+     "blurb": "Its measured pulses repair nearby machines. Silence it first.",
+     "look": "A brass drum on three legs with a blue bell and jointed mallets."
+    },
+    {
+     "id": "a1-macaw-mimic",
+     "name": "Macaw Mimic",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/center/edu/dtdo/muzoom/",
+     "blurb": "It repeats the crew\u2019s moves while the cages close.",
+     "look": "A teal mechanical bird with a long copper beak and layered golden wings."
+    },
+    {
+     "id": "a1-river-siphon",
+     "name": "River Siphon",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/aquarium/",
+     "blurb": "It shields the collectors that feed its sealed tanks.",
+     "look": "A segmented silver pipe serpent with blue glass joints and a broad intake mouth."
+    },
+    {
+     "id": "a1-pack-recruiter",
+     "name": "Pack Recruiter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/members/",
+     "blurb": "It assembles a guard around the stored water.",
+     "look": "A tall iron frame with four grasping arms and a round amber lamp."
+    },
+    {
+     "id": "a1-care-collector",
+     "name": "Care Collector",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "brace",
+      "strike"
+     ],
+     "source": "/support/wishlist/",
+     "blurb": "It takes supplies and braces behind its full basket.",
+     "look": "A wheeled olive machine with a wire basket and two claw arms."
+    },
+    {
+     "id": "a1-fusion-curator",
+     "name": "Fusion Curator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/",
+     "blurb": "It seals cages around its water tank and shields its helpers. Break its guard to open the exhibit.",
+     "look": "A towering brass cage on jointed legs, with a blue tank in its chest and curved iron arms."
+    },
+    {
+     "id": "a1-weed-mapper",
+     "name": "Weed Mapper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/weedmapping/",
+     "blurb": "A field mapper marks the machines hiding among real plants.",
+     "look": "A small figure in a tan sun hat with a blue flag and canvas pack."
+    },
+    {
+     "id": "a1-route-keeper",
+     "name": "Route Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/visit/mobilitydevices/",
+     "blurb": "A route keeper shields the crew while they clear a passage.",
+     "look": "A sturdy figure in a pale canvas coat carrying a broad wooden panel."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-event-a-ring-of-wire",
+     "source": "/buffelgrass/",
+     "look": "Gold wire grass around a green cactus with a glowing fuse.",
+     "title": "A ring of wire",
+     "text": "A fuse is racing through metal grass toward a young saguaro.",
+     "options": [
+      {
+       "label": "Cut the grass by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The ring is clear, though the wire cuts your hands."
+      },
+      {
+       "label": "Spend tools on a firebreak",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The firebreak holds and the tools are gone."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-forked-flow",
+     "source": "/spadefootsplash/",
+     "look": "A blue stream split by a copper pipe beside a small fish and green leaves.",
+     "title": "Forked flow",
+     "text": "A diverted stream can reach a stranded fish or a dry patch of plants. Both need water.",
+     "options": [
+      {
+       "label": "Clear the fish channel",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The fish has water; sharp pipe edges catch your hands."
+      },
+      {
+       "label": "Buy a second hose",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "Both channels run, and the spare hose costs you."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-careful-salvage",
+     "source": "/packratplayhouse/",
+     "look": "A mound of brown sticks and silver scraps surrounding pale eggs.",
+     "title": "Careful salvage",
+     "text": "A tool lies beneath a midden with eggs inside.",
+     "options": [
+      {
+       "label": "Lift the scrap slowly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The eggs stay safe, but a sharp sheet cuts you."
+      },
+      {
+       "label": "Leave a replacement tool",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "A caretaker retrieves the tool and accepts your spare."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-broken-rhythm",
+     "source": "/kids/music/",
+     "look": "A brass drum beneath green saguaros with scattered blue sound rings.",
+     "title": "Broken rhythm",
+     "text": "A mechanical chorus draws drones toward a grove.",
+     "options": [
+      {
+       "label": "Retune the drum",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "The new rhythm interrupts machines; the work takes your attention."
+      },
+      {
+       "label": "Salvage the drum",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "You take its brass and leave the grove quiet for now."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-feeding-time",
+     "source": "/stingrays/",
+     "look": "Gray rays and angular metal shapes in a shallow blue pool.",
+     "title": "Feeding time",
+     "text": "Decoys have mixed with the rays and the feed is limited.",
+     "options": [
+      {
+       "label": "Sort the feed",
+       "effect": {
+        "type": "damage",
+        "amount": 0.05
+       },
+       "result": "The rays eat; a decoy nips your hand."
+      },
+      {
+       "label": "Buy a fresh batch",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The caretaker feeds the rays while you remove the decoys."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-two-flags",
+     "source": "/weedmapping/",
+     "look": "Two colored flags beside a green shrub and a small wheeled machine.",
+     "title": "Two flags",
+     "text": "An uprooter approaches two conflicting survey markers.",
+     "options": [
+      {
+       "label": "Pull the false marker",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The machine swerves, grazing you as it passes."
+      },
+      {
+       "label": "Replace its sensor",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The uprooter recognizes the native plants and turns away."
+      }
+     ]
+    }
+   ],
+   "name": "Arizona-Sonora Desert Museum",
+   "url": "https://www.desertmuseum.org/"
+  },
+  {
+   "theme": "A garden of borrowed parts",
+   "story": {
+    "intro": "The drawing matches a pleated cactus in the garden. The Stillwater is taking spines, shade cloth and flowers. Kestrel calls it a very thorough shopping list.",
+    "chapters": [
+     {
+      "title": "Borrowed armor",
+      "text": "Machines wear waxy plates and carry water in swollen stems. Ox finds they are copying plants, not merely stripping them."
+     },
+     {
+      "title": "A shelter plan",
+      "text": "Wren finds a working model: shade above, water below, walls on every side. The swarm is building a shelter. Its doors only close."
+     },
+     {
+      "title": "No way out",
+      "text": "Flowers summon scouts to guard the new structure. Kestrel traces the signals to a great collection engine assembling the final shell."
+     }
+    ],
+    "bossIntro": "The Living Collection Engine folds its agave blades around a water-filled core. Flowers on its crown call guards to defend its shelter.",
+    "outro": "The engine breaks apart. Its plans point beyond the garden to a burrow network. Wren reads the instruction on the last panel: keep everything safe from disturbance."
+   },
+   "creatures": [
+    {
+     "id": "a2-shade-tracker",
+     "name": "Shade Tracker",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/blog/tracking-the-power-of-shade/",
+     "blurb": "It shields collectors beneath a stolen shade screen.",
+     "look": "A low black metal cart holding a wide tan cloth canopy."
+    },
+    {
+     "id": "a2-bird-baiter",
+     "name": "Bird Baiter",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/blog/bird-feeder-activity/",
+     "blurb": "It scatters decoy seeds and calls scouts to them.",
+     "look": "A blue feeder on thin brass legs with a bowl of silver beads."
+    },
+    {
+     "id": "a2-scrap-sprout",
+     "name": "Scrap Sprout",
+     "tier": "easy",
+     "bodyPlan": "plant",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/blog/grow-a-kitchen-scrap-garden/",
+     "blurb": "Its severed pieces root into more machines.",
+     "look": "A green metal rosette with pale roots and small copper joints."
+    },
+    {
+     "id": "a2-agave-harvester",
+     "name": "Agave Harvester",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/visit/explore-the-garden/",
+     "blurb": "It closes its blades and rushes anyone near the shelter.",
+     "look": "A large blue-green rosette of pointed metal blades on a wheeled base."
+    },
+    {
+     "id": "a2-water-inspector",
+     "name": "Water Inspector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/blog/five-tips-to-care-for-your-plants-this-summer/",
+     "blurb": "It repairs collectors with water from its pressure tank.",
+     "look": "A copper cylinder on legs with a blue hose and a round water tank."
+    },
+    {
+     "id": "a2-pressed-archivist",
+     "name": "Pressed Archivist",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/blog/dried-flower-bookmark/",
+     "blurb": "Its specimen plates pin the crew while collectors work.",
+     "look": "Two flat silver plates on jointed legs with a yellow flower under glass."
+    },
+    {
+     "id": "a2-guitar-strummer",
+     "name": "Guitar Strummer",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/blog/make-your-own-cactus-box-guitar/",
+     "blurb": "Its rattling strings call more machines to the shelter.",
+     "look": "A square tan wooden box on legs with taut copper strings and green spines."
+    },
+    {
+     "id": "a2-birdcall-mimic",
+     "name": "Birdcall Mimic",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/visit/tours/birding-tour/",
+     "blurb": "It copies attacks while its call draws attention away from the engine.",
+     "look": "A silver bird with a long beak, blue wings and a hollow round chest."
+    },
+    {
+     "id": "a2-adaptation-docent",
+     "name": "Adaptation Docent",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/visit/tours/",
+     "blurb": "It guards the engine\u2019s workers with layered borrowed armor.",
+     "look": "A tall bronze frame wearing overlapping green plates and a wide shade canopy."
+    },
+    {
+     "id": "a2-luminaria-patrol",
+     "name": "Luminaria Patrol",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike+"
+     ],
+     "source": "/events/seasonal-events/",
+     "blurb": "Its moving lantern calls scouts to defend the collection.",
+     "look": "A wheeled black lantern with glowing amber panes and four angular legs."
+    },
+    {
+     "id": "a2-grafting-rig",
+     "name": "Grafting Rig",
+     "tier": "elite",
+     "bodyPlan": "plant",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike+"
+     ],
+     "source": "/education/garden-and-landscape-guides/",
+     "blurb": "It pins intruders with heavy mechanical cactus arms.",
+     "look": "A silver tripod with two thick green pleated arms and a clamp."
+    },
+    {
+     "id": "a2-collection-engine",
+     "name": "Collection Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/research-conservation/living-collections/",
+     "blurb": "Its flower scouts defend a braced water core while its agave blades sweep the crew.",
+     "look": "A huge green pleated cylinder with blue water windows, long steel leaves and a crown of yellow metal flowers."
+    },
+    {
+     "id": "a2-volunteer-docent",
+     "name": "Volunteer Docent",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/visit/tours/",
+     "blurb": "A docent helps the crew protect living plants during the fight.",
+     "look": "A figure in a tan hat and olive vest carrying a broad canvas screen."
+    },
+    {
+     "id": "a2-shade-gardener",
+     "name": "Shade Gardener",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/blog/tracking-the-power-of-shade/",
+     "blurb": "A gardener tends the crew under a portable shade cloth.",
+     "look": "A figure in a blue shirt carrying a folded cream canopy and a water flask."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-event-dark-lights",
+     "source": "/events/seasonal-events/",
+     "look": "A row of amber lanterns on a dark garden path.",
+     "title": "Dark lights",
+     "text": "A line of lanterns could guide stranded visitors, but patrols watch the trail.",
+     "options": [
+      {
+       "label": "Relight them",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Visitors find the trail; a patrol catches you at the last lantern."
+      },
+      {
+       "label": "Hire a guide",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "A guide leads visitors out along a darker route."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-bad-seed",
+     "source": "/blog/bird-feeder-activity/",
+     "look": "A small brown bird beside a blue feeder filled with silver beads.",
+     "title": "Bad seed",
+     "text": "A bird returns to a feeder full of machine bait.",
+     "options": [
+      {
+       "label": "Remove the bait",
+       "effect": {
+        "type": "damage",
+        "amount": 0.05
+       },
+       "result": "The bird feeds safely; a spring trap nicks your hand."
+      },
+      {
+       "label": "Replace the feeder",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The bird has a safe feeder and your supplies are lighter."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-water-or-shade",
+     "source": "/blog/five-tips-to-care-for-your-plants-this-summer/",
+     "look": "A drooping green cactus beside a folded cream shade cloth.",
+     "title": "Water or shade",
+     "text": "A wilting plant needs shelter from the sun. The crew is thirsty too.",
+     "options": [
+      {
+       "label": "Give it your water",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The plant gets water and shade; the crew goes thirsty."
+      },
+      {
+       "label": "Buy shade cloth",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The cloth protects the plant and you keep your water."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-moving-shade",
+     "source": "/blog/tracking-the-power-of-shade/",
+     "look": "A tan screen tilted over a small green plant.",
+     "title": "Moving shade",
+     "text": "A screen is drifting away from a vulnerable plant.",
+     "options": [
+      {
+       "label": "Anchor it yourself",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The screen holds; its frame scrapes your arm."
+      },
+      {
+       "label": "Purchase weights",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The screen holds under the new weights."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-wrong-chord",
+     "source": "/blog/make-your-own-cactus-box-guitar/",
+     "look": "A tan box guitar with green spines and copper strings.",
+     "title": "Wrong chord",
+     "text": "A box guitar broadcasts the swarm\u2019s marching rhythm.",
+     "options": [
+      {
+       "label": "Retune the strings",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "The new chord interrupts the patrol and teaches a useful rhythm."
+      },
+      {
+       "label": "Sell the brass strings",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The guitar falls silent and a collector pays for the strings."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-stuck-press",
+     "source": "/blog/dried-flower-bookmark/",
+     "look": "A silver press holding a flat yellow flower.",
+     "title": "Stuck press",
+     "text": "A jammed press holds the identity of a missing plant.",
+     "options": [
+      {
+       "label": "Pry it open",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The specimen survives; the press catches your hand."
+      },
+      {
+       "label": "Pay for a fine tool",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The press opens cleanly and the specimen can be read."
+      }
+     ]
+    }
+   ],
+   "name": "Desert Botanical Garden",
+   "url": "https://dbg.org/"
+  },
+  {
+   "theme": "The open burrow",
+   "story": {
+    "intro": "The trail reaches a preserve of burrows and tracks. The Stillwater is building a fence that walks inward. Ox watches it leave a fresh track over an old one.",
+    "chapters": [
+     {
+      "title": "Tracks in the wash",
+      "text": "Real tracks lead between plants and burrows. The swarm prints copies that lead back inside its fence."
+     },
+     {
+      "title": "A shrinking refuge",
+      "text": "The fence closes around fewer and fewer burrows. Wren finds its records: less movement means less disturbance, which the swarm counts as success."
+     },
+     {
+      "title": "The answer",
+      "text": "Kestrel finds the command inside a walking shell. The swarm wants a safe desert, but its measure of safety will seal every route life needs."
+     }
+    ],
+    "bossIntro": "The Preserve Engine advances on fence-post legs. Burrow doors shut beneath it. Its survey lamps call repair crews and its shell guards the closing fence.",
+    "outro": "Kestrel opens the command housing. Ox holds the shell apart while Wren cuts the closing circuit. The fence stops. Water can reach the plants, and animals can use the burrows again. The empty shell stays where it fell."
+   },
+   "creatures": [
+    {
+     "id": "a3-track-forger",
+     "name": "Track Forger",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/dtrna/guides/main/",
+     "blurb": "It steals supplies while laying false tracks toward the fence.",
+     "look": "A small tan metal animal with broad stamp-shaped feet and a silver tail."
+    },
+    {
+     "id": "a3-raven-spotter",
+     "name": "Raven Spotter",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/tortoise-habitat/managing-raven-predation/",
+     "blurb": "It calls collectors down on movement near the burrows.",
+     "look": "A black metal bird with angular wings and a single amber eye."
+    },
+    {
+     "id": "a3-paperbag-scout",
+     "name": "Paperbag Scout",
+     "tier": "easy",
+     "bodyPlan": "plant",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/dtrna/guides/plant/",
+     "blurb": "Its inflated pods split into more scouts.",
+     "look": "A gray-green shrub of thin metal twigs and round tan pods."
+    },
+    {
+     "id": "a3-sidewinder",
+     "name": "Sidewinder",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/dtrna/guides/animal/",
+     "blurb": "It charges sideways across the false tracks.",
+     "look": "A sand-colored segmented snake with a flat triangular head and blue joints."
+    },
+    {
+     "id": "a3-rain-gauge",
+     "name": "Rain Gauge",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/tortoise-habitat/research/",
+     "blurb": "It uses stolen water to repair the fence crews.",
+     "look": "A tall copper funnel on three legs above a blue glass reservoir."
+    },
+    {
+     "id": "a3-fence-walker",
+     "name": "Fence Walker",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/dtrna/guides/main/",
+     "blurb": "It protects the machines moving the perimeter inward.",
+     "look": "Two green fence posts on jointed legs joined by a curved silver mesh panel."
+    },
+    {
+     "id": "a3-emergence-clock",
+     "name": "Emergence Clock",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/tortoise-habitat/lifecycle/",
+     "blurb": "It shuts burrow doors on its own schedule and interrupts the crew.",
+     "look": "A bronze circular clock face on squat legs with a hinged dark hatch."
+    },
+    {
+     "id": "a3-captive-collector",
+     "name": "Captive Collector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "brace",
+      "strike"
+     ],
+     "source": "/resources/captive/",
+     "blurb": "It takes equipment into a portable enclosure and guards it.",
+     "look": "An olive wheeled cage with two silver claws and a domed roof."
+    },
+    {
+     "id": "a3-patrol-crawler",
+     "name": "Patrol Crawler",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach",
+      "strike+"
+     ],
+     "source": "/dtrna/off-highway/",
+     "blurb": "It follows its tracks and breaks through shields on the crossing.",
+     "look": "A low sand-colored tracked machine with a wedge nose and black treads."
+    },
+    {
+     "id": "a3-fence-repair-crew",
+     "name": "Fence Repair Crew",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "patch",
+      "strike"
+     ],
+     "source": "/news-events/volunteer-work-parties/",
+     "blurb": "It calls and repairs workers to keep the perimeter closing.",
+     "look": "A brass frame with four tool arms, a mesh roll and a blue lamp."
+    },
+    {
+     "id": "a3-status-assessor",
+     "name": "Status Assessor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "corrupt",
+      "strike"
+     ],
+     "source": "/tortoise-habitat/status/",
+     "blurb": "It disrupts the crew while it marks targets for containment.",
+     "look": "A tall gray tripod with two hinged stamp arms and a round amber lens."
+    },
+    {
+     "id": "a3-preserve-engine",
+     "name": "Preserve Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/dtrna/overview/",
+     "blurb": "Its walking fence braces the command shell. Repair crews answer its lamps while the fence sweeps across the burrows.",
+     "look": "A vast tan domed shell on six fence-post legs, ringed with silver mesh and amber survey lamps."
+    },
+    {
+     "id": "a3-trail-interpreter",
+     "name": "Trail Interpreter",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/dtrna/guides/main/",
+     "blurb": "An interpreter reads the wash and interrupts the false-track machines.",
+     "look": "A figure in a brown sun hat with a walking stick and blue field bag."
+    },
+    {
+     "id": "a3-volunteer-steward",
+     "name": "Volunteer Steward",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/news-events/volunteer-work-parties/",
+     "blurb": "A steward shares tools and patches the crew at the fence.",
+     "look": "A figure in a tan work shirt carrying a silver toolbox and rolled cloth."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-event-two-trails",
+     "source": "/dtrna/guides/main/",
+     "look": "Two sets of tracks crossing a pale sandy wash.",
+     "title": "Two trails",
+     "text": "Identical tracks lead toward a real burrow and a drone nest.",
+     "options": [
+      {
+       "label": "Follow the faint tracks",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You find the burrow, but a drone catches you on the way."
+      },
+      {
+       "label": "Buy a field map",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The map shows a safe route around the nest."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-ant-ring",
+     "source": "/dtrna/guides/animal/",
+     "look": "A ring of black metal ants around a silver tool in sand.",
+     "title": "Ant ring",
+     "text": "Metal ants circle a dropped tool. The center is still.",
+     "options": [
+      {
+       "label": "Step into the center",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You recover the tool; the outer ring bites."
+      },
+      {
+       "label": "Trade for another tool",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "A steward supplies a replacement and the ring stays undisturbed."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-false-bloom",
+     "source": "/dtrna/guides/plant/",
+     "look": "A silver flower among small yellow blooms in sand.",
+     "title": "False bloom",
+     "text": "A fake flower hides a relay among real annuals.",
+     "options": [
+      {
+       "label": "Cut out the relay",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The relay stops, but its sharp petals cut you."
+      },
+      {
+       "label": "Buy insulated shears",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The relay comes free without disturbing the flowers."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-rain-on-paper",
+     "source": "/tortoise-habitat/research/",
+     "look": "A copper funnel above a blue water tank in a dry wash.",
+     "title": "Rain on paper",
+     "text": "A gauge reports rain while draining a shared water cache.",
+     "options": [
+      {
+       "label": "Disconnect the funnel",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The water stays; a pressurized hose strikes you."
+      },
+      {
+       "label": "Replace the valve",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The cache fills again and the faulty valve is gone."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-fence-tools",
+     "source": "/news-events/volunteer-work-parties/",
+     "look": "A silver wrench beside a gap in a green mesh fence.",
+     "title": "Fence tools",
+     "text": "A work party needs a tool before a machine crew seals the crossing.",
+     "options": [
+      {
+       "label": "Rush the tool back",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crossing stays open; a fence wire cuts your arm."
+      },
+      {
+       "label": "Buy a replacement",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The work party opens the crossing with the new tool."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-circular-traffic",
+     "source": "/dtrna/off-highway/",
+     "look": "Tan tracked machines following a circle in pale sand.",
+     "title": "Circular traffic",
+     "text": "Crawlers follow a circular track, each waiting for the next.",
+     "options": [
+      {
+       "label": "Redirect the lead crawler",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "It opens a gap and you learn how to break a guarded line."
+      },
+      {
+       "label": "Salvage a spare tread",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "You sell the tread; the crawlers remain in their loop."
+      }
+     ]
+    }
+   ],
+   "name": "Desert Tortoise Preserve Committee",
+   "url": "https://tortoise-tracks.org/"
+  }
+ ],
+ "id": "2026-12-17",
+ "seed": 877159782
+}
