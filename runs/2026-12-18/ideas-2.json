@@ -1,0 +1,201 @@
+{
+  "reading": "Gatehouse is a personal research gazetteer and bibliography of medieval fortifications and palaces in England, Wales and the islands. It cares about comprehensive records, traceable sources, careful classification, locations and uncertainty rather than treating every mound as a proven castle. Its vocabulary includes mottes, ringworks, pele towers, bastles, murage, licences to crenellate, historic counties and confidence in remains. Its distinctive character comes from joining thousands of monument records to scholarly sources, historic boundaries, variant names, tax records and debates about what a castle or licence actually was. The crawl contains excerpts rather than full articles, and an empty definition page.",
+  "enemies": [
+    {
+      "idea": "A licence bailiff stamps crenellations onto anything it declares a fortified dwelling, trapping its occupants behind fresh parapets.",
+      "source": "/Indexs/Locindex.html",
+      "why": "A permit becomes a visible, escalating terrain hazard."
+    },
+    {
+      "idea": "A rejected-licence revenant cites its own disputed transcription to summon a wall that vanishes whenever its evidence is challenged.",
+      "source": "/LOC/11270100.html",
+      "why": "Players can fight the claim as well as the wall."
+    },
+    {
+      "idea": "A fief-wide licence engine extends battlements wherever its roaming seal lands, even onto moving vehicles.",
+      "source": "/LOC/11410700b.html",
+      "why": "Its huge jurisdiction turns movement into a building puzzle."
+    },
+    {
+      "idea": "Murage collectors take a toll from every crossing and feed the proceeds to a wall that grows across the road.",
+      "source": "/murage/muressay.html",
+      "why": "Paying makes the obstacle worse; interrupting the collection changes the fight."
+    },
+    {
+      "idea": "An exemption hound sniffs out travellers carrying toll exemptions and chews holes through their protection.",
+      "source": "/murage/muxindex.html",
+      "why": "A defensive document becomes a target to protect."
+    },
+    {
+      "idea": "A crooked murage auditor rearranges the account stones so missing tolls appear as missing people, whom it then tries to collect.",
+      "source": "/murage/muaindex.html",
+      "why": "Restoring the account can expose the machine’s target."
+    },
+    {
+      "idea": "A classification mimic alternates between motte, ringwork and tower house; each label changes its armour and attack.",
+      "source": "/name.html",
+      "why": "Identifying its current form matters more than guessing a single weakness."
+    },
+    {
+      "idea": "A multi-purpose fortress beast unfolds from dwelling to palace to siege work, changing the battlefield with each role.",
+      "source": "/key.html",
+      "why": "The site’s refusal of simple definitions becomes a shapeshifting encounter."
+    },
+    {
+      "idea": "A density engine packs imaginary castles into sparse ground until the weight of its accumulated errors raises a crushing stone forest.",
+      "source": "/stats3.html",
+      "why": "Destroying an erroneous input can collapse a whole cluster."
+    },
+    {
+      "idea": "A county-boundary surveyor drags medieval, 1974 and modern borders over one another, splitting the crew into different jurisdictions.",
+      "source": "/English%20sites/3031.html",
+      "why": "One place can have several conflicting maps to navigate."
+    },
+    {
+      "idea": "A many-named castle hunter answers to each historical spelling with a separate mechanical head, all sharing one buried body.",
+      "source": "/English%20sites/2363.html",
+      "why": "Naming and tracking the heads reveals their common source."
+    },
+    {
+      "idea": "A grid-reference spider pins the ground to exact coordinates, anchoring anything caught in its surveying threads.",
+      "source": "/English%20sites/1819.html",
+      "why": "Cutting the anchors turns a precise trap into mobile cover."
+    },
+    {
+      "idea": "A chancery roll unspools around intruders, binding them in successive copies until a palaeographic countermark reverses the winding.",
+      "source": "/Books/bibloP.html",
+      "why": "Reading old script becomes a rescue action under pressure."
+    },
+    {
+      "idea": "A bastle-and-pele pack from the border map folds into squat fortified houses when threatened, then scuttles away on iron legs.",
+      "source": "/distrib.html",
+      "why": "The crew can exploit the moment between movement and defence."
+    },
+    {
+      "idea": "A certainty grader brands possible sites as certain and extrudes masonry to make its verdict true.",
+      "source": "/stats2.html",
+      "why": "A false conclusion physically changes the environment."
+    },
+    {
+      "idea": "A royal-favour herald grants decorative battlements that grow heavier with every display of status.",
+      "source": "/LtoCren2.html",
+      "why": "A tempting upgrade becomes a burden with tactical consequences."
+    },
+    {
+      "idea": "A border platt surveyor folds its map into a shifting frontier and patrols the crease as though it were an impassable wall.",
+      "source": "/APHome.html",
+      "why": "Reorienting the map changes the routes available to both sides."
+    },
+    {
+      "idea": "A bibliography scavenger stitches together incompatible accounts into a patchwork fortress that borrows one defence from each source.",
+      "source": "/Books/biblo.html",
+      "why": "Pulling out a source removes the defence it supplied."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A cautious remains surveyor marks what is certain, possible or missing, revealing which swarm-built walls are only projections.",
+      "source": "/help.html",
+      "why": "Uncertainty becomes useful reconnaissance."
+    },
+    {
+      "idea": "An exemption keeper shelters travellers from murage collectors beneath a portable seal, provided the crew retrieves its scattered proof.",
+      "source": "/murage/muxindex.html",
+      "why": "A fragile safe zone creates a mobile objective."
+    },
+    {
+      "idea": "A source collator compares a claimed licence with its transcription and exposes the rejected document’s unstable seal.",
+      "source": "/LOC/11270100.html",
+      "why": "Research gives the crew a nonviolent way to weaken a foe."
+    },
+    {
+      "idea": "A boundary guide overlays historic counties and grid references to find routes that remain open when the surveyors shift borders.",
+      "source": "/location.html",
+      "why": "Multiple location systems become a navigation tool."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Gaz ytteer, a walking fortress assembled from site types, assigns every traveller a county, name and degree of certainty; break its competing classifications to make its parts dispute their orders.",
+      "source": "/lists.html",
+      "why": "The entire catalogue becomes a boss whose rules can be turned against it."
+    },
+    {
+      "idea": "The Lord of the Licence runs on a cycle of royal favour, taxation and defensive construction, issuing permissions to its own collectors and using their tolls to rebuild its armour.",
+      "source": "/LtoCren2.html",
+      "why": "Severing the social and financial machinery creates several routes to victory."
+    },
+    {
+      "idea": "The Atlas of Certain Castles converts uncertain source data into an expanding territory of stone, reinforcing itself wherever its density calculations double-count a site.",
+      "source": "/stats3.html",
+      "why": "Expose its compounding errors to shrink an otherwise overwhelming arena."
+    }
+  ],
+  "events": [
+    {
+      "idea": "Two collectors dispute whether an exemption covers a bridge; a crew can find the seal, pay a toll, or cross while the machines argue.",
+      "source": "/murage/muxindex.html",
+      "why": "A small bureaucratic dispute offers several practical choices."
+    },
+    {
+      "idea": "A petitioner asks for help carrying a request for town defences through a gate whose existing defences block all messengers.",
+      "source": "/murage/mupindex.html",
+      "why": "The purpose of the defences conflicts with their operation."
+    },
+    {
+      "idea": "A shifting boundary places one camp in Rutland and Leicestershire at once, and two patrols demand different permits.",
+      "source": "/English%20sites/3031.html",
+      "why": "The same location has competing historical identities."
+    },
+    {
+      "idea": "A survey marker insists the crew is standing exactly on Goltho’s grid reference while the marker itself is being carried away.",
+      "source": "/English%20sites/1819.html",
+      "why": "A precise coordinate becomes a playful navigation problem."
+    },
+    {
+      "idea": "A place answers to several old names; speaking the correct one for each gate opens a safe route through its mechanical namesakes.",
+      "source": "/English%20sites/3079.html",
+      "why": "Variant spellings become clues rather than decoration."
+    },
+    {
+      "idea": "A primary-source roll and its edited transcription disagree over a gate’s opening time; inspecting both reveals which mechanism was altered.",
+      "source": "/Books/bibloP.html",
+      "why": "The distinction between source and transcript drives an investigation."
+    },
+    {
+      "idea": "An old border map folds across a footpath, leaving a watchtower on each side of the same crease; unfold it without attracting the patrol.",
+      "source": "/APHome.html",
+      "why": "Map handling becomes a physical stealth problem."
+    },
+    {
+      "idea": "A newly tallied possible castle appears on a county chart, and a half-built tower rises nearby until someone checks the underlying evidence.",
+      "source": "/stats2.html",
+      "why": "A statistical classification produces a reversible local hazard."
+    },
+    {
+      "idea": "A travelling mason offers a licence-shaped battlement as a gift; accepting it draws the attention of a status-obsessed herald.",
+      "source": "/LtoCren2.html",
+      "why": "A reward has a visible social consequence."
+    },
+    {
+      "idea": "A cart of regional gazetteers has spilled at a fork; matching the right survey to the right county lets a stranded guide find the way home.",
+      "source": "/Books/bibloG.html",
+      "why": "Bibliographic knowledge supports a friendly rescue."
+    },
+    {
+      "idea": "A fortified bridge grows a chain tower at each end, trapping a boat between them; the crew can release either chain or bargain for passage.",
+      "source": "/distrib.html",
+      "why": "Two related defensive features create a compact rescue puzzle."
+    },
+    {
+      "idea": "A field team argues whether a low mound is a motte or something else while a mimic waits to adopt whichever label wins.",
+      "source": "/name.html",
+      "why": "Careful observation prevents the crew from creating its own opponent."
+    },
+    {
+      "idea": "A murage wall stops growing when its account is balanced, but a collector has misplaced the last coin inside the mortar.",
+      "source": "/murage/muaindex.html",
+      "why": "A repair job mixes accounting and careful excavation."
+    }
+  ]
+}

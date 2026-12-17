@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.castlewales.com",
+   "name": "The Castles of Wales",
+   "url": "https://www.castlewales.com/",
+   "file": "runs/2026-12-18/sites/www.castlewales.com.json"
+  },
+  {
+   "host": "www.gatehouse-gazetteer.info",
+   "name": "Gatehouse Gazetteer",
+   "url": "https://www.gatehouse-gazetteer.info/",
+   "file": "runs/2026-12-18/sites/www.gatehouse-gazetteer.info.json"
+  },
+  {
+   "host": "www.historicenvironment.scot",
+   "name": "Historic Environment Scotland",
+   "url": "https://www.historicenvironment.scot/",
+   "file": "runs/2026-12-18/sites/www.historicenvironment.scot.json"
+  }
+ ]
+}

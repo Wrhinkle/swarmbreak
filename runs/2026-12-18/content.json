@@ -1,0 +1,1175 @@
+{
+ "title": "Room for Change",
+ "swarm": {
+  "name": "The Keepers",
+  "blurb": "A migrating swarm of machines that rebuilds places from fragmentary records. Its protection has a habit of trapping people."
+ },
+ "arc": "The Keepers first seem to be raising defenses and claiming ground. In the second act Wren discovers they are forcing conflicting records to agree by rebuilding the landscape. They travel onward to preserve everything at a single chosen moment, even if that stops people using it. Ox holds the way open, Kestrel breaks the machinery at its seams, and Wren helps the people who remain repair their shelter. The records survive, and change can continue.",
+ "acts": [
+  {
+   "theme": "Moving walls",
+   "story": {
+    "intro": "A gatehouse has walked across the road. Ox tests the gate with his shield. It closes on him.",
+    "chapters": [
+     {
+      "title": "The outer wall",
+      "text": "The swarm is gathering walls and pushing travellers out. Kestrel finds fresh seams in old stone. The crew follows them."
+     },
+     {
+      "title": "Inside the ring",
+      "text": "The walls move to enclose empty ground as well as people. Wren finds a crushed shelter inside one ring. Protection is a poor excuse for that."
+     },
+     {
+      "title": "The missing mound",
+      "text": "The swarm builds a mound where only a trace remains. It seems to be rebuilding lost castles, whether anyone wants them or not."
+     }
+    ],
+    "bossIntro": "A fortress of borrowed shapes blocks the road. Its rings tighten around the crew. Ox sets his shield; Kestrel looks for a seam.",
+    "outro": "The fortress breaks apart. Wren finds a bundle of location records in its core, all marked for the next site. The swarm leaves before she can read them."
+   },
+   "creatures": [
+    {
+     "id": "a1-moss-stalker",
+     "name": "Moss Stalker",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "strike"
+     ],
+     "source": "/ewloe.html",
+     "blurb": "It hides among roots, then strikes from the loose masonry.",
+     "look": "Low moss-green stone body on four rootlike legs, with a blunt wedge head."
+    },
+    {
+     "id": "a1-motte-roller",
+     "name": "Motte Roller",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/alexston.html",
+     "blurb": "It rolls fresh earth across the route.",
+     "look": "A round brown earth mound on iron wheels, with a short forward ram."
+    },
+    {
+     "id": "a1-name-bailiff",
+     "name": "Name Bailiff",
+     "tier": "easy",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/basingwerk.html",
+     "blurb": "Its clashing orders interrupt the crew.",
+     "look": "A narrow brass figure with three hinged helmet plates and a long staff."
+    },
+    {
+     "id": "a1-moat-walker",
+     "name": "Moat Walker",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/beaumar.html",
+     "blurb": "It shields nearby machines behind a moving curtain wall.",
+     "look": "A gray semicircular wall on blue jointed legs, carrying a shallow water trough."
+    },
+    {
+     "id": "a1-ring-wolf",
+     "name": "Ring Wolf",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "finish"
+     ],
+     "source": "/blaidd.html",
+     "blurb": "It drives intruders toward the closing ring.",
+     "look": "An iron wolf with a circular earthen collar and long angular legs."
+    },
+    {
+     "id": "a1-twin-surveyor",
+     "name": "Twin Surveyor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/aberedw.html",
+     "blurb": "Its conflicting measurements spoil the crew\u2019s footing.",
+     "look": "Two slim ochre tripods joined by a chain, each with a swiveling glass eye."
+    },
+    {
+     "id": "a1-well-mason",
+     "name": "Well Mason",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/abbeys.html",
+     "blurb": "It repairs damaged wall machines. Take it down before the wall recovers.",
+     "look": "A squat limestone figure with a blue water jug and trowel hands."
+    },
+    {
+     "id": "a1-gatehouse-porter",
+     "name": "Gatehouse Porter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/barry.html",
+     "blurb": "It braces the entrance while its companions attack.",
+     "look": "A two-storey gray gatehouse on thick legs, with a barred arch for a mouth."
+    },
+    {
+     "id": "a1-ridge-strider",
+     "name": "Ridge Strider",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/ferin.html",
+     "blurb": "Its long arms sweep the crew off the approach.",
+     "look": "A long slate beam on two stilt legs, with broad paddle arms."
+    },
+    {
+     "id": "a1-earth-excavator",
+     "name": "Earth Excavator",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/vanished.html",
+     "blurb": "It digs up fragments and sends them after the crew. Rush it before they pile up.",
+     "look": "A yellow digging frame with a toothed bucket and a stone-filled hopper."
+    },
+    {
+     "id": "a1-plan-engine",
+     "name": "Plan Engine",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/hope.html",
+     "blurb": "It answers the crew with a copy of their own tactics.",
+     "look": "Two overlapping blue-gray floor plans on a rotating brass frame with a central lens."
+    },
+    {
+     "id": "a1-boundary-engine",
+     "name": "Boundary Engine",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/march.html",
+     "blurb": "Breaking its body releases another border machine.",
+     "look": "A squat iron cart carrying a coil of toothed stakes and two hinged blades."
+    },
+    {
+     "id": "a1-castle-of-all-types",
+     "name": "Castle of All Types",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "sweep+"
+     ],
+     "source": "/types.html",
+     "blurb": "It gathers the moving walls into one defensive ring and sweeps anyone who approaches.",
+     "look": "A towering gray keep atop a brown mound, surrounded by hinged circular walls and broad stone arms."
+    },
+    {
+     "id": "a1-earthwork-tracker",
+     "name": "Earthwork Tracker",
+     "tier": "ally",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/vanished.html",
+     "blurb": "It follows the surviving contours and shelters the crew.",
+     "look": "A small tan badger-shaped machine with a curved surveying rod and a broad wooden shield."
+    },
+    {
+     "id": "a1-well-tender",
+     "name": "Well Tender",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/abbeys.html",
+     "blurb": "It brings clean water and repairs to the crew.",
+     "look": "A short clay figure with a blue jug, linen wraps and a copper ladle."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-event-swapped-mounds",
+     "source": "/alexston.html",
+     "look": "Two brown mounds block a narrow road; a small cart waits between them.",
+     "title": "Swapped Mounds",
+     "text": "A courier is stuck between two shifted mounds. The road can be cleared by hand or by buying a pull from a passing team.",
+     "options": [
+      {
+       "label": "Move the earth",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The courier gets through. The crew strains its hands."
+      },
+      {
+       "label": "Hire the team",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The road opens and the team takes its fee."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-rain-at-the-gate",
+     "source": "/barry.html",
+     "look": "A gray gatehouse stands in rain, one door open and one shut.",
+     "title": "Rain at the Gate",
+     "text": "The gatehouse offers shelter. Its doors take turns locking.",
+     "options": [
+      {
+       "label": "Rest inside",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew rests before the upper door opens."
+      },
+      {
+       "label": "Force the lower door",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through quickly, with bruised shoulders."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-rolling-ring",
+     "source": "/bala.html",
+     "look": "A low earthen ring rolls toward a lone traveler.",
+     "title": "Rolling Ring",
+     "text": "A traveler is caught beside a rolling ring. A distraction will draw the machine away; a direct rescue risks the crew.",
+     "options": [
+      {
+       "label": "Throw supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The ring follows the supplies. The traveler escapes."
+      },
+      {
+       "label": "Pull them clear",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The traveler escapes, and the ring clips the crew."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-two-surveyors",
+     "source": "/aberedw.html",
+     "look": "Two brass tripods point in opposite directions across a track.",
+     "title": "Two Surveyors",
+     "text": "Two surveyors disagree about where the crew stands. One offers a useful technique; the other offers payment to carry a marker.",
+     "options": [
+      {
+       "label": "Learn the technique",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The first surveyor demonstrates how to hold a position."
+      },
+      {
+       "label": "Carry the marker",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The second surveyor pays for the delivery."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-buried-path",
+     "source": "/vanished.html",
+     "look": "A fresh earth mound covers a stone path and a small metal claw.",
+     "title": "Buried Path",
+     "text": "A tracker is buried under a new mound. Dig carefully, or hire a cart to move the earth.",
+     "options": [
+      {
+       "label": "Dig by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The tracker is free. The work leaves the crew sore."
+      },
+      {
+       "label": "Hire the cart",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The tracker is free and the cart driver is paid."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-nesting-ground",
+     "source": "/beaumar.html",
+     "look": "A shallow blue moat circles a dry patch with a nest.",
+     "title": "Nesting Ground",
+     "text": "A moat machine is widening its ring around a nest. The crew can divert the water or lure the machine away.",
+     "options": [
+      {
+       "label": "Divert the water",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The nest stays dry, but the sluice catches the crew."
+      },
+      {
+       "label": "Lure it with supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The machine follows the supplies away from the nest."
+      }
+     ]
+    }
+   ],
+   "name": "The Castles of Wales",
+   "url": "https://www.castlewales.com/"
+  },
+  {
+   "theme": "Records and borders",
+   "story": {
+    "intro": "The records lead to a country of markers and ledgers. Ox notices that the swarm is building where the records disagree.",
+    "chapters": [
+     {
+      "title": "Different names",
+      "text": "Collectors argue over names and borders. Each answer produces another wall. Kestrel starts cutting markers loose."
+     },
+     {
+      "title": "A doubtful record",
+      "text": "Wren compares two accounts. The swarm is not conquering territory. It is trying to make uncertain records agree by changing the ground."
+     },
+     {
+      "title": "Counting twice",
+      "text": "Duplicate entries feed a growing stone atlas. The crew follows its counting arms toward the center. The machines are heading onward with the same faulty instruction."
+     }
+    ],
+    "bossIntro": "The Atlas of Certain Castles counts the crew as an error. Its arms lay down stone and call for replacements. Wren points out the duplicate marks.",
+    "outro": "The Atlas stops counting when its core breaks. Its last record names a place where the swarm can preserve everything at once. The crew follows it there."
+   },
+   "creatures": [
+    {
+     "id": "a2-toll-collector",
+     "name": "Toll Collector",
+     "tier": "easy",
+     "bodyPlan": "humanoid",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/murage/muressay.html",
+     "blurb": "It takes money to feed the wall.",
+     "look": "A thin iron figure with a copper collecting bowl and a square helmet."
+    },
+    {
+     "id": "a2-exemption-hound",
+     "name": "Exemption Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/murage/muxindex.html",
+     "blurb": "It lunges at anyone carrying protection.",
+     "look": "A low brass hound with a flat snout and long sprung hind legs."
+    },
+    {
+     "id": "a2-county-marker",
+     "name": "County Marker",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/English%20sites/3031.html",
+     "blurb": "Its shifting borders interrupt the crew.",
+     "look": "A gray boundary stone on three brass feet with a pivoting arrow."
+    },
+    {
+     "id": "a2-licence-bailiff",
+     "name": "Licence Bailiff",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/Indexs/Locindex.html",
+     "blurb": "It protects other machines with fresh battlements.",
+     "look": "A tall bronze figure carrying a small crenellated shield and a square stamp."
+    },
+    {
+     "id": "a2-roll-binder",
+     "name": "Roll Binder",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/Books/bibloP.html",
+     "blurb": "It binds the crew in layers of copied records.",
+     "look": "A tan paper-colored metal ribbon with a brass spool head and hooked tail."
+    },
+    {
+     "id": "a2-grid-spider",
+     "name": "Grid Spider",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/English%20sites/1819.html",
+     "blurb": "It pins the crew down with survey lines.",
+     "look": "A black iron spider with eight measuring-rod legs and a glass central eye."
+    },
+    {
+     "id": "a2-source-collator",
+     "name": "Source Collator",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/Books/biblo.html",
+     "blurb": "It patches damaged machines with spare pieces.",
+     "look": "A small wheeled brass cabinet with two gripping arms and stacked blank plates."
+    },
+    {
+     "id": "a2-bastle-pack",
+     "name": "Bastle Pack",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/distrib.html",
+     "blurb": "Its fortified body divides when damaged.",
+     "look": "A squat stone house with four iron legs, a pitched slate back and a blunt head."
+    },
+    {
+     "id": "a2-account-auditor",
+     "name": "Account Auditor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/murage/muaindex.html",
+     "blurb": "It calls collectors to recover its missing balance.",
+     "look": "A boxy copper machine with bead counters and a bell on a long neck."
+    },
+    {
+     "id": "a2-certainty-grader",
+     "name": "Certainty Grader",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/stats2.html",
+     "blurb": "It hardens its own shell and protects nearby machines.",
+     "look": "A yellow iron press on tracks with a blocky stone casing and a wide stamping arm."
+    },
+    {
+     "id": "a2-density-engine",
+     "name": "Density Engine",
+     "tier": "elite",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep"
+     ],
+     "source": "/stats3.html",
+     "blurb": "It produces stone copies and sweeps the crew away from them.",
+     "look": "A round gray tower with a rotating rack of stone blocks and a long horizontal arm."
+    },
+    {
+     "id": "a2-classification-mimic",
+     "name": "Classification Mimic",
+     "tier": "elite",
+     "bodyPlan": "blob",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/name.html",
+     "blurb": "It mirrors the crew while its shell changes shape.",
+     "look": "A silver puddle supporting folding shapes of a mound, tower and ring."
+    },
+    {
+     "id": "a2-atlas-of-certain-castles",
+     "name": "Atlas of Certain Castles",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/stats3.html",
+     "blurb": "It counts uncertain sites twice, raises more stone and shields its core.",
+     "look": "A broad walking tower made of stacked gray stone slabs, with counting wheels and four sweeping brass arms."
+    },
+    {
+     "id": "a2-remains-surveyor",
+     "name": "Remains Surveyor",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/help.html",
+     "blurb": "It marks uncertain walls and covers the crew.",
+     "look": "A small blue-coated automaton with a measuring pole and a broad wooden board."
+    },
+    {
+     "id": "a2-boundary-guide",
+     "name": "Boundary Guide",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/location.html",
+     "blurb": "It finds a route through overlapping borders and repairs the crew.",
+     "look": "A copper tripod with a folded tan map, a small tool pouch and a round glass eye."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-event-bridge-exemption",
+     "source": "/murage/muxindex.html",
+     "look": "Two brass collectors stand beside a stone bridge and a fallen seal.",
+     "title": "Bridge Exemption",
+     "text": "Collectors dispute a bridge exemption. The crew can recover the seal or pay to cross.",
+     "options": [
+      {
+       "label": "Recover the seal",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The seal settles the dispute. A collector clips the crew."
+      },
+      {
+       "label": "Pay the toll",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The collectors allow the crew through."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-the-moving-marker",
+     "source": "/English%20sites/1819.html",
+     "look": "A brass tripod slides down a grassy slope with its measuring chain trailing.",
+     "title": "The Moving Marker",
+     "text": "A marker has rolled away from its recorded position. Return it for a reward, or study its measuring method.",
+     "options": [
+      {
+       "label": "Return it",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The surveyor pays for the recovered marker."
+      },
+      {
+       "label": "Study the method",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "The marker reveals how to find a weak point."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-two-accounts",
+     "source": "/Books/bibloP.html",
+     "look": "A tan scroll and a stack of blank plates lie beside a locked gate.",
+     "title": "Two Accounts",
+     "text": "A roll and its copy disagree. Comparing them takes time and supplies; forcing the gate is quicker.",
+     "options": [
+      {
+       "label": "Compare the accounts",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The crew uses supplies while finding the altered latch."
+      },
+      {
+       "label": "Force the gate",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The gate opens. The crew takes a blow from the latch."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-folded-border",
+     "source": "/APHome.html",
+     "look": "A large folded map forms a ridge across a footpath.",
+     "title": "Folded Border",
+     "text": "A border map blocks the path. A patrol circles its crease.",
+     "options": [
+      {
+       "label": "Unfold it quietly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew opens the path but catches its hands in the frame."
+      },
+      {
+       "label": "Distract the patrol",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The patrol follows the supplies and the crew passes."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-possible-tower",
+     "source": "/stats2.html",
+     "look": "A half-built stone tower rises beside a low grassy mound.",
+     "title": "Possible Tower",
+     "text": "A machine has counted a possible castle as certain. Stop its work or salvage material while it builds.",
+     "options": [
+      {
+       "label": "Stop the press",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The tower stops growing. The press catches the crew."
+      },
+      {
+       "label": "Salvage loose metal",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew collects metal while the tower continues to rise."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-the-chain-bridge",
+     "source": "/distrib.html",
+     "look": "A boat sits between two stone towers with chains over the water.",
+     "title": "The Chain Bridge",
+     "text": "A boat is trapped between two chains. The crew can release a chain or pay a worker with the right tools.",
+     "options": [
+      {
+       "label": "Release the chain",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The boat escapes. The chain scrapes the crew."
+      },
+      {
+       "label": "Pay the worker",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The worker releases the chain and the boat escapes."
+      }
+     ]
+    }
+   ],
+   "name": "Gatehouse Gazetteer",
+   "url": "https://www.gatehouse-gazetteer.info/"
+  },
+  {
+   "theme": "Keeping a place alive",
+   "story": {
+    "intro": "The swarm reaches a place of workshops and records. A roof is being lifted off a shelter so it can be returned to an older shape.",
+    "chapters": [
+     {
+      "title": "What was here",
+      "text": "Old images guide the machines, but they disagree with the ground. Kestrel finds the joins between layers of stone."
+     },
+     {
+      "title": "What is here",
+      "text": "People still use these places. Wren helps a craftsperson free a jammed door. Ox holds the frame steady."
+     },
+     {
+      "title": "What can change",
+      "text": "The swarm has been trying to prevent loss. Its answer is to freeze every place at one chosen moment. The crew must stop its keeper and leave room for repair."
+     }
+    ],
+    "bossIntro": "The Keeper of Everything closes its stone arms around the shelter. It calls more machines and seals its own joints. Ox holds the doorway while Kestrel finds the pump.",
+    "outro": "The keeper falls silent. Wren opens the jammed door, and people carry their tools back inside. The records remain, with room for another account."
+   },
+   "creatures": [
+    {
+     "id": "a3-archive-kite",
+     "name": "Archive Kite",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/learn/archives-collections-and-libraries/",
+     "blurb": "It interrupts the crew with overlapping images.",
+     "look": "A flat blue-gray kite with a brass lens and long strips of film-like metal."
+    },
+    {
+     "id": "a3-mortar-mason",
+     "name": "Mortar Mason",
+     "tier": "easy",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/whats-on/",
+     "blurb": "It seals its own joints before striking.",
+     "look": "A squat cream clay figure with a trowel arm and a bucket-shaped body."
+    },
+    {
+     "id": "a3-trail-hound",
+     "name": "Trail Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/visit/membership-and-passes/membership/",
+     "blurb": "It follows traces and charges whoever left them.",
+     "look": "A slim dark bronze hound with a bright glass nose and jointed tail."
+    },
+    {
+     "id": "a3-designation-stalker",
+     "name": "Designation Stalker",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/protect-and-care/protected-historic-places/",
+     "blurb": "It cages other machines in protective stone.",
+     "look": "A gray four-legged frame carrying a hinged stone cage and a brass stamping arm."
+    },
+    {
+     "id": "a3-emergency-recorder",
+     "name": "Emergency Recorder",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/protect-and-care/recording-and-surveying/",
+     "blurb": "It calls helpers to strip and record every surface.",
+     "look": "A wheeled copper tripod with a wide lens, two reels and small tool arms."
+    },
+    {
+     "id": "a3-roof-slater",
+     "name": "Roof Slater",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/learn/skills-and-training/",
+     "blurb": "Its flying slates shield other machines.",
+     "look": "A broad bird-shaped machine with overlapping blue slate wings and copper claws."
+    },
+    {
+     "id": "a3-significance-sifter",
+     "name": "Significance Sifter",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/publications/statements-of-significance/",
+     "blurb": "It traps the crew in expanding mechanical rings.",
+     "look": "A pale stone disc with concentric grooves, a brass axle and three short feet."
+    },
+    {
+     "id": "a3-climate-engine",
+     "name": "Climate Engine",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/publications/climate-change/",
+     "blurb": "It sweeps roofs aside in search of ventilation.",
+     "look": "A tall green-gray bellows on wheels with two wide fan arms."
+    },
+    {
+     "id": "a3-grant-harvester",
+     "name": "Grant Harvester",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/protect-and-care/grants/",
+     "blurb": "It takes loose resources from the crew.",
+     "look": "A boxy ochre cart with a scoop, a narrow slot and small brass wheels."
+    },
+    {
+     "id": "a3-doorway-conservator",
+     "name": "Doorway Conservator",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "finish"
+     ],
+     "source": "/publications/managing-change-guidance/",
+     "blurb": "It slams displaced doors back into place and pursues wounded foes.",
+     "look": "A heavy stone doorway on iron legs with a swinging oak door and a brass ram."
+    },
+    {
+     "id": "a3-tile-sorter",
+     "name": "Tile Sorter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/learn/skills-and-training/the-engine-shed/",
+     "blurb": "It repairs the machines around it with sorted pieces.",
+     "look": "A tall copper sorting drum with stacked blue and tan tiles and four jointed arms."
+    },
+    {
+     "id": "a3-consent-inspector",
+     "name": "Consent Inspector",
+     "tier": "elite",
+     "bodyPlan": "humanoid",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/protect-and-care/owning-managing-and-visiting/",
+     "blurb": "It interrupts the crew and calls machines to reverse their work.",
+     "look": "A tall iron figure with a square visor, a folding barrier and a bell-shaped shoulder."
+    },
+    {
+     "id": "a3-keeper-of-everything",
+     "name": "Keeper of Everything",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "patch+",
+      "sweep+"
+     ],
+     "source": "/protect-and-care/",
+     "blurb": "It calls repair machines, mends damage early and sweeps the crew away from the shelter.",
+     "look": "A massive gray monument on six legs with a central pump, mortar hoses and four long stone arms."
+    },
+    {
+     "id": "a3-travelling-craftsperson",
+     "name": "Travelling Craftsperson",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/learn/skills-and-training/",
+     "blurb": "They repair the crew and loosen jammed joints.",
+     "look": "A compact figure in a blue work coat with a tan tool bag and a lime brush."
+    },
+    {
+     "id": "a3-community-observer",
+     "name": "Community Observer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/protect-and-care/communities/",
+     "blurb": "They share local knowledge and protect the crew.",
+     "look": "A small figure in an ochre raincoat carrying a broad board and a rolled sketch."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-event-the-jammed-door",
+     "source": "/learn/skills-and-training/the-engine-shed/",
+     "look": "A wooden door leans in a stone frame beside a bucket and trowel.",
+     "title": "The Jammed Door",
+     "text": "A shelter door is stuck. The mortar is ready, but working the joint takes effort.",
+     "options": [
+      {
+       "label": "Work the joint",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The door opens and the crew strains its hands."
+      },
+      {
+       "label": "Pay a craftsperson",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The craftsperson frees the door."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-aerial-path",
+     "source": "/learn/archives-collections-and-libraries/",
+     "look": "A faded aerial image lies beside a stone courtyard with a buried path.",
+     "title": "Aerial Path",
+     "text": "An old image shows a path under the courtyard. Dig for it, or take a longer route with a guide.",
+     "options": [
+      {
+       "label": "Uncover the path",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew clears the path but strains its back."
+      },
+      {
+       "label": "Hire the guide",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The guide leads the crew around the courtyard."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-two-voices",
+     "source": "/visit/podcast-audio-guides-and-apps/",
+     "look": "Two brass horns point down opposite stone corridors.",
+     "title": "Two Voices",
+     "text": "Two recorded guides give different directions. One horn offers a lesson; a nearby collector pays for the other.",
+     "options": [
+      {
+       "label": "Listen closely",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The crew learns to clear a corrupted signal."
+      },
+      {
+       "label": "Sell the spare horn",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The collector pays for the horn."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-the-roof-sorter",
+     "source": "/learn/skills-and-training/",
+     "look": "Blue and tan roof tiles spill from a copper sorting machine.",
+     "title": "The Roof Sorter",
+     "text": "A sorter is pulling mismatched tiles off a roof. Stop it by climbing up or by buying replacement supports.",
+     "options": [
+      {
+       "label": "Climb up",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The sorter stops. Falling tiles bruise the crew."
+      },
+      {
+       "label": "Buy supports",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The supports hold the roof while the sorter is moved."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-community-map",
+     "source": "/protect-and-care/communities/",
+     "look": "A folded map and two colored stones sit on a wooden table.",
+     "title": "Community Map",
+     "text": "Local observers know two names for the same place. They can share a route or buy the crew\u2019s spare materials for their map.",
+     "options": [
+      {
+       "label": "Learn the route",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The observers show the crew how to protect someone on the path."
+      },
+      {
+       "label": "Sell spare materials",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The observers pay for the materials."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-water-at-the-door",
+     "source": "/publications/climate-change/",
+     "look": "A stream runs toward a stone doorway beneath a broken gutter.",
+     "title": "Water at the Door",
+     "text": "Water is running into a shelter. Divert it by hand or buy a length of pipe.",
+     "options": [
+      {
+       "label": "Divert it by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The water turns aside. The crew slips on wet stone."
+      },
+      {
+       "label": "Buy pipe",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The pipe carries the water past the shelter."
+      }
+     ]
+    }
+   ],
+   "name": "Historic Environment Scotland",
+   "url": "https://www.historicenvironment.scot/"
+  }
+ ],
+ "id": "2026-12-18",
+ "seed": 502571577
+}

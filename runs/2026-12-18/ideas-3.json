@@ -1,0 +1,196 @@
+{
+  "reading": "Historic Environment Scotland is a public heritage body and charity caring for places, collections and traditional skills while inviting people to visit, learn and participate. Its language joins protection and designation, recording and consent, significance and managing change with journeys, community ownership, Gaelic and heritage for all. Its distinctive territory spans 8,000 years, from standing stones and shipwrecks to industrial buildings, alongside aerial archives, craft training, climate adaptation and the practical administration that keeps heritage alive.",
+  "enemies": [
+    {
+      "idea": "Designation Stalker stamps moving things as scheduled monuments, then builds a protective stone cage around them.",
+      "source": "/protect-and-care/protected-historic-places/",
+      "why": "Its protection becomes a trap that can be redirected onto other machines."
+    },
+    {
+      "idea": "Emergency Recorder races ahead of danger, stripping surfaces into perfect survey layers before anyone can use them.",
+      "source": "/protect-and-care/recording-and-surveying/",
+      "why": "Race it to save a place while exploiting its need for a clear scan."
+    },
+    {
+      "idea": "Lime Mortar Masons seal doors and joints with fast-setting mortar, leaving breathing gaps only for their own tools.",
+      "source": "/whats-on/",
+      "why": "Wet mortar is a temporary hazard and a way to immobilise pursuers."
+    },
+    {
+      "idea": "Roofing Slaters peel roofs into flying overlapping shields, exposing the rooms below to the weather.",
+      "source": "/learn/skills-and-training/",
+      "why": "Destroy its moving shield without damaging the building it occupies."
+    },
+    {
+      "idea": "Aerial Archive Kite overlays old photographs on the ground and attacks whatever fails to match its chosen year.",
+      "source": "/learn/archives-collections-and-libraries/",
+      "why": "Changing cover and time layers make the same ground behave differently."
+    },
+    {
+      "idea": "Consent Inspector issues a stop-work order whenever a crew moves a stone, then summons drones to reverse the change.",
+      "source": "/protect-and-care/owning-managing-and-visiting/",
+      "why": "Careful movement and decoy alterations become tactical choices."
+    },
+    {
+      "idea": "Significance Sifter extracts cup-and-ring marks from stone and projects expanding rings that pin intruders in place.",
+      "source": "/publications/statements-of-significance/",
+      "why": "Players can interrupt the ring pattern before it closes."
+    },
+    {
+      "idea": "Climate Adaptation Engine mistakes all shelter for a risk and removes roofs to let buildings breathe.",
+      "source": "/publications/climate-change/",
+      "why": "The crew must defend both cover and the machine’s threatened target."
+    },
+    {
+      "idea": "Grant Harvester measures community projects by their reports and siphons materials from any work it cannot classify.",
+      "source": "/protect-and-care/grants/",
+      "why": "Its appetite can be baited with a convincing false project."
+    },
+    {
+      "idea": "Landscape Assessor stretches boundaries across paths until every approach crosses a forbidden setting.",
+      "source": "/protect-and-care/planning-and-guidance/",
+      "why": "A shifting maze rewards observing where its boundary anchors sit."
+    },
+    {
+      "idea": "History Hunt Hound follows clues left by previous visitors and turns each discovery into a beacon for the swarm.",
+      "source": "/visit/membership-and-passes/membership/",
+      "why": "Solving clues is useful but risks drawing a hunt."
+    },
+    {
+      "idea": "Audio Guide Mimic plays fragments of local stories from different directions to lead crews in circles.",
+      "source": "/visit/podcast-audio-guides-and-apps/",
+      "why": "The true route can be found by noticing where the echo fails."
+    },
+    {
+      "idea": "Cycle Route Centipede lays a looping track through Kilmartin Glen and accelerates anything that steps onto it.",
+      "source": "/visit/things-to-see-and-do/",
+      "why": "Momentum becomes both an escape tool and a hazard."
+    },
+    {
+      "idea": "Banquet Automaton sets an endless castle table, trapping intruders in a procession of folding trestles.",
+      "source": "/visit/hire-our-spaces/",
+      "why": "A moving obstacle course can be dismantled by breaking its table-setting sequence."
+    },
+    {
+      "idea": "Brick and Tile Sorter pulls mismatched materials from walls to build an impossible uniform pattern.",
+      "source": "/learn/skills-and-training/the-engine-shed/",
+      "why": "Its sorting rule exposes a weakness in its otherwise solid shell."
+    },
+    {
+      "idea": "Complaint Escalator passes a captured tool from frontline response to investigation, each stage adding another mechanical lock.",
+      "source": "/customer-services/complaints/",
+      "why": "Intercept the tool early or solve a more elaborate rescue later."
+    },
+    {
+      "idea": "Marine Boundary Diver draws a protected perimeter around a wreck and nets anything that crosses it.",
+      "source": "/protect-and-care/protected-historic-places/",
+      "why": "The crew can approach by following the perimeter rather than crossing it."
+    },
+    {
+      "idea": "Doorway Conservator preserves every entrance in its original position, dragging displaced doors back into place with anything caught between.",
+      "source": "/publications/managing-change-guidance/",
+      "why": "Timing and alternate routes matter more than brute force."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A travelling craftsperson teaches the crew to mix lime mortar that can free a jammed mechanism without breaking old stone.",
+      "source": "/learn/skills-and-training/",
+      "why": "A repair skill gives the crew a humane, reusable solution."
+    },
+    {
+      "idea": "Community citizen scientists compare observations to identify which changes are the swarm’s and which belong to the place.",
+      "source": "/protect-and-care/communities/",
+      "why": "Local knowledge reveals safe routes and prevents accidental damage."
+    },
+    {
+      "idea": "An archive keeper protects aerial records and reveals older paths the swarm has overlooked.",
+      "source": "/learn/archives-collections-and-libraries/",
+      "why": "Historical evidence becomes a navigational advantage."
+    },
+    {
+      "idea": "A self-led learning group leaves simple field sketches of safe passages for crews following behind.",
+      "source": "/learn/learning-resources-and-visits/plan-a-free-self-led-learning-visit/",
+      "why": "A modest network of shared observations fights isolation."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Keeper of Everything fuses designation stamps, survey arms and mortar pumps into a mobile monument that freezes a whole landscape at its preferred moment.",
+      "source": "/protect-and-care/",
+      "why": "Its rotating protection systems must be persuaded to allow repair and change."
+    },
+    {
+      "idea": "The Living Record assembles castle stone, aerial photographs and archive catalogues into a many-layered giant that replaces present places with conflicting reconstructions.",
+      "source": "/learn/archives-collections-and-libraries/",
+      "why": "Each layer has different terrain and must be reconciled to expose its core."
+    },
+    {
+      "idea": "The Master of Managed Change treats all life as an unauthorised alteration, rebuilding the battlefield around the crew one doorway and wall at a time.",
+      "source": "/publications/managing-change-guidance/",
+      "why": "The crew can turn its own reconstruction sequence against it."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A stone circle walk is trapped in a loop: each lap moves one standing stone. Return the wandering stone to open a path.",
+      "source": "/whats-on/",
+      "why": "A spatial puzzle with a visible consequence."
+    },
+    {
+      "idea": "An Engine Shed workshop has a half-mixed batch of lime mortar and a jammed shelter door; finish the repair before the mix sets.",
+      "source": "/learn/skills-and-training/the-engine-shed/",
+      "why": "A ticking clock makes craft practical."
+    },
+    {
+      "idea": "A group on a free learning visit has left sketches at a fork; compare the drawings to find which route has changed.",
+      "source": "/learn/learning-resources-and-visits/plan-a-free-self-led-learning-visit/",
+      "why": "Observation reveals the threat without a fight."
+    },
+    {
+      "idea": "A grant drone demands evidence of a project while volunteers try to save a local gathering place. Help assemble evidence from their work.",
+      "source": "/protect-and-care/grants/",
+      "why": "A bureaucratic obstacle becomes a quick scavenger challenge."
+    },
+    {
+      "idea": "An aerial photograph shows a path across a courtyard that no longer exists; uncover its buried edges before a patrol arrives.",
+      "source": "/learn/archives-collections-and-libraries/",
+      "why": "The past supplies a route through present danger."
+    },
+    {
+      "idea": "A recorded guide alternates two accounts of the same room. Find the real sound source before the false one draws the swarm.",
+      "source": "/visit/podcast-audio-guides-and-apps/",
+      "why": "Listening and movement form a compact mystery."
+    },
+    {
+      "idea": "A traditional roof is shedding tiles as a machine sorts them by colour. Catch and return the mismatched tiles to stop the collapse.",
+      "source": "/learn/skills-and-training/",
+      "why": "Saving the building requires understanding why variation matters."
+    },
+    {
+      "idea": "A scheduled monument has been enclosed by an overzealous inspector. Find the survey markers that let a trapped visitor exit without damaging it.",
+      "source": "/protect-and-care/owning-managing-and-visiting/",
+      "why": "Rescue and conservation share the same puzzle."
+    },
+    {
+      "idea": "A community map has two competing names for a place. Ask the local group what each means before choosing a route marker.",
+      "source": "/protect-and-care/communities/",
+      "why": "The crew learns that a place can hold more than one story."
+    },
+    {
+      "idea": "A castle banquet machine keeps laying another place whenever a chair is occupied. Get across the hall by setting an empty table.",
+      "source": "/visit/hire-our-spaces/",
+      "why": "A playful rule can be discovered and turned around."
+    },
+    {
+      "idea": "A climate risk assessment machine diverts water into a sheltered doorway. Re-route the flow before it reaches the old walls.",
+      "source": "/publications/climate-change/",
+      "why": "A small environmental puzzle has a concrete deadline."
+    },
+    {
+      "idea": "A sorter has mixed the records of an earth house and a round tower. Match each sketch to its shape to unlock a safe archive drawer.",
+      "source": "/publications/statements-of-significance/",
+      "why": "Distinctive architectural forms make classification tactile."
+    }
+  ]
+}

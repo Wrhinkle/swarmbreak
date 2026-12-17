@@ -1,0 +1,45 @@
+{
+  "thread": "Enter a medieval castle through its gatehouse, explore the towers and rooms inside, then follow the traces of castles across the landscape. The swarm can become a portcullis, a spiral stair, or a ruined tower on a hill.",
+  "candidates": [
+    {
+      "name": "Castellogy",
+      "url": "https://castellogy.com/",
+      "why": "Castle architecture, town walls, individual sites and histories offer gatehouses, keeps, battlements and winding passages."
+    },
+    {
+      "name": "The Castles of Wales",
+      "url": "https://www.castlewales.com/",
+      "why": "A castle index, historical essays and illustrated site visits reveal D-shaped towers, courtyards and ruined walls."
+    },
+    {
+      "name": "Gatehouse Gazetteer",
+      "url": "https://www.gatehouse-gazetteer.info/",
+      "why": "A county-by-county catalogue of fortified sites, architectural terms and historical records explores castles in all their shapes."
+    },
+    {
+      "name": "Historic Environment Scotland",
+      "url": "https://www.historicenvironment.scot/",
+      "why": "Castle properties, building records, collections and conservation work bring tower houses and stonework into view."
+    },
+    {
+      "name": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/",
+      "why": "Historic properties, collections and research open doors to castle kitchens, great halls, towers and objects found inside."
+    },
+    {
+      "name": "Castle Studies Trust",
+      "url": "https://castlestudiestrust.org/",
+      "why": "Research projects and fieldwork explore castle buildings and landscapes, from buried foundations to surviving great towers."
+    },
+    {
+      "name": "Medieval Chronicles",
+      "url": "https://www.medievalchronicles.com/",
+      "why": "Illustrated guides to castle parts, medieval life and buildings supply drawbridges, halls, workshops and village creatures."
+    },
+    {
+      "name": "The Castles of Scotland",
+      "url": "https://www.thecastlesofscotland.co.uk/",
+      "why": "Castle listings, maps and descriptions introduce Scottish tower houses, fortified residences and their distinctive turrets."
+    }
+  ]
+}

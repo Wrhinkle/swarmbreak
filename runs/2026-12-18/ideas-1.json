@@ -1,0 +1,196 @@
+{
+  "reading": "The Castles of Wales is a long-running, contributor-built guide to castles and historic places in Wales and the Marches. It combines visits and photographs with historical essays, reference sources, site plans, map references and competing interpretations. It cares about modest earthworks and vanished sites as well as celebrated stone castles, and connects them to their landscapes, neighbours and earlier religious and prehistoric places. Its vocabulary includes motte, bailey, ringwork, moat, curtain wall, tower house, native Welsh, Norman and Edwardian; Welsh place names sit alongside English ones. Its distinctive pleasure is the breadth of a personal, thirty-year collection: a woodland castle, a barely visible mound, a disputed identification and a grand moated fortress all get attention.",
+  "enemies": [
+    {
+      "idea": "The outer curtain at Beaumaris walks on moat-filled legs, wrapping successive rings around intruders until they are sealed inside.",
+      "source": "/beaumar.html",
+      "why": "Each new wall changes the battlefield and offers a chance to escape across moving water."
+    },
+    {
+      "idea": "Ewloe’s woodland masonry breaks into low, mossy stalking machines that hide among roots and reassemble behind a crew.",
+      "source": "/ewloe.html",
+      "why": "The compact castle becomes an ambush whose pieces can be separated."
+    },
+    {
+      "idea": "Twin Aberedw surveyors drag their two grid references across the ground, each claiming the crew stands at the other castle.",
+      "source": "/aberedw.html",
+      "why": "Players can exploit the machines’ disagreement about position."
+    },
+    {
+      "idea": "Alexanderstone motte rollers trade places across the valley, burying equipment in fresh earth whenever their coordinates are swapped.",
+      "source": "/alexston.html",
+      "why": "Two conspicuous moving hills create a timing puzzle."
+    },
+    {
+      "idea": "The Aberrheidol Citation Beast builds a hard shell from one doubtful reference and attacks anyone who suggests another identification.",
+      "source": "/aberrhei.html",
+      "why": "Its certainty is armor that can be cracked by introducing alternative evidence."
+    },
+    {
+      "idea": "The Wolf’s Castle ringwork unfolds into a circular pack: earthen jaws encircle prey while a metal wolf drives them inward.",
+      "source": "/blaidd.html",
+      "why": "Breaking the ring gives the crew a tactical objective."
+    },
+    {
+      "idea": "Barry’s two-storey gatehouse grows legs and politely admits travelers upstairs, then seals the ground-floor exit.",
+      "source": "/barry.html",
+      "why": "A welcoming entrance becomes a vertical escape challenge."
+    },
+    {
+      "idea": "Allt-y-Ferin ridge striders grip the ridge above the river and tip their long bodies to sweep travelers toward the water.",
+      "source": "/ferin.html",
+      "why": "The terrain and the enemy’s balance matter as much as weapons."
+    },
+    {
+      "idea": "Basingwerk’s three-name bailiff issues contradictory warrants under each of the castle’s names and sends a different machine after each.",
+      "source": "/basingwerk.html",
+      "why": "Conflicting identities let a clever crew turn pursuers against one another."
+    },
+    {
+      "idea": "A Llanfor ringwork machine rolls its bank around a town, annexing anything inside as castle property.",
+      "source": "/bala.html",
+      "why": "A moving boundary creates a rescue and interception problem."
+    },
+    {
+      "idea": "The Marches boundary engine lays down a border of toothed stakes, then shifts it whenever someone crosses.",
+      "source": "/march.html",
+      "why": "A borderland becomes a dynamic maze with no stable safe side."
+    },
+    {
+      "idea": "A terminology collector confiscates anything it can redefine as a defensive feature: a coat becomes a curtain wall and a boot a tower.",
+      "source": "/casterms.html",
+      "why": "Improvised objects and precise words become tools for outwitting it."
+    },
+    {
+      "idea": "The vanished-castle excavator strips modern paths and shelters away to expose imagined earthworks beneath them.",
+      "source": "/vanished.html",
+      "why": "A preservation impulse becomes a threat to the present landscape."
+    },
+    {
+      "idea": "A Caergwrle interpretation engine builds two incompatible hilltop fortresses over one another, crushing anything caught between their plans.",
+      "source": "/hope.html",
+      "why": "The crew can switch between rival layouts to open a route."
+    },
+    {
+      "idea": "The Alberbury priory bell-machine drafts passing castle stones into a marching cloister, leaving gaps in every structure it dismantles.",
+      "source": "/alberbury.html",
+      "why": "Its scavenging creates both hazards and useful openings."
+    },
+    {
+      "idea": "A motte at Aberlleiniog sprouts telescoping survey legs and plants itself in front of every route off the island.",
+      "source": "/aberllen.html",
+      "why": "A familiar landmark becomes a relocatable blockade."
+    },
+    {
+      "idea": "A prehistoric stone circle conductor makes standing stones orbit like gears, pulling loose metal into its revolving circuit.",
+      "source": "/other_sites.html",
+      "why": "Movement and metal equipment become connected risks."
+    },
+    {
+      "idea": "An artistic impression machine paints idyllic castle scenery over real obstacles; the painted gates are convincing but solid.",
+      "source": "/cow_art.html",
+      "why": "The crew must compare the landscape with the illusion to navigate."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A patient earthwork tracker recognizes a vanished motte by its surviving contours and guides crews along routes the swarm overlooks.",
+      "source": "/vanished.html",
+      "why": "Subtle remains become useful shelter."
+    },
+    {
+      "idea": "A bilingual stone interpreter preserves Welsh and English place names and can persuade the name-bound bailiffs to release captives.",
+      "source": "/cym_list.html",
+      "why": "Language creates a nonviolent solution."
+    },
+    {
+      "idea": "A keeper of competing Caergwrle plans projects both interpretations at once, revealing where the swarm’s reconstruction is uncertain.",
+      "source": "/hope.html",
+      "why": "Historical disagreement becomes a practical weakness."
+    },
+    {
+      "idea": "A holy-well tender keeps a clean spring hidden from the machines and offers water to crews who protect its approach.",
+      "source": "/abbeys.html",
+      "why": "A small refuge gives a reason to defend a place."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Castle of All Types is a mobile fortress that changes between motte, native stone stronghold and concentric curtain defenses, learning which approach the crew used last.",
+      "source": "/types.html",
+      "why": "Each phase demands a different route through its defenses."
+    },
+    {
+      "idea": "The Great Marcher is a border-making siege engine assembling fragments of castles across the Marches into a migrating frontier. Disable its surveyors on both sides before confronting its central keep.",
+      "source": "/march.html",
+      "why": "The region’s linked strongholds become a large cooperative encounter."
+    },
+    {
+      "idea": "The Vanished King reconstructs every lost castle from stolen earth, but its vast body falls apart where its evidence is weakest.",
+      "source": "/vanished.html",
+      "why": "Investigation and exposing gaps matter as much as force."
+    }
+  ],
+  "events": [
+    {
+      "idea": "Two motte rollers have exchanged places overnight; a trapped courier needs their original positions restored to reopen a road.",
+      "source": "/alexston.html",
+      "why": "A brief landscape puzzle has a clear human stake."
+    },
+    {
+      "idea": "A gatehouse offers shelter from rain, but its upper and lower doors have begun taking turns locking.",
+      "source": "/barry.html",
+      "why": "A simple refuge becomes an escalating escape."
+    },
+    {
+      "idea": "A circle of machines debates whether a traveler is inside the Llanfor ringwork; the ring is slowly rolling toward them.",
+      "source": "/bala.html",
+      "why": "A ridiculous jurisdiction dispute has a visible deadline."
+    },
+    {
+      "idea": "A surveyor insists a crew is at Aberedw I while its partner marks them at Aberedw II; each will guide them away from the other.",
+      "source": "/aberedw.html",
+      "why": "The crew can use the disagreement to slip past."
+    },
+    {
+      "idea": "A freshly reconstructed vanished mound covers a footpath; beneath it a gentle tracking machine is trying to preserve the original ground surface.",
+      "source": "/vanished.html",
+      "why": "Rescue requires deciding how to move the earth safely."
+    },
+    {
+      "idea": "At the wooded Ewloe approach, detached wall stones silently follow the crew, leaving the path open until the return journey.",
+      "source": "/ewloe.html",
+      "why": "Attentive travelers can spot and disrupt an ambush."
+    },
+    {
+      "idea": "A moat machine has encircled a patch of dry ground with nesting birds and will widen its ring unless distracted.",
+      "source": "/beaumar.html",
+      "why": "A rescue depends on drawing the machine away."
+    },
+    {
+      "idea": "A castle-name bailiff offers three different directions to the same place, each guarded by a machine answering to a different name.",
+      "source": "/basingwerk.html",
+      "why": "Names provide clues for choosing or bypassing the guards."
+    },
+    {
+      "idea": "A ridge strider jams across the Allt-y-Ferin approach, seesawing over the river whenever weight is placed on either end.",
+      "source": "/ferin.html",
+      "why": "Crossing becomes a quick balance problem."
+    },
+    {
+      "idea": "Two castle plans projected over Caergwrle disagree about the location of a doorway; the safe opening alternates between them.",
+      "source": "/hope.html",
+      "why": "Observation and timing reward a careful crew."
+    },
+    {
+      "idea": "A stone-circle conductor has collected a traveler’s metal tools in its orbit; interrupt the circuit without toppling the stones.",
+      "source": "/other_sites.html",
+      "why": "A delicate retrieval offers alternatives to destruction."
+    },
+    {
+      "idea": "An old castle painting has been projected over the approach to Beaupre, hiding a swarm patrol in its picturesque view.",
+      "source": "/cow_art.html",
+      "why": "Comparing the image with the actual approach reveals danger."
+    }
+  ]
+}
