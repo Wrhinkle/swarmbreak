@@ -1,0 +1,1135 @@
+{
+ "title": "The Shape of a Place",
+ "swarm": {
+  "name": "The Fixed Measure",
+  "blurb": "A swarm of builders and surveyors that preserves places by forcing them into a single unchanging plan."
+ },
+ "arc": "The Fixed Measure first appears to be stealing height to win a contest. Its tower engine carries plans to a collection of regional buildings, where the crew discovers its real aim: preserve useful places by preventing change. It combines those places into a single plan and sends it to a city model. There it tries to impose the plan on a living city. Wren, Ox and Kestrel break the model\u2019s control so the people who use the city can repair and change it themselves.",
+ "acts": [
+  {
+   "theme": "The measure of a tower",
+   "story": {
+    "intro": "Towers are losing their spires and gaining strange new floors. Wren follows a trail of bent measuring rods. Ox holds a lift door while Kestrel checks its cable.",
+    "chapters": [
+     {
+      "title": "The tallest thing",
+      "text": "The machines strip height from occupied buildings. Kestrel thinks they are competing to build the tallest tower. The people below are having a difficult day."
+     },
+     {
+      "title": "Different measures",
+      "text": "Some machines measure the roof. Others count the highest occupied floor or the tip. Wren finds that the swarm keeps all three measurements, even when they disagree."
+     },
+     {
+      "title": "A place on the list",
+      "text": "The stolen pieces are being fitted to a single frame. Ox notices that it also collects plans for shelters. The crew heads for its measuring engine."
+     }
+    ],
+    "bossIntro": "The Height Committee unfolds three long arms. Each carries a different gauge. It braces its frame and strikes anyone who tries to interrupt the count.",
+    "outro": "The engine comes apart. Inside is a bundle of plans for buildings far from the towers. Wren follows the route marked by their outlines."
+   },
+   "creatures": [
+    {
+     "id": "gauge-mite",
+     "name": "Gauge Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/criteria",
+     "blurb": "Marks targets for the measuring machines.",
+     "look": "A cluster of small brass ticks with black needle legs and round glass backs."
+    },
+    {
+     "id": "filter-hound",
+     "name": "Filter Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/explore-data",
+     "blurb": "Runs down anything that fails its sorting rules.",
+     "look": "A low steel hound with square jaws, narrow wheels and a pale blue grille."
+    },
+    {
+     "id": "lift-runner",
+     "name": "Lift Runner",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "strike"
+     ],
+     "source": "/building/the-broadgate-tower/3257",
+     "blurb": "Races along cables toward moving targets.",
+     "look": "A silver lift car on four jointed legs, with a single amber lamp."
+    },
+    {
+     "id": "status-bailiff",
+     "name": "Status Bailiff",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/criteria",
+     "blurb": "Stops a crew in place while other machines close in.",
+     "look": "A squat iron figure with a hinged block for a hand and a white enamel face."
+    },
+    {
+     "id": "retrofit-beetle",
+     "name": "Retrofit Beetle",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/new-york-city/woolworth-building/969/",
+     "blurb": "Layers new armor over damaged neighbors.",
+     "look": "A bronze beetle with overlapping green plates and broad riveted forelegs."
+    },
+    {
+     "id": "ranking-climber",
+     "name": "Ranking Climber",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/buildings",
+     "blurb": "Steals loose material and adds it to its own spire.",
+     "look": "A thin gray climber with a telescoping spike on its back and hooked hands."
+    },
+    {
+     "id": "wind-crawler",
+     "name": "Wind Crawler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/building/palazzo-lombardia/2690",
+     "blurb": "Sweeps groups with its spinning vanes.",
+     "look": "A low white crawler with four long teal vanes and a circular brass hub."
+    },
+    {
+     "id": "apartment-mites",
+     "name": "Apartment Mites",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/building/burj-vista-tower-1/18677",
+     "blurb": "Break into smaller packs when hurt.",
+     "look": "A mass of beige box-shaped mites with tiny black doors and wire legs."
+    },
+    {
+     "id": "shaft-serpent",
+     "name": "Shaft Serpent",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach"
+     ],
+     "source": "/building/burj-khalifa/3",
+     "blurb": "Hauls itself along cables and breaks through shields.",
+     "look": "A long black cable snake with silver pulley scales and a yellow wedge head."
+    },
+    {
+     "id": "timeline-moth",
+     "name": "Timeline Moth",
+     "tier": "elite",
+     "bodyPlan": "flier",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/city/dubai",
+     "blurb": "Restores damaged machines with fresh parts.",
+     "look": "A wide moth with folded copper wings, pale clockwork joints and blue eyes."
+    },
+    {
+     "id": "deck-sentinel",
+     "name": "Deck Sentinel",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/new-york-city/chrysler-building/422/",
+     "blurb": "Calls more machines toward movement.",
+     "look": "A silver stepped tower on legs with a revolving glass eye and fan-shaped crown."
+    },
+    {
+     "id": "height-committee",
+     "name": "Height Committee",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/criteria",
+     "blurb": "Its three gauges guard the frame while it sweeps the crew away.",
+     "look": "A tall brass tripod with three jointed measuring arms, a dark central drum and white glass lenses."
+    },
+    {
+     "id": "height-verifier",
+     "name": "Height Verifier",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/criteria",
+     "blurb": "Uses a portable shield while the crew finds a seam.",
+     "look": "A compact tan survey machine with three folded rulers and a round blue shield."
+    },
+    {
+     "id": "refuge-guide",
+     "name": "Refuge Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/building/palazzo-lombardia/2690",
+     "blurb": "Patches the crew while guiding people out.",
+     "look": "A small figure in a green coat carrying a white lamp and a canvas medical bag."
+    }
+   ],
+   "events": [
+    {
+     "id": "hold-crane",
+     "source": "/criteria",
+     "look": "A yellow crane suspends a crate over a narrow gray road.",
+     "title": "Held load",
+     "text": "A crane hangs over a supply route. Its load needs securing before the route opens.",
+     "options": [
+      {
+       "label": "Buy cable",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The load is secured and the route opens."
+      },
+      {
+       "label": "Catch the load",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew catches the load. The rope burns."
+      }
+     ]
+    },
+    {
+     "id": "sorted-toolbox",
+     "source": "/explore-data",
+     "look": "A blue toolbox lies open among piles of metal and wood.",
+     "title": "Sorted tools",
+     "text": "A hound has scattered a toolbox into neat piles. Scouts are coming.",
+     "options": [
+      {
+       "label": "Gather tools",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The crew keeps a bracing technique but leaves the other supplies behind."
+      },
+      {
+       "label": "Take the valuables",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The crew salvages a handful of useful fittings and leaves the tools."
+      }
+     ]
+    },
+    {
+     "id": "shelter-spire",
+     "source": "/buildings",
+     "look": "A thin silver spire tilts over a low brown shelter.",
+     "title": "Unwanted spire",
+     "text": "A machine has fixed a spire to a shelter roof. The occupants need it removed.",
+     "options": [
+      {
+       "label": "Hire a lift",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The spire comes down without shaking the shelter."
+      },
+      {
+       "label": "Climb up",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The spire comes down. A falling bracket catches the crew."
+      }
+     ]
+    },
+    {
+     "id": "wind-crossing",
+     "source": "/building/palazzo-lombardia/2690",
+     "look": "White vanes spin between two gray rooftops.",
+     "title": "Crosswind",
+     "text": "Vanes whip across a gap. The crew can change their angle or wait for a lull.",
+     "options": [
+      {
+       "label": "Turn the vanes",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The vanes swing clear after a hard knock."
+      },
+      {
+       "label": "Wait for a lull",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The crew pays for a sheltered place to wait."
+      }
+     ]
+    },
+    {
+     "id": "beacon-leech",
+     "source": "/building/1-bligh-street/10711",
+     "look": "A glass beacon sits beside a black segmented leech and a coiled cable.",
+     "title": "Empty beacon",
+     "text": "A rescue beacon has gone dark. A leech is still attached to the battery.",
+     "options": [
+      {
+       "label": "Buy a battery",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The beacon shines again."
+      },
+      {
+       "label": "Pull off the leech",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The beacon restarts. The leech bites on its way off."
+      }
+     ]
+    },
+    {
+     "id": "retrofit-door",
+     "source": "/new-york-city/woolworth-building/969/",
+     "look": "An ornate stone door and an unfinished steel door stand side by side.",
+     "title": "Two doors",
+     "text": "Beetles sealed the old door. A newer door lacks its last fittings.",
+     "options": [
+      {
+       "label": "Fit the new door",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The new door opens smoothly."
+      },
+      {
+       "label": "Pry the old door",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The old door opens after a splintered struggle."
+      }
+     ]
+    }
+   ],
+   "name": "The Skyscraper Center",
+   "url": "https://www.skyscrapercenter.com/"
+  },
+  {
+   "theme": "The buildings remember",
+   "story": {
+    "intro": "The trail leads through houses, mills and streets from many regions. The swarm takes old walls apart and carries their pieces onward. Ox assumes it is gathering more building material.",
+    "chapters": [
+     {
+      "title": "Parts and labels",
+      "text": "Sorters separate wood from stone. Inspectors assign a single use to each building. Kestrel finds doors sealed because the rooms behind them have changed."
+     },
+     {
+      "title": "A room kept open",
+      "text": "Wren finds a shelter the swarm repaired before sealing its exits. It is trying to preserve buildings, not just steal their height. It has mistaken keeping a place unchanged for keeping its people safe."
+     },
+     {
+      "title": "One city on paper",
+      "text": "The swarm links buildings from distant regions into one plan. It wants every useful place to survive in a single city. The plan leaves no room for anyone to alter it."
+     }
+    ],
+    "bossIntro": "The Cross-State Weaver draws its threads tight. Its frame joins a mill, a house and a warehouse. It calls more sorters to defend the pattern.",
+    "outro": "Kestrel pulls the main thread. The buildings separate and the trapped doors open. A smaller copy of the plan travels onward toward a city model."
+   },
+   "creatures": [
+    {
+     "id": "salvage-mite",
+     "name": "Salvage Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/browse/materials",
+     "blurb": "Breaks apart and replaces joints with scraps.",
+     "look": "Small tan mites with wedge jaws and mismatched wooden shells."
+    },
+    {
+     "id": "thesaurus-hound",
+     "name": "Thesaurus Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/browse/types",
+     "blurb": "Tracks a target through changing uses.",
+     "look": "A narrow slate hound with a branching brass nose and four jointed legs."
+    },
+    {
+     "id": "style-enforcer",
+     "name": "Style Enforcer",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/browse/styles",
+     "blurb": "Covers useful openings with ornament.",
+     "look": "A blocky stone figure with mismatched columns and a green tiled crest."
+    },
+    {
+     "id": "customs-collector",
+     "name": "Customs Collector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/buildings/CA-01-053-0014",
+     "blurb": "Takes gear at an invisible border.",
+     "look": "A copper machine with many thin arms, a round belly and black gripping claws."
+    },
+    {
+     "id": "revivalist",
+     "name": "Revivalist",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/browse/styles",
+     "blurb": "Repairs damaged machines with older parts.",
+     "look": "A white stone figure carrying a carved arch and a box of blue tiles."
+    },
+    {
+     "id": "waterpower-wheel",
+     "name": "Waterpower Wheel",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/essays/VT-01",
+     "blurb": "Sweeps a group with its heavy paddles.",
+     "look": "A broad brown wooden wheel on two iron legs, dripping blue water."
+    },
+    {
+     "id": "raftwright",
+     "name": "Raftwright",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/essays/ME-01",
+     "blurb": "Wraps threatened allies in timber.",
+     "look": "A barrel-shaped timber machine with rope arms and a green hull shield."
+    },
+    {
+     "id": "hotel-porter",
+     "name": "Hotel Porter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/buildings/FL-01-109-0096",
+     "blurb": "Blocks the crew while it rearranges their route.",
+     "look": "A gold luggage cart with long thin legs and a dark blue canopy."
+    },
+    {
+     "id": "boundary-stitcher",
+     "name": "Boundary Stitcher",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/taxonomy/term/12982",
+     "blurb": "Sends smaller machines along its moving boundary.",
+     "look": "A tall gray sewing machine on spider legs trailing thick black cord."
+    },
+    {
+     "id": "material-sorter",
+     "name": "Material Sorter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/browse/materials",
+     "blurb": "Shields itself and tears through opposing cover.",
+     "look": "A steel sorting drum with three chutes and a heavy stone jaw."
+    },
+    {
+     "id": "vernacular-mimic",
+     "name": "Vernacular Mimic",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/buildings/NM-01-049-0171",
+     "blurb": "Copies the crew from behind a familiar facade.",
+     "look": "A small cream adobe facade with a dark doorway, hinged feet and a green roof."
+    },
+    {
+     "id": "cross-state-weaver",
+     "name": "Cross-State Weaver",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "brace"
+     ],
+     "source": "/essays/thematic",
+     "blurb": "Summons defenders and sweeps the crew while its woven frame protects it.",
+     "look": "A huge loom of gray stone and brown timber, with many cable arms and a blue mill wheel."
+    },
+    {
+     "id": "preservation-brace",
+     "name": "Preservation Brace",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/essays/VT-01",
+     "blurb": "Holds up a failing structure and shields the crew.",
+     "look": "A sturdy wooden A-frame on short iron legs with a broad square shield."
+    },
+    {
+     "id": "guesthouse-keeper",
+     "name": "Guesthouse Keeper",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/taxonomy/term/12992",
+     "blurb": "Keeps travelers patched up and moving.",
+     "look": "A small cream house on wheels with a green awning and a warm round lamp."
+    }
+   ],
+   "events": [
+    {
+     "id": "customs-tool",
+     "source": "/buildings/CA-01-053-0014",
+     "look": "A brass clamp holds a wrench above a broken wooden bridge.",
+     "title": "Impounded tool",
+     "text": "A customs machine holds the only tool for a bridge repair.",
+     "options": [
+      {
+       "label": "Pay the toll",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The machine releases the wrench."
+      },
+      {
+       "label": "Pull it free",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The wrench comes free. The clamp catches a hand."
+      }
+     ]
+    },
+    {
+     "id": "mill-pump",
+     "source": "/essays/VT-01",
+     "look": "A wooden wheel turns between a small pump and a dark factory.",
+     "title": "Shared power",
+     "text": "A mill wheel powers a refuge pump and a swarm factory. The wheel is seizing.",
+     "options": [
+      {
+       "label": "Buy a replacement bearing",
+       "effect": {
+        "type": "gold",
+        "amount": -40
+       },
+       "result": "The pump keeps running and the factory belt is cut."
+      },
+      {
+       "label": "Wrench off the belt",
+       "effect": {
+        "type": "damage",
+        "amount": 0.2
+       },
+       "result": "The factory stops. The wheel strikes the crew as the pump restarts."
+      }
+     ]
+    },
+    {
+     "id": "drifting-raft",
+     "source": "/essays/ME-01",
+     "look": "Pale logs float toward a half-built brown hull.",
+     "title": "Loose timber",
+     "text": "A raft drifts toward a hull-building machine. Its timber could shore up a refuge.",
+     "options": [
+      {
+       "label": "Tow it in",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The timber reaches the refuge after a rough pull."
+      },
+      {
+       "label": "Sell the towing gear",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The crew takes the payment and the raft drifts on."
+      }
+     ]
+    },
+    {
+     "id": "split-shelter",
+     "source": "/browse/materials",
+     "look": "Neat piles of stone, wood and metal sit under gray clouds.",
+     "title": "Shelter in piles",
+     "text": "A sorter has separated a shelter into stacks. Rain is coming.",
+     "options": [
+      {
+       "label": "Buy fasteners",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The shelter goes back together."
+      },
+      {
+       "label": "Carry the stone",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew rebuilds the shelter with bruised shoulders."
+      }
+     ]
+    },
+    {
+     "id": "lesson-under-fire",
+     "source": "/node/87449",
+     "look": "A small tan machine points at a cutaway model while dark shapes approach.",
+     "title": "Quick lesson",
+     "text": "A teaching machine offers a useful lesson. Scouts are approaching.",
+     "options": [
+      {
+       "label": "Study the brace",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The crew learns to protect a companion and leaves the supplies."
+      },
+      {
+       "label": "Take the supplies",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The crew gathers the supplies and leaves the lesson."
+      }
+     ]
+    },
+    {
+     "id": "guesthouse-door",
+     "source": "/taxonomy/term/12992",
+     "look": "A warm square window shines beside a cracked green door.",
+     "title": "Last room",
+     "text": "A refuge has one safe room and a broken door brace.",
+     "options": [
+      {
+       "label": "Buy a brace",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The door holds and travelers can rest."
+      },
+      {
+       "label": "Hold it by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The travelers get inside before the crew releases the door."
+      }
+     ]
+    }
+   ],
+   "name": "SAH Archipedia",
+   "url": "https://sah-archipedia.org/"
+  },
+  {
+   "theme": "A city for living",
+   "story": {
+    "intro": "The copied plan has reached a city model. Streets shift to match the miniature. Ox clears a route while Wren helps people off the moving pavement.",
+    "chapters": [
+     {
+      "title": "A perfect route",
+      "text": "The swarm raises bridges and straightens streets. It calls this a safer route through the city. The people who use the streets cannot get where they need to go."
+     },
+     {
+      "title": "The model moves",
+      "text": "A change to the model sends machines to rebuild the full-sized block. Kestrel finds the seam between the model table and its moving base. Wren points out the nests and homes the plan would erase."
+     },
+     {
+      "title": "Room to change",
+      "text": "The swarm is preserving a city by preventing it from changing. Ox holds the approaching machines while the crew reaches the model. They intend to stop the mechanism, not save its fixed plan."
+     }
+    ],
+    "bossIntro": "The City Model Ascendant rises on a frame of bridges and towers. It summons builders, shields its base and sweeps the streets clear. The crew goes for the moving joint beneath the model.",
+    "outro": "Kestrel breaks the joint. The model stops directing the builders, and the streets stay where they are. Wren helps a river crew reopen a crossing. The city can be repaired by the people who live in it."
+   },
+   "creatures": [
+    {
+     "id": "bascule-beetle",
+     "name": "Bascule Beetle",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/city-tours",
+     "blurb": "Raises a hinged shell against attacks.",
+     "look": "A squat gray beetle with two hinged roadway plates and yellow joints."
+    },
+    {
+     "id": "acoustic-moth",
+     "name": "Acoustic Moth",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/online-resources/architecture-encyclopedia",
+     "blurb": "Interrupts the crew with a tuned boom.",
+     "look": "A pale moth with circular silver wings and a black horn-shaped head."
+    },
+    {
+     "id": "facade-drone",
+     "name": "Facade Drone",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/visit-the-center/exhibitions",
+     "blurb": "Dives at movement with a sheet of glass.",
+     "look": "A blue glass diamond with four black rotors and white dots."
+    },
+    {
+     "id": "river-narrator",
+     "name": "River Narrator",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/city-tours/river-cruise",
+     "blurb": "Builds copies to block the channel.",
+     "look": "A low white barge with a brass horn, crane arm and square black paddles."
+    },
+    {
+     "id": "grid-drone",
+     "name": "Grid Drone",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/events-programs/schools-and-teachers/field-trips",
+     "blurb": "Marks anyone in the way as a misplaced object.",
+     "look": "A yellow cube with four propellers and long blue measuring arms."
+    },
+    {
+     "id": "greening-machine",
+     "name": "Greening Machine",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/online-resources/cac-watch-list/",
+     "blurb": "Mends nearby machines with artificial growth.",
+     "look": "A squat green planter on wheels with wire vines and broad metal leaves."
+    },
+    {
+     "id": "deco-sentinel",
+     "name": "Deco Sentinel",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/city-tours",
+     "blurb": "Folds its brass panels around a threatened ally.",
+     "look": "A tall black figure with fan-shaped brass plates and stepped shoulders."
+    },
+    {
+     "id": "train-scavenger",
+     "name": "Train Scavenger",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/city-tours",
+     "blurb": "Drops girders across the crew\u2019s path.",
+     "look": "A gray rail cart on long legs carrying a bundle of orange steel beams."
+    },
+    {
+     "id": "tube-stalker",
+     "name": "Tube Stalker",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike+"
+     ],
+     "source": "/online-resources/architecture-encyclopedia",
+     "blurb": "Splits into separate towers when damaged.",
+     "look": "A bundle of narrow black towers with silver joints and many short legs."
+    },
+    {
+     "id": "watch-surveyor",
+     "name": "Watch Surveyor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/online-resources/cac-watch-list/",
+     "blurb": "Calls builders to close every gap.",
+     "look": "A white survey tripod with a broad blue lens and a brick-shaped body."
+    },
+    {
+     "id": "cantilever-predator",
+     "name": "Cantilever Predator",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach"
+     ],
+     "source": "/online-resources/architecture-encyclopedia",
+     "blurb": "Reaches past shields with its long projecting head.",
+     "look": "A low steel beast with a long rectangular snout and a heavy green tail weight."
+    },
+    {
+     "id": "city-model-ascendant",
+     "name": "City Model Ascendant",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/calendar",
+     "blurb": "Calls builders, shields its base and sweeps the crew from its shifting districts.",
+     "look": "A towering gray city model on a black rotating base, with bridge arms, blue glass towers and a visible brass joint."
+    },
+    {
+     "id": "river-crew",
+     "name": "River Crew",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/city-tours/river-cruise",
+     "blurb": "Shields evacuees and the crew at the crossing.",
+     "look": "A compact blue boat on wheels with a white boarding ramp and round shield."
+    },
+    {
+     "id": "docent-guide",
+     "name": "Docent Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/join-support/volunteer/become-a-docent",
+     "blurb": "Keeps the crew moving along safe routes.",
+     "look": "A small figure in a tan coat with a green satchel, folded map and white lamp."
+    }
+   ],
+   "events": [
+    {
+     "id": "raised-bridge",
+     "source": "/city-tours",
+     "look": "A raised gray bridge stands over blue water with a beetle in its counterweight.",
+     "title": "Raised bridge",
+     "text": "Two groups are stranded on opposite banks. A beetle nests in the counterweight.",
+     "options": [
+      {
+       "label": "Rent a boat",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "Both groups reach the same bank."
+      },
+      {
+       "label": "Move the beetle",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The bridge lowers after the beetle gives the crew a hard shove."
+      }
+     ]
+    },
+    {
+     "id": "sliding-model",
+     "source": "/calendar",
+     "look": "A small silver tower tips at the edge of a broad wooden model table.",
+     "title": "Sliding model",
+     "text": "A miniature building slides toward the edge of a table. The real building begins to move.",
+     "options": [
+      {
+       "label": "Buy a clamp",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The model and building stop moving."
+      },
+      {
+       "label": "Catch the model",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The model stops. The table catches the crew\u2019s fingers."
+      }
+     ]
+    },
+    {
+     "id": "workshop-span",
+     "source": "/events-programs/schools-and-teachers/field-trips",
+     "look": "A narrow bridge of blue and tan blocks crosses a shallow gap.",
+     "title": "Untested span",
+     "text": "A workshop bridge needs testing before a patrol arrives.",
+     "options": [
+      {
+       "label": "Test it under load",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The bridge holds after a rough first step."
+      },
+      {
+       "label": "Buy extra supports",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The reinforced bridge takes the load."
+      }
+     ]
+    },
+    {
+     "id": "wrong-bank",
+     "source": "/city-tours/river-cruise",
+     "look": "A white ramp points across blue water just short of a stone dock.",
+     "title": "Moved dock",
+     "text": "A boat ramp reaches the wrong bank. Evacuees are waiting.",
+     "options": [
+      {
+       "label": "Buy a gangway",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The evacuees board safely."
+      },
+      {
+       "label": "Drag the ramp",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The ramp reaches the dock. The crew strains against its weight."
+      }
+     ]
+    },
+    {
+     "id": "backward-glass",
+     "source": "/visit-the-center/exhibitions",
+     "look": "A broad blue glass panel faces a flock of small dark birds.",
+     "title": "Backward glass",
+     "text": "Drones fitted bird-safe glass backward. A flock is approaching.",
+     "options": [
+      {
+       "label": "Buy a new mount",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The glass turns and the flock passes."
+      },
+      {
+       "label": "Turn it by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The glass turns, leaving a few cuts."
+      }
+     ]
+    },
+    {
+     "id": "infill-wall",
+     "source": "/online-resources/cac-watch-list/",
+     "look": "A fresh brick wall closes a narrow alley between old stone buildings.",
+     "title": "Blocked shortcut",
+     "text": "A new wall cuts off a familiar route between two blocks.",
+     "options": [
+      {
+       "label": "Hire a cutter",
+       "effect": {
+        "type": "gold",
+        "amount": -40
+       },
+       "result": "A doorway opens through the wall."
+      },
+      {
+       "label": "Break through",
+       "effect": {
+        "type": "damage",
+        "amount": 0.2
+       },
+       "result": "The crew opens a doorway and takes a few falling bricks."
+      }
+     ]
+    }
+   ],
+   "name": "Chicago Architecture Center",
+   "url": "https://www.architecture.org/"
+  }
+ ],
+ "id": "2026-12-19",
+ "seed": 1472391041
+}

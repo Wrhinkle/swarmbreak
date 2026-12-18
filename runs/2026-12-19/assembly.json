@@ -1,0 +1,273 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [
+          [
+            "lift-runner"
+          ],
+          [
+            "gauge-mite"
+          ],
+          [
+            "filter-hound"
+          ],
+          [
+            "gauge-mite",
+            "lift-runner"
+          ],
+          [
+            "filter-hound",
+            "lift-runner"
+          ]
+        ],
+        "mid": [
+          [
+            "status-bailiff",
+            "lift-runner"
+          ],
+          [
+            "retrofit-beetle",
+            "filter-hound"
+          ],
+          [
+            "ranking-climber",
+            "gauge-mite"
+          ],
+          [
+            "wind-crawler"
+          ],
+          [
+            "apartment-mites",
+            "filter-hound"
+          ]
+        ],
+        "late": [
+          [
+            "retrofit-beetle",
+            "ranking-climber",
+            "filter-hound"
+          ],
+          [
+            "status-bailiff",
+            "wind-crawler"
+          ],
+          [
+            "apartment-mites",
+            "gauge-mite"
+          ],
+          [
+            "ranking-climber",
+            "wind-crawler"
+          ],
+          [
+            "retrofit-beetle",
+            "apartment-mites"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "shaft-serpent",
+          "reward": "height-verifier"
+        },
+        {
+          "id": "timeline-moth",
+          "reward": "refuge-guide"
+        },
+        {
+          "id": "deck-sentinel",
+          "reward": "height-verifier"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "purge",
+        "jam",
+        "patch",
+        "finish",
+        "cover"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "salvage-mite"
+          ],
+          [
+            "thesaurus-hound"
+          ],
+          [
+            "style-enforcer"
+          ],
+          [
+            "style-enforcer",
+            "thesaurus-hound"
+          ],
+          [
+            "salvage-mite",
+            "thesaurus-hound"
+          ]
+        ],
+        "mid": [
+          [
+            "customs-collector",
+            "style-enforcer"
+          ],
+          [
+            "revivalist",
+            "thesaurus-hound"
+          ],
+          [
+            "waterpower-wheel"
+          ],
+          [
+            "raftwright",
+            "salvage-mite"
+          ],
+          [
+            "hotel-porter",
+            "thesaurus-hound"
+          ]
+        ],
+        "late": [
+          [
+            "raftwright",
+            "customs-collector",
+            "thesaurus-hound"
+          ],
+          [
+            "revivalist",
+            "thesaurus-hound"
+          ],
+          [
+            "hotel-porter",
+            "waterpower-wheel"
+          ],
+          [
+            "revivalist",
+            "customs-collector"
+          ],
+          [
+            "raftwright",
+            "hotel-porter"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "boundary-stitcher",
+          "reward": "preservation-brace"
+        },
+        {
+          "id": "material-sorter",
+          "reward": "guesthouse-keeper"
+        },
+        {
+          "id": "vernacular-mimic",
+          "reward": "preservation-brace"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "purge",
+        "jam",
+        "patch",
+        "finish",
+        "brace"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "bascule-beetle"
+          ],
+          [
+            "acoustic-moth"
+          ],
+          [
+            "facade-drone"
+          ],
+          [
+            "bascule-beetle",
+            "facade-drone"
+          ],
+          [
+            "acoustic-moth",
+            "facade-drone"
+          ]
+        ],
+        "mid": [
+          [
+            "river-narrator"
+          ],
+          [
+            "grid-drone",
+            "facade-drone"
+          ],
+          [
+            "greening-machine",
+            "facade-drone"
+          ],
+          [
+            "deco-sentinel",
+            "acoustic-moth"
+          ],
+          [
+            "train-scavenger"
+          ]
+        ],
+        "late": [
+          [
+            "deco-sentinel",
+            "facade-drone",
+            "grid-drone"
+          ],
+          [
+            "greening-machine",
+            "facade-drone"
+          ],
+          [
+            "river-narrator",
+            "acoustic-moth"
+          ],
+          [
+            "train-scavenger",
+            "grid-drone"
+          ],
+          [
+            "deco-sentinel",
+            "train-scavenger"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "tube-stalker",
+          "reward": "river-crew"
+        },
+        {
+          "id": "watch-surveyor",
+          "reward": "docent-guide"
+        },
+        {
+          "id": "cantilever-predator",
+          "reward": "river-crew"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "purge",
+        "jam",
+        "patch",
+        "finish",
+        "cover"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "reading": "The Chicago Architecture Center is a nonprofit that uses Chicago's buildings and neighborhoods to teach how design shapes everyday life, while connecting those stories to cities worldwide. Its docents guide people by river, foot, bus and train; exhibitions, youth workshops, resources and civic programs invite people to look closely and participate in the city's future. It cares about access, preservation, neighborhood life, equitable planning and the living environment as well as architectural ingenuity. Its vocabulary moves easily between docent, landmark, lobby, riverfront and neighborhood, and technical terms such as cantilever, caisson and bundled tube. Distinctive here is the city as both classroom and living laboratory: a river cruise, a model city, an open-house festival and a watch list connect individual details to competing visions of a changing metropolis.",
+  "enemies": [
+    {
+      "idea": "Bascule beetles hinge streets upward under pursuers, then snap the two halves together like jaws.",
+      "source": "/city-tours",
+      "why": "The crew must time a crossing while the route itself fights back."
+    },
+    {
+      "idea": "A river narrator barge identifies every building it passes, then assembles a steel copy in its wake that blocks the channel.",
+      "source": "/city-tours/river-cruise",
+      "why": "The running commentary predicts the next obstacle and gives the crew a chance to interrupt it."
+    },
+    {
+      "idea": "Neighborhood-design workshop drones rearrange streets into a flawless grid, picking up anyone standing in the way as misplaced furniture.",
+      "source": "/events-programs/schools-and-teachers/field-trips",
+      "why": "A child-sized planning exercise becomes a moving terrain puzzle."
+    },
+    {
+      "idea": "A cantilever predator extends far beyond its tiny support and reaches around cover, but becomes unstable if its counterweight is moved.",
+      "source": "/online-resources/architecture-encyclopedia",
+      "why": "Its architecture reveals both its reach and its weakness."
+    },
+    {
+      "idea": "Bundled-tube stalkers separate into slender towers to surround a crew, then lock together into a rigid armored column.",
+      "source": "/online-resources/architecture-encyclopedia",
+      "why": "A recognizable structural system creates two distinct combat phases."
+    },
+    {
+      "idea": "Acoustic-design moths tune a room until a whisper becomes a stunning boom, while ordinary shouts vanish.",
+      "source": "/online-resources/architecture-encyclopedia",
+      "why": "Players can discover and exploit the room’s strange sound rules."
+    },
+    {
+      "idea": "A watch-list surveyor tags missing-middle blocks for infill and extrudes walls into every gap, including escape routes.",
+      "source": "/online-resources/cac-watch-list/",
+      "why": "Its attempt to fix an urban issue creates an escalating maze."
+    },
+    {
+      "idea": "A greening machine spreads immaculate artificial canopy that tangles legs and shuts out actual sunlight.",
+      "source": "/online-resources/cac-watch-list/",
+      "why": "The crew can turn its own vines into obstacles against it."
+    },
+    {
+      "idea": "Bird-safe facade drones mistake all movement for a collision risk and wrap streets in patterned glass.",
+      "source": "/visit-the-center/exhibitions",
+      "why": "A protective design principle becomes a transparent, breakable trap."
+    },
+    {
+      "idea": "The city-model operator nudges miniature structures and its swarm reconstructs their full-size counterparts around the crew.",
+      "source": "/calendar",
+      "why": "The model offers a visible control surface the crew can contest."
+    },
+    {
+      "idea": "A Deco lobby sentinel folds brass-colored geometric ornament into a many-jointed cage around visitors.",
+      "source": "/city-tours",
+      "why": "Its decorative geometry makes the closing trap legible before it strikes."
+    },
+    {
+      "idea": "An elevated-train scavenger rides overhead tracks and drops reclaimed girders precisely where shadows cross.",
+      "source": "/city-tours",
+      "why": "The moving shadow telegraphs its attack and rewards looking up."
+    },
+    {
+      "idea": "A private-tour collector partitions a group into customized routes, moving temporary walls to isolate each traveler.",
+      "source": "/city-tours/group-and-private-tours",
+      "why": "Staying together becomes a cooperative navigation challenge."
+    },
+    {
+      "idea": "A certification examiner forces captured machines through walking and river practice routes, upgrading any that complete both.",
+      "source": "/join-support/volunteer/become-a-docent",
+      "why": "Interrupting a training circuit prevents a visible escalation."
+    },
+    {
+      "idea": "A river-season dredger changes tools with each scheduled season, deploying spring ramps, summer barricades and autumn nets.",
+      "source": "/faq/river-cruise",
+      "why": "Its predictable seasonal cycle gives the crew windows to act."
+    },
+    {
+      "idea": "A living-habitat harvester confuses manufactured structures with habitat and nests in ventilation shafts, ejecting anything that disturbs its metal brood.",
+      "source": "/visit-the-center/exhibitions",
+      "why": "The encounter can be solved by moving the nest as well as fighting."
+    },
+    {
+      "idea": "A clear-span crawler removes every interior support it finds and holds the ceiling up itself until threatened.",
+      "source": "/online-resources/architecture-encyclopedia",
+      "why": "Defeating it carelessly would collapse the space, so positioning matters."
+    },
+    {
+      "idea": "A landmark archivist scans buildings for distinctive ornament and strips it away to complete its own mismatched facade.",
+      "source": "/online-resources/buildings-of-chicago",
+      "why": "Each stolen detail hints at a different tool or vulnerability."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A volunteer docent network maps safe routes by noticing which building details have changed overnight.",
+      "source": "/join-support/volunteer/become-a-docent",
+      "why": "Observation and local knowledge become actionable intelligence."
+    },
+    {
+      "idea": "Young workshop builders make quick modular bridges and invite the crew to test their designs under pressure.",
+      "source": "/events-programs/schools-and-teachers/field-trips",
+      "why": "Improvised structures turn teamwork into traversal."
+    },
+    {
+      "idea": "A river crew keeps a boarding ramp and accessible boat ready to evacuate people from isolated banks.",
+      "source": "/city-tours/river-cruise",
+      "why": "A concrete escape route gives the crew something practical to defend."
+    },
+    {
+      "idea": "Neighborhood advocates mark threatened gaps and treasured buildings on a shared watch map, revealing where the swarm will build next.",
+      "source": "/online-resources/cac-watch-list/",
+      "why": "Local priorities double as a useful forecast."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The City Model Ascendant grows from a tabletop plan into a skyline-sized machine, shifting its districts to make the real city match its preferred design.",
+      "source": "/calendar",
+      "why": "The crew can alter the model to change the battlefield before confronting its core."
+    },
+    {
+      "idea": "The Grand Docent is a walking fusion of bridge, tower and tour boat, determined to narrate and rebuild every neighborhood into one unchanging guided route.",
+      "source": "/city-tours",
+      "why": "Its different architectural limbs bring the site’s many ways of exploring the city into one escalating fight."
+    },
+    {
+      "idea": "The Master Planner absorbs watch-list priorities and pursues each without balance, alternately filling every gap, planting every roof and preserving every wall.",
+      "source": "/online-resources/cac-watch-list/",
+      "why": "Switching its priorities creates openings and makes the conflict about competing visions of a city."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A raised bridge traps two groups on opposite banks; a bascule beetle is using the counterweight as a nest.",
+      "source": "/city-tours",
+      "why": "A rescue, a mechanical puzzle and a choice of approaches fit into one scene."
+    },
+    {
+      "idea": "A model building is sliding toward the edge of its table while its full-sized counterpart begins to shift.",
+      "source": "/calendar",
+      "why": "A tiny intervention can avert a very large obstruction."
+    },
+    {
+      "idea": "A design workshop has built a bridge from loose pieces; a swarm patrol approaches before the last span is tested.",
+      "source": "/events-programs/schools-and-teachers/field-trips",
+      "why": "The crew can help build, test or buy time."
+    },
+    {
+      "idea": "A boat ramp reaches the wrong bank after the swarm moves the dock; evacuees need a stable crossing.",
+      "source": "/city-tours/river-cruise",
+      "why": "The problem has a clear physical solution under pressure."
+    },
+    {
+      "idea": "Artificial greenery has sealed a courtyard, but real birds are nesting behind the machinery.",
+      "source": "/online-resources/cac-watch-list/",
+      "why": "Careful dismantling offers a gentler route through the encounter."
+    },
+    {
+      "idea": "A lecture hall’s acoustics repeat the crew’s last words at dangerous volume whenever a drone passes.",
+      "source": "/online-resources/architecture-encyclopedia",
+      "why": "Silence, timing and sound become playful tools."
+    },
+    {
+      "idea": "An open-house volunteer has a printed neighborhood route, but one scheduled building has abruptly become a swarm workshop.",
+      "source": "/faq/open-house-chicago",
+      "why": "The crew can reroute visitors or investigate the unexpected change."
+    },
+    {
+      "idea": "An armored column splits into tubes to pass through a narrow alley, briefly exposing the joint holding its cargo.",
+      "source": "/online-resources/architecture-encyclopedia",
+      "why": "A quick opportunity rewards noticing how the machine is built."
+    },
+    {
+      "idea": "A group on a customized tour has been separated by newly built walls; each can hear the others through a different passage.",
+      "source": "/city-tours/group-and-private-tours",
+      "why": "Reuniting them is a compact maze with audible clues."
+    },
+    {
+      "idea": "A trainee docent has spotted an incorrect facade on a familiar building and asks the crew to check what is hiding behind it.",
+      "source": "/join-support/volunteer/become-a-docent",
+      "why": "One small inconsistency leads to an investigation."
+    },
+    {
+      "idea": "A facade patterned for bird safety has been installed backwards by drones, and a flock is approaching the glass.",
+      "source": "/visit-the-center/exhibitions",
+      "why": "The crew has a visible deadline and a nonviolent fix."
+    },
+    {
+      "idea": "A scavenger has taken the counterweight from a projecting walkway; its far end tips each time someone steps onto it.",
+      "source": "/online-resources/architecture-encyclopedia",
+      "why": "A balancing puzzle makes a technical term immediately tangible."
+    },
+    {
+      "idea": "Two neighborhood blocks have been joined by a swarm-built infill wall, cutting off a familiar shortcut.",
+      "source": "/online-resources/cac-watch-list/",
+      "why": "Opening a passage earns a useful route and helps local travelers."
+    },
+    {
+      "idea": "A river narrator barge announces a landmark that is no longer there, then begins constructing its replacement in the water.",
+      "source": "/city-tours/river-cruise",
+      "why": "The announcement gives the crew a brief chance to prevent a blockade."
+    }
+  ]
+}

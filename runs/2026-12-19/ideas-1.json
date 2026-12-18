@@ -1,0 +1,216 @@
+{
+  "reading": "The Skyscraper Center, from the Council on Vertical Urbanism, catalogs tall buildings worldwide for professionals and curious visitors. It cares about comparable, defensible measurements, changing building status, structure and function, and the people and firms involved over a building’s life. Its language is exact: architectural top, highest occupied floor, tip, topped out, mixed-use, retrofit, rankings and completion. It is distinctive for combining a global competitive height index with technical definitions, city timelines, individual building histories and the messy work of verifying records; a building can have several names, measurements, functions and stages at once.",
+  "enemies": [
+    {
+      "idea": "A three-headed surveyor measures every target to architectural top, highest occupied floor and tip; each head attacks a different vertical reach.",
+      "source": "/criteria",
+      "why": "Its conflicting measurements make height and cover into a tactical puzzle."
+    },
+    {
+      "idea": "Status bailiffs stamp structures On Hold, freezing doors and elevators until someone changes their classification.",
+      "source": "/criteria",
+      "why": "A construction status becomes a reversible environmental trap."
+    },
+    {
+      "idea": "Mixed-structure scavengers graft steel, concrete and timber limbs onto themselves, changing their weak points as they feed.",
+      "source": "/criteria",
+      "why": "Material classifications create a visibly evolving fight."
+    },
+    {
+      "idea": "A ranking climber steals height from nearby structures and stacks it onto its own spire to rise in the tallest list.",
+      "source": "/buildings",
+      "why": "Players can interrupt the theft and watch the skyline rearrange."
+    },
+    {
+      "idea": "Filter hounds sort the crew by material, function and completion year, splitting anyone who fails their chosen criteria from the group.",
+      "source": "/explore-data",
+      "why": "The search vocabulary becomes a threat that divides a party."
+    },
+    {
+      "idea": "City census cranes count anything above 150 meters as a building and try to straighten vehicles and equipment into towers.",
+      "source": "/cities",
+      "why": "A particular counting threshold gives the crew a way to hide or bait them."
+    },
+    {
+      "idea": "An elevator-speed pursuer in Broadgate’s shafts races to whichever floor registers the fastest moving object.",
+      "source": "/building/the-broadgate-tower/3257",
+      "why": "The crew can manipulate its speed sensor to draw it away."
+    },
+    {
+      "idea": "A facade-maintenance crawler at Palazzo Lombardia stretches wind-testing vanes between towers and turns gusts into cutting crosswinds.",
+      "source": "/building/palazzo-lombardia/2690",
+      "why": "Wind engineering turns an exposed route into a moving obstacle."
+    },
+    {
+      "idea": "An energy-label leech at 1 Bligh Street drains power from working equipment to improve its own efficiency rating.",
+      "source": "/building/1-bligh-street/10711",
+      "why": "It forces a choice between powered tools and a vulnerable enemy."
+    },
+    {
+      "idea": "Apartment-number mites infest Burj Vista and assign each visitor an apartment, then wall them into it.",
+      "source": "/building/burj-vista-tower-1/18677",
+      "why": "Room assignments become an unsettling, breakable maze."
+    },
+    {
+      "idea": "A Burj Khalifa shaft serpent joins elevator cables to its spine, hauling prey between the building’s recorded top and bottom.",
+      "source": "/building/burj-khalifa/3",
+      "why": "The extreme vertical route gives a chase several floors of changing terrain."
+    },
+    {
+      "idea": "A topping-out crab at Menara Merdeka keeps adding a ceremonial final piece, then tears it off to start the ceremony again.",
+      "source": "/building/menara-merdeka-maybank/10115",
+      "why": "Its predictable cycle offers a moment to slip past or strike."
+    },
+    {
+      "idea": "A completion-timeline moth in Dubai ages fresh machinery into rust and resets old machinery to an unfinished frame.",
+      "source": "/city/dubai",
+      "why": "Time becomes a practical tool as well as a hazard."
+    },
+    {
+      "idea": "A twin-tower mimic copies the crew’s movement on the other side of a gap, assembling a hostile counterpart from loose parts.",
+      "source": "/kuala-lumpur/petronas-tower-1/149/",
+      "why": "Players can mislead their own copies with coordinated movement."
+    },
+    {
+      "idea": "A rooftop antenna hunter at Willis Tower tunes itself to crew radio traffic and fires toward the loudest transmission.",
+      "source": "/chicago/willis-tower/169/",
+      "why": "Radio discipline and decoys matter in a vertical encounter."
+    },
+    {
+      "idea": "Retrofit beetles at the Woolworth Building replace old materials with new armor, trapping doors and mechanisms beneath successive shells.",
+      "source": "/new-york-city/woolworth-building/969/",
+      "why": "Each layer tells a building history and opens a different route when removed."
+    },
+    {
+      "idea": "A hotel-function concierge at Metropolitan Life Tower repurposes office machinery into luggage traps and assigns intruders permanent rooms.",
+      "source": "/new-york-city/metropolitan-life-tower/1383/",
+      "why": "The change from original to current function drives its behavior."
+    },
+    {
+      "idea": "A fireproofing swarm around the Singer Building smothers every heat source in thick insulating foam, including useful machinery.",
+      "source": "/new-york-city/singer-building/2080/",
+      "why": "A protective material becomes an obstacle without requiring fire."
+    },
+    {
+      "idea": "A project-manager spider at 15 Park Row lashes retrofit components into a rigid schedule and attacks anything that happens out of order.",
+      "source": "/new-york-city/park-row-building/9142/",
+      "why": "Its sequencing can be exploited by deliberately creating a harmless delay."
+    },
+    {
+      "idea": "An observation-deck sentinel on the Chrysler Building follows every moving silhouette it can see and directs lesser machines toward it.",
+      "source": "/new-york-city/chrysler-building/422/",
+      "why": "Sightlines and blind spots become the terrain."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Independent height verifiers carry three measuring instruments and reveal which part of a swarm tower actually controls its rank.",
+      "source": "/criteria",
+      "why": "They give the crew actionable weaknesses rather than a simple damage boost."
+    },
+    {
+      "idea": "A repair crew preserves old and new components at the Woolworth Building and can open paths through the retrofit beetles’ layers.",
+      "source": "/new-york-city/woolworth-building/969/",
+      "why": "Their knowledge turns the building’s history into navigation."
+    },
+    {
+      "idea": "A city timeline keeper tracks the order towers appeared and can predict where the completion moth will strike next.",
+      "source": "/city/dubai",
+      "why": "A seemingly dry chronology becomes a useful early-warning system."
+    },
+    {
+      "idea": "A fire and life-safety consultant carries portable refuge markers that guide stranded crews through damaged towers.",
+      "source": "/building/palazzo-lombardia/2690",
+      "why": "The site’s specialist roles become practical rescue support."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Height and Data Committee is a many-limbed measuring engine that repeatedly redefines the battlefield as architectural top, occupied floor and tip; its exposed instruments must be disabled in different places.",
+      "source": "/criteria",
+      "why": "The whole site’s obsession with consistent measurement becomes a multi-stage encounter."
+    },
+    {
+      "idea": "The Grand Index is a skyscraper assembled from stolen building records: it swaps functions, construction statuses and materials to summon matching defenders, while competing to stay first in the rankings.",
+      "source": "/",
+      "why": "Its shifting rules combine the database’s many categories into one escalating skyline-sized adversary."
+    },
+    {
+      "idea": "The Completion Engine builds itself forever from proposed, topped-out and renovated fragments, shedding each phase as a separate machine when challenged.",
+      "source": "/criteria",
+      "why": "The lifecycle of buildings creates distinct stages and a chance to break the cycle."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A crew finds an On Hold crane frozen over a supply route; a status stamp could free it, but the load must first be secured.",
+      "source": "/criteria",
+      "why": "A classification produces a physical rescue puzzle."
+    },
+    {
+      "idea": "Two survey drones dispute whether a rooftop antenna belongs in a height measurement and pull a shared cable in opposite directions.",
+      "source": "/criteria",
+      "why": "The difference between tip and architectural height becomes a problem the crew can settle."
+    },
+    {
+      "idea": "A filter hound has sorted a toolbox into separate piles by material; the crew needs to reunite its parts before it returns.",
+      "source": "/explore-data",
+      "why": "Ordinary equipment becomes a compact sorting challenge."
+    },
+    {
+      "idea": "A ranking climber is adding a spire to a small shelter to push it up the list; occupants need help dismantling it safely.",
+      "source": "/buildings",
+      "why": "The race for height threatens a specific place and offers a clear intervention."
+    },
+    {
+      "idea": "A maintenance crawler has strung wind vanes across a gap; wait for a lull or reorient them to open a crossing.",
+      "source": "/building/palazzo-lombardia/2690",
+      "why": "Wind and timing make a small traversal encounter."
+    },
+    {
+      "idea": "A lift in Broadgate keeps racing past the requested floor because a loose object triggers its speed sensor.",
+      "source": "/building/the-broadgate-tower/3257",
+      "why": "A quick investigation can turn a dangerous lift into transport."
+    },
+    {
+      "idea": "An energy leech has drained a rescue beacon at 1 Bligh Street; recharge it or lure the leech into powering it accidentally.",
+      "source": "/building/1-bligh-street/10711",
+      "why": "There are two concrete ways to solve the same urgent problem."
+    },
+    {
+      "idea": "A topping-out machine offers the crew a final component as a prize, then tries to reclaim it for another ceremony.",
+      "source": "/building/menara-merdeka-maybank/10115",
+      "why": "A useful object comes with a comic recurring pursuer."
+    },
+    {
+      "idea": "Two twin-tower mimics build identical bridges, but only one is anchored; a load test reveals which one holds.",
+      "source": "/kuala-lumpur/petronas-tower-1/149/",
+      "why": "Twin forms create a readable engineering puzzle."
+    },
+    {
+      "idea": "A radio beacon near Willis Tower draws an antenna hunter; the crew can move the beacon to divert it from a stranded party.",
+      "source": "/chicago/willis-tower/169/",
+      "why": "The same radio signal can endanger or rescue someone."
+    },
+    {
+      "idea": "Retrofit beetles have sealed an old doorway and left a newer one half-finished; spare materials can finish the route or pry the old one open.",
+      "source": "/new-york-city/woolworth-building/969/",
+      "why": "The building’s successive alterations offer different choices."
+    },
+    {
+      "idea": "A concierge machine insists a rescue party is checking into a hotel; accepting a room key opens a route to a trapped group.",
+      "source": "/new-york-city/metropolitan-life-tower/1383/",
+      "why": "The building’s change of function creates an opportunity for improvisation."
+    },
+    {
+      "idea": "A complex-mapping drone cannot locate a building with missing coordinates and circles over a hidden shelter. Help it find a harmless decoy.",
+      "source": "/complex/1112",
+      "why": "The mapping limitation becomes a small stealth problem."
+    },
+    {
+      "idea": "A timeline keeper has scattered completion dates while fleeing; put the tower models in order to restore their warning system.",
+      "source": "/city/dubai",
+      "why": "A city’s construction timeline becomes a tactile puzzle."
+    }
+  ]
+}

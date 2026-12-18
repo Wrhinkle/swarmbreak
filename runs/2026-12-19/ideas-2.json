@@ -1,0 +1,206 @@
+{
+  "reading": "SAH Archipedia is an expert-written, open educational encyclopedia of the United States built environment, organized by the Society of Architectural Historians and the University of Virginia Press. It connects individual buildings and neighborhoods to regional histories and cross-cutting architectural and urban themes, with references, writing credits and teaching resources. Its vocabulary is precise: vernacular, style, material, type, settlement, preservation, landscape and built environment. Its distinctive perspective treats a custom house, a guesthouse, a neighborhood and a grand hotel as evidence of how places change over time, organized through scholarly classifications as well as geography. The crawl often provides only short, truncated excerpts, leaving many details beyond its evidence.",
+  "enemies": [
+    {
+      "idea": "Customs Collector: a many-armed machine stationed at Monterey Bay that levies a toll on every object crossing its chalk line, including weapons already being carried.",
+      "source": "/buildings/CA-01-053-0014",
+      "why": "Players can distract it by moving its boundary or sending decoys through."
+    },
+    {
+      "idea": "Bonded Warehouse: a walking storehouse that impounds items until their owners can describe their provenance.",
+      "source": "/buildings/CA-01-053-0014",
+      "why": "A standoff can become a fast scavenger hunt for evidence."
+    },
+    {
+      "idea": "Type Inspector: clamps a building-use label onto a person, then tries to make them perform that function.",
+      "source": "/browse/types",
+      "why": "A crew can exploit incompatible classifications to jam its routines."
+    },
+    {
+      "idea": "Thesaurus Hounds: machines that track a target by related building types, changing direction whenever the target changes roles.",
+      "source": "/browse/types",
+      "why": "Switching roles becomes a tactical escape."
+    },
+    {
+      "idea": "Style Enforcer: grafts mismatched ornamental facades onto cover until doors and sightlines disappear.",
+      "source": "/browse/styles",
+      "why": "The battlefield changes shape during the encounter."
+    },
+    {
+      "idea": "Revivalist: rebuilds any broken barricade in an earlier style, complete with a new weakness.",
+      "source": "/browse/styles",
+      "why": "Breaking the same obstacle twice requires different tactics."
+    },
+    {
+      "idea": "Material Sorter: sniffs out stone, wood and metal and tears mixed structures apart into neat piles.",
+      "source": "/browse/materials",
+      "why": "A mixed-material bridge becomes a ticking clock."
+    },
+    {
+      "idea": "Salvage Mite: replaces sound joints with whatever material it has most recently eaten.",
+      "source": "/browse/materials",
+      "why": "Players can feed it deliberately unsuitable scraps."
+    },
+    {
+      "idea": "Waterpower Wheel: a mobile mill wheel that diverts streams into gears and sweeps everything downstream.",
+      "source": "/essays/VT-01",
+      "why": "Redirecting the water disables its drive."
+    },
+    {
+      "idea": "Ski-Tow Automaton: loops a cable around anything on a slope and drags it relentlessly uphill.",
+      "source": "/essays/VT-01",
+      "why": "The cable doubles as a risky escape route."
+    },
+    {
+      "idea": "Steam Successor: a boiler machine that devours the wheel machines it encounters to replace waterpower with steam.",
+      "source": "/essays/VT-01",
+      "why": "Two swarm factions can be turned against each other."
+    },
+    {
+      "idea": "Timber Raftwright: binds loose logs into a moving shipyard that builds hulls around intruders.",
+      "source": "/essays/ME-01",
+      "why": "Players can steer the unfinished vessel while trapped inside."
+    },
+    {
+      "idea": "Coastline Surveyor: stretches a measuring chain along every inlet, cinching it tight around obstacles.",
+      "source": "/essays/ME-01",
+      "why": "Cutting or anchoring the chain changes the terrain."
+    },
+    {
+      "idea": "Grand Hotel Porter: a bell cart that insists every traveler check in, then rolls away with their gear.",
+      "source": "/buildings/FL-01-109-0096",
+      "why": "A fake reservation can lure it into a trap."
+    },
+    {
+      "idea": "Railroad Concierge: lays a track from one grand hotel to the next and refuses to stop for anything between.",
+      "source": "/buildings/FL-01-109-0096",
+      "why": "Players can reroute its track to redirect the charge."
+    },
+    {
+      "idea": "Boundary Stitcher: patrols a neighborhood perimeter, sewing the river and streets into an impassable moving seam.",
+      "source": "/taxonomy/term/12982",
+      "why": "The crew can cross by creating a temporary gap in its circuit."
+    },
+    {
+      "idea": "Seventeenth Street Divider: projects an internal boundary that splits a crew into separate zones.",
+      "source": "/taxonomy/term/12982",
+      "why": "Cooperation across the line becomes the puzzle."
+    },
+    {
+      "idea": "Three-Waterway Surveyor: triangulates between waterways and claims anything inside its shifting triangle as building material.",
+      "source": "/essays/TX-01-0003",
+      "why": "Moving one marker collapses its claim."
+    },
+    {
+      "idea": "Vernacular Mimic: preserves one old facade perfectly while rearranging every room behind it.",
+      "source": "/buildings/NM-01-049-0171",
+      "why": "Familiar exterior landmarks become unreliable during pursuit."
+    },
+    {
+      "idea": "Planetary Health Monitor: diagnoses every occupied room as an unhealthy planet and seals it for treatment.",
+      "source": "/taxonomy/term/12975",
+      "why": "Its sensors can be convinced a room is already healthy."
+    },
+    {
+      "idea": "Curved-Road Pursuer: follows the bend of Spenard Road so precisely that it cannot take a straight shortcut.",
+      "source": "/taxonomy/term/12974",
+      "why": "The crew can bait it into overshooting at junctions."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Lesson Keeper: a resilient teaching automaton asks crews to read a building for clues and shares a safe route when they do.",
+      "source": "/node/87449",
+      "why": "Observation earns practical help."
+    },
+    {
+      "idea": "Guesthouse Keeper: a small refuge machine keeps a welcoming room open for travelers and hides supplies from the swarm.",
+      "source": "/taxonomy/term/12992",
+      "why": "The crew has a place to rest and a reason to defend it."
+    },
+    {
+      "idea": "Open Access Lamplighter: carries fragments of architectural history freely between isolated shelters.",
+      "source": "/donate",
+      "why": "Its knowledge reveals routes without requiring payment."
+    },
+    {
+      "idea": "Preservation Brace: a stubborn maintenance machine holds a damaged structure up while people escape.",
+      "source": "/essays/VT-01",
+      "why": "The crew can help it stabilize a changing route."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Encyclopedist: a colossal assemblage of buildings, histories and classification machinery that tries to freeze the whole built environment into one definitive record.",
+      "source": "/content/About-SAH-Archipedia",
+      "why": "Its separate wings can be persuaded to disagree, exposing the central mechanism."
+    },
+    {
+      "idea": "The Cross-State Weaver: a swarm intelligence connects distant buildings by theme, pulling their architectural features into one unstable city.",
+      "source": "/essays/thematic",
+      "why": "Severing thematic connections changes the arena and its attacks."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A locator machine keeps finding a nearby building that moves whenever approached.",
+      "source": "/geolocate",
+      "why": "Following its bearings leads to a mobile shelter or an ambush."
+    },
+    {
+      "idea": "Two regional survey machines meet at a border and each insists the same doorway belongs to its territory.",
+      "source": "/essays/regional",
+      "why": "The crew can negotiate passage while the machines argue."
+    },
+    {
+      "idea": "A customs machine has confiscated the only bridge repair tool as undeclared cargo.",
+      "source": "/buildings/CA-01-053-0014",
+      "why": "Players can bargain, sneak or manufacture a convincing inventory."
+    },
+    {
+      "idea": "A seized mill wheel powers both a swarm factory and a refuge pump.",
+      "source": "/essays/VT-01",
+      "why": "Stopping the factory without cutting the refuge water takes ingenuity."
+    },
+    {
+      "idea": "A timber raft is drifting toward an unfinished hull that will swallow it whole.",
+      "source": "/essays/ME-01",
+      "why": "The crew can ride it, redirect it or rescue its cargo."
+    },
+    {
+      "idea": "A hotel porter offers the crew a room, but the building keeps adding corridors to accommodate new guests.",
+      "source": "/buildings/FL-01-109-0096",
+      "why": "Finding the exit becomes a compact navigation challenge."
+    },
+    {
+      "idea": "A boundary machine has marked the crew on opposite sides of an internal neighborhood line.",
+      "source": "/taxonomy/term/12982",
+      "why": "They must exchange an object without crossing the moving seam."
+    },
+    {
+      "idea": "A sorter has dismantled a shelter into separate stacks of materials.",
+      "source": "/browse/materials",
+      "why": "Rebuilding it before nightfall means choosing which pieces to recover first."
+    },
+    {
+      "idea": "A teaching machine has set out a lesson in reading an unfamiliar building, but swarm scouts are approaching.",
+      "source": "/node/87449",
+      "why": "The crew can learn a shortcut if they finish the observation in time."
+    },
+    {
+      "idea": "An old vernacular facade stands intact while the rooms behind it have been rearranged overnight.",
+      "source": "/buildings/NM-01-049-0171",
+      "why": "The crew must navigate by structural clues instead of appearances."
+    },
+    {
+      "idea": "A guesthouse refuge has one safe room left and a broken door brace.",
+      "source": "/taxonomy/term/12992",
+      "why": "Repairing it makes space for travelers and earns a secure stopover."
+    },
+    {
+      "idea": "Three survey beacons are drawing a shrinking triangle around a supply cache.",
+      "source": "/essays/TX-01-0003",
+      "why": "Moving just one beacon opens a way in."
+    }
+  ]
+}

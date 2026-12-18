@@ -1,0 +1,55 @@
+{
+  "thread": "Follow a building from its familiar parts and styles into the streets of a city, then upward into the age of the skyscraper. The swarm can become a dormer, a carved cornice, a steel-framed tower, or an entire skyline.",
+  "candidates": [
+    {
+      "name": "Pennsylvania Architectural Field Guide",
+      "url": "https://www.phmc.state.pa.us/portal/communities/architecture/",
+      "why": "A field guide to building types, styles, features and landscapes, with porches, roof shapes, windows and ornamental details."
+    },
+    {
+      "name": "Buffalo Architecture and History",
+      "url": "https://www.buffaloah.com/",
+      "why": "Illustrated architectural dictionaries, Buffalo buildings and historic districts reveal gargoyles, columns, facades and the shapes of a city."
+    },
+    {
+      "name": "The Skyscraper Center",
+      "url": "https://www.skyscrapercenter.com/",
+      "why": "A worldwide catalogue of tall buildings and cities offers towers, structural forms, heights and distinct silhouettes."
+    },
+    {
+      "name": "SAH Archipedia",
+      "url": "https://sah-archipedia.org/",
+      "why": "Explore buildings by type, style, material and state, from vernacular houses to elaborate civic landmarks."
+    },
+    {
+      "name": "Chicago Architecture Center",
+      "url": "https://www.architecture.org/",
+      "why": "Chicago buildings, architectural styles and city stories supply early skyscrapers, ornamented facades and skyline-sized creatures."
+    },
+    {
+      "name": "Historic New England",
+      "url": "https://www.historicnewengland.org/",
+      "why": "Historic houses, collections and an architectural style guide offer gables, rooms, furniture and building details."
+    },
+    {
+      "name": "Docomomo US",
+      "url": "https://www.docomomo-us.org/",
+      "why": "Its register of modern architecture includes inventive houses, civic buildings and landscapes with expressive modern forms."
+    },
+    {
+      "name": "National Building Museum",
+      "url": "https://nbm.org/",
+      "why": "Exhibitions and collections explore design and construction through models, structures and the materials of the built world."
+    },
+    {
+      "name": "Architect Atlas",
+      "url": "https://architect-atlas.com/",
+      "why": "A browsable atlas of buildings, styles, types and cities makes room for domes, towers, museums and urban plans."
+    },
+    {
+      "name": "The Building Conservation Website",
+      "url": "https://www.buildingconservation.com/",
+      "why": "Articles on traditional materials, craft skills and repairing historic structures turn masonry, timber and decorative details into potential creatures."
+    }
+  ]
+}

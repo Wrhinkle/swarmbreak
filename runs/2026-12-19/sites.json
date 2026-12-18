@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.skyscrapercenter.com",
+   "name": "The Skyscraper Center",
+   "url": "https://www.skyscrapercenter.com/",
+   "file": "runs/2026-12-19/sites/www.skyscrapercenter.com.json"
+  },
+  {
+   "host": "sah-archipedia.org",
+   "name": "SAH Archipedia",
+   "url": "https://sah-archipedia.org/",
+   "file": "runs/2026-12-19/sites/sah-archipedia.org.json"
+  },
+  {
+   "host": "www.architecture.org",
+   "name": "Chicago Architecture Center",
+   "url": "https://www.architecture.org/",
+   "file": "runs/2026-12-19/sites/www.architecture.org.json"
+  }
+ ]
+}
