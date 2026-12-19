@@ -1,0 +1,1162 @@
+{
+ "title": "A Line for an Answer",
+ "swarm": {
+  "name": "The Relay",
+  "blurb": "A swarm of scavenged communication machines that repeats a broken call and forces every channel into its service."
+ },
+ "arc": "A swarm takes over a telephone exchange, apparently to control every voice. The crew follows its signal into a receiver collection and learns that it is trying to deliver a distress call, but its forced transmission is trapping people and machines. At the radio network the crew separates the swarm\u2019s relays, answers the isolated station, and lets volunteer operators carry the message. The swarm stops when the call finally receives a reply.",
+ "acts": [
+  {
+   "theme": "The crowded exchange",
+   "story": {
+    "intro": "The swarm has seized the exchange. Every handset repeats a clipped call. Wren checks the wires for a live line. Ox takes the front; Kestrel looks for a seam.",
+    "chapters": [
+     {
+      "title": "One line at a time",
+      "text": "The machines are assigning lines to everything that moves. Ox holds a path open while Wren listens for the call beneath the clicks."
+     },
+     {
+      "title": "Wrong connections",
+      "text": "The same fragment comes through different receivers. Kestrel pries open a switch and finds the swarm routing all traffic toward one place."
+     },
+     {
+      "title": "A permanent assignment",
+      "text": "The exchange is locking its lines in place. Wren hears a pause where an answer should be. The crew still thinks the swarm wants to control every conversation."
+     }
+    ],
+    "bossIntro": "The Exchange of Everything draws its cords tight. Its workers close in around a shielded core. Kestrel raises the crowbar.",
+    "outro": "The exchange falls quiet. A fragment escapes down a radio line: \u201cCan anyone hear?\u201d Wren keeps the receiver. The crew follows the signal."
+   },
+   "creatures": [
+    {
+     "id": "act-1-step-clicker",
+     "name": "Step Clicker",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/western-electric-step-by-step-switch/",
+     "blurb": "It advances with every step. Move before its charge lands.",
+     "look": "A brass switch on four thin legs, with a toothed wheel and a black lever."
+    },
+    {
+     "id": "act-1-battery-scavenger",
+     "name": "Battery Scavenger",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/batteries-various-types-of-batteries-and-battery-containers-as-used-by-the-bell-system-and-others/",
+     "blurb": "It steals metal to keep its line alive.",
+     "look": "A clear squat jar with two dark electrodes and jointed copper legs."
+    },
+    {
+     "id": "act-1-dial-hunter",
+     "name": "Dial Hunter",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "strike"
+     ],
+     "source": "/american-automatic-telephone-company-dial/",
+     "blurb": "Its dial winds up to choose a target.",
+     "look": "A cream rotary dial on spindly steel limbs, with a blunt handset jaw."
+    },
+    {
+     "id": "act-1-reed-caller",
+     "name": "Reed Caller",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/pre-production-models-prototype-display-telephones-and-related-objects/",
+     "blurb": "Its chords call unfinished machines. Silence it early.",
+     "look": "A wooden phone with a fan of brass reeds and short articulated feet."
+    },
+    {
+     "id": "act-1-picture-double",
+     "name": "Picture Double",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/picturephones/",
+     "blurb": "It copies the crew with a slight delay.",
+     "look": "A gray box camera on two legs with a glass face and hinged arms."
+    },
+    {
+     "id": "act-1-priority-director",
+     "name": "Priority Director",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/autovon-telephones-and-equipment/",
+     "blurb": "It interrupts anyone it considers a low priority.",
+     "look": "A black desk set with a high collar of tangled cords and clamp hands."
+    },
+    {
+     "id": "act-1-panel-guard",
+     "name": "Panel Guard",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/automatic-electric-type-95-panel-phones/",
+     "blurb": "It covers damaged machines with layers of stiff matting.",
+     "look": "A tall beige wall panel with folded paper shields and stubby metal feet."
+    },
+    {
+     "id": "act-1-clock-tender",
+     "name": "Clock Tender",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/jane-has-arrived/",
+     "blurb": "It repairs its neighbors between chimes.",
+     "look": "A round ivory clock with brass hands, a bell and wire arms."
+    },
+    {
+     "id": "act-1-card-dialer",
+     "name": "Card Dialer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/jkl-museum-mountain-ranch-ca-photo-albums/",
+     "blurb": "It feeds a punched card through again and again to call help.",
+     "look": "A brown card reader on wheels with a slot mouth and a bundle of cords."
+    },
+    {
+     "id": "act-1-xy-hunter",
+     "name": "XY Hunter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/stromberg-carlson-xy-switch/",
+     "blurb": "It changes direction at each intersection and charges down the chosen line.",
+     "look": "A steel carriage with square rails, two sliding claws and a single amber lamp."
+    },
+    {
+     "id": "act-1-inventory-clerk",
+     "name": "Inventory Clerk",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/1912-san-francisco-exchange-telephone-plant-photos/",
+     "blurb": "It shields its workers while sorting everything into assigned lines.",
+     "look": "A tall gray cabinet with drawers, clamp arms and a broad steel shutter."
+    },
+    {
+     "id": "act-1-ship-ringer",
+     "name": "Ship Ringer",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "sweep"
+     ],
+     "source": "/the-seeandbee-telephone-at-the-jkl-museum/",
+     "blurb": "Its ringing interrupts the crew while its swinging frame sweeps the deck.",
+     "look": "A black ship telephone mounted on a tilted brass frame with two swinging bells."
+    },
+    {
+     "id": "act-1-exchange-of-everything",
+     "name": "Exchange of Everything",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "spawn",
+      "breach"
+     ],
+     "source": "/1912-san-francisco-exchange-telephone-plant-photos/",
+     "blurb": "It shields its core, calls workers and breaks through shields to force every voice onto a permanent line.",
+     "look": "A tower of oak switchboards, brass sockets and coiled black cords, with a wide armored shutter."
+    },
+    {
+     "id": "act-1-patient-picturephone",
+     "name": "Patient Picturephone",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch"
+     ],
+     "source": "/picturephone-model-ii-demo-video/",
+     "blurb": "It shows distant hazards and helps mend damaged equipment.",
+     "look": "A cream tabletop screen with a glass face and two slender brass arms."
+    },
+    {
+     "id": "act-1-independent-jar",
+     "name": "Independent Jar",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover"
+     ],
+     "source": "/automatic-electric-type-95-panel-phones/",
+     "blurb": "It powers a safe line and shields those using it.",
+     "look": "A clear battery jar with copper electrodes and a small curved metal shield."
+    }
+   ],
+   "events": [
+    {
+     "id": "act-1-event-1",
+     "source": "/picturephones/",
+     "look": "Two cream tabletop screens connected by a loop of black cable.",
+     "title": "Crossed screens",
+     "text": "Two screens face away from each other while a signal fades.",
+     "options": [
+      {
+       "label": "Align the screens",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren uses the clear line to tend the crew."
+      },
+      {
+       "label": "Salvage a screen",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew takes useful fittings; the line goes quiet."
+      }
+     ]
+    },
+    {
+     "id": "act-1-event-2",
+     "source": "/western-electric-step-by-step-switch/",
+     "look": "A brass stepping switch beside an open wooden cabinet.",
+     "title": "Four hundred clicks",
+     "text": "A message advances through a clicking switch. Waiting would leave time to search its cabinet.",
+     "options": [
+      {
+       "label": "Catch the message",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "Kestrel learns to interrupt a cycle."
+      },
+      {
+       "label": "Search the cabinet",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The cabinet yields brass parts while the message passes."
+      }
+     ]
+    },
+    {
+     "id": "act-1-event-3",
+     "source": "/batteries-various-types-of-batteries-and-battery-containers-as-used-by-the-bell-system-and-others/",
+     "look": "Two clear jars and a single copper rod on a wooden bench.",
+     "title": "One electrode",
+     "text": "Two battery jars need the same electrode. A safe line and a supply drawer both depend on it.",
+     "options": [
+      {
+       "label": "Power the line",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren uses the quiet line to coordinate repairs."
+      },
+      {
+       "label": "Open the drawer",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The drawer releases spare parts, leaving the line dark."
+      }
+     ]
+    },
+    {
+     "id": "act-1-event-4",
+     "source": "/pre-production-models-prototype-display-telephones-and-related-objects/",
+     "look": "A brass reed beside an open wooden telephone cabinet.",
+     "title": "Stuck reed",
+     "text": "A stuck reed blocks a cabinet. Forcing it risks a sharp spring; leaving it costs spare parts.",
+     "options": [
+      {
+       "label": "Force the reed",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The spring snaps against the crew, but the reed moves."
+      },
+      {
+       "label": "Trade spare parts",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "A restorer frees the reed using the supplied parts."
+      }
+     ]
+    },
+    {
+     "id": "act-1-event-5",
+     "source": "/the-seeandbee-telephone-at-the-jkl-museum/",
+     "look": "A black ship telephone and brass fittings on a tilted floor.",
+     "title": "Rolling deck",
+     "text": "A ship telephone rings as loose fittings slide across the floor.",
+     "options": [
+      {
+       "label": "Steady the crew",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "Ox braces the room and Wren catches a moment to mend wounds."
+      },
+      {
+       "label": "Catch the fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The crew gathers the loose brass while the deck rocks."
+      }
+     ]
+    },
+    {
+     "id": "act-1-event-6",
+     "source": "/jane-has-arrived/",
+     "look": "A large ivory clock above motionless gray machines.",
+     "title": "Missing minute",
+     "text": "A clock has skipped a minute. The still machines leave time to rest or search.",
+     "options": [
+      {
+       "label": "Rest in the pause",
+       "effect": {
+        "type": "heal",
+        "amount": 0.3
+       },
+       "result": "Wren treats the crew before the ticking resumes."
+      },
+      {
+       "label": "Search the machines",
+       "effect": {
+        "type": "gold",
+        "amount": 50
+       },
+       "result": "Kestrel finds spare parts before the ticking resumes."
+      }
+     ]
+    }
+   ],
+   "name": "JKL Museum of Telephony",
+   "url": "https://www.jklmuseum.com/"
+  },
+  {
+   "theme": "The listening machines",
+   "story": {
+    "intro": "The signal leads into a collection of receivers. Machines tune and retune around the crew. Ox notices that none of them is listening for the crew.",
+    "chapters": [
+     {
+      "title": "Many ears",
+      "text": "The swarm collects fragments from different frequencies. Wren hears the same question in several voices, each damaged by static."
+     },
+     {
+      "title": "The other end",
+      "text": "A clearer fragment changes the picture. The swarm is trying to deliver a distress call, not issue an order. Its attempts to force a clear channel are trapping everyone nearby."
+     },
+     {
+      "title": "A signal made louder",
+      "text": "The receivers combine the fragments into one powerful transmission. Kestrel finds the joining seam. Ox prepares to hold the machines back while Wren isolates the call."
+     }
+    ],
+    "bossIntro": "The All-Band Fleet rolls forward, calling listeners to protect its transmission. Wren can hear the call inside its sweep of noise.",
+    "outro": "The fleet stops transmitting. The call is intact enough to follow: a remote station needs an answer. The swarm carries it toward a wider network."
+   },
+   "creatures": [
+    {
+     "id": "act-2-deck-listener",
+     "name": "Deck Listener",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/SE143.htm",
+     "blurb": "It follows the rhythm of footsteps and charges at the loudest pattern.",
+     "look": "A dark wooden receiver on four brass feet, with a round earpiece and narrow antenna."
+    },
+    {
+     "id": "act-2-audion-drifter",
+     "name": "Audion Drifter",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam"
+     ],
+     "source": "/Spherical_Audion_Receiver.htm",
+     "blurb": "It interrupts adjustments with bursts of static.",
+     "look": "A clear glass sphere with a glowing amber filament and three thin wire fins."
+    },
+    {
+     "id": "act-2-dynamotor-scavenger",
+     "name": "Dynamotor Scavenger",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/art13.htm",
+     "blurb": "It strips power and parts from unattended equipment.",
+     "look": "A squat steel motor on wheels with copper coils and a forked pickup arm."
+    },
+    {
+     "id": "act-2-double-jaw-receiver",
+     "name": "Double Jaw Receiver",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "strike+"
+     ],
+     "source": "/ip501.htm",
+     "blurb": "Its second jaw repeats each command louder.",
+     "look": "A black receiver cabinet with two stacked hinged jaws and cream knobs."
+    },
+    {
+     "id": "act-2-coil-sorter",
+     "name": "Coil Sorter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover"
+     ],
+     "source": "/National_HRO_Part2.htm",
+     "blurb": "It shields damaged listeners while changing coils.",
+     "look": "A brown receiver on jointed legs with removable copper coils and a curved steel plate."
+    },
+    {
+     "id": "act-2-time-mimic",
+     "name": "Time Mimic",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/long_wave_receivers_part4.htm",
+     "blurb": "It sends conflicting time signals and calls patrols to each disagreement.",
+     "look": "A black clock-faced receiver with three brass aerials and a wheeled base."
+    },
+    {
+     "id": "act-2-capacitor-colony",
+     "name": "Capacitor Colony",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/hammarlund_sp600_receivers.htm",
+     "blurb": "Its false readings turn a clean signal into noise.",
+     "look": "A cluster of tan cylinders with waxy ends and fine copper wire legs."
+    },
+    {
+     "id": "act-2-bench-assessor",
+     "name": "Bench Assessor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/r390a_rebuild_part1.htm",
+     "blurb": "It repairs its own side while stripping useful parts from others.",
+     "look": "A green-gray radio chassis on six legs with small pliers and a lamp."
+    },
+    {
+     "id": "act-2-direction-finder",
+     "name": "Direction Finder",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/WWII_Radio_Direction_Finders.htm",
+     "blurb": "It locks onto repeated sound and charges toward the source.",
+     "look": "A circular brass loop on a black wheeled compass base with a pointed arm."
+    },
+    {
+     "id": "act-2-diversity-listener",
+     "name": "Diversity Listener",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/AR88part2.htm",
+     "blurb": "It splits into listeners to track the strongest voice.",
+     "look": "Three linked gray receiver boxes with round dials and splayed metal legs."
+    },
+    {
+     "id": "act-2-longwave-tester",
+     "name": "Longwave Tester",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach"
+     ],
+     "source": "/Long_Wave_Receivers_Part1.htm",
+     "blurb": "It guards its tuning range and breaks through shields.",
+     "look": "A long steel measuring rack with a sliding needle arm and a thick curved casing."
+    },
+    {
+     "id": "act-2-catacomb-sorter",
+     "name": "Catacomb Sorter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam"
+     ],
+     "source": "/RAOreceiver.htm",
+     "blurb": "It calls workers into the moving coil racks and jams pursuers.",
+     "look": "A low rolling cabinet with rows of copper coils and hinged metal tunnels."
+    },
+    {
+     "id": "act-2-all-band-fleet",
+     "name": "All-Band Fleet",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "sweep+"
+     ],
+     "source": "/Radiomarine_Corp_Equipment.htm",
+     "blurb": "It summons listeners and jams the crew while sweeping the room. It is gathering fragments of a distress call.",
+     "look": "A tall ship-shaped rack of black receivers, copper coils and rotating loop antennas on steel treads."
+    },
+    {
+     "id": "act-2-restoration-bench",
+     "name": "Restoration Bench",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+"
+     ],
+     "source": "/National_HRO_Part3.htm",
+     "blurb": "It identifies mismatched parts and repairs damaged allies.",
+     "look": "A wheeled oak bench with a brass lamp, padded vise and delicate tool arms."
+    },
+    {
+     "id": "act-2-homebrew-transmitter",
+     "name": "Homebrew Transmitter",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover"
+     ],
+     "source": "/W6MITxmtrs.htm",
+     "blurb": "It provides a separate line and covers allies from interference.",
+     "look": "A small open wooden chassis with copper coils, glass tubes and a square metal screen."
+    }
+   ],
+   "events": [
+    {
+     "id": "act-2-event-1",
+     "source": "/Canadian_Marconi_CSR-5.htm",
+     "look": "Two dark radio cabinets and a single steel bracket.",
+     "title": "Two cabinets",
+     "text": "Two receiver cabinets need one mounting bracket. One holds supplies; the other offers cover.",
+     "options": [
+      {
+       "label": "Fit the supply cabinet",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The supply cabinet opens and yields spare parts."
+      },
+      {
+       "label": "Fit the shield cabinet",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox learns a sturdier brace from its mounting."
+      }
+     ]
+    },
+    {
+     "id": "act-2-event-2",
+     "source": "/r390a_rebuild_part1.htm",
+     "look": "An open gray receiver chassis and loose copper coils.",
+     "title": "Scattered chassis",
+     "text": "A dismantled receiver is still broadcasting. Its useful parts are scattered across a live bench.",
+     "options": [
+      {
+       "label": "Retrieve the parts",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew takes a shock while gathering the parts."
+      },
+      {
+       "label": "Buy insulated gloves",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew pays for gloves and clears the bench safely."
+      }
+     ]
+    },
+    {
+     "id": "act-2-event-3",
+     "source": "/long_wave_receivers_part4.htm",
+     "look": "Two round clock dials above a steel door and a cabinet.",
+     "title": "Two clocks",
+     "text": "A shelter opens briefly when two time signals agree. A nearby cabinet is also unlocked.",
+     "options": [
+      {
+       "label": "Enter the shelter",
+       "effect": {
+        "type": "heal",
+        "amount": 0.3
+       },
+       "result": "Wren gets time to repair the crew."
+      },
+      {
+       "label": "Empty the cabinet",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "Kestrel collects parts while the shelter closes."
+      }
+     ]
+    },
+    {
+     "id": "act-2-event-4",
+     "source": "/National_HRO_Part2.htm",
+     "look": "A copper coil beside a squat brown receiver.",
+     "title": "Loose coil",
+     "text": "A coil lies beside a dormant sorter. It can strengthen a guard or be sold as salvage.",
+     "options": [
+      {
+       "label": "Study the coil",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox learns how the coil directs a protective field."
+      },
+      {
+       "label": "Take the coil",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew packs the copper coil for trade."
+      }
+     ]
+    },
+    {
+     "id": "act-2-event-5",
+     "source": "/Spherical_Audion_Receiver.htm",
+     "look": "A glowing glass sphere above a dark wooden control panel.",
+     "title": "Floating tube",
+     "text": "A glowing tube attracts listeners. Removing it is dangerous; replacing it costs parts.",
+     "options": [
+      {
+       "label": "Pull the tube",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The hot glass burns the crew before the signal fades."
+      },
+      {
+       "label": "Fit a replacement",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The crew spends parts on a quieter tube."
+      }
+     ]
+    },
+    {
+     "id": "act-2-event-6",
+     "source": "/art13.htm",
+     "look": "A copper-coiled power supply and a steel motor beside a radio.",
+     "title": "Two power supplies",
+     "text": "A transmitter can run on either a hand-built supply or a dynamotor. Each needs a different part.",
+     "options": [
+      {
+       "label": "Fit the hand-built supply",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "Wren learns to clear interference from the clean supply."
+      },
+      {
+       "label": "Sell the dynamotor",
+       "effect": {
+        "type": "gold",
+        "amount": 50
+       },
+       "result": "The crew trades the heavy motor and leaves the transmitter idle."
+      }
+     ]
+    }
+   ],
+   "name": "Western Historic Radio Museum",
+   "url": "https://radioblvd.com/"
+  },
+  {
+   "theme": "The open air",
+   "story": {
+    "intro": "The swarm has reached the airwaves. Its relays repeat the distress call as commands. Wren wants to answer; Ox wants a clear path to the transmitter.",
+    "chapters": [
+     {
+      "title": "Voices on the band",
+      "text": "Working stations try to talk through the interference. The swarm copies each reply and sends machines after the sound."
+     },
+     {
+      "title": "Separate stations",
+      "text": "Kestrel finds that the relays share a single control line. Wren prepares a reply while Ox holds a channel open. The swarm keeps calling for help without waiting for an answer."
+     },
+     {
+      "title": "Room for an answer",
+      "text": "The source is an isolated station asking for a relay after its antenna failed. Other operators can reach it if the swarm stops occupying every channel. The crew heads for the main relay."
+     }
+    ],
+    "bossIntro": "The Grand Relay turns every call into another order. Ox braces against its sweep. Kestrel moves for the links while Wren readies the reply.",
+    "outro": "The relay falls silent long enough for Wren to answer. Volunteers pass the message to the isolated station and arrange a relay. The swarm stops repeating the call. Ox lowers the shield. Kestrel leaves the last wire connected."
+   },
+   "creatures": [
+    {
+     "id": "act-3-fox-beacon",
+     "name": "Fox Beacon",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/amateur-radio-direction-finding",
+     "blurb": "It transmits from decoys before charging its pursuers.",
+     "look": "A small copper fox with a loop antenna for a tail and a blinking amber eye."
+    },
+    {
+     "id": "act-3-score-runner",
+     "name": "Score Runner",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/contests",
+     "blurb": "It takes supplies while chasing a higher score.",
+     "look": "A narrow gray counter on long wheeled legs with a mechanical claw."
+    },
+    {
+     "id": "act-3-question-shoal",
+     "name": "Question Shoal",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "jam"
+     ],
+     "source": "/exam-practice",
+     "blurb": "It interrupts speakers by shuffling its plates.",
+     "look": "A flock of cream paper-like plates with wire wings and small brass pivots."
+    },
+    {
+     "id": "act-3-band-surveyor",
+     "name": "Band Surveyor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/operating-resources",
+     "blurb": "It calls patrols whenever its imagined boundaries are crossed.",
+     "look": "A yellow wheeled survey frame with a loop aerial and folding metal arms."
+    },
+    {
+     "id": "act-3-relay-echo",
+     "name": "Relay Echo",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/on-the-air",
+     "blurb": "It copies calls until the original is hard to hear.",
+     "look": "A cluster of silver cones with black diaphragms and thin aerial legs."
+    },
+    {
+     "id": "act-3-card-sorter",
+     "name": "Card Sorter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/qsl-service",
+     "blurb": "It bundles voices away and shields the machines carrying them.",
+     "look": "A brown sorting cabinet with slotted trays and broad folded-paper shields."
+    },
+    {
+     "id": "act-3-solar-shepherd",
+     "name": "Solar Shepherd",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/cycle-25",
+     "blurb": "It calls machines through openings in the signal.",
+     "look": "A bronze hoop on three legs holding an amber glass disk and radiating wire spokes."
+    },
+    {
+     "id": "act-3-grid-crawler",
+     "name": "Grid Crawler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/international-grid-chase-2018",
+     "blurb": "It charges at anything caught inside its moving frame.",
+     "look": "A square steel frame on four wheels with green glass corners and a long antenna."
+    },
+    {
+     "id": "act-3-net-mender",
+     "name": "Net Mender",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/logbook-of-the-world",
+     "blurb": "It mends damaged relays before the crew can separate them.",
+     "look": "A portable gray radio with a canvas strap, two brass arms and a spool of wire."
+    },
+    {
+     "id": "act-3-remote-mimic",
+     "name": "Remote Mimic",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/operating-specialties",
+     "blurb": "It divides its station into smaller copies.",
+     "look": "A black portable radio on jointed legs with two detachable antenna pods."
+    },
+    {
+     "id": "act-3-spectrum-sentinel",
+     "name": "Spectrum Sentinel",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach"
+     ],
+     "source": "/news/arrl-seeks-information-on-amateur-radio-use-of-2390-2400-mhz",
+     "blurb": "It protects its claimed band and tears through shields.",
+     "look": "A tall steel antenna mast with a round shield, tripod feet and a pointed clamp."
+    },
+    {
+     "id": "act-3-log-registrar",
+     "name": "Log Registrar",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam"
+     ],
+     "source": "/logbook-of-the-world",
+     "blurb": "It calls duplicates and interrupts contacts before they finish.",
+     "look": "A globe of interlocking ivory cards on a brass stand with many small gripper arms."
+    },
+    {
+     "id": "act-3-grand-relay",
+     "name": "Grand Relay",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "spawn",
+      "jam",
+      "sweep+"
+     ],
+     "source": "/about-arrl",
+     "blurb": "It turns the distress call into commands. It summons relays, jams replies and sweeps the room until the crew can separate its stations.",
+     "look": "A towering lattice of black radio cabinets, copper aerials and rotating silver horns on a wide steel base."
+    },
+    {
+     "id": "act-3-practice-beacon",
+     "name": "Practice Beacon",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch+"
+     ],
+     "source": "/w1aw",
+     "blurb": "Its slow signal guides allies and gives them time to recover.",
+     "look": "A small cream transmitter with a brass key, glowing amber tube and padded wire arms."
+    },
+    {
+     "id": "act-3-volunteer-relay",
+     "name": "Volunteer Relay",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover"
+     ],
+     "source": "/public-service",
+     "blurb": "It passes messages between separated stations and covers the crew.",
+     "look": "A green portable radio with a loop antenna, canvas feet and a broad metal guard."
+    }
+   ],
+   "events": [
+    {
+     "id": "act-3-event-1",
+     "source": "/news/the-arrl-solar-update-51",
+     "look": "Two small radios under a sky crossed by thin antenna wires.",
+     "title": "Closing band",
+     "text": "Two stations can hear the crew but not each other. The band will close soon.",
+     "options": [
+      {
+       "label": "Relay the greeting",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "Wren learns a repair technique from the grateful operators."
+      },
+      {
+       "label": "Search for spare wire",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "Kestrel finds wire while the band closes."
+      }
+     ]
+    },
+    {
+     "id": "act-3-event-2",
+     "source": "/hamfests-and-conventions-calendar",
+     "look": "A folding table with a canvas kit and loose metal antenna sections.",
+     "title": "Swap table",
+     "text": "A scattered swap table has useful antenna parts and a medical kit. There is time to gather one.",
+     "options": [
+      {
+       "label": "Take the kit",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren shares the supplies with the crew."
+      },
+      {
+       "label": "Gather antenna parts",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The crew collects valuable fittings."
+      }
+     ]
+    },
+    {
+     "id": "act-3-event-3",
+     "source": "/amateur-radio-direction-finding",
+     "look": "A copper loop beacon on a rocky slope with a winding trail.",
+     "title": "Moving beacon",
+     "text": "A machine carries a foxhunt beacon toward rough ground. A direct chase risks injury; a guide wants payment.",
+     "options": [
+      {
+       "label": "Chase it",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew catches the beacon after a hard fall."
+      },
+      {
+       "label": "Hire the guide",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The guide retrieves the beacon by a safer path."
+      }
+     ]
+    },
+    {
+     "id": "act-3-event-4",
+     "source": "/public-service",
+     "look": "A portable radio beside a closed metal supply box.",
+     "title": "Silent relay",
+     "text": "A volunteer net needs a message carried to an alternate station. A nearby cache offers a different use for the time.",
+     "options": [
+      {
+       "label": "Carry the message",
+       "effect": {
+        "type": "routine",
+        "id": "triage"
+       },
+       "result": "The volunteers share their method for treating a group."
+      },
+      {
+       "label": "Search the cache",
+       "effect": {
+        "type": "gold",
+        "amount": 50
+       },
+       "result": "The cache holds spare radio parts."
+      }
+     ]
+    },
+    {
+     "id": "act-3-event-5",
+     "source": "/amateur-radio-in-the-classroom",
+     "look": "A small wooden transmitter and a single copper coil on a desk.",
+     "title": "Classroom experiment",
+     "text": "A classroom transmitter needs one last piece. The same piece would fetch a good price.",
+     "options": [
+      {
+       "label": "Finish the transmitter",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The group shares its medical supplies in thanks."
+      },
+      {
+       "label": "Trade the piece",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew trades the piece; the experiment waits."
+      }
+     ]
+    },
+    {
+     "id": "act-3-event-6",
+     "source": "/special-event-stations",
+     "look": "A rotating silver antenna above scattered brass fittings.",
+     "title": "Turning antenna",
+     "text": "A station offers a lesson while its antenna turns. The crew can also collect loose fittings before they scatter.",
+     "options": [
+      {
+       "label": "Take the lesson",
+       "effect": {
+        "type": "routine",
+        "id": "sweep"
+       },
+       "result": "The operator shows Kestrel how to cover a wider arc."
+      },
+      {
+       "label": "Collect the fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "Ox gathers the fittings before they roll away."
+      }
+     ]
+    }
+   ],
+   "name": "ARRL",
+   "url": "https://www.arrl.org/"
+  }
+ ],
+ "id": "2026-12-20",
+ "seed": 34781616
+}

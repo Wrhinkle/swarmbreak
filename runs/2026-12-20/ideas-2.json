@@ -1,0 +1,216 @@
+{
+  "reading": "The Western Historic Radio Museum is a virtual collection devoted to vintage communication equipment, its makers, operation and painstaking restoration. It values identifying individual sets and production changes, understanding circuits and keeping old equipment working and useful. Its vocabulary is unusually precise: receiver families, serial numbers, coil catacombs, alignment, longwave, diversity reception, dynamotors and homebrew. The distinctive character is a hands-on, serial-by-serial blend of manufacturing history, radio archaeology and performance testing, ranging from early shipboard wireless and Nevada radio history to later amateur rigs.",
+  "enemies": [
+    {
+      "idea": "SE-143 deck listener drags an imaginary ship around it, treating footsteps as messages from other vessels.",
+      "source": "/SE143.htm",
+      "why": "Crews can lure it by changing the rhythm of their movement."
+    },
+    {
+      "idea": "A two-stage shipboard receiver grows a second pair of jaws that repeats every command louder and more literally.",
+      "source": "/ip501.htm",
+      "why": "Its amplified misunderstandings turn simple orders into hazards."
+    },
+    {
+      "idea": "A CSR-5 rack mount hunts its table-cabinet twin, trying to bolt every free-standing object into a rack.",
+      "source": "/Canadian_Marconi_CSR-5.htm",
+      "why": "The crew can use its obsession with mounting to pin it down."
+    },
+    {
+      "idea": "An R-390A assessor declares intact machines unfit and disassembles them into neatly sorted hunting packs.",
+      "source": "/r390a_rebuild_part1.htm",
+      "why": "Rescue becomes a race against an orderly dismantling."
+    },
+    {
+      "idea": "A 51J prototype collector swaps its own circuit features mid-fight, insisting every configuration is the final model.",
+      "source": "/collins_r388_and_51j_series.htm",
+      "why": "Its changing behavior rewards observation."
+    },
+    {
+      "idea": "A spherical audion floats between control panels, turning nearby adjustments into unpredictable bursts of motion.",
+      "source": "/Spherical_Audion_Receiver.htm",
+      "why": "The same controls can disrupt it or empower it."
+    },
+    {
+      "idea": "A universal receiver attempts to tune every sound at once and charges toward the loudest conflicting signal.",
+      "source": "/colin_kennedy_receivers.htm",
+      "why": "A noisy decoy can redirect its attention."
+    },
+    {
+      "idea": "A Synchrophase serial-letter examiner brands anything it cannot date as an unauthorized replacement.",
+      "source": "/grebe_synchrophase_mu1.htm",
+      "why": "Mislabelled objects can send its investigation astray."
+    },
+    {
+      "idea": "A longwave performance tester stretches its measuring range across rooms and condemns anything outside its chosen band.",
+      "source": "/Long_Wave_Receivers_Part1.htm",
+      "why": "Players can move between bands to evade its tests."
+    },
+    {
+      "idea": "A time-signal mimic broadcasts several incompatible times and dispatches patrols whenever the signals disagree.",
+      "source": "/long_wave_receivers_part4.htm",
+      "why": "Synchronizing or confusing its clocks changes patrol routes."
+    },
+    {
+      "idea": "An SP-600-VLF crawler sweeps downward through frequency bands, making each lower band summon a heavier mechanical limb.",
+      "source": "/Hammarlund_SP600VLF_Receiver.htm",
+      "why": "The crew can interrupt its sweep before the largest limb arrives."
+    },
+    {
+      "idea": "A tracking BFO stalker locks onto one repeated sound and follows it through walls until the rhythm changes.",
+      "source": "/RAG-1_LW_Receiver.htm",
+      "why": "Players can hand off its pursuit with a repeating noise."
+    },
+    {
+      "idea": "An HRO coil sorter replaces its coil to specialize against the last trick used on it.",
+      "source": "/National_HRO_Part2.htm",
+      "why": "Alternating tactics exposes it while it changes coils."
+    },
+    {
+      "idea": "A moving-coil catacomb rolls open beneath a crew and rearranges its passages with each band change.",
+      "source": "/RAOreceiver.htm",
+      "why": "Its moving architecture makes a chase into a puzzle."
+    },
+    {
+      "idea": "A diversity receiver splits into three listeners that triangulate the strongest voice and converge on its owner.",
+      "source": "/AR88part2.htm",
+      "why": "Separate the listeners or feed them conflicting signals."
+    },
+    {
+      "idea": "A faulty paper-dielectric capacitor colony leaks false readings into nearby instruments until repair machines attack the wrong targets.",
+      "source": "/hammarlund_sp600_receivers.htm",
+      "why": "Removing a tiny culprit can turn a whole encounter around."
+    },
+    {
+      "idea": "An endpoint-error dial keeper moves the ends of a corridor closer together every time someone tries to calibrate it.",
+      "source": "/Collins_r-388_51J_Series_Receivers_Part2.htm",
+      "why": "Correcting both ends becomes a spatial puzzle."
+    },
+    {
+      "idea": "A direction-finding compass pursues the source of any transmission, including its own looping beacon.",
+      "source": "/WWII_Radio_Direction_Finders.htm",
+      "why": "Its pursuit can be bent into a circular trap."
+    },
+    {
+      "idea": "A dynamotor scavenger spins up by stripping power from nearby equipment, then charges in short overpowered bursts.",
+      "source": "/art13.htm",
+      "why": "Its spin-up gives a clear opportunity to intervene."
+    },
+    {
+      "idea": "A mechanical filter prowler rejects every sound outside a narrow range, including cries for help.",
+      "source": "/Collins_R-388_and_51J_Series_Part4.htm",
+      "why": "The crew can discover a pitch that passes through its defenses."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A restoration bench patiently identifies mismatched receiver parts and helps reassemble rescued machines.",
+      "source": "/National_HRO_Part3.htm",
+      "why": "Saving scattered parts earns a practical companion."
+    },
+    {
+      "idea": "A longwave listener picks out distant time signals through swarm noise and shares safe rendezvous windows.",
+      "source": "/long_wave_receivers_part4.htm",
+      "why": "Its information gives the crew a reason to protect a fragile station."
+    },
+    {
+      "idea": "A homebrew transmitter cobbled from spare components lets isolated allies coordinate without the swarm\u2019s standard equipment.",
+      "source": "/W6MITxmtrs.htm",
+      "why": "Improvisation becomes a way to reconnect the map."
+    },
+    {
+      "idea": "A diversity reception set compares several signals and points out when one has been imitated.",
+      "source": "/hallicrafters_skyrider_dd1.htm",
+      "why": "It gives the crew a tool for spotting deceptive broadcasts."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Master Restorer is a towering receiver assembled from many eras; it mistakes every living thing for an incomplete set and attempts to rebuild the entire site into one flawless machine.",
+      "source": "/",
+      "why": "Its modular body makes each recovered subsystem a different phase, while preservation becomes the central conflict."
+    },
+    {
+      "idea": "The Serial Number Authority commands a rolling archive of receiver variants, promoting its own upgrades and condemning all undocumented parts to be harvested.",
+      "source": "/national_hro_part1.htm",
+      "why": "Players can expose contradictions between its records and the machines it controls."
+    },
+    {
+      "idea": "The All-Band Fleet combines shipboard receivers, longwave listening and transmitters into a roaming station that retunes the battlefield as it hunts.",
+      "source": "/Radiomarine_Corp_Equipment.htm",
+      "why": "Changing bands alters its defenses and creates openings for captured allies."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A crew finds two CSR-5 cabinets arguing over which mounting belongs on a rescue cart.",
+      "source": "/Canadian_Marconi_CSR-5.htm",
+      "why": "Choosing a mount changes how easily the cart can move."
+    },
+    {
+      "idea": "A half-disassembled R-390A is still broadcasting; its labelled parts are being carried away in different directions.",
+      "source": "/r390a_rebuild_part1.htm",
+      "why": "The crew must decide which parts to recover first."
+    },
+    {
+      "idea": "A serial-letter examiner has detained a harmless receiver whose label does not fit its apparent upgrades.",
+      "source": "/grebe_synchrophase_mu1.htm",
+      "why": "Physical evidence can settle the dispute."
+    },
+    {
+      "idea": "Two longwave time signals disagree and a shelter door opens only during their brief apparent agreement.",
+      "source": "/long_wave_receivers_part4.htm",
+      "why": "Listening and timing offer a peaceful route inside."
+    },
+    {
+      "idea": "A loose HRO coil lies beside a dormant sorter that wakes whenever the wrong coil is inserted.",
+      "source": "/National_HRO_Part2.htm",
+      "why": "A small choice determines whether the machine helps or hunts."
+    },
+    {
+      "idea": "An alignment sweep rolls through a workshop, briefly revealing hidden gearboxes before scrambling their positions.",
+      "source": "/AR88part3.htm",
+      "why": "The crew can use the sweep to find a missing component."
+    },
+    {
+      "idea": "A moving-coil receiver has trapped a supply crate in its shifting catacomb.",
+      "source": "/NC100.htm",
+      "why": "Observing its cycle creates a moving retrieval puzzle."
+    },
+    {
+      "idea": "A pre-selector keeps selecting the loudest sound in camp, drawing an all-wave hunter closer each time.",
+      "source": "/patterson_radio_pr10.htm",
+      "why": "The crew can quiet the camp or redirect the selection."
+    },
+    {
+      "idea": "A direction finder points alternately at a stranded ally and a swarm beacon echoing that ally\u2019s signal.",
+      "source": "/r106_r107_df_no2.htm",
+      "why": "Following either bearing has a different consequence."
+    },
+    {
+      "idea": "A transmitter rebuild has been repeated so often that several incompatible sets of spare parts claim to be the right ones.",
+      "source": "/Johnson-Viking_Xmtrs.htm",
+      "why": "Comparing parts gets a useful transmitter running."
+    },
+    {
+      "idea": "A crew discovers an old panel set whose controls still work but whose floating audion attracts swarm listeners.",
+      "source": "/Spherical_Audion_Receiver.htm",
+      "why": "Using the set trades information for attention."
+    },
+    {
+      "idea": "A 51J-2 awaits a parts set while a nearby scavenger is pulling apart the only compatible donor.",
+      "source": "/collins_R-388_and_51J_Receivers_Part_3.htm",
+      "why": "A quick negotiation or intervention can save both machines."
+    },
+    {
+      "idea": "A longwave test station is comparing receivers while swarm interference keeps changing the results.",
+      "source": "/long_wave_receivers_part2.htm",
+      "why": "Protecting the test lets the crew identify a reliable listener."
+    },
+    {
+      "idea": "A homebrew power supply and a dynamotor both fit a transmitter, but each needs a different missing component.",
+      "source": "/art13.htm",
+      "why": "The chosen repair determines where the crew must travel next."
+    }
+  ]
+}

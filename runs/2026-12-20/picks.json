@@ -1,0 +1,13 @@
+{
+  "thread": "Follow a message from a clicking telegraph key through a telephone exchange and out over the airwaves. The swarm can become a sounder, a switchboard, a radio transmitter, or a receiver listening across a great distance.",
+  "candidates": [
+    {"name":"The Museum of Yesterday","url":"https://www.demajo.net/museum/index.htm","why":"Telegraph instruments, early telephones, crystal receivers and radio components give the message its first mechanical forms."},
+    {"name":"JKL Museum of Telephony","url":"https://www.jklmuseum.com/","why":"Wooden wall telephones, switchboards, speaking clocks and prototype picturephones turn a telephone exchange into a habitat of voices and moving connections."},
+    {"name":"Antique Wireless Association","url":"https://www.antiquewireless.org/","why":"Wireless sets, broadcasting equipment, amateur stations and a working radio shack carry the message beyond the wires."},
+    {"name":"Western Historic Radio Museum","url":"https://radioblvd.com/","why":"Spark-era equipment, long-wave receivers, telegraph keys and radio direction finders make an abundant menagerie of coils, dials and aerials."},
+    {"name":"Special Signals","url":"https://specsigs.com/","why":"A catalog of receivers from the 1920s onward offers dials, cabinets and listening rooms, alongside Morse and radio teletype exhibits."},
+    {"name":"ARRL","url":"https://www.arrl.org/","why":"Amateur radio operating practices, antennas, technical resources and a heritage collection of transmitters and receivers extend the journey into hands-on communication."},
+    {"name":"Asheville Radio Museum","url":"https://www.avlradiomuseum.org/","why":"Farm radios, vintage dials, early amateur stations and regional broadcasting history offer a ground-level view of the signals people sent and heard."},
+    {"name":"British Vintage Wireless and Television Museum","url":"https://bvwtm.org.uk/","why":"Historic wireless receivers and television equipment bring the signal into domestic cabinets, screens and control knobs."}
+  ]
+}

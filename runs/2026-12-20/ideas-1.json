@@ -1,0 +1,196 @@
+{
+  "reading": "The JKL Museum of Telephony preserves, catalogs, photographs and demonstrates telephone history, from early speech apparatus to switching systems, military equipment and Picturephones. It cares about working examples, rare prototypes, precise identification, restoration and sharing collections through photographs and demonstrations. Its vocabulary is material and technical: exchanges, plant, switch rooms, handsets, field trials, battery jars and step-by-step switches. The unusual character is a collector’s eye for obscure variants alongside infrastructure at city scale, and a collection that has moved between homes and is now in Seattle.",
+  "enemies": [
+    {
+      "idea": "A 400-line step switch advances one click for each footstep, routing the walker into progressively narrower corridors.",
+      "source": "/western-electric-step-by-step-switch/",
+      "why": "Its audible progress gives the crew a timing puzzle."
+    },
+    {
+      "idea": "An XY switch hunter moves only along two axes, selecting a different target at each intersection.",
+      "source": "/stromberg-carlson-xy-switch/",
+      "why": "Its rigid movement makes positioning and feints matter."
+    },
+    {
+      "idea": "A Picturephone Model I captures a visitor’s posture and sends a delayed mechanical double through another receiver.",
+      "source": "/picturephones/",
+      "why": "The crew can exploit the delay to outwit their own doubles."
+    },
+    {
+      "idea": "Paired Model II terminals swap the apparent positions of two rooms whenever both are answered.",
+      "source": "/picturephone-model-ii-demo-video/",
+      "why": "A conversation becomes a spatial ambush with a visible counterplay."
+    },
+    {
+      "idea": "A reed pushbutton prototype sounds several notes at once and summons a different unfinished machine for each chord.",
+      "source": "/pre-production-models-prototype-display-telephones-and-related-objects/",
+      "why": "Jamming individual reeds changes the encounter."
+    },
+    {
+      "idea": "Battery jar scavengers steal electrodes from one another to stay active; an empty jar tries to borrow the crew’s metal tools.",
+      "source": "/batteries-various-types-of-batteries-and-battery-containers-as-used-by-the-bell-system-and-others/",
+      "why": "Their limited parts create shifting alliances and openings."
+    },
+    {
+      "idea": "An AUTOVON call director assigns everything a priority and interrupts low-priority movement by snaring it in hardwired cords.",
+      "source": "/autovon-telephones-and-equipment/",
+      "why": "The crew can impersonate a higher-priority call."
+    },
+    {
+      "idea": "A replica early speech instrument repeats a crew member’s last noise as an increasingly loud lure for the swarm.",
+      "source": "/early-telephone-apparatus/",
+      "why": "Silence, decoys and odd noises all become useful tactics."
+    },
+    {
+      "idea": "An exchange inventory clerk stamps moving objects as plant equipment and dispatches grabbers to shelve them.",
+      "source": "/1912-san-francisco-exchange-telephone-plant-photos/",
+      "why": "Changing an object’s apparent category can redirect the grabbers."
+    },
+    {
+      "idea": "A Type 95 panel phone presses replacement paper mats over doors until every exit has the same texture.",
+      "source": "/automatic-electric-type-95-panel-phones/",
+      "why": "A restoration detail becomes a tactile navigation problem."
+    },
+    {
+      "idea": "A ship telephone insists the floor is a deck and tilts its surrounding machinery whenever it rings for a course change.",
+      "source": "/the-seeandbee-telephone-at-the-jkl-museum/",
+      "why": "The crew can answer and steer the moving hazard."
+    },
+    {
+      "idea": "A speaking clock announces fictional deadlines; each chime makes nearby swarm workers rush to complete their assigned task.",
+      "source": "/jane-has-arrived/",
+      "why": "Stopping or resetting the clock changes the pace of a fight."
+    },
+    {
+      "idea": "A color-service machine repaints equipment into matching factions and pursues anything that clashes.",
+      "source": "/telephone-service-in-color/",
+      "why": "Changing colors creates temporary disguises and rivalries."
+    },
+    {
+      "idea": "A rare automatic dial rotates itself to select a victim, then must unwind before it can select again.",
+      "source": "/american-automatic-telephone-company-dial/",
+      "why": "The return stroke gives a clear window to act."
+    },
+    {
+      "idea": "Card dialers punch holes in discarded labels and use the patterns to command small swarms in formation.",
+      "source": "/jkl-museum-mountain-ranch-ca-photo-albums/",
+      "why": "Swapping cards rewrites the formations."
+    },
+    {
+      "idea": "A catalog engine classifies every improvised repair as an unauthorized model and sends a dismantling crew after it.",
+      "source": "/western-electric-product-catalog/",
+      "why": "The crew can hide repairs inside plausible catalog descriptions."
+    },
+    {
+      "idea": "A two-hundred-series dial service assigns every creature an extension and traps anyone who dials their own.",
+      "source": "/bell-system-series-200-dial-communications-service/",
+      "why": "Discovering extensions turns the enemy network against itself."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A working pair of Picturephones lets separated crew members show each other hazards without approaching them.",
+      "source": "/picturephone-model-ii-demo-video/",
+      "why": "Cooperation across rooms turns the museum’s demonstration into a tool."
+    },
+    {
+      "idea": "A meticulous restorer offers a convincing replacement panel mat if the crew brings a suitable textured scrap.",
+      "source": "/automatic-electric-type-95-panel-phones/",
+      "why": "A small material quest yields a disguise for a hostile panel."
+    },
+    {
+      "idea": "A patient cataloger recognizes the little ship telephone by its unusual fittings and can tell the crew which ringing line controls the tilt.",
+      "source": "/the-seeandbee-telephone-at-the-jkl-museum/",
+      "why": "Close observation rewards investigation."
+    },
+    {
+      "idea": "An independent battery jar powers a safe line for a short call when supplied with a missing electrode.",
+      "source": "/batteries-various-types-of-batteries-and-battery-containers-as-used-by-the-bell-system-and-others/",
+      "why": "A scarce component buys a tangible rescue window."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Exchange of Everything: a city-sized inventory and switching organism tries to assign every voice, object and passage a permanent line; severing one route makes it seek another.",
+      "source": "/1912-san-francisco-exchange-telephone-plant-photos/",
+      "why": "The museum’s whole infrastructure becomes a multi-route confrontation."
+    },
+    {
+      "idea": "The Collector of Possible Phones: a towering assembly of prototypes and working sets keeps rebuilding itself into paths technology might have taken, each with a different dialing rule.",
+      "source": "/pre-production-models-prototype-display-telephones-and-related-objects/",
+      "why": "Recognizing and interrupting each prototype’s distinctive mechanism changes the fight."
+    },
+    {
+      "idea": "The Hundred-Year Circuit assembles a century of equipment into one vast connection and attempts to make all conversations simultaneous.",
+      "source": "/photo-exhibit/",
+      "why": "The crew must isolate eras and restore separate conversations to break its coordination."
+    }
+  ],
+  "events": [
+    {
+      "idea": "Two working Picturephones ring in different rooms; a stranded crew member needs someone to align them before a patrol arrives.",
+      "source": "/picturephones/",
+      "why": "A rescue starts with a shared visual puzzle."
+    },
+    {
+      "idea": "A switch clicks through 400 lines while a trapped message advances one position per click.",
+      "source": "/western-electric-step-by-step-switch/",
+      "why": "The crew must choose when to intercept the message."
+    },
+    {
+      "idea": "Two battery jars are fighting over a single electrode beside a powerless safe line.",
+      "source": "/batteries-various-types-of-batteries-and-battery-containers-as-used-by-the-bell-system-and-others/",
+      "why": "A resource choice can end the fight or power the call."
+    },
+    {
+      "idea": "A prototype’s reed buttons play a chord that opens a cabinet, but one reed is stuck.",
+      "source": "/pre-production-models-prototype-display-telephones-and-related-objects/",
+      "why": "Hands-on repair gives access without brute force."
+    },
+    {
+      "idea": "A ship telephone rings as loose equipment starts sliding across a tilted room.",
+      "source": "/the-seeandbee-telephone-at-the-jkl-museum/",
+      "why": "Answering may let the crew steady the deck."
+    },
+    {
+      "idea": "A speaking clock skips a minute and nearby machines freeze, waiting for the missing announcement.",
+      "source": "/jane-has-arrived/",
+      "why": "The crew can use the pause or restore the rhythm to open a timed door."
+    },
+    {
+      "idea": "A panel-phone restorer needs a scrap with the right texture while the swarm collects every smooth sheet.",
+      "source": "/automatic-electric-type-95-panel-phones/",
+      "why": "A tiny restoration task becomes a stealth scavenger hunt."
+    },
+    {
+      "idea": "An inventory machine marks the crew’s supplies as exchange plant and sends a cart to collect them.",
+      "source": "/1912-san-francisco-exchange-telephone-plant-photos/",
+      "why": "The crew can relabel or follow the cart to its store."
+    },
+    {
+      "idea": "An XY switch repeatedly tests a route through a room, leaving a safe crossing only between selections.",
+      "source": "/stromberg-carlson-xy-switch/",
+      "why": "Its predictable sequence makes a tense timing challenge."
+    },
+    {
+      "idea": "A color-service machine offers to repaint a handset while its patrols converge on the current color.",
+      "source": "/telephone-service-in-color/",
+      "why": "Accepting the service can create a disguise with an immediate cost."
+    },
+    {
+      "idea": "A packing crate from the collection’s move contains a ringing set and an address for another crate; both must be reunited to complete a call.",
+      "source": "/we-have-moved/",
+      "why": "A relocation detail becomes a compact delivery puzzle."
+    },
+    {
+      "idea": "A card dialer is feeding the same punched card through again and again, summoning a tiny patrol on each pass.",
+      "source": "/jkl-museum-mountain-ranch-ca-photo-albums/",
+      "why": "Removing or altering the card lets the crew control the rhythm."
+    },
+    {
+      "idea": "An AUTOVON director cuts off a distress call whenever another line claims greater priority.",
+      "source": "/autovon-telephones-and-equipment/",
+      "why": "The crew can reroute the call or challenge the priority order."
+    }
+  ]
+}

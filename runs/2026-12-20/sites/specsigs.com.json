@@ -1,0 +1,133 @@
+{
+  "host": "specsigs.com",
+  "url": "https://specsigs.com/",
+  "crawledAt": "2026-12-19T22:13:18.724Z",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Special Signals — A Museum of Listening",
+      "section": "home",
+      "excerpt": "We have a version of the museum designed for smaller screens. Would you like to visit it instead? A museum for silent listeners. Beautiful and fascinating vintage receivers spanning a century of Ameri",
+      "headings": [
+        "Visiting on a Mobile Device?",
+        "Special Signals",
+        "The Collection",
+        "About This Collection",
+        "Beyond the Receivers",
+        "Essential Library",
+        "About the Library",
+        "Operations",
+        "Morse Trainer",
+        "Cold War Echoes",
+        "Merchandise",
+        "About the Merchandise",
+        "Collecting",
+        "Forty-four years in the shadows.",
+        "Putting the Radios Back in Their World",
+        "A Museum of Listening",
+        "More Than a Display",
+        "An Independent Project",
+        "The Frequencies We Abandoned",
+        "What I Learned from Helene",
+        "An Untapped Market",
+        "What Should Be Done",
+        "Sources & Supporting References"
+      ],
+      "links": [
+        "/",
+        "/behind-the-museum",
+        "/mobile/",
+        "/morse_trainer_standalone",
+        "/ampex_tapedeck"
+      ]
+    },
+    {
+      "path": "/behind-the-museum",
+      "title": "Behind the Museum | Special Signals",
+      "section": "behind-the-museum",
+      "excerpt": "When I retired from the Signals Intelligence community, I began collecting vintage radios, particularly the old vacuum-tube receivers that had fascinated me for years, as a way of weaning myself off t",
+      "headings": [
+        "Getting Started",
+        "Choosing the Tools",
+        "Lesson Learned: Know When to Stop",
+        "Building the Museum",
+        "Heads Up: Don't Move the Furniture",
+        "Working With the Website Files",
+        "Heads Up: The .js Download Trick",
+        "Lesson Learned: Keep the Originals",
+        "What This Radio Heard",
+        "Keeping the Site Running",
+        "Building Your Own Website",
+        "1. Decide What You Want to Build",
+        "2. Register a Domain Name",
+        "3. Establish Your GitHub Repository",
+        "4. Build Your First Page",
+        "5. Arrange Hosting",
+        "6. Test the Website",
+        "7. Add Analytics, If Useful",
+        "8. Maintain Control",
+        "The Website-Building Process at a Glance",
+        "Final Thoughts"
+      ],
+      "links": [
+        "/",
+        "/behind-the-museum"
+      ]
+    },
+    {
+      "path": "/mobile/",
+      "title": "Special Signals — Mobile",
+      "section": "mobile",
+      "excerpt": "Vintage radios, signals, stories, and the rooms where listening happened. Not every piece in the collection is a radio. Other interesting gear includes vintage speakers, a vacuum tube tester, a Morse ",
+      "headings": [
+        "Special Signals",
+        "ABOUT THIS RADIO",
+        "WHAT THIS RADIO HEARD",
+        "ROOM SCENE",
+        "Catalog",
+        "Beyond the Receivers",
+        "ABOUT THIS GEAR",
+        "SPECIFICATIONS",
+        "Essential Library",
+        "Merchandise",
+        "ABOUT THIS ITEM",
+        "The Hunt",
+        "ABOUT THIS RESOURCE",
+        "Forty-four Years in the Shadows",
+        "A Museum of Listening",
+        "PUTTING THE RADIOS BACK IN THEIR WORLD",
+        "A MUSEUM OF LISTENING",
+        "MORE THAN A DISPLAY",
+        "AN INDEPENDENT PROJECT",
+        "OPERATIONS",
+        "MORSE TRAINER"
+      ],
+      "links": [
+        "/mobile/",
+        "/behind-the-museum"
+      ]
+    },
+    {
+      "path": "/morse_trainer_standalone",
+      "title": "Morse Code Trainer — Standalone | Special Signals",
+      "section": "morse_trainer_standalone",
+      "excerpt": "MORSE TRAINER PHASE 1 · CHARACTER TRAINING PHASE 2 · FIVE-FIGURE GROUPS PHASE 3 · LIVE TRAFFIC REFERENCE · PROSIGNS & CODES CHARACTER TRAINING · Hear the character — press the corresponding key within",
+      "headings": [
+        "MORSE TRAINER"
+      ],
+      "links": []
+    },
+    {
+      "path": "/ampex_tapedeck",
+      "title": "AMPEX 1260 · Standalone Reel-to-Reel Player",
+      "section": "ampex_tapedeck",
+      "excerpt": "AMPEX 1260 · Standalone Reel-to-Reel Player SUPPLY V U -20 -10 -7 -3 0 +3 +7 TAKEUP AMPEX SELECTOR OFF TAPE IN ST ADD MO LISTENING VOLUME 0 10 FR FAST ◀◀ STOP STOP ■ PLAY PLAY ▶ REC REC ● FF FAST ▶▶ 0",
+      "headings": [
+        "AMPEX 1260 · Standalone Reel-to-Reel Player"
+      ],
+      "links": [
+        "/"
+      ]
+    }
+  ]
+}

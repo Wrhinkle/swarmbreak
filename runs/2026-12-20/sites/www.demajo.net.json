@@ -1,0 +1,107 @@
+{
+  "host": "www.demajo.net",
+  "url": "https://www.demajo.net/",
+  "crawledAt": "2026-12-19T22:08:08.798Z",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Museum of Yesterday",
+      "section": "home",
+      "excerpt": "",
+      "headings": [],
+      "links": [
+        "/museum"
+      ]
+    },
+    {
+      "path": "/museum/",
+      "title": "Antique Radios at The Museum of Yesterday",
+      "section": "museum",
+      "excerpt": "The Crosley Radio Gallery Identify that old radio in your attic with Radio Attic Archives A sample QSL card from our founder's \"Ham\" radio station, K5HTZ. While the Museum Of Yesterday's collection co",
+      "headings": [],
+      "links": [
+        "/museum/page2.htm",
+        "/museum/page2a.htm",
+        "/museum/page3.htm",
+        "/museum/page4.htm",
+        "/museum/page5.htm",
+        "/museum/page6.htm",
+        "/museum/page7.htm",
+        "/museum/page8.htm",
+        "/museum/page9.htm",
+        "/museum/page10.htm",
+        "/museum/page4a.htm",
+        "/museum/prereq.htm",
+        "/museum/log_page.htm",
+        "/museum/radiostations/organs.htm",
+        "/residenceorgan.htm",
+        "/museum/radiostations/index.htm",
+        "/museum/history.htm",
+        "/museum/programs.htm"
+      ]
+    },
+    {
+      "path": "/museum/page2.htm",
+      "title": "The Museum of Yesterday Antique Communications Collection, a project of the DeMajo Family Foundation",
+      "section": "museum",
+      "excerpt": "Any discussion of radio, particularly when it involves the radio as a home entertainment and information device, must of course begin with a brief history of the Phonograph. The phonograph was, after ",
+      "headings": [],
+      "links": []
+    },
+    {
+      "path": "/museum/page2a.htm",
+      "title": "The Museum of Yesterday Antique Communications Collection, a project of the DeMajo Family Foundation",
+      "section": "museum",
+      "excerpt": "Today, most television and radio information is sent in Digital format. Sending of digital signals in the broadcast industry began with the satellite era. Modern TV and radio stations only switched to",
+      "headings": [],
+      "links": []
+    },
+    {
+      "path": "/museum/page3.htm",
+      "title": "Antique and vintage telephones",
+      "section": "museum",
+      "excerpt": "You are in Gallery 2 of the Communications Collection... The museum's antique telephone switchboard. These early PBX units were a common fixture in hotels, office buildings, hospitals, and most any ap",
+      "headings": [],
+      "links": []
+    },
+    {
+      "path": "/museum/page4.htm",
+      "title": "Crystal Sets and Battery Radios The Museum Of Yesterday",
+      "section": "museum",
+      "excerpt": "With the advent of inventor and physicist Guglielmo Marconi's successful wireless transmission of signals between distant points, the Marconi Wireless Telegraph Company established itself in the world",
+      "headings": [],
+      "links": []
+    },
+    {
+      "path": "/museum/page5.htm",
+      "title": "depression and war era vintage radios at the Museum of Yesterday",
+      "section": "museum",
+      "excerpt": "The onset of the Great Depression saw an end to many of the practices that individuals and families enjoyed in the prosperous 1920s. Motion picture and supper club entertainment had became an unafford",
+      "headings": [],
+      "links": [
+        "/museum/philco_87_recapping/index.htm",
+        "/museum/page5_graphics/oceanic_history.html",
+        "/museum/page5_graphics/wireless_broadcaster/index.htm"
+      ]
+    },
+    {
+      "path": "/museum/page6.htm",
+      "title": "Antique vacuum tubes and radio components at The Museum of Yesterday",
+      "section": "museum",
+      "excerpt": "Some of the vacuum tube brands available in the \"radio\" years. Note that, as television, high fidelity and industrial use of tubes developed, branding also changed. Older packaging generally referred ",
+      "headings": [],
+      "links": []
+    },
+    {
+      "path": "/museum/page7.htm",
+      "title": "ham radio and vintage short wave radios at the Museum Of Yesterday",
+      "section": "museum",
+      "excerpt": "The American Radio Relay League was established, under the early leadership of Hiram Percy Maxim and Clarence Tuska, as a fraternity of amateur radio operators who would adhere to common sense standar",
+      "headings": [],
+      "links": [
+        "/museum/log_page.htm",
+        "/museum/page7_graphics/nc-57_restoration/index.htm"
+      ]
+    }
+  ]
+}

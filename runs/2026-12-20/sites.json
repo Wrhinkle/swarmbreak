@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.jklmuseum.com",
+   "name": "JKL Museum of Telephony",
+   "url": "https://www.jklmuseum.com/",
+   "file": "runs/2026-12-20/sites/www.jklmuseum.com.json"
+  },
+  {
+   "host": "radioblvd.com",
+   "name": "Western Historic Radio Museum",
+   "url": "https://radioblvd.com/",
+   "file": "runs/2026-12-20/sites/radioblvd.com.json"
+  },
+  {
+   "host": "www.arrl.org",
+   "name": "ARRL",
+   "url": "https://www.arrl.org/",
+   "file": "runs/2026-12-20/sites/www.arrl.org.json"
+  }
+ ]
+}

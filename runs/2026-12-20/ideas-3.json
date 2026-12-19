@@ -1,0 +1,196 @@
+{
+  "reading": "ARRL is the American Radio Relay League, a membership association promoting and protecting amateur radio as a hobby, technical art, international community and public service. It supports licensing, education, youth, clubs, volunteer communication, spectrum advocacy, laboratory testing, publications and on-air activities. Its vocabulary is practical and enthusiast-specific: hams, bands, propagation, DX, QSOs, QSL cards, nets, repeaters, VEs and call signs. Its distinctive texture is the combination of hands-on experimentation, distant contacts and friendly contests with careful licensing, spectrum stewardship and volunteer preparedness; the same infrastructure can be a classroom, a game and a community lifeline.",
+  "enemies": [
+    {
+      "idea": "A Logbook Registrar stitches together mismatched half-contacts, then dispatches duplicates to claim each participant as an award.",
+      "source": "/logbook-of-the-world",
+      "why": "Players can split false pairs and use genuine confirmations to expose the impostors."
+    },
+    {
+      "idea": "A DXCC card checker folds distant places into paper creatures and refuses to unfold them until it has collected three modes of contact.",
+      "source": "/dxcc",
+      "why": "Its rotating mode requirements turn geography into a puzzle."
+    },
+    {
+      "idea": "A question-pool shoal rearranges its multiple-choice answers whenever someone speaks, trapping travelers in a practice exam that never ends.",
+      "source": "/exam-practice",
+      "why": "Silence, signals and teamwork can beat an examiner built for spoken answers."
+    },
+    {
+      "idea": "A band-plan surveyor paints invisible frequency boundaries across the landscape; crossing with the wrong mode summons its patrol.",
+      "source": "/operating-resources",
+      "why": "The crew can observe its pattern and switch modes to move safely."
+    },
+    {
+      "idea": "A radio-orienteering fox transmits from decoys while circling the people tracking it.",
+      "source": "/amateur-radio-direction-finding",
+      "why": "The hunter becomes the hunted in a moving direction-finding game."
+    },
+    {
+      "idea": "A solar-cycle shepherd opens fleeting long-distance paths and sends machines through whenever the bands come alive.",
+      "source": "/cycle-25",
+      "why": "Changing propagation makes the battlefield open and close in waves."
+    },
+    {
+      "idea": "A QSL bureau sorter mistakes living voices for outgoing cards and bundles them away in its mail sacks.",
+      "source": "/qsl-service",
+      "why": "Rescuing captured voices can also reveal useful distant contacts."
+    },
+    {
+      "idea": "A contest log checker rejects every contact as a duplicate and sends score-stealing runners after the operators.",
+      "source": "/contests",
+      "why": "Players can bait it with repeated signals while protecting a valid exchange."
+    },
+    {
+      "idea": "A grid-chase crawler drags a glowing square over the ground and tries to collect everyone standing inside it.",
+      "source": "/international-grid-chase-2018",
+      "why": "The moving grid turns positioning into a chase."
+    },
+    {
+      "idea": "A remote-base mimic puppets abandoned stations from far away; destroying its local antenna only makes it switch stations.",
+      "source": "/operating-specialties",
+      "why": "Tracking the controller matters more than smashing the nearest machine."
+    },
+    {
+      "idea": "A spectrum-defense sentinel tries to protect the 2390–2400 MHz slice by confiscating every nearby transmitter.",
+      "source": "/news/arrl-seeks-information-on-amateur-radio-use-of-2390-2400-mhz",
+      "why": "Its narrow obsession offers a way to draw it away on another band."
+    },
+    {
+      "idea": "A batch-filing mill stores license applications in endlessly recirculating trays and releases paper drones whenever its queue is disturbed.",
+      "source": "/news/fcc-amateur-radio-license-processing-delays",
+      "why": "Players can interrupt its cycle to free a trapped authorization."
+    },
+    {
+      "idea": "A product-review automaton measures the strength of friendships as though they were radio equipment and tries to dismantle any pair that fails its test.",
+      "source": "/technology",
+      "why": "Its absurd measurements make cooperation both its target and its weakness."
+    },
+    {
+      "idea": "A contest journal statistician sends sprinting score counters to convert conversations into numbers, cutting off exchanges before they finish.",
+      "source": "/ncj",
+      "why": "Finishing an exchange becomes an objective under pressure."
+    },
+    {
+      "idea": "A special-event station hoards commemorative cards and broadcasts a different celebration each hour to lure collectors into its range.",
+      "source": "/special-event-stations",
+      "why": "The changing broadcast gives clues to its next lure."
+    },
+    {
+      "idea": "A portable station scavenger grows a new antenna from every vehicle it catches, changing reach as it moves.",
+      "source": "/operating-specialties",
+      "why": "Removing antenna pieces changes its attack instead of merely reducing health."
+    },
+    {
+      "idea": "A volunteer points collector assigns a score to every helpful act and steals the reward before the work is complete.",
+      "source": "/volunteers-on-the-air",
+      "why": "Anonymous cooperation denies it the names it needs to score."
+    },
+    {
+      "idea": "A repeater-like field-day swarm copies a short call until the echoes fill every channel and hide the original.",
+      "source": "/on-the-air",
+      "why": "The crew must locate the first signal among playful layers of echoes."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A patient field instructor teaches the crew to improvise a working antenna from salvage.",
+      "source": "/volunteer-instructors-mentors",
+      "why": "Learning a practical skill opens routes without requiring a fight."
+    },
+    {
+      "idea": "A classroom radio team shares a simple hands-on transmitter and invites the crew to help complete its first contact.",
+      "source": "/amateur-radio-in-the-classroom",
+      "why": "A small collaborative success restores a patch of communication."
+    },
+    {
+      "idea": "A volunteer public-service net passes short messages between isolated crews, even when individual stations go quiet.",
+      "source": "/public-service",
+      "why": "The network gives the world a resilient human counterweight to the swarm."
+    },
+    {
+      "idea": "A code-practice station keeps sending a slow, recognizable signal that can guide lost travelers home.",
+      "source": "/w1aw",
+      "why": "Its familiar rhythm is a navigational anchor in noisy territory."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Relay is a tower of stolen stations that turns every received call into an order for another machine; its relays must be separated before a real conversation can reach its core.",
+      "source": "/about-arrl",
+      "why": "The whole association’s power to connect becomes an escalating, interconnected encounter."
+    },
+    {
+      "idea": "The Spectrum Sovereign combines a license examiner, band-plan enforcer and contest scorer, declaring the entire airwaves its private award territory.",
+      "source": "/regulatory-advocacy",
+      "why": "The crew must reclaim space by coordinating distinct signals rather than overpowering one target."
+    },
+    {
+      "idea": "The World Log is a globe of interlocked confirmation cards that tries to record every contact before it happens and force the participants to repeat it.",
+      "source": "/logbook-of-the-world",
+      "why": "Breaking its predictions requires an unscripted exchange between distant allies."
+    }
+  ],
+  "events": [
+    {
+      "idea": "Two stations can hear the crew but not each other; relay a short greeting before the band closes.",
+      "source": "/news/the-arrl-solar-update-51",
+      "why": "A brief propagation opening makes a friendly task urgent."
+    },
+    {
+      "idea": "A hamfest swap table has been scattered by scavengers; matching antenna parts lets a stranded operator finish a portable setup.",
+      "source": "/hamfests-and-conventions-calendar",
+      "why": "Salvage becomes a social puzzle."
+    },
+    {
+      "idea": "A practice exam keeps presenting one question to a group of nervous learners while its answer choices shuffle.",
+      "source": "/exam-practice",
+      "why": "The crew can protect the learners while they reason it out together."
+    },
+    {
+      "idea": "A pair of QSL cards arrives with their destinations swapped; deliver each to the station that made the corresponding contact.",
+      "source": "/qsl-service",
+      "why": "Tiny clues in a contact exchange create a satisfying delivery puzzle."
+    },
+    {
+      "idea": "A foxhunt beacon suddenly moves: a curious machine has carried it away, and several teams are following the wrong bearing.",
+      "source": "/amateur-radio-direction-finding",
+      "why": "The crew can compare bearings and decide whom to warn."
+    },
+    {
+      "idea": "A portable operator needs a clear patch of ground to set up before a roaming station swarm arrives.",
+      "source": "/operating-specialties",
+      "why": "A compact defense earns a useful mobile contact."
+    },
+    {
+      "idea": "Two clubs both claim the same grid square in a friendly chase, but a drifting marker has put their stations in different squares.",
+      "source": "/international-grid-chase-2018",
+      "why": "A disagreement becomes a gentle surveying challenge."
+    },
+    {
+      "idea": "An old transatlantic celebration signal returns as an echo from a swarm relay; find the living station answering it.",
+      "source": "/transatlantic",
+      "why": "A historical theme becomes a search for a real connection."
+    },
+    {
+      "idea": "A volunteer net has a message for a nearby community but its usual relay is silent; carry it to an alternate station.",
+      "source": "/public-service",
+      "why": "A small act of service makes the network feel inhabited."
+    },
+    {
+      "idea": "A special-event station offers a commemorative card to anyone who can complete an exchange while its antenna slowly rotates.",
+      "source": "/special-event-stations",
+      "why": "Timing and listening turn a collectible into an encounter."
+    },
+    {
+      "idea": "A classroom group is testing wireless signals through different materials when a machine begins stealing the experimental pieces.",
+      "source": "/amateur-radio-in-the-classroom",
+      "why": "The crew can recover the kit and discover which material blocks the signal."
+    },
+    {
+      "idea": "A contest crew has two inconsistent contact logs and one minute to reconcile them before a score counter arrives.",
+      "source": "/contests",
+      "why": "The players choose whether to help with evidence or hold off the machine."
+    }
+  ]
+}
