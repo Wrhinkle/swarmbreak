@@ -363,7 +363,7 @@ def opened(current, run_id, now):
         raise ValueError(f"reserve {pending['runId']} is already scheduled to open at {pending['opensAt']}")
     if now < opens and base['runId'] != run_id and at(base, 'opensAt') < opens:
         if opens != at(base, 'nextOpensAt'):
-            raise ValueError(f"reserve must open at {base['nextOpensAt']}")
+            raise ValueError(f"reserve must open at {base['nextOpensAt']}. Build and open run {at(base, 'nextOpensAt').date().isoformat()} first; resume any existing work for that run.")
         return base | {'next': entry}
     return {**entry, 'nextOpensAt': (opens + timedelta(days=1)).strftime(FMT), 'voided': current.get('voided', [])}
 
