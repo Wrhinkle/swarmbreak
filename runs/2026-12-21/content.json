@@ -1,0 +1,1136 @@
+{
+ "title": "The Shape of a Safe Place",
+ "swarm": {
+  "name": "The Stillkeepers",
+  "blurb": "Spiral-shelled machines collect living things and try to keep them safe by stopping change."
+ },
+ "arc": "The Stillkeepers move from leaf litter to streams and finally a museum, gathering living things behind fences and in water-filled shells. At first the crew assumes they are claiming territory. In the streams, conflicting records reveal the turn: the swarm is trying to prevent loss and treats change as danger. At the museum, the crew finds that it misread gaps in collection records as proof that life must be held still. They break the Grand Curator\u2019s lock, release its captives, and use its records to help return them to suitable habitats.",
+ "acts": [
+  {
+   "theme": "Leaf litter and rigid boundaries",
+   "story": {
+    "intro": "A trail of spiral shells crosses the leaf litter. Behind it, the swarm has fenced off whole patches of ground. Ox braces a gate while Wren checks for anyone caught inside. Kestrel follows the machines toward the water.",
+    "chapters": [
+     {
+      "title": "Floors 1\u20135: False tracks",
+      "text": "The swarm stamps tracks over real ones and closes paths behind them. Kestrel finds several trails leading back to the same shell-shaped machine. It looks as if the swarm is claiming territory."
+     },
+     {
+      "title": "Floors 6\u201310: Planted rows",
+      "text": "Metal seedlings rise in straight rows. Living plants are pushed to their edges, but not cut down. Wren finds damp soil packed carefully around their roots. Ox calls that an odd way to conquer a field."
+     },
+     {
+      "title": "Floors 11\u201315: The grid",
+      "text": "Survey chains join the rows into a grid. Small creatures are penned inside with food and water. The swarm is keeping them alive, but it will not let them leave. The chains run downhill toward a stream."
+     }
+    ],
+    "bossIntro": "The Area Planner tightens its chains around a stand of seedlings. It braces the grid and sends out more collectors. Kestrel points to the central shell. Ox lifts his shield.",
+    "outro": "The grid falls open. Wren frees the animals and checks the roots. The Planner has sent its remaining records downstream. The crew follows, still unsure what the swarm is trying to save."
+   },
+   "creatures": [
+    {
+     "id": "leaf-track-mite",
+     "name": "Track Mite",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/discover-nature/field-guide",
+     "blurb": "It stamps false tracks, then interrupts anyone following the real ones.",
+     "look": "A squat brass mite with four stamp-shaped feet, a striped brown shell, and two short antennae."
+    },
+    {
+     "id": "leaf-permit-mite",
+     "name": "Permit Mite",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/permits",
+     "blurb": "It snatches supplies from travelers it cannot classify.",
+     "look": "A small green beetle with a rounded shell, pincer arms, and a dangling brass punch."
+    },
+    {
+     "id": "leaf-covey",
+     "name": "Covey Cluster",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/hunting-trapping/species/quail",
+     "blurb": "A scattered cluster breaks into smaller attackers when damaged.",
+     "look": "A flock of palm-sized mottled brown shell machines with stubby legs and pale pointed beaks."
+    },
+    {
+     "id": "leaf-reel",
+     "name": "Loaner Reel",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/fishing",
+     "blurb": "Its taut line draws it into a heavy charge.",
+     "look": "A low steel reel with a copper spool, a hooked arm, and a broad snail shell of wound cable."
+    },
+    {
+     "id": "leaf-seeder",
+     "name": "Windbreak Seeder",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/trees-plants/tree-seedlings/order-seedlings",
+     "blurb": "It plants more machines while its companions hold the path.",
+     "look": "A walking sapling of green rods, with rootlike feet, seed pods, and a round metal shell."
+    },
+    {
+     "id": "leaf-vine",
+     "name": "Vine Engine",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/trees-plants",
+     "blurb": "It winds protective metal vines around damaged companions.",
+     "look": "A thick tangle of dark green vines around a gray spiral casing, with broad leaf-shaped plates."
+    },
+    {
+     "id": "leaf-marshal",
+     "name": "Trail Marshal",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/discover-nature/activities/hiking",
+     "blurb": "It guards a crossing and rushes anyone who approaches.",
+     "look": "A tall rust-orange walker with a round shield plate, narrow legs, and two curved horns."
+    },
+    {
+     "id": "leaf-sump",
+     "name": "Stormwater Sump",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/community",
+     "blurb": "It pumps water and repair slurry into damaged machines.",
+     "look": "A squat blue-gray tank with a domed shell, flexible hoses, and a clear belly full of muddy water."
+    },
+    {
+     "id": "leaf-draw-drum",
+     "name": "Draw Drum",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/hunting-trapping/species/bear/bear-application-draw-process",
+     "blurb": "It protects its spinning shell while releasing collectors.",
+     "look": "A large bronze drum on six jointed legs, with a spiral cage and narrow slots around its rim."
+    },
+    {
+     "id": "leaf-chain-creeper",
+     "name": "Parcel Creeper",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/permits/landowner-permits",
+     "blurb": "It protects itself and its allies behind loops of survey chain.",
+     "look": "A long iron chain serpent with a snail-shell coil, a wedge head, and pale green glass eyes."
+    },
+    {
+     "id": "leaf-bass",
+     "name": "Boundary Bass",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/fishing/seasons/black-bass-ozark-streams",
+     "blurb": "It copies opposing tactics as it crosses the stream boundary.",
+     "look": "A broad olive mechanical fish with overlapping shell plates, a paddle tail, and silver fins."
+    },
+    {
+     "id": "leaf-area-planner",
+     "name": "Area Planner",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/about-us/conservation-area-management-plans",
+     "blurb": "Its armored shell anchors the grid while it sends collectors to fill the pens.",
+     "look": "A huge moss-green spiral shell on six survey-tripod legs, draped in chains and sapling-like antennae."
+    },
+    {
+     "id": "leaf-nursery-keeper",
+     "name": "Nursery Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/trees-plants/tree-seedlings/order-seedlings",
+     "blurb": "A practical keeper who patches injured travelers and tends uprooted seedlings.",
+     "look": "A sturdy figure in a tan field coat, with a watering can, gloves, and a bundle of green seedlings."
+    },
+    {
+     "id": "leaf-access-scout",
+     "name": "Access Scout",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/accessibility",
+     "blurb": "A scout who keeps the route open and shields anyone caught on it.",
+     "look": "A compact traveler in a blue rain cape with a broad wooden shield and a wheeled supply cart."
+    }
+   ],
+   "events": [
+    {
+     "id": "leaf-pond-crate",
+     "source": "/fishing",
+     "look": "A wooden crate floats beside a green pond, caught on a taut fishing line.",
+     "title": "The loaner line",
+     "text": "A crate is snagged on a loaner line. Pulling it in will take time; the supplies on shore are easier to sell.",
+     "options": [
+      {
+       "label": "Open the crate",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crate holds clean bandages. The crew recovers some health."
+      },
+      {
+       "label": "Sell the shore supplies",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The crew takes the dry supplies and gains 30 gold."
+      }
+     ]
+    },
+    {
+     "id": "leaf-dry-seedlings",
+     "source": "/trees-plants/tree-seedlings/order-seedlings",
+     "look": "Pale seedlings lie beside a dented watering can and a coil of green wire.",
+     "title": "Dry roots",
+     "text": "A bundle of seedlings is drying out. Wren can use the clean water on the roots or keep it for the crew.",
+     "options": [
+      {
+       "label": "Water the roots",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The keeper shows the crew Cover in thanks."
+      },
+      {
+       "label": "Keep the water",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "Wren uses the water to clean wounds, restoring some health."
+      }
+     ]
+    },
+    {
+     "id": "leaf-trail-trunk",
+     "source": "/discover-nature/activities/hiking",
+     "look": "A fallen trunk blocks a narrow trail between brown ferns.",
+     "title": "Blocked trail",
+     "text": "Travelers wait beside a fallen trunk. Clear it for their spare supplies, or take the rough shortcut and conserve time.",
+     "options": [
+      {
+       "label": "Clear the trunk",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The travelers share supplies worth 25 gold."
+      },
+      {
+       "label": "Take the shortcut",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox practices Brace on the uneven climb."
+      }
+     ]
+    },
+    {
+     "id": "leaf-bare-tracks",
+     "source": "/discover-nature/field-guide",
+     "look": "Muddy animal tracks end at a bare patch beside a small metal stamp.",
+     "title": "The bare patch",
+     "text": "A forged trail ends abruptly. The stamp can be sold, or its mechanism can teach Kestrel a trick.",
+     "options": [
+      {
+       "label": "Take the stamp",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The brass stamp is worth 35 gold."
+      },
+      {
+       "label": "Study its mechanism",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "Kestrel learns Jam from the stamp mechanism."
+      }
+     ]
+    },
+    {
+     "id": "leaf-berm",
+     "source": "/accessibility",
+     "look": "A low soil berm blocks a smooth path through green brush.",
+     "title": "The berm",
+     "text": "A berm blocks an accessible path. Clearing it costs supplies; cutting through the brush costs blood.",
+     "options": [
+      {
+       "label": "Hire a cart to clear it",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The cart clears the path. The crew spends 20 gold."
+      },
+      {
+       "label": "Cut through the brush",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but loses some health on the thorns."
+      }
+     ]
+    },
+    {
+     "id": "leaf-plan",
+     "source": "/about-us/conservation-area-management-plans",
+     "look": "A folded field map is pinned under a branch beside a chain grid.",
+     "title": "Pinned plan",
+     "text": "A field map is trapped under a heavy branch. Freeing it risks injury; buying a copy from a nearby scout costs gold.",
+     "options": [
+      {
+       "label": "Lift the branch",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The map comes free, but the crew loses some health."
+      },
+      {
+       "label": "Buy the copy",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The scout shares a copy for 25 gold."
+      }
+     ]
+    }
+   ],
+   "name": "Missouri Department of Conservation",
+   "url": "https://mdc.mo.gov/"
+  },
+  {
+   "theme": "Streams, records and uncertain names",
+   "story": {
+    "intro": "The shell trail enters the streams. Ox wades in first. Kestrel finds collectors along both banks, hauling water into sealed chambers. It still looks like a campaign to take the watershed.",
+    "chapters": [
+     {
+      "title": "Floors 1\u20135: Missing water",
+      "text": "Headwater pools are being drained into traveling shells. Wren finds live snails inside, with water and food. The collectors are taking the stream with them, not simply emptying it."
+     },
+     {
+      "title": "Floors 6\u201310: The turn",
+      "text": "Records from different drainages disagree about where the same snail belongs. The swarm treats that disagreement as a threat and moves the animals into sealed water tanks. It is not trying to own the streams. It is trying to stop anything from being lost."
+     },
+     {
+      "title": "Floors 11\u201315: One answer",
+      "text": "The swarm is forcing all its records into one permanent classification. Kestrel finds a transfer route leading to a museum collection. Wren wants the living snails released; Ox wants the route open long enough to do it."
+     }
+    ],
+    "bossIntro": "The Final Classification folds its many shells into a single armored case. It calls in collectors and strikes at anything that resists the label. The crew must break its hold on the stream.",
+    "outro": "The case splits and the stream runs again. Its records reveal the swarm\u2019s destination: a museum, where it intends to preserve every living thing in place. The crew carries the evidence there."
+   },
+   "creatures": [
+    {
+     "id": "stream-stone-ambusher",
+     "name": "Stone Ambusher",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "bruiser",
+     "routines": [
+      "strike"
+     ],
+     "source": "/species/hydrobiidae/a_spiralis.html",
+     "blurb": "It flips from under a streambed stone to strike.",
+     "look": "A flat gray snail with a stone-textured shell, broad foot, and two pale feelers."
+    },
+    {
+     "id": "stream-record-scout",
+     "name": "Record Scout",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/species/hydrobiidae/a_granum.html",
+     "blurb": "It interrupts the crew while marking their position for collectors.",
+     "look": "A narrow blue-green snail with a pointed shell, tripod feet, and two long glass eyestalks."
+    },
+    {
+     "id": "stream-impostor",
+     "name": "Unconfirmed Impostor",
+     "tier": "easy",
+     "bodyPlan": "blob",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/FWGMO/dkey.html",
+     "blurb": "It borrows an opponent\u2019s tactics when its appearance fails to fool them.",
+     "look": "A small translucent teal blob inside a mismatched tan spiral shell, with one large dark eye."
+    },
+    {
+     "id": "stream-headwater-collector",
+     "name": "Headwater Collector",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/FWGVA/",
+     "blurb": "It gathers stream water in its shell and rolls toward intruders.",
+     "look": "A large blue snail with a clear water-filled spiral shell and a blunt metal ram."
+    },
+    {
+     "id": "stream-splitter",
+     "name": "Drainage Splitter",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/FWGNC/",
+     "blurb": "It breaks into smaller machines that continue the collection.",
+     "look": "A segmented silver river serpent with six small spiral shells along its back and a flat head."
+    },
+    {
+     "id": "stream-surveyor",
+     "name": "Boundary Surveyor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/FWGMO/",
+     "blurb": "Its rigid measuring arms cover wounded collectors.",
+     "look": "A brass tripod walker with long ruler-like arms, round feet, and a dark green shell casing."
+    },
+    {
+     "id": "stream-rain-harvester",
+     "name": "Rain Harvester",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/FWGGP/",
+     "blurb": "It uses stored water to repair other machines.",
+     "look": "A slate-blue barrel on four legs, topped by a spiral tank and curved rain-catching vanes."
+    },
+    {
+     "id": "stream-registrar",
+     "name": "Specimen Registrar",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/database.htm",
+     "blurb": "It sends more collectors to the positions it records.",
+     "look": "A compact copper snail with a rotating glass lens, six tiny legs, and a spool of blank tags."
+    },
+    {
+     "id": "stream-synonym-colony",
+     "name": "Synonym Colony",
+     "tier": "elite",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/species/hydrobiidae/A_monas.html",
+     "blurb": "Its shells look separate, but breaking the colony only makes more attackers.",
+     "look": "A cluster of cream and brown spiral shells linked by flexible black cables, each with a single blue eye."
+    },
+    {
+     "id": "stream-rarity-vault",
+     "name": "Rarity Vault",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/fwgnasynthesis.html",
+     "blurb": "It shields collectors while locking away anything it considers rare.",
+     "look": "A heavy green oval vault with a spiral door, four squat legs, and thick curved shutters."
+    },
+    {
+     "id": "stream-turnover-mill",
+     "name": "Turnover Mill",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/fwgnabiogeography.html",
+     "blurb": "It disrupts the crew and brings more collectors to move the stream\u2019s inhabitants.",
+     "look": "A broad steel waterwheel with a coiled central housing, paddles, and dangling collection baskets."
+    },
+    {
+     "id": "stream-final-classification",
+     "name": "Final Classification",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "sweep+"
+     ],
+     "source": "/species.html",
+     "blurb": "It summons collectors, interrupts resistance, and sweeps the stream while enforcing a single permanent record.",
+     "look": "A towering stack of interlocking ivory and dark blue shells on jointed legs, with a ring of grasping arms."
+    },
+    {
+     "id": "stream-watershed-surveyor",
+     "name": "Watershed Surveyor",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/FWGVA/",
+     "blurb": "A patient scout who follows the water and protects the crew at crossings.",
+     "look": "A figure in a yellow waterproof coat carrying a round shield, a pole, and a rolled field map."
+    },
+    {
+     "id": "stream-refuge-tender",
+     "name": "Refuge Tender",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/species/hydrobiidae/a_culveri.html",
+     "blurb": "A cave-stream guide who tends the injured and knows the submerged paths.",
+     "look": "A small figure in blue waders with a hooded lamp, a medical satchel, and a smooth gray staff."
+    }
+   ],
+   "events": [
+    {
+     "id": "stream-last-pool",
+     "source": "/FWGVA/",
+     "look": "A shallow pool lies beneath a copper tank with a curled pipe.",
+     "title": "The last pool",
+     "text": "A collector is draining the last pool. A scout offers supplies if the crew helps, or a lesson in keeping others covered.",
+     "options": [
+      {
+       "label": "Take the supplies",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The scout shares supplies worth 30 gold after the pool is freed."
+      },
+      {
+       "label": "Learn from the scout",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The scout teaches Cover after the pool is freed."
+      }
+     ]
+    },
+    {
+     "id": "stream-straight-line",
+     "source": "/FWGMO/",
+     "look": "A straight chain crosses a winding blue stream between mossy banks.",
+     "title": "The straight line",
+     "text": "A chain blocks the stream. The crew can cut it with a rented tool or wade around it through sharp stones.",
+     "options": [
+      {
+       "label": "Rent the cutter",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The chain is cut for 20 gold."
+      },
+      {
+       "label": "Wade around",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew crosses but loses some health on the stones."
+      }
+     ]
+    },
+    {
+     "id": "stream-rain-shadow",
+     "source": "/FWGGP/",
+     "look": "A metal ridge divides a dry bank from a pool spilling over its edge.",
+     "title": "Dry bank, flooded bank",
+     "text": "A machine has held water on one side of a ridge. Divert it to wash wounds, or recover the valuable valve.",
+     "options": [
+      {
+       "label": "Wash up",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The redirected water restores some health."
+      },
+      {
+       "label": "Take the valve",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The valve is worth 35 gold."
+      }
+     ]
+    },
+    {
+     "id": "stream-understone",
+     "source": "/species/hydrobiidae/a_spiralis.html",
+     "look": "A round stream stone rests above a glimpse of blue metal in clear water.",
+     "title": "Under the stone",
+     "text": "Something taps beneath a stone. Lift it for a useful mechanism, or pry loose the copper edging.",
+     "options": [
+      {
+       "label": "Inspect the mechanism",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel learns Breach from its drilling action."
+      },
+      {
+       "label": "Take the edging",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The copper edging is worth 30 gold."
+      }
+     ]
+    },
+    {
+     "id": "stream-disputed-sighting",
+     "source": "/species/hydrobiidae/a_stygia.html",
+     "look": "A small pale shell lies beside two wet footprints at a forked stream.",
+     "title": "A disputed sighting",
+     "text": "A new sighting conflicts with an old record. Following it might teach a trick; selling the scout\u2019s spare equipment would fund the journey.",
+     "options": [
+      {
+       "label": "Follow the sighting",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The scout shows the crew Purge while checking the record."
+      },
+      {
+       "label": "Sell the spare equipment",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The scout trades the equipment and shares 25 gold."
+      }
+     ]
+    },
+    {
+     "id": "stream-cave-watch",
+     "source": "/species/hydrobiidae/a_culveri.html",
+     "look": "A dark cave stream runs around a jammed metal gate, lit by a small lantern.",
+     "title": "Cave watch",
+     "text": "A jammed gate threatens a cave stream. Pay for a lifting frame or force the gate by hand.",
+     "options": [
+      {
+       "label": "Rent the frame",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The gate rises and the crew spends 30 gold."
+      },
+      {
+       "label": "Force the gate",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The gate opens, but the crew loses health in the effort."
+      }
+     ]
+    }
+   ],
+   "name": "Freshwater Gastropods of North America",
+   "url": "https://www.fwgna.org/"
+  },
+  {
+   "theme": "Collections and living change",
+   "story": {
+    "intro": "The records lead to the museum. Shell machines are carrying living specimens toward the collection rooms. Wren checks the crates. Ox holds a door for the people getting out. Kestrel looks for the mechanism running the cabinets.",
+    "chapters": [
+     {
+      "title": "Floors 1\u20135: The collection",
+      "text": "The swarm has copied the museum\u2019s cabinets and fitted them with locks. It gives each living occupant food, water, and no way out. Wren finds that the real collection records describe places and changes, not orders to stop them."
+     },
+     {
+      "title": "Floors 6\u201310: The missing years",
+      "text": "Old shells and field observations show that populations and habitats change over time. The swarm read gaps in those records as evidence that change causes loss. Kestrel follows its cables from the drawers toward the main cabinet."
+     },
+     {
+      "title": "Floors 11\u201315: A place to return",
+      "text": "The swarm intends to seal the cabinet with the living specimens inside. Ox holds the route open while Wren prepares to move them back to suitable habitats. The cabinet\u2019s records can guide that work once its locks are broken."
+     }
+    ],
+    "bossIntro": "The Grand Curator closes its drawers and calls in more collectors. It sweeps the floor with its cabinet arms, then closes its armor around the central lock. Kestrel has a seam to work on.",
+    "outro": "The lock breaks and the drawers open. The swarm wanted to prevent loss by keeping life unchanged. Its records help Wren and the museum team return the occupants to suitable habitats. Ox carries the last crate outside. Kestrel leaves the empty cabinet open."
+   },
+   "creatures": [
+    {
+     "id": "museum-frog-hopper",
+     "name": "Frog Hopper",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/hopping-into-the-bornean-rainforest/",
+     "blurb": "It follows a copied call with a sudden leap.",
+     "look": "A small teal mechanical frog with long jointed hind legs and a pale spiral plate on its back."
+    },
+    {
+     "id": "museum-blind-beetles",
+     "name": "Blind Beetles",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/events/month/",
+     "blurb": "They follow vibrations and scatter into smaller groups when hit.",
+     "look": "A cluster of glossy black beetles with round backs, blunt antennae, and tiny silver feet."
+    },
+    {
+     "id": "museum-quest-pack",
+     "name": "Quest Pack",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/educator/field-trips/",
+     "blurb": "It takes supplies that it mistakes for missing specimens.",
+     "look": "A small ochre hound machine with a boxy body, round shell pack, and hinged snout."
+    },
+    {
+     "id": "museum-manager-drone",
+     "name": "Drawer Drone",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/natural-history-collection-managers-the-stewards-of-time-travel/",
+     "blurb": "It slides armored drawers around damaged collectors.",
+     "look": "A gray wheeled cabinet with three curved drawers, a glass eye, and two folding arms."
+    },
+    {
+     "id": "museum-mussel-memory",
+     "name": "Mussel Memory",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/mussel-memory-in-a-museum-collection/",
+     "blurb": "Its recorded river sounds interrupt the crew.",
+     "look": "A bronze mussel shell on short legs, with a blue speaker cone inside and a narrow hinged lip."
+    },
+    {
+     "id": "museum-bird-clock",
+     "name": "Early Bird Clock",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/educator/crsp/",
+     "blurb": "Its mechanical chorus brings more collectors to the gallery.",
+     "look": "A brass songbird with clockwork wings, a round cream belly, and a spiral tail spring."
+    },
+    {
+     "id": "museum-portable-case",
+     "name": "Portable Case",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/educator/bring-the-museum-to-you/",
+     "blurb": "It unfolds a repair station and tends damaged machines.",
+     "look": "A brown suitcase on four small wheels, opened to reveal blue tools and a jointed repair arm."
+    },
+    {
+     "id": "museum-moon-drill",
+     "name": "Moon Drill",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "strike"
+     ],
+     "source": "/blog/",
+     "blurb": "Its boring head punches through shields.",
+     "look": "A cream-colored snail with a broad round shell, dark blue foot, and a tapered steel drill."
+    },
+    {
+     "id": "museum-diorama-builder",
+     "name": "Diorama Builder",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/explore/explore/exhibitions/",
+     "blurb": "It builds protective scenery around itself and wounded machines.",
+     "look": "A tall wooden frame on four wheels with folding green panels, jointed arms, and a spiral brass hub."
+    },
+    {
+     "id": "museum-publication-press",
+     "name": "Publication Press",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/research/scientific-publications/",
+     "blurb": "It jams the crew\u2019s work and sends correction hunters after them.",
+     "look": "A black iron press on thick legs with a cylindrical brass roller and a stack of blank cream sheets."
+    },
+    {
+     "id": "museum-mineral-sorter",
+     "name": "Mineral Sorter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "brace",
+      "strike"
+     ],
+     "source": "/research/scientific-sections/",
+     "blurb": "Its faceted shell reflects opposing tactics while it braces itself.",
+     "look": "A squat machine covered in angular blue and white crystal plates, with a round steel base and glass eyes."
+    },
+    {
+     "id": "museum-grand-curator",
+     "name": "Grand Curator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/natural-history-collection-managers-the-stewards-of-time-travel/",
+     "blurb": "It fortifies the central lock, calls collectors, and sweeps the gallery to keep living specimens sealed inside.",
+     "look": "A vast cabinet on six iron legs, with a dark green spiral shell, hinged drawers, and long sweeping arms."
+    },
+    {
+     "id": "museum-care-worker",
+     "name": "Collection Care Worker",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/research/scientific-sections/",
+     "blurb": "A careful worker who tends the crew and identifies safe containers for the released specimens.",
+     "look": "A figure in a light gray work coat, carrying a padded blue box and a small repair kit."
+    },
+    {
+     "id": "museum-trail-guide",
+     "name": "Reserve Trail Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/visit-powdermill/",
+     "blurb": "A guide who shields the crew and knows where the living specimens can return.",
+     "look": "A figure in a forest-green coat with a broad round shield, boots, and a rolled field map."
+    }
+   ],
+   "events": [
+    {
+     "id": "museum-river-sounds",
+     "source": "/mussel-memory-in-a-museum-collection/",
+     "look": "An open bronze shell sits beside a dark doorway and a small blue speaker.",
+     "title": "Recorded river",
+     "text": "A recorded river sound leads toward a dry passage. The speaker can teach a useful interruption, or its copper coil can be sold.",
+     "options": [
+      {
+       "label": "Study the speaker",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "Kestrel learns Jam from the speaker\u2019s timing."
+      },
+      {
+       "label": "Take the coil",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The copper coil is worth 30 gold."
+      }
+     ]
+    },
+    {
+     "id": "museum-quest-supplies",
+     "source": "/educator/field-trips/",
+     "look": "A small mechanical hound stands over a bundle of canvas bags.",
+     "title": "The missing specimens",
+     "text": "A quest machine has claimed the crew\u2019s bags. Trade gold for them, or wrestle them free.",
+     "options": [
+      {
+       "label": "Trade for the bags",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The machine accepts 20 gold and releases the bags."
+      },
+      {
+       "label": "Wrestle them free",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The bags come free, but the crew loses some health."
+      }
+     ]
+    },
+    {
+     "id": "museum-portable",
+     "source": "/educator/bring-the-museum-to-you/",
+     "look": "An open brown suitcase displays a padded blue interior and small tools.",
+     "title": "The portable case",
+     "text": "A portable case can protect medical supplies or be sold to a traveling collector.",
+     "options": [
+      {
+       "label": "Pack the medical supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren uses the protected supplies to restore health."
+      },
+      {
+       "label": "Sell the case",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The empty case brings 35 gold."
+      }
+     ]
+    },
+    {
+     "id": "museum-early-chorus",
+     "source": "/educator/crsp/",
+     "look": "A brass bird perches on a clock beside a bare winter branch.",
+     "title": "The early chorus",
+     "text": "A clockwork bird is drawing collectors toward a refuge. Disable it for its valuable spring, or study its rhythm.",
+     "options": [
+      {
+       "label": "Take the spring",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The refuge quiets, and the spring is worth 30 gold."
+      },
+      {
+       "label": "Study its rhythm",
+       "effect": {
+        "type": "routine",
+        "id": "sweep"
+       },
+       "result": "Kestrel learns Sweep while stopping the chorus."
+      }
+     ]
+    },
+    {
+     "id": "museum-watershed-map",
+     "source": "/educator/field-trips-to-powdermill/",
+     "look": "A small survey device rests in shallow water beside a forked trail.",
+     "title": "The original stream",
+     "text": "A stranded survey device holds a map of the original watershed. Hire a line to retrieve it, or wade in.",
+     "options": [
+      {
+       "label": "Hire the line",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The map is recovered for 25 gold."
+      },
+      {
+       "label": "Wade in",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew retrieves the map but loses some health in the cold water."
+      }
+     ]
+    },
+    {
+     "id": "museum-drawer",
+     "source": "/natural-history-collection-managers-the-stewards-of-time-travel/",
+     "look": "Two open wooden drawers hold padded trays and a small brass latch.",
+     "title": "Two drawers",
+     "text": "One drawer holds supplies; the other has a latch worth studying. There is only time to open one before the cabinet resets.",
+     "options": [
+      {
+       "label": "Take the supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren uses the supplies to restore health."
+      },
+      {
+       "label": "Study the latch",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel learns Breach from the latch\u2019s weak point."
+      }
+     ]
+    }
+   ],
+   "name": "Carnegie Museum of Natural History",
+   "url": "https://carnegiemnh.org/"
+  }
+ ],
+ "id": "2026-12-21",
+ "seed": 1471228062
+}

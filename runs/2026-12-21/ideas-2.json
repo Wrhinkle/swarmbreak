@@ -1,0 +1,216 @@
+{
+  "reading": "The Freshwater Gastropods of North America project is a decentralized network surveying and documenting freshwater snails across regional drainages. It combines species accounts, identification keys, galleries, records, publications and conservation synthesis. It cares about distribution, habitat, ecology, evolutionary relationships, abundance and the uncertainty behind names and apparent rarity. Its vocabulary is precise and geographic: drainage, ecoregion, physiographic province, biotic turnover, subspecies, type locality and confirmed records. Its distinctive character is the combination of local field surveys with continent-scale comparison, and the candid view that taxonomy is a revisable hypothesis rather than a fixed list.",
+  "enemies": [
+    {
+      "idea": "Transition grazer",
+      "source": "/FWGMA/",
+      "why": "Moves the boundary between Piedmont and Coastal Plain beneath the crew, changing the terrain underfoot."
+    },
+    {
+      "idea": "Headwater collector",
+      "source": "/FWGVA/",
+      "why": "Siphons small streams in sequence, rolling downhill as its water-filled shell grows."
+    },
+    {
+      "idea": "Six-drainage splitter",
+      "source": "/FWGNC/",
+      "why": "Divides into river-bound fragments that must be stopped before they reunite downstream."
+    },
+    {
+      "idea": "Province shuffler",
+      "source": "/FWGSC/",
+      "why": "Rearranges three landscape zones into a maze with shifting routes."
+    },
+    {
+      "idea": "Port gatekeeper",
+      "source": "/FWGGA/",
+      "why": "Treats every passage as the single navigable port and demands an impossible specimen before entry."
+    },
+    {
+      "idea": "Nutrient auditor",
+      "source": "/FWGTN/",
+      "why": "Confuses fertile and nutrient-poor headwaters, stripping supplies from anything it judges too rich."
+    },
+    {
+      "idea": "Glacial sorter",
+      "source": "/FWGO/",
+      "why": "Pushes debris into ridges and traps targets in different regions of its artificial landscape."
+    },
+    {
+      "idea": "Boundary surveyor",
+      "source": "/FWGMO/",
+      "why": "Draws rigid latitude and longitude lines across streams, slicing up routes that follow water."
+    },
+    {
+      "idea": "Rain-shadow harvester",
+      "source": "/FWGGP/",
+      "why": "Steals moisture on one side of a moving ridge and unleashes it on the other."
+    },
+    {
+      "idea": "Hypothesis enforcer",
+      "source": "/species.html",
+      "why": "Forces changing taxonomic names onto targets; each new label gives it a different way to hunt them."
+    },
+    {
+      "idea": "False absence counter",
+      "source": "/species_taxonomic.html",
+      "why": "Marks anything it cannot see as absent, then sends machines to erase the evidence."
+    },
+    {
+      "idea": "Turnover mill",
+      "source": "/fwgnabiogeography.html",
+      "why": "Measures changes between neighboring communities and forcibly swaps creatures to maximize its score."
+    },
+    {
+      "idea": "Rarity assessor",
+      "source": "/fwgnasynthesis.html",
+      "why": "Mistakes poor visibility for rarity and imprisons hidden things in a mobile conservation vault."
+    },
+    {
+      "idea": "Specimen registrar",
+      "source": "/database.htm",
+      "why": "Tags moving targets with waterway and coordinates, then returns repeatedly to the recorded location."
+    },
+    {
+      "idea": "Almost-dichotomous interrogator",
+      "source": "/FWGGP/dkey.html",
+      "why": "Asks branching identification questions; each answer closes one escape and opens several more."
+    },
+    {
+      "idea": "Stone-bottom ambusher",
+      "source": "/species/hydrobiidae/a_spiralis.html",
+      "why": "Clings under submerged stones and flips them when a crew wades past."
+    },
+    {
+      "idea": "Cave-local sentinel",
+      "source": "/species/hydrobiidae/a_culveri.html",
+      "why": "Defends one cave stream by moving the entrance whenever intruders find it."
+    },
+    {
+      "idea": "Synonym colony",
+      "source": "/species/hydrobiidae/A_monas.html",
+      "why": "Several shell machines answer to different names but share one core; disabling a name alone changes nothing."
+    },
+    {
+      "idea": "Scattered-record scout",
+      "source": "/species/hydrobiidae/a_granum.html",
+      "why": "Appears at distant survey points and triangulates a crew from sightings rather than pursuit."
+    },
+    {
+      "idea": "Unconfirmed impostor",
+      "source": "/FWGMO/dkey.html",
+      "why": "Sneaks among confirmed specimens and changes identification clues whenever inspected."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Watershed surveyors",
+      "source": "/FWGVA/",
+      "why": "Independent scouts trace headwaters and reveal a safe route across the swarm’s false borders."
+    },
+    {
+      "idea": "Uncertainty keeper",
+      "source": "/species.html",
+      "why": "Preserves competing names and can scramble a hunter that insists on a single classification."
+    },
+    {
+      "idea": "Cave refuge tender",
+      "source": "/species/hydrobiidae/a_culveri.html",
+      "why": "Guides crews through a protected stream and knows which stones conceal an exit."
+    },
+    {
+      "idea": "Rarity investigator",
+      "source": "/fwgnasynthesis.html",
+      "why": "Distinguishes a truly scarce signal from one merely difficult to observe, exposing hidden machines."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Continental Turnover Engine",
+      "source": "/fwgnabiogeography.html",
+      "why": "A vast watershed-spanning machine treats every change in fauna as a number to optimize, swapping whole habitats until its measuring stations are disrupted."
+    },
+    {
+      "idea": "The Final Classification",
+      "source": "/species.html",
+      "why": "A many-shelled intelligence tries to make one permanent name and range for every living thing; conflicting observations make its armor split."
+    },
+    {
+      "idea": "The Survey Without End",
+      "source": "/database.htm",
+      "why": "A rolling archive of sampling sites repeatedly revisits the continent, collecting anything that moves until crews break its loop of coordinates."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A disappearing headwater",
+      "source": "/FWGVA/",
+      "why": "A scout asks the crew to follow a stream before a collector drains its final pool."
+    },
+    {
+      "idea": "The misplaced boundary",
+      "source": "/FWGMO/",
+      "why": "A survey machine has fenced off a stream with straight lines; crossing the water rather than the grid bypasses its patrol."
+    },
+    {
+      "idea": "A dry side and a flood side",
+      "source": "/FWGGP/",
+      "why": "A moving rain shadow threatens a camp; redirect its captured moisture to restore the crossing."
+    },
+    {
+      "idea": "The impossible identification",
+      "source": "/FWGGP/dkey.html",
+      "why": "A key-machine offers more than two answers, and each wrong choice changes the surrounding paths."
+    },
+    {
+      "idea": "The hidden understone",
+      "source": "/species/hydrobiidae/a_spiralis.html",
+      "why": "Something taps from beneath a streambed stone; lifting it reveals either a passage or an ambusher."
+    },
+    {
+      "idea": "Two names, one shell",
+      "source": "/species/hydrobiidae/A_monas.html",
+      "why": "Two rival patrols are secretly controlled by the same core, which a crew can expose by drawing them together."
+    },
+    {
+      "idea": "A disputed sighting",
+      "source": "/species/hydrobiidae/a_stygia.html",
+      "why": "A fresh record appears far from the few old observations; following it could reveal a survivor or a decoy."
+    },
+    {
+      "idea": "The missing region",
+      "source": "/species_taxonomic.html",
+      "why": "A presence-and-absence machine declares a refuge empty while its occupants signal from cover."
+    },
+    {
+      "idea": "The false rarity rescue",
+      "source": "/fwgnasynthesis.html",
+      "why": "A vault captures common but hard-to-see creatures; opening it requires proving that concealment is not scarcity."
+    },
+    {
+      "idea": "The three terrain crossing",
+      "source": "/FWGO/",
+      "why": "A route cycles through plateau, lowland and glaciated ground as a sorter passes."
+    },
+    {
+      "idea": "The downstream reunion",
+      "source": "/FWGNC/",
+      "why": "Fragments of a broken machine race down separate drainage channels toward a rendezvous."
+    },
+    {
+      "idea": "The wandering specimen record",
+      "source": "/database.htm",
+      "why": "A tagged object keeps drawing collectors to its old coordinates; moving the tag can lure them away."
+    },
+    {
+      "idea": "The cave stream watch",
+      "source": "/species/hydrobiidae/a_culveri.html",
+      "why": "A refuge tender asks the crew to clear a machine from the only known cave-stream habitat without blocking its water."
+    },
+    {
+      "idea": "The contested count",
+      "source": "/FWGMO/discussion.html",
+      "why": "A counting machine cannot reconcile old and new names and keeps recounting the same shells; a crew can exploit its confusion."
+    }
+  ]
+}

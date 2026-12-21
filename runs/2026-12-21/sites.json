@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "mdc.mo.gov",
+   "name": "Missouri Department of Conservation",
+   "url": "https://mdc.mo.gov/",
+   "file": "runs/2026-12-21/sites/mdc.mo.gov.json"
+  },
+  {
+   "host": "www.fwgna.org",
+   "name": "Freshwater Gastropods of North America",
+   "url": "https://www.fwgna.org/",
+   "file": "runs/2026-12-21/sites/www.fwgna.org.json"
+  },
+  {
+   "host": "carnegiemnh.org",
+   "name": "Carnegie Museum of Natural History",
+   "url": "https://carnegiemnh.org/",
+   "file": "runs/2026-12-21/sites/carnegiemnh.org.json"
+  }
+ ]
+}

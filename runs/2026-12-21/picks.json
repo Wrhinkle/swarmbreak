@@ -1,0 +1,13 @@
+{
+  "thread": "Follow a trail of molluscs from the leaf litter into streams and rivers, then out to an island museum's shell collection. The swarm can become a spiral-shelled land snail, a freshwater snail grazing underwater, or a many-colored island shell.",
+  "candidates": [
+    {"name":"Missouri Department of Conservation","url":"https://mdc.mo.gov/","why":"Its field guide introduces land snails and slugs with coiled shells, toothlike apertures, tentacles, and many habitats to explore."},
+    {"name":"Freshwater Gastropods of North America","url":"https://www.fwgna.org/","why":"Regional galleries and species accounts introduce river snails with a variety of shell shapes, ranges, and aquatic habits."},
+    {"name":"Bishop Museum","url":"https://www.bishopmuseum.org/","why":"Its malacology collection includes a remarkable diversity of Pacific island land snails as well as freshwater and marine shells."},
+    {"name":"Carnegie Museum of Natural History","url":"https://carnegiemnh.org/","why":"The museum's mollusk stories and collections offer land snails, their shell patterns, and the places they inhabit."},
+    {"name":"Queensland Museum","url":"https://www.museum.qld.gov.au/","why":"Its animal guides cover land and freshwater snails alongside gastropods with trapdoors, coiled shells, and other unusual forms."},
+    {"name":"Minnesota Department of Natural Resources","url":"https://www.dnr.state.mn.us/","why":"Freshwater mussels bring hinged shells, filtering gills, and life in lakes and rivers to a broad natural history site."},
+    {"name":"Freshwater Mollusk Conservation Society","url":"https://molluskconservation.org/","why":"Explore freshwater mussels and snails, their life cycles, and the tools people use to study and conserve them."},
+    {"name":"Muséum national d'Histoire naturelle","url":"https://www.mnhn.fr/en","why":"Its vast mollusc collection holds land, freshwater, and marine specimens, including shells from Pacific islands."}
+  ]
+}

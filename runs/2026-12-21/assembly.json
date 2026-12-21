@@ -1,0 +1,31 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [["leaf-track-mite"], ["leaf-permit-mite"], ["leaf-covey"], ["leaf-track-mite", "leaf-permit-mite"], ["leaf-covey", "leaf-permit-mite"]],
+        "mid": [["leaf-reel"], ["leaf-seeder"], ["leaf-vine", "leaf-permit-mite"], ["leaf-sump", "leaf-track-mite"], ["leaf-marshal", "leaf-covey"]],
+        "late": [["leaf-sump", "leaf-reel"], ["leaf-vine", "leaf-permit-mite", "leaf-marshal"], ["leaf-seeder", "leaf-covey"], ["leaf-marshal", "leaf-track-mite"], ["leaf-vine", "leaf-reel"]]
+      },
+      "elites": [{"id":"leaf-draw-drum","reward":"leaf-nursery-keeper"}, {"id":"leaf-chain-creeper","reward":"leaf-access-scout"}, {"id":"leaf-bass","reward":"leaf-nursery-keeper"}, {"id":"leaf-chain-creeper","reward":"leaf-access-scout"}],
+      "shop": ["breach", "sweep", "jam", "patch", "cover", "finish", "strike+"]
+    },
+    {
+      "packs": {
+        "early": [["stream-stone-ambusher"], ["stream-record-scout"], ["stream-impostor"], ["stream-record-scout", "stream-impostor"], ["stream-stone-ambusher", "stream-record-scout"]],
+        "mid": [["stream-headwater-collector"], ["stream-splitter"], ["stream-surveyor", "stream-impostor"], ["stream-rain-harvester", "stream-record-scout"], ["stream-registrar", "stream-stone-ambusher"]],
+        "late": [["stream-rain-harvester", "stream-headwater-collector"], ["stream-surveyor", "stream-record-scout", "stream-headwater-collector"], ["stream-registrar", "stream-impostor"], ["stream-splitter", "stream-stone-ambusher"], ["stream-surveyor", "stream-splitter"]]
+      },
+      "elites": [{"id":"stream-synonym-colony","reward":"stream-refuge-tender"}, {"id":"stream-rarity-vault","reward":"stream-watershed-surveyor"}, {"id":"stream-turnover-mill","reward":"stream-refuge-tender"}, {"id":"stream-rarity-vault","reward":"stream-watershed-surveyor"}],
+      "shop": ["breach", "sweep", "jam", "patch", "brace", "finish", "strike+"]
+    },
+    {
+      "packs": {
+        "early": [["museum-frog-hopper"], ["museum-blind-beetles"], ["museum-quest-pack"], ["museum-frog-hopper", "museum-quest-pack"], ["museum-blind-beetles", "museum-quest-pack"]],
+        "mid": [["museum-manager-drone", "museum-quest-pack"], ["museum-mussel-memory"], ["museum-bird-clock"], ["museum-portable-case", "museum-frog-hopper"], ["museum-moon-drill", "museum-quest-pack"]],
+        "late": [["museum-portable-case", "museum-moon-drill"], ["museum-manager-drone", "museum-quest-pack", "museum-frog-hopper"], ["museum-bird-clock", "museum-blind-beetles"], ["museum-mussel-memory", "museum-frog-hopper"], ["museum-manager-drone", "museum-moon-drill"]]
+      },
+      "elites": [{"id":"museum-diorama-builder","reward":"museum-trail-guide"}, {"id":"museum-publication-press","reward":"museum-care-worker"}, {"id":"museum-mineral-sorter","reward":"museum-care-worker"}, {"id":"museum-diorama-builder","reward":"museum-trail-guide"}],
+      "shop": ["breach", "sweep", "jam", "patch", "cover", "finish", "strike+"]
+    }
+  ]
+}

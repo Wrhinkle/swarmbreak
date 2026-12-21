@@ -1,0 +1,206 @@
+{
+  "reading": "Missouri's Department of Conservation manages fish, forests, wildlife and public lands while helping people hunt, fish, explore, restore habitat and participate in decisions. It cares about healthy habitats, access, education and practical stewardship as much as seasons and limits. Its vocabulary joins field signs, seedlings, streams and habitat hints with permits, Telecheck, draw results, cost-share and management plans. Its distinctive texture is local and hands-on: county contacts, accessible trails, loaner fishing rods, a state nursery, youth magazines and detailed rules for particular waters and seasons all share the same landscape.",
+  "enemies": [
+    {
+      "idea": "Telecheck Stalker records anything it catches as a harvest, then sends duplicate machines to collect the same target.",
+      "source": "/hunting-trapping",
+      "why": "A chase becomes a race to interrupt the report before reinforcements arrive."
+    },
+    {
+      "idea": "Loaner Reel lurks in a pool and lends out a rod that reels its borrower toward the water.",
+      "source": "/fishing",
+      "why": "The tempting equipment makes a trap the crew can turn against its owner."
+    },
+    {
+      "idea": "Permit Mite punches temporary holes in people’s permissions; the swarm treats every missing hole as grounds for capture.",
+      "source": "/permits",
+      "why": "Protecting a tiny slip of evidence changes a running fight."
+    },
+    {
+      "idea": "Windbreak Seeder plants metal saplings in rows that bend the wind into slicing crosscurrents.",
+      "source": "/trees-plants/tree-seedlings/order-seedlings",
+      "why": "The crew can uproot or rearrange the windbreak to redirect its attack."
+    },
+    {
+      "idea": "Invasive Vine Engine grafts every plant it touches into one racing monoculture and smothers escape routes.",
+      "source": "/trees-plants",
+      "why": "Its growth makes the battlefield change visibly each turn."
+    },
+    {
+      "idea": "Nuisance Assessor tags anything that moves near property as a problem and dispatches grasping removal arms.",
+      "source": "/wildlife",
+      "why": "Clever movement and decoys can make it classify its own allies as nuisances."
+    },
+    {
+      "idea": "Green Infrastructure Sump drinks stormwater and spits it out as pressurized soil, burying paths and machines alike.",
+      "source": "/community",
+      "why": "Water and terrain become tools for either side."
+    },
+    {
+      "idea": "Trail Etiquette Marshal demands right of way from everyone at once, then charges whoever moves.",
+      "source": "/discover-nature/activities/hiking",
+      "why": "The crew must exploit conflicting rules to cross its patrol."
+    },
+    {
+      "idea": "Track Forger stamps false hoofprints and chew marks, leading followers into a mechanical den.",
+      "source": "/discover-nature/field-guide",
+      "why": "Reading the traces carefully reveals a satisfying countertrail."
+    },
+    {
+      "idea": "Draw Drum rattles bear permit lots inside its shell; every losing ticket unfolds into a pursuing claw.",
+      "source": "/hunting-trapping/species/bear/bear-application-draw-process",
+      "why": "Stopping the spinning drum changes the odds and the number of attackers."
+    },
+    {
+      "idea": "Contiguous Parcel Creeper stretches survey chains across gaps to claim the crew as part of its property.",
+      "source": "/permits/landowner-permits",
+      "why": "Breaking its chain at the right gap shrinks its territory."
+    },
+    {
+      "idea": "Paddlefish Counter sweeps the river with a broad metal snout, counting boats against its possession limit.",
+      "source": "/fishing/seasons/paddlefish-mississippi-river",
+      "why": "A numeric limit gives the crew a way to overload its attention with decoys."
+    },
+    {
+      "idea": "Quail Covey Cluster looks like scattered mottled stones until its little machines burst upward together.",
+      "source": "/hunting-trapping/species/quail",
+      "why": "A sudden coordinated flush makes a quiet crossing into a scramble."
+    },
+    {
+      "idea": "Season-Switch Bass moves between Ozark and non-Ozark channels, changing its armor whenever it crosses a boundary.",
+      "source": "/fishing/seasons/black-bass-ozark-streams",
+      "why": "The stream map becomes a tactical puzzle."
+    },
+    {
+      "idea": "Levee Builder closes dove fields behind advancing berms, trapping anything it calls a disturbance.",
+      "source": "/hunting-trapping/species/dove/dove-managed-hunts",
+      "why": "Its construction both blocks the crew and supplies climbable cover."
+    },
+    {
+      "idea": "Comment Shredder absorbs proposed habitat changes and spits out rigid metal amendments that rewrite the terrain.",
+      "source": "/about-regulations/wildlife-code-missouri/proposed-regulation-changes",
+      "why": "Each amendment gives a visible rule the crew can exploit or overturn."
+    },
+    {
+      "idea": "Crappie School Counter releases thirty little counting drones, each making the others harder to distinguish.",
+      "source": "/fishing/seasons/crappie-black-white",
+      "why": "The crew must find the coordinator among a busy shoal."
+    },
+    {
+      "idea": "Alligator Gar Warden cages every long shape it sees in a misguided effort to protect gar.",
+      "source": "/fishing/seasons/nongame-fish-gigatlatl-streams-impounded-waters",
+      "why": "A long pole can lure the cage away from an actual animal."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A volunteer fishing instructor maintains a stash of loaner rods and teaches the crew to retrieve objects across water.",
+      "source": "/contact-engage/volunteering",
+      "why": "A humble tool creates routes through dangerous pools."
+    },
+    {
+      "idea": "A nursery keeper shelters native seedlings that can reclaim ground from metal vine engines.",
+      "source": "/trees-plants/tree-seedlings/order-seedlings",
+      "why": "Restoration gives the crew a lasting foothold."
+    },
+    {
+      "idea": "A field guide naturalist reads authentic tracks and reveals which trails the swarm has forged.",
+      "source": "/discover-nature/field-guide",
+      "why": "Observation and patience become useful strengths."
+    },
+    {
+      "idea": "An access scout keeps a passable route open for crews with different mobility needs.",
+      "source": "/accessibility",
+      "why": "The whole crew gains a dependable way through changing terrain."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Area Planner spans a conservation area with survey chains, turning habitat plans into a rigid grid that excludes every living thing.",
+      "source": "/about-us/conservation-area-management-plans",
+      "why": "Breaking its plan into competing habitat needs opens its armored core."
+    },
+    {
+      "idea": "The Wildlife Code Colossus changes its own seasons, limits and methods while trying to regulate an entire landscape into stillness.",
+      "source": "/about-us/about-regulations",
+      "why": "Its phases invite the crew to turn contradictory rules against it."
+    },
+    {
+      "idea": "The Cost-Share Engine consumes community trees and streams as matching contributions, rebuilding itself with each seized habitat.",
+      "source": "/community-conservation/community-conservation-funding-opportunities",
+      "why": "Protecting several living sites deprives it of repair material."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A loaner rod has snagged a useful supply crate in a pond; something on the other end is reeling back.",
+      "source": "/fishing",
+      "why": "A small retrieval can become a tug of war."
+    },
+    {
+      "idea": "A seedling bundle is drying out while a windbreak machine plants metal substitutes nearby.",
+      "source": "/trees-plants/tree-seedlings/order-seedlings",
+      "why": "The crew can save future cover and choose where to plant it."
+    },
+    {
+      "idea": "A conservation area trail divides around a fallen trunk; a cyclist and a rider are waiting for a safe way past.",
+      "source": "/discover-nature/activities/hiking",
+      "why": "A brief right-of-way problem rewards cooperation."
+    },
+    {
+      "idea": "Fresh tracks end abruptly at a bare patch where a track forger ran out of mud.",
+      "source": "/discover-nature/field-guide",
+      "why": "A tiny inconsistency points toward a hidden machine."
+    },
+    {
+      "idea": "A spring conduit hums beneath the ground, carrying a lost machine’s tapping from deep underground.",
+      "source": "/discover-nature/places",
+      "why": "The crew can follow sound through a natural maze."
+    },
+    {
+      "idea": "A draw drum has scattered blank lots across a clearing; machines are frantically trying to sort them.",
+      "source": "/hunting-trapping/species/elk/elk-application-process",
+      "why": "The confusion provides cover or a chance to set a decoy."
+    },
+    {
+      "idea": "An unfinished levee has cut off a path into a dove field, but its freshly piled soil offers a way over.",
+      "source": "/hunting-trapping/species/dove/dove-managed-hunts",
+      "why": "A changing route presents an immediate choice."
+    },
+    {
+      "idea": "A volunteer’s outdoor lesson is surrounded by mechanical tracks; the students have spotted the real exit first.",
+      "source": "/contact-engage/volunteering",
+      "why": "Helping a group escape lets their observations matter."
+    },
+    {
+      "idea": "A private access route is open today, but the swarm has stretched a chain across its entrance.",
+      "source": "/discover-nature/places/mrap-missouri-outdoor-recreational-access-program",
+      "why": "The crew can clear a shortcut for later travelers."
+    },
+    {
+      "idea": "A shifting stream boundary leaves a bass machine flickering between two sets of armor.",
+      "source": "/fishing/seasons/black-bass-ozark-streams",
+      "why": "Timing a crossing can avoid a fight."
+    },
+    {
+      "idea": "A habitat plan has been pinned beneath a fallen branch while machines extend their grid toward a wetland.",
+      "source": "/about-us/conservation-area-management-plans",
+      "why": "Recovering it reveals a weak point in the grid."
+    },
+    {
+      "idea": "A gallery at a nature center has become a shelter; volunteers need help carrying artwork and supplies to safety.",
+      "source": "/events",
+      "why": "A quiet rescue gives the setting a human scale."
+    },
+    {
+      "idea": "An accessible path is blocked by a swarm-made berm just as another crew approaches.",
+      "source": "/accessibility",
+      "why": "Clearing it opens a route usable by everyone."
+    },
+    {
+      "idea": "A season counter refuses to let a boat leave until it counts a school of harmless shadows.",
+      "source": "/fishing/seasons/muskellunge",
+      "why": "A light or decoy can draw the counter away."
+    }
+  ]
+}

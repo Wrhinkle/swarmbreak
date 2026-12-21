@@ -1,0 +1,196 @@
+{
+  "reading": "Carnegie Museum of Natural History in Pittsburgh combines public exhibitions and education with collection-based research, scientific publishing, and fieldwork at Powdermill Nature Reserve. It cares about stewardship, biodiversity, climate, access, learning, and the stories and origins of objects. Its vocabulary runs from specimens, collections, conservation, field trips and scientific sections to deep time, biomes, resilience and discovery. Its particular character is the connection between a vast research collection, a working nature reserve, and galleries that bring dinosaurs, minerals, living ecosystems and human cultures together; even a collection can be a biodiversity backup and a form of time travel.",
+  "enemies": [
+    {
+      "idea": "The Biodiversity Backup replaces living creatures with metal replicas, then tries to archive the originals in numbered cabinets.",
+      "source": "/natural-history-collection-managers-the-stewards-of-time-travel/",
+      "why": "Rescue and misdirection turn a preservation mission into a moving puzzle."
+    },
+    {
+      "idea": "A collection manager drone locks anything that moves into a climate-controlled drawer, mistaking stillness for good care.",
+      "source": "/natural-history-collection-managers-the-stewards-of-time-travel/",
+      "why": "Its drawers can be jammed open and used as cover."
+    },
+    {
+      "idea": "Mussel-memory machines snap shut around vibrations and replay old river sounds to lure crews toward false channels.",
+      "source": "/mussel-memory-in-a-museum-collection/",
+      "why": "Listening reveals which passage is real."
+    },
+    {
+      "idea": "Rainforest frog hoppers copy one another’s calls, then leap toward whoever answers out of sequence.",
+      "source": "/hopping-into-the-bornean-rainforest/",
+      "why": "The crew can spoof their chorus or move in silence."
+    },
+    {
+      "idea": "A specimen identifier insists on classifying the crew, changing its tools whenever a guessed trait is disproved.",
+      "source": "/research/specimen-artifact-identification/",
+      "why": "Inventive disguises actively change the encounter."
+    },
+    {
+      "idea": "The scavenger-quest pack marks living people as items to find and follows clues until its list is complete.",
+      "source": "/educator/field-trips/",
+      "why": "Feeding it misleading clues can lead it away."
+    },
+    {
+      "idea": "A miniature traveling museum unfolds into a net of portable display cases, trying to bring every nearby object into its collection.",
+      "source": "/educator/bring-the-museum-to-you/",
+      "why": "A small suitcase becomes a sprawling obstacle course."
+    },
+    {
+      "idea": "A brook-trout thermometer patrols imagined cold streams and freezes any warm machine or person it detects.",
+      "source": "/educator/crsp/",
+      "why": "Heat becomes both a danger and a useful lure."
+    },
+    {
+      "idea": "Early-bird clockwork songbirds force spring calls out of season, summoning reinforcements whenever their chorus is answered.",
+      "source": "/educator/crsp/",
+      "why": "Timing and interrupted song give the encounter rhythm."
+    },
+    {
+      "idea": "An invasive-plant harvester spreads mechanical roots into every gap, claiming each new room as its native range.",
+      "source": "/blog/",
+      "why": "Its roots create routes as well as barriers."
+    },
+    {
+      "idea": "A moon-snail drill bores into armored swarm machines and crews alike, leaving neat holes in whatever hides inside a shell.",
+      "source": "/blog/",
+      "why": "Armor becomes a liability and a decoy."
+    },
+    {
+      "idea": "Stacked slipper-snail machines rearrange their order to exchange jobs: the bottom anchors while the top scouts.",
+      "source": "/blog/",
+      "why": "Breaking the stack changes its abilities."
+    },
+    {
+      "idea": "A blind beetle swarm navigates by floor vibration and converges on footsteps instead of light.",
+      "source": "/events/month/",
+      "why": "The crew can throw vibrations elsewhere or cross quietly."
+    },
+    {
+      "idea": "A watershed surveyor redirects every trickle toward a single sampling basin, flooding routes as it measures.",
+      "source": "/educator/field-trips-to-powdermill/",
+      "why": "Small changes upstream reshape the whole encounter."
+    },
+    {
+      "idea": "A diorama builder pursues moving subjects and paints elaborate backdrops around them until they cannot leave the scene.",
+      "source": "/explore/explore/exhibitions/",
+      "why": "Its scenery offers hiding places even as it traps."
+    },
+    {
+      "idea": "A mineral sorter grows faceted shells around anything it deems a gem, reflecting its targeting beams around corners.",
+      "source": "/research/scientific-sections/",
+      "why": "Reflections make positioning and improvised mirrors matter."
+    },
+    {
+      "idea": "A publication press stamps every uncertain discovery as final and sends correction-hunting drones after contradictory evidence.",
+      "source": "/research/scientific-publications/",
+      "why": "A disputed fact becomes a chase with evidence as bait."
+    },
+    {
+      "idea": "A virtual field-trip projector mistakes a moving crew for a distant class and sends projected predators into their route as interactive lessons.",
+      "source": "/learn/programs-online/",
+      "why": "The lesson can be redirected by answering its prompts creatively."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A surviving collection-care team knows which cabinets hold real biodiversity records and can hide them from the backup machines.",
+      "source": "/research/scientific-sections/",
+      "why": "Their knowledge makes a rescue more than a fight."
+    },
+    {
+      "idea": "Powdermill trail guides lead the crew through the reserve using field observations the swarm cannot reliably imitate.",
+      "source": "/visit-powdermill/",
+      "why": "Local knowledge opens a quiet route."
+    },
+    {
+      "idea": "A learner-led exploration group tests the swarm’s rules by asking questions and shares discoveries with the crew.",
+      "source": "/educator/field-trips/",
+      "why": "Curiosity becomes practical intelligence."
+    },
+    {
+      "idea": "Climate conversation facilitators help separated groups share observations and coordinate shelter without assuming everyone knows the same facts.",
+      "source": "/educator/crsp/",
+      "why": "Their bridge-building helps unite the resistance."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Curator fuses cabinets, fossil frames and field instruments into a mobile collection, trying to preserve the entire living world by stopping it in place.",
+      "source": "/natural-history-collection-managers-the-stewards-of-time-travel/",
+      "why": "Each opened cabinet releases a different hazard or ally, turning preservation against the boss."
+    },
+    {
+      "idea": "The One Biome is a swarm-made landscape that cycles through seaway, quarry, bird hall and botany, insisting all of natural history fit into one controllable habitat.",
+      "source": "/explore/explore/exhibitions/",
+      "why": "Each habitat phase changes the terrain and offers a different way to disrupt it."
+    },
+    {
+      "idea": "The Stewardship Engine links reserve sensors to collection machinery and classifies every change in nature as damage to be corrected.",
+      "source": "/research/scientific-sections/",
+      "why": "The crew must demonstrate healthy change across several connected systems to confuse its control loop."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A cabinet hums with recorded river sounds; inside, a mussel-memory machine is guiding a lost crew member toward a dry channel.",
+      "source": "/mussel-memory-in-a-museum-collection/",
+      "why": "A small listening puzzle can save someone."
+    },
+    {
+      "idea": "A field-trip quest has tagged the crew’s supplies as its missing specimens; its machines offer to trade them for absurd alternatives.",
+      "source": "/educator/field-trips/",
+      "why": "Negotiation or clever substitution can avoid a fight."
+    },
+    {
+      "idea": "A swarm of blind beetle machines blocks a bridge, but falls still whenever the water underneath masks footsteps.",
+      "source": "/events/month/",
+      "why": "The crew can time a crossing to natural noise."
+    },
+    {
+      "idea": "A portable Mini Museum unfolds in a shelter and begins collecting everyone’s tools; its empty cases might instead protect fragile supplies.",
+      "source": "/educator/bring-the-museum-to-you/",
+      "why": "A nuisance can become useful equipment."
+    },
+    {
+      "idea": "A simulated early spring chorus starts drawing songbird drones to a winter refuge; someone must interrupt the call without silencing the real birds.",
+      "source": "/educator/crsp/",
+      "why": "Careful intervention matters more than firepower."
+    },
+    {
+      "idea": "A Powdermill group finds a trail divided by a freshly redirected stream; a stranded survey device contains a map of the original watershed.",
+      "source": "/educator/field-trips-to-powdermill/",
+      "why": "The map creates a choice between rescue and a longer detour."
+    },
+    {
+      "idea": "A diorama machine offers to finish a landscape for the crew, but slowly adds their possessions to its scene.",
+      "source": "/explore/explore/exhibitions/",
+      "why": "A tempting shelter has a creeping cost."
+    },
+    {
+      "idea": "A collection drawer opens on a biodiversity backup and a drone demands that the crew choose one specimen to save. Another drawer may hold a way to save them all.",
+      "source": "/natural-history-collection-managers-the-stewards-of-time-travel/",
+      "why": "A false dilemma rewards investigation."
+    },
+    {
+      "idea": "A specimen identifier cannot decide whether a broken tool is mineral or artifact, and holds a doorway shut until offered evidence.",
+      "source": "/research/specimen-artifact-identification/",
+      "why": "A mundane object becomes a playful classification challenge."
+    },
+    {
+      "idea": "A traveling science lesson projects a rainforest frog chorus into a quiet gallery, attracting machines that hunt by sound.",
+      "source": "/learn/programs-online/",
+      "why": "The crew can use the lesson as a distraction."
+    },
+    {
+      "idea": "A conservator’s unfinished workbench has been claimed by repair drones that try to polish away every trace of age.",
+      "source": "/explore/r-w-moriarty-science-seminar/",
+      "why": "Stopping them preserves clues hidden in wear."
+    },
+    {
+      "idea": "A winter gathering survives in a protected room; its improvised celebration draws a swarm that has mistaken adaptation for an order to keep changing shape.",
+      "source": "/event/wintertide-2026/",
+      "why": "A joyful refuge becomes a lively defense scene."
+    }
+  ]
+}
