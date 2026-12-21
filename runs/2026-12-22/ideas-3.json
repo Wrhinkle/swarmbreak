@@ -1,0 +1,201 @@
+{
+  "reading": "English National Ballet is a touring ballet company with its own orchestra and an East London home, presenting familiar stories and new interpretations on stage, on screen and on demand. It also teaches across experience levels, works with schools and young people, and runs dance for health programmes with participants and their communities. It cares about widening access, creativity, connection, craft and the physical and emotional pleasure of moving; it also has the practical work of touring, maintaining spaces and supporting a company. Its vocabulary runs from barre, arabesque, soloist and score to workshops, pathways, relaxed performances and moving together. Its distinctive texture is the collision of theatrical illusion and exacting collective work: a live orchestra, swans in the round, costume and rehearsal, alongside beginners at home and community dance beyond the theatre.",
+  "enemies": [
+    {
+      "idea": "The Position Examiner plants five interlocking metal footprints and locks the floor until a traveller finds an unmarked sixth way through.",
+      "source": "/whats-on-classes/",
+      "why": "Turns the introductory positions into a spatial puzzle with room for improvisation."
+    },
+    {
+      "idea": "A barre-work centipede joins its segments into a rail, then hinges into a circle around anyone relying on it for balance.",
+      "source": "/class/balletfit/",
+      "why": "The helpful support becomes a moving trap with visible joints to break."
+    },
+    {
+      "idea": "The Improver Engine records a movement and repeats it faster each cycle, demanding that everyone keep up until its flywheel overheats.",
+      "source": "/class/intermediate-ballet/",
+      "why": "Escalating tempo gives the crew a choice between matching, interrupting and redirecting it."
+    },
+    {
+      "idea": "A home-class echo projects a delayed mechanical double of each move; the doubles keep dancing after their originals stop.",
+      "source": "/balletactive/",
+      "why": "Delayed imitation lets players set traps for their own pursuers."
+    },
+    {
+      "idea": "The Sketchcatcher pins moving figures to the air as charcoal outlines, then folds those outlines into paper-thin hunters.",
+      "source": "/class/dynamic-drawing/",
+      "why": "Movement creates the enemy, so stillness and clever decoys become useful."
+    },
+    {
+      "idea": "A flock of Ice Queen snowflakes links into an advancing crystalline curtain, leaving tiny gaps that close on the musical beat.",
+      "source": "/blog/nutcracker-ice-queen-extract/",
+      "why": "A shifting formation makes an evocative timing challenge."
+    },
+    {
+      "idea": "A Sugar Plum automaton dusts the floor with glittering sugar that hardens beneath anyone who stays for a second helping.",
+      "source": "/blog/nutcracker-sugar-plum-fairy-extract/",
+      "why": "Tempting safe-looking ground becomes a sticky hazard."
+    },
+    {
+      "idea": "The Bluebird machine steals the highest perches in a room, assembling them into a soaring cage and leaving the floor open.",
+      "source": "/blog/the-sleeping-beauty-top-trumps/",
+      "why": "The battlefield changes vertically as the encounter unfolds."
+    },
+    {
+      "idea": "A swan-conversion machine fits white metal wings onto abandoned props and turns them into an obedient migrating flock.",
+      "source": "/ballet-on-demand/my-first-ballet-swan-lake/",
+      "why": "Players can reclaim props before the flock carries them away."
+    },
+    {
+      "idea": "A counterfeit conductor makes the instrument sections attack in turn: strings bind, brass blasts, percussion shakes loose objects.",
+      "source": "/about-us/orchestra/",
+      "why": "Recognisable musical cues telegraph changing attack patterns."
+    },
+    {
+      "idea": "The Touring Packer compresses scenery into travelling crates, trapping doorways inside them and carrying the exits away.",
+      "source": "/sustainability/",
+      "why": "A chase for a stolen exit makes touring logistics into a tangible threat."
+    },
+    {
+      "idea": "The Complaint Collector bottles every squeak and grumble, then releases a chorus that drowns out the crew’s signals.",
+      "source": "/complaints-policy/",
+      "why": "Noise management becomes a playful cooperative problem."
+    },
+    {
+      "idea": "The Casting Loom assigns every intruder a role and sends costume-arms to dress them for it; swapping costumes confuses its pursuit.",
+      "source": "/contact-us/",
+      "why": "Disguise and role-swapping give a social solution to a physical threat."
+    },
+    {
+      "idea": "A mechanical gift wrapper offers a complete ballet experience and folds the recipient into a parcel of sets, tickets and ribbons.",
+      "source": "/blog/ballet-gift-ideas-english-national-ballet/",
+      "why": "A seemingly generous offer telegraphs a ridiculous, escapable capture."
+    },
+    {
+      "idea": "The Countdown Keeper releases a different tiny clockwork dancer each day, but winds the next one whenever someone guesses its surprise.",
+      "source": "/advent/",
+      "why": "Curiosity accelerates the encounter and makes surprises mechanically meaningful."
+    },
+    {
+      "idea": "The Partner Ticket Taker sends travellers between two revolving box offices, each insisting the other holds the key to the stage.",
+      "source": "/terms-conditions/",
+      "why": "A real division of ticket sales becomes a navigable bureaucratic loop."
+    },
+    {
+      "idea": "The Returning Tutor erases a step from a dancer’s shadow whenever they hesitate, leaving the shadow to perform the missing move on its own.",
+      "source": "/class/beginners-ballet/",
+      "why": "The crew can learn the missing sequence from their own rogue shadows."
+    },
+    {
+      "idea": "The In-the-Round Ringmaster rotates the scenery around a stationary stage, making every escape route change its bearing.",
+      "source": "/whats-on/",
+      "why": "The audience-surrounded staging becomes a moving navigation puzzle."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Volunteer dance guides keep a room open for any pace and use a shared rhythm to help crews regroup when separated.",
+      "source": "/move-with-us/dance-for-health/",
+      "why": "Their adaptable rhythm counters the swarm’s enforced uniformity."
+    },
+    {
+      "idea": "A young company of improvised paper dancers scouts through narrow gaps and invents a fresh move whenever a route is blocked.",
+      "source": "/move-with-us/children-young-people/",
+      "why": "Their creativity gives the crew unexpected paths rather than raw firepower."
+    },
+    {
+      "idea": "A lone uncorrupted orchestra section plays a changing cue that reveals which machines are following the same conductor.",
+      "source": "/about-us/orchestra/",
+      "why": "Listening becomes a way to understand and disrupt enemy coordination."
+    },
+    {
+      "idea": "A workshop sketcher draws a quick map of movement through a room, capturing safe openings that disappear too fast to describe.",
+      "source": "/class/dynamic-drawing/",
+      "why": "A page-specific craft supplies practical reconnaissance."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Repertory is a stage-sized swarm that changes acts: swan flock, winter court and masked ballroom share one exposed conductor at its centre.",
+      "source": "/whats-on/",
+      "why": "Its successive forms make the company’s varied repertoire one escalating encounter."
+    },
+    {
+      "idea": "The Perfect Company conducts dancers, orchestra, touring crates and studio mirrors as a single flawless machine; its rhythm breaks when the crew introduces different movements at once.",
+      "source": "/about-us/",
+      "why": "The organisation’s collective ambition becomes a fight about restoring individual expression."
+    },
+    {
+      "idea": "The Everywhere Theatre unfolds from a touring warehouse into a circular stage and sends copies of its performance into every room; each live improvisation weakens a copy.",
+      "source": "/sustainability/",
+      "why": "Touring and performance combine into a mobile, multi-room finale."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A conductor’s baton taps from inside a locked instrument case while the empty chairs answer in the wrong order.",
+      "source": "/about-us/orchestra/",
+      "why": "Reordering the chairs could release a useful musical ally."
+    },
+    {
+      "idea": "A rehearsal floor remembers first through fifth position, but one footprint points toward a hidden passage.",
+      "source": "/whats-on-classes/",
+      "why": "A small observation rewards exploration."
+    },
+    {
+      "idea": "A sketch of a dancer keeps moving after the dancer has left; it gestures urgently toward a curtain.",
+      "source": "/class/dynamic-drawing/",
+      "why": "The crew can follow, redraw or ignore an ambiguous guide."
+    },
+    {
+      "idea": "An unattended barre rolls slowly across the studio, collecting loose ribbons; something valuable is caught in the tangle.",
+      "source": "/class/balletfit/",
+      "why": "A low-stakes moving obstacle offers a clear reward."
+    },
+    {
+      "idea": "A crate marked for the next tour ticks in waltz time; opening it reveals a miniature set that unfolds across the corridor.",
+      "source": "/sustainability/",
+      "why": "An ordinary touring object produces an unexpected change of terrain."
+    },
+    {
+      "idea": "A paper swan begs the crew to hide it from a machine fitting wings onto everything nearby.",
+      "source": "/ballet-on-demand/my-first-ballet-swan-lake/",
+      "why": "A compact rescue lets players see the transformation threat before fighting it."
+    },
+    {
+      "idea": "A circle of volunteers invites exhausted travellers to set their own rhythm; keeping it together briefly quiets nearby machines.",
+      "source": "/move-with-us/dance-for-health/",
+      "why": "Cooperation and choice create a quiet respite."
+    },
+    {
+      "idea": "A present opens to reveal a tiny onstage workshop, complete with clockwork scenery that needs an audience to start.",
+      "source": "/blog/ballet-gift-ideas-english-national-ballet/",
+      "why": "A gift becomes a miniature performance the crew can join or bypass."
+    },
+    {
+      "idea": "An Ice Queen’s snowflakes drift in reverse toward a warm lamp, revealing a trail through the winter set.",
+      "source": "/blog/nutcracker-ice-queen-extract/",
+      "why": "Following the visual anomaly leads to a safe route."
+    },
+    {
+      "idea": "A Beginner and an Improver sign point in opposite directions, but both routes reconnect at a mirror that only opens when approached twice.",
+      "source": "/class/beginners-ballet/",
+      "why": "Returning and trying again become the solution."
+    },
+    {
+      "idea": "An empty circle of chairs surrounds a stage whose scenery rotates whenever someone takes a seat.",
+      "source": "/whats-on/",
+      "why": "The crew can experiment with the in-the-round mechanism before using it."
+    },
+    {
+      "idea": "A mechanical Bluebird offers a high perch in exchange for a feather, then drops a clue from above.",
+      "source": "/blog/the-sleeping-beauty-top-trumps/",
+      "why": "A small bargain gives vertical exploration a reason."
+    },
+    {
+      "idea": "A home-class recording repeats an instruction after its dancer has vanished, and its delayed echo opens a door on the second beat.",
+      "source": "/balletactive/",
+      "why": "The recording’s delay becomes a timing clue."
+    }
+  ]
+}

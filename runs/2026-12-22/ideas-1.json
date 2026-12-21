@@ -1,0 +1,201 @@
+{
+  "reading": "Cambridge Folk is a practical, community-made guide to folk dancing, music and song around Cambridge, Cambridgeshire. It connects clubs, sessions and festivals while preserving dance instructions, recordings, programmes and local feast-dance memories. It values accessible teaching, live music, credit and permission, and the unglamorous work of running a welcoming event. Its vocabulary is callers, sets, couples, longways, contra, ceilidh, reels, polkas, bars, stewards and programmes. What distinguishes it is the combination of local village knowledge, transatlantic dance traditions, decades of meeting records and candid festival-organising lessons: a living repertoire alongside the people and logistics that keep it alive.",
+  "enemies": [
+    {
+      "idea": "Birds-a-building: metal birds pass right shoulders around a square, locking each corner into a growing nest of stolen equipment.",
+      "source": "/polkaround/birdsabuilding.html",
+      "why": "Break the square or take a bird’s place to redirect the construction."
+    },
+    {
+      "idea": "Cross-Hand Polka grips with its right claw, then reverses to its left, dragging targets back to their starting places.",
+      "source": "/polkaround/crosshandpolka.html",
+      "why": "Its predictable alternating grip invites a timed escape."
+    },
+    {
+      "idea": "Double Change Sides machines form two opposing ranks, advancing through each other and trapping anything in the middle for four bars.",
+      "source": "/polkaround/doublechangesides.html",
+      "why": "The lanes open and close to a count the crew can learn."
+    },
+    {
+      "idea": "A six-armed College Hornpipe wheel circles left for eight bars and right for eight, then casts its arms outward.",
+      "source": "/polkaround/collegehornpipe.html",
+      "why": "Reversal creates a brief opening before the sweeping cast."
+    },
+    {
+      "idea": "Six Hand Reel scouts loop around two pairs of anchored drones and return home, laying a live wire along their sixteen-bar route.",
+      "source": "/polkaround/sixhandreel.html",
+      "why": "The returning scouts make a moving perimeter with a visible rhythm."
+    },
+    {
+      "idea": "The Swing Engine plants weight on one foot and propels itself with the other, spinning captured machinery into its orbit.",
+      "source": "/training/swing.html",
+      "why": "Jamming its moving foot unbalances the whole orbit."
+    },
+    {
+      "idea": "Polka Gallopers seize objects in two-handed holds and carry them eight beats sideways before galloping back.",
+      "source": "/training/polka.html",
+      "why": "Riding their return trip can cross a dangerous room."
+    },
+    {
+      "idea": "The Rant Picker hops whenever it grabs something, launching the loot into an overhead conveyor.",
+      "source": "/training/rant.html",
+      "why": "Bait its hop to reach the conveyor or knock it off course."
+    },
+    {
+      "idea": "The Search Warden strips repeated words from spoken calls, then hunts anything matching every remaining word.",
+      "source": "/dance_index/search_rules.html",
+      "why": "A carefully chosen call can send it after swarm units instead."
+    },
+    {
+      "idea": "The Errata Enforcer replaces a perfectly workable dance with a different version mid-movement, punishing anyone who follows the old sequence.",
+      "source": "/cdcb/errata.html",
+      "why": "Two valid patterns compete, giving the crew a choice of routes."
+    },
+    {
+      "idea": "A ticket-counting treasurer divides everyone into advance and door arrivals, then refuses passage until its columns balance.",
+      "source": "/ivfdf/running_ivfdf7.html",
+      "why": "Moving decoy tokens between queues changes which door opens."
+    },
+    {
+      "idea": "Lost-property collectors knit discarded jerseys into grasping sleeves that search for matching owners.",
+      "source": "/ivfdf/running_ivfdf6.html",
+      "why": "A borrowed garment can lure the collector away from a trapped person."
+    },
+    {
+      "idea": "Setup stewards seize furniture for a dance; their cleanup halves immediately put it back, crushing anything between the two crews.",
+      "source": "/ivfdf/running_ivfdf3.html",
+      "why": "Their opposing duties make a shifting, navigable obstacle."
+    },
+    {
+      "idea": "A recording automaton changes the room’s step whenever its barn-dance record advances to another track.",
+      "source": "/articles/EFDSS_BR.html",
+      "why": "Interrupting or changing the record changes the arena’s movement."
+    },
+    {
+      "idea": "The Fortnightly Keeper wakes every other Friday and tries to herd all movement into a two-hour dance.",
+      "source": "/contra/programme.html",
+      "why": "Its regular schedule gives a crew a chance to prepare an ambush."
+    },
+    {
+      "idea": "A caller machine attempts to prevent every mistake by freezing dancers before they can improvise.",
+      "source": "/training/TGWorkshopNotes.html",
+      "why": "Unpredictable movements overload its corrections and free the floor."
+    },
+    {
+      "idea": "A cumulative tally machine adds each repeated dance to its mass, growing heavier and slower with every circuit.",
+      "source": "/Histon/cumulative_history.html",
+      "why": "Repeat the pattern to make it powerful but vulnerable to a weak floor."
+    },
+    {
+      "idea": "A three-hand circle of linked drones alternates clockwise and counter-clockwise, pulling loose objects into the centre.",
+      "source": "/polkaround/gypsiesinthewood.html",
+      "why": "Its reversal briefly releases whatever it has captured."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A patient dance teacher introduces one movement at a time, giving the crew a safe way to learn swarm patterns.",
+      "source": "/training/tips.html",
+      "why": "Learning a move becomes a practical tool rather than a lecture."
+    },
+    {
+      "idea": "A caretaker and volunteer crew restore furniture to its proper places, building barricades and reopening paths after each incursion.",
+      "source": "/ivfdf/running_ivfdf5.html",
+      "why": "Restoration visibly changes the space and rewards protecting helpers."
+    },
+    {
+      "idea": "Keepers of the feast dances remember village variants that the swarm’s rigid choreography cannot predict.",
+      "source": "/polkaround/introduction.html",
+      "why": "Local knowledge supplies unexpected counter-patterns."
+    },
+    {
+      "idea": "A live band can slow its tune for newcomers or shift the beat to throw synchronized machines out of step.",
+      "source": "/Histon/Histon.html",
+      "why": "Protecting musicians changes the tempo of an encounter."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Caller assembles contra lines, square sets and feast-dance wheels into one vast machine, calling a new formation whenever the band changes tune.",
+      "source": "/",
+      "why": "A whole community’s varied traditions become distinct phases that can be disrupted by breaking their connections."
+    },
+    {
+      "idea": "The Festival Committee is a many-limbed planning engine that assigns venues, money and stewards until every route becomes part of its compulsory programme.",
+      "source": "/ivfdf/running_ivfdf1.html",
+      "why": "The crew can free each function in a different order, changing the final confrontation."
+    },
+    {
+      "idea": "The Repertoire Engine feeds on the country-dance index, recombining English and American formations into an ever-changing set.",
+      "source": "/dance_index/dance_index.html",
+      "why": "Recognizing and interrupting familiar figures stops it completing its sequence."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A crew finds a ring of birds building a square nest around a needed supply crate; completing the next pass moves the crate to a new corner.",
+      "source": "/polkaround/birdsabuilding.html",
+      "why": "A small timing puzzle can avoid a fight."
+    },
+    {
+      "idea": "A lost jersey keeps following a traveller while its collector insists it belongs in the festival pile.",
+      "source": "/ivfdf/running_ivfdf6.html",
+      "why": "Returning it, wearing it or using it as bait creates different outcomes."
+    },
+    {
+      "idea": "Two steward teams are simultaneously setting up and clearing the same room, with a survivor stranded between the moving tables.",
+      "source": "/ivfdf/running_ivfdf3.html",
+      "why": "The crew can synchronize the teams long enough to make a corridor."
+    },
+    {
+      "idea": "An old record skips between barn-dance tracks and changes the floor’s rhythm each time the needle jumps.",
+      "source": "/articles/EFDSS_BR.html",
+      "why": "Players can time a crossing or fix the needle."
+    },
+    {
+      "idea": "A dance hall’s doors open only on alternating Friday beats, while a stranded group waits outside the closing formation.",
+      "source": "/contra/programme.html",
+      "why": "The crew must coordinate a rescue with the clock."
+    },
+    {
+      "idea": "A machine mistakes two different versions of a dance for an error and tries to erase one group’s steps.",
+      "source": "/cdcb/errata.html",
+      "why": "Showing both patterns can distract it while the dancers escape."
+    },
+    {
+      "idea": "A volunteer caller needs the band to change from step-hop to a three-step hop before a machine completes its hornpipe.",
+      "source": "/training/TGWorkshopNotes.html",
+      "why": "The crew must relay a musical cue through a noisy room."
+    },
+    {
+      "idea": "A festival entrance has separate advance and door queues, but the ticket counter has swapped their totals.",
+      "source": "/ivfdf/running_ivfdf7.html",
+      "why": "Rearranging tokens opens a passage without harming the people waiting."
+    },
+    {
+      "idea": "Two polka machines gallop sideways with a stretcher caught between them.",
+      "source": "/training/polka.html",
+      "why": "Matching their eight-count movement lets the crew retrieve it safely."
+    },
+    {
+      "idea": "A six-hand reel patrol passes the same doorway every sixteen bars, leaving a short window to move supplies.",
+      "source": "/polkaround/sixhandreel.html",
+      "why": "A visible repeated route makes stealth a shared timing challenge."
+    },
+    {
+      "idea": "A feast-dance keeper offers a remembered local variation in exchange for help recovering an instrument from a locked hall.",
+      "source": "/polkaround/introduction.html",
+      "why": "The reward is a useful alternative movement, rooted in local memory."
+    },
+    {
+      "idea": "A caretaker needs furniture restored before a hall can become a refuge, but a wheel of dancers keeps rearranging it.",
+      "source": "/ivfdf/running_ivfdf5.html",
+      "why": "Protecting the cleanup turns a chaotic room into a safe base."
+    },
+    {
+      "idea": "Newcomers are trapped in an increasingly elaborate contra set; a patient guide can teach them a simple exit if the crew holds back the machines.",
+      "source": "/contra/what_is_contra.html",
+      "why": "The encounter rewards making space for beginners."
+    }
+  ]
+}

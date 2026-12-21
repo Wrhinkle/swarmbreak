@@ -1,0 +1,1139 @@
+{
+ "title": "A Place in the Dance",
+ "swarm": {
+  "name": "The Measure",
+  "blurb": "A swarm of linked machines that collects movement and tries to keep it alive."
+ },
+ "arc": "The Measure gathers dancers and equipment in Cambridge, apparently to impose a single communal pattern. At the notation archive, Wren discovers it is trying to preserve movement against loss, but freezes people to record them. It carries the resulting scores to a theatre to make a permanent performance. Ox holds the stage while Kestrel breaks the conductor\u2019s connections and Wren helps the performers find their own timing. The swarm wanted a dance that would never end; the crew lets it end so people can dance again.",
+ "acts": [
+  {
+   "theme": "Gathering patterns",
+   "story": {
+    "intro": "The crew reaches a hall where machines are carrying people and chairs into a dance set. Wren checks the stragglers. Ox holds the door. Kestrel follows the cables between the machines.",
+    "chapters": [
+     {
+      "title": "Circles",
+      "text": "The machines repeat a figure until every gap is filled. Kestrel pulls one cable free. The circle closes around the empty space."
+     },
+     {
+      "title": "The count",
+      "text": "A caller sends new steps through the floor. Ox spots equipment being carried away with the dancers. Wren finds a scrap covered in marks among the dropped supplies."
+     },
+     {
+      "title": "A collection",
+      "text": "The swarm leaves some dancers behind but takes their recorded steps. The crew follows the cables toward the caller, hoping to stop the next collection."
+     }
+    ],
+    "bossIntro": "The Grand Caller joins wheels and lines around a recording drum. It calls another figure and sends its birds to fill the gaps. Ox raises his shield.",
+    "outro": "The caller falls quiet. Wren retrieves a strip of recorded movement. The departing machines carry matching strips toward an archive."
+   },
+   "creatures": [
+    {
+     "id": "a1-creature-1",
+     "name": "Nest Bird",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/polkaround/birdsabuilding.html",
+     "blurb": "Calls another bird to finish its square.",
+     "look": "Small brass bird with square wings and a twiglike metal beak."
+    },
+    {
+     "id": "a1-creature-2",
+     "name": "Polka Galloper",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/training/polka.html",
+     "blurb": "Charges sideways with whatever it catches.",
+     "look": "Four short iron legs under a round blue barrel, with two hooked arms."
+    },
+    {
+     "id": "a1-creature-3",
+     "name": "Rant Picker",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/training/rant.html",
+     "blurb": "Hops in to steal supplies.",
+     "look": "Copper hopper with one spring foot and a deep basket mouth."
+    },
+    {
+     "id": "a1-creature-4",
+     "name": "Cross Hand",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "strike",
+      "breach"
+     ],
+     "source": "/polkaround/crosshandpolka.html",
+     "blurb": "Alternates hooked hands to drag the crew apart.",
+     "look": "Tall wooden figure with mismatched iron claws and striped sleeves."
+    },
+    {
+     "id": "a1-creature-5",
+     "name": "Reel Scout",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/polkaround/sixhandreel.html",
+     "blurb": "Loops back to interrupt the crew\u2019s timing.",
+     "look": "Narrow tin runner trailing a coil of yellow wire."
+    },
+    {
+     "id": "a1-creature-6",
+     "name": "Swing Engine",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/training/swing.html",
+     "blurb": "Shields itself while its planted foot drives a spin.",
+     "look": "Round green machine on one broad foot with a long rotating arm."
+    },
+    {
+     "id": "a1-creature-7",
+     "name": "Lost Collector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/ivfdf/running_ivfdf6.html",
+     "blurb": "Stitches damaged machines back together.",
+     "look": "Wicker torso with long knitted sleeves and a spool tucked inside."
+    },
+    {
+     "id": "a1-creature-8",
+     "name": "Change Sides",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/polkaround/doublechangesides.html",
+     "blurb": "Splits its rank when damaged.",
+     "look": "Two interlocked grey figures with flat paddle arms."
+    },
+    {
+     "id": "a1-creature-9",
+     "name": "Hornpipe Wheel",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "bruiser",
+     "routines": [
+      "sweep+",
+      "brace"
+     ],
+     "source": "/polkaround/collegehornpipe.html",
+     "blurb": "Sweeps the floor as it reverses.",
+     "look": "Large iron wheel with six hinged wooden arms and blue joints."
+    },
+    {
+     "id": "a1-creature-10",
+     "name": "Errata Enforcer",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "breach",
+      "strike"
+     ],
+     "source": "/cdcb/errata.html",
+     "blurb": "Interrupts the old figure and breaks shields.",
+     "look": "Boxy cream machine with hinged plates and a red pointer."
+    },
+    {
+     "id": "a1-creature-11",
+     "name": "Caller Scribe",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "strike"
+     ],
+     "source": "/training/TGWorkshopNotes.html",
+     "blurb": "Calls reinforcements and shields a damaged partner.",
+     "look": "Tall dark-green lectern on legs with a speaking horn and jointed arms."
+    },
+    {
+     "id": "a1-creature-12",
+     "name": "Grand Caller",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/",
+     "blurb": "Calls birds into the set and sweeps the floor around its recording drum.",
+     "look": "Huge brass calling horn above a rotating drum, surrounded by linked wooden arms."
+    },
+    {
+     "id": "a1-creature-13",
+     "name": "Dance Teacher",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/training/tips.html",
+     "blurb": "Keeps the crew steady one step at a time.",
+     "look": "Canvas-clad figure with soft boots and a small repair kit."
+    },
+    {
+     "id": "a1-creature-14",
+     "name": "Hall Caretaker",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace"
+     ],
+     "source": "/ivfdf/running_ivfdf5.html",
+     "blurb": "Puts furniture back as cover.",
+     "look": "Stocky figure in a brown apron carrying a broad wooden tabletop."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-event-1",
+     "source": "/polkaround/birdsabuilding.html",
+     "look": "Brass birds circle a wooden crate inside a square of twigs.",
+     "title": "Nest and crate",
+     "text": "Birds circle a supply crate. The next pass will close their square.",
+     "options": [
+      {
+       "label": "Break the nest",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crate is free, but the birds peck the crew."
+      },
+      {
+       "label": "Trade spare parts",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The birds take the parts and release the crate."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-2",
+     "source": "/ivfdf/running_ivfdf6.html",
+     "look": "A green knitted jersey hangs from a wicker claw.",
+     "title": "Lost jersey",
+     "text": "A collector wants a jersey that keeps snagging a traveller.",
+     "options": [
+      {
+       "label": "Return it",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The collector pays for the return."
+      },
+      {
+       "label": "Keep it as padding",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "Wren makes a useful bandage from the fabric."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-3",
+     "source": "/ivfdf/running_ivfdf3.html",
+     "look": "Wooden tables slide past each other in a crowded hall.",
+     "title": "Moving tables",
+     "text": "Two steward teams move tables in opposite directions around a stranded dancer.",
+     "options": [
+      {
+       "label": "Hold the tables",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The dancer escapes while the crew takes a knock."
+      },
+      {
+       "label": "Pay the stewards",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The stewards pause long enough to clear a passage."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-4",
+     "source": "/articles/EFDSS_BR.html",
+     "look": "An old record player sits on a floor of alternating pale boards.",
+     "title": "Skipping record",
+     "text": "A record keeps changing the rhythm underfoot.",
+     "options": [
+      {
+       "label": "Fix the needle",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The steady beat teaches the crew to brace."
+      },
+      {
+       "label": "Sell the spare needle",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "A nearby collector pays for it."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-5",
+     "source": "/contra/programme.html",
+     "look": "Two tall doors stand partly open around a canvas sack.",
+     "title": "Friday doors",
+     "text": "The doors open on alternating beats. Supplies are caught between them.",
+     "options": [
+      {
+       "label": "Pull them through",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew retrieves the supplies under the closing doors."
+      },
+      {
+       "label": "Leave a toll",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "A steward carries the supplies through for a fee."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-6",
+     "source": "/polkaround/introduction.html",
+     "look": "A wooden fiddle rests behind a low locked gate.",
+     "title": "Feast keeper",
+     "text": "A keeper offers a remembered step for help recovering an instrument.",
+     "options": [
+      {
+       "label": "Buy the instrument back",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The keeper recovers it and plays for the hall."
+      },
+      {
+       "label": "Learn the step",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The keeper teaches a step that clears the crew\u2019s heads."
+      }
+     ]
+    }
+   ],
+   "name": "Cambridge Folk",
+   "url": "https://www.cambridgefolk.org.uk/"
+  },
+  {
+   "theme": "Reading movement",
+   "story": {
+    "intro": "The crew follows the strips into an archive of dance scores. Wren compares one with the marks from the hall. The machines are sorting them with care.",
+    "chapters": [
+     {
+      "title": "Directions",
+      "text": "Machines turn each movement into a direction and trap anyone who moves differently. Kestrel finds a seam in a sorter and pulls it open."
+     },
+     {
+      "title": "The missing motion",
+      "text": "Wren reads a score beside a frozen dancer. The swarm is preserving movement, not simply collecting people. It cannot tell the difference between keeping a step and stopping the person who made it."
+     },
+     {
+      "title": "Interpretations",
+      "text": "Readers show the crew several ways to perform one motif. Ox makes room for them while the machines try to settle on one version. A large engine is gathering the frozen dancers."
+     }
+    ],
+    "bossIntro": "The Preservation Engine adds another still dancer to its ensemble. Its scribes multiply around the recording drum. Wren calls out a different count as the crew moves in.",
+    "outro": "The engine stops. Wren helps the dancers down. A surviving machine takes the scores toward a theatre, where the swarm has prepared a stage."
+   },
+   "creatures": [
+    {
+     "id": "a2-creature-1",
+     "name": "Direction Corrector",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/labanotation-fundamentals/",
+     "blurb": "Interrupts anyone moving against its chosen direction.",
+     "look": "White compass body on short legs with nine black hinged pointers."
+    },
+    {
+     "id": "a2-creature-2",
+     "name": "Gesture Misreader",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "strike"
+     ],
+     "source": "/labanotation-fundamentals/",
+     "blurb": "Mistakes a wave for a step and lunges.",
+     "look": "Thin silver frame with oversized mitten hands and a square head."
+    },
+    {
+     "id": "a2-creature-3",
+     "name": "Distance Tutor",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/elementary-and-intermediate-courses/",
+     "blurb": "Rushes in with the next exercise.",
+     "look": "Blue box on wheels with a folding screen and two long arms."
+    },
+    {
+     "id": "a2-creature-4",
+     "name": "Speed Notator",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/notator-training-course/",
+     "blurb": "Sends copies after the crew.",
+     "look": "Slim brass machine with a rolling paper belt and sharp jointed fingers."
+    },
+    {
+     "id": "a2-creature-5",
+     "name": "Open Book Invigilator",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover"
+     ],
+     "source": "/labanotation-exams/",
+     "blurb": "Covers its partners while consulting its pages.",
+     "look": "Walking wooden bookstand with thick blank pages as shields."
+    },
+    {
+     "id": "a2-creature-6",
+     "name": "Motif Extractor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/motif-notation-courses/",
+     "blurb": "Repeats a broad version of the crew\u2019s movement.",
+     "look": "Flexible black ribbon body with a polished oval face."
+    },
+    {
+     "id": "a2-creature-7",
+     "name": "Fall Recovery Rig",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/doris-humphrey-dances/",
+     "blurb": "Tilts forward and lunges on counterweights.",
+     "look": "Angular steel frame with two dangling lead weights and a long foot."
+    },
+    {
+     "id": "a2-creature-8",
+     "name": "Supplement Collector",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/about-the-library/",
+     "blurb": "Repairs its partners with materials from its drawers.",
+     "look": "Tall teal cabinet on wheels with open drawers and spindly hands."
+    },
+    {
+     "id": "a2-creature-9",
+     "name": "Tap Dictionary",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/theory-bulletin-board/tap-dance-by-sheila-marion/",
+     "blurb": "Calls copies with a rattling beat and interrupts the crew.",
+     "look": "Pair of oversized copper feet beneath a narrow box with four drumstick arms."
+    },
+    {
+     "id": "a2-creature-10",
+     "name": "Axial Binder",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/theory-bulletin-board/suggestion-for-an-unspecified-axial-movement-sign/",
+     "blurb": "Shields its partners while circling in place.",
+     "look": "A dark circular base supporting a tall rotating cage of silver rods."
+    },
+    {
+     "id": "a2-creature-11",
+     "name": "Format Enforcer",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "breach",
+      "strike"
+     ],
+     "source": "/submitting-a-score/",
+     "blurb": "Pins movement into rigid margins and breaks shields.",
+     "look": "Cream folding frame with heavy black bars and clamp hands."
+    },
+    {
+     "id": "a2-creature-12",
+     "name": "Preservation Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "sweep+"
+     ],
+     "source": "/about-the-dnb/",
+     "blurb": "Freezes its ensemble, summons scribes and sweeps its recording arms across the floor.",
+     "look": "Towering archive cabinet with a spinning drum, many arms and empty hinged frames."
+    },
+    {
+     "id": "a2-creature-13",
+     "name": "Score Reader",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/labanotation-fundamentals/",
+     "blurb": "Reads directions and tends the injured.",
+     "look": "Small figure in a grey coat holding a blank scroll and a cloth bag."
+    },
+    {
+     "id": "a2-creature-14",
+     "name": "Motif Instructor",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/motif-notation-courses/",
+     "blurb": "Makes space for the crew to vary their steps.",
+     "look": "Tall figure in loose blue clothes carrying a round wooden practice board."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-event-1",
+     "source": "/labanotation-fundamentals/",
+     "look": "Two silver practice figures face each other beside a doorway.",
+     "title": "Practice partners",
+     "text": "Two practice machines wait at a narrow passage.",
+     "options": [
+      {
+       "label": "Join their exercise",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The crew learns to hold position."
+      },
+      {
+       "label": "Take their loose coins",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The machines continue without their collection tin."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-2",
+     "source": "/renting-a-score/",
+     "look": "A rolled score props open a heavy wooden door.",
+     "title": "Expiring score",
+     "text": "A borrowed score holds a door open. Its return is due.",
+     "options": [
+      {
+       "label": "Return the score",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The librarian refunds the deposit and opens another route."
+      },
+      {
+       "label": "Hold the door",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The borrower escapes while the crew strains against the door."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-3",
+     "source": "/video-score-excerpts/",
+     "look": "A film reel and a long blank score lie on a desk.",
+     "title": "Two accounts",
+     "text": "A recording and a score disagree about a turn.",
+     "options": [
+      {
+       "label": "Study the score",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "Wren learns a clarifying sequence."
+      },
+      {
+       "label": "Salvage the recording",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "A collector pays for the intact reel."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-4",
+     "source": "/submitting-a-score/",
+     "look": "Loose music sheets lie beneath a leaning wooden shelf.",
+     "title": "Missing materials",
+     "text": "A score is intact, but its music is scattered beyond a damaged shelf.",
+     "options": [
+      {
+       "label": "Climb the shelf",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The music is recovered; falling boards bruise the crew."
+      },
+      {
+       "label": "Hire a porter",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "A porter retrieves the music using a ladder."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-5",
+     "source": "/theory-bulletin-board/tap-dance-by-sheila-marion/",
+     "look": "A narrow bridge vibrates under a pair of copper mechanical feet.",
+     "title": "Rattling bridge",
+     "text": "A tap machine shakes the bridge in a steady rhythm.",
+     "options": [
+      {
+       "label": "Match the beat",
+       "effect": {
+        "type": "routine",
+        "id": "strike"
+       },
+       "result": "The crew learns a clean opening beat."
+      },
+      {
+       "label": "Sell a spare shoe",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The machine accepts the shoe and lets the crew past."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-6",
+     "source": "/staging-from-score/",
+     "look": "Painted wooden panels lean across a narrow entrance.",
+     "title": "Missing entrance",
+     "text": "A reconstruction team needs a safe entrance through the scenery.",
+     "options": [
+      {
+       "label": "Move the scenery",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The entrance opens, but a panel catches the crew."
+      },
+      {
+       "label": "Fund the riggers",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The riggers lift the panel safely."
+      }
+     ]
+    }
+   ],
+   "name": "Dance Notation Bureau",
+   "url": "https://www.dancenotation.org/"
+  },
+  {
+   "theme": "The last performance",
+   "story": {
+    "intro": "The crew reaches a theatre full of moving scenery. The swarm has brought its scores here to make a performance that never stops. Ox clears a path through the crates.",
+    "chapters": [
+     {
+      "title": "Rehearsal",
+      "text": "Mirrors repeat the crew\u2019s movements and rails fold into cages. Kestrel breaks their hinges. Behind them, dancers rehearse on the same relentless count."
+     },
+     {
+      "title": "The company",
+      "text": "The machines fit wings to props and pull instruments into position. Wren helps exhausted performers find their own pace. The orchestra answers with a different rhythm."
+     },
+     {
+      "title": "Opening night",
+      "text": "The stage turns, bringing costumes, scenery and captured dancers around again. Ox holds a route open while Kestrel traces the conductor\u2019s cables to the centre."
+     }
+    ],
+    "bossIntro": "The Perfect Company conducts the whole stage at once. Copies gather around it and its sweeping arms reach across the floor. The crew has several rhythms ready.",
+    "outro": "Kestrel parts the last cable. The stage slows and the performers step away. The Measure wanted a dance that would never end. Wren winds up one quiet machine and lets it watch the company choose when to begin again."
+   },
+   "creatures": [
+    {
+     "id": "a3-creature-1",
+     "name": "Position Examiner",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/whats-on-classes/",
+     "blurb": "Blocks a route with interlocking feet.",
+     "look": "Five flat bronze feet joined around a small black hub."
+    },
+    {
+     "id": "a3-creature-2",
+     "name": "Barre Crawler",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/class/balletfit/",
+     "blurb": "Folds its rail into a charging ring.",
+     "look": "Long pale wooden rail on many small hinged steel legs."
+    },
+    {
+     "id": "a3-creature-3",
+     "name": "Home Echo",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/balletactive/",
+     "blurb": "Repeats a movement after its maker has stopped.",
+     "look": "Translucent blue jointed figure with a delayed-looking double outline."
+    },
+    {
+     "id": "a3-creature-4",
+     "name": "Sketchcatcher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/class/dynamic-drawing/",
+     "blurb": "Folds outlines into pursuing copies.",
+     "look": "Charcoal-black frame with paper wings and long pencil-shaped fingers."
+    },
+    {
+     "id": "a3-creature-5",
+     "name": "Snowflake Curtain",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace"
+     ],
+     "source": "/blog/nutcracker-ice-queen-extract/",
+     "blurb": "Links into a shield for its partners.",
+     "look": "Cluster of icy white six-pointed metal flakes linked by thin silver rods."
+    },
+    {
+     "id": "a3-creature-6",
+     "name": "Sugar Automaton",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/blog/nutcracker-sugar-plum-fairy-extract/",
+     "blurb": "Spreads a sticky layer that interrupts movement.",
+     "look": "Round lavender tin figure with a shaker and a skirt of rigid crystal shards.",
+     "key": "green"
+    },
+    {
+     "id": "a3-creature-7",
+     "name": "Bluebird Machine",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/blog/the-sleeping-beauty-top-trumps/",
+     "blurb": "Steals useful pieces for its high cage.",
+     "look": "Blue metal bird with long pointed wings and a wire basket beneath its feet."
+    },
+    {
+     "id": "a3-creature-8",
+     "name": "Swan Converter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/ballet-on-demand/my-first-ballet-swan-lake/",
+     "blurb": "Fits wings to props and sends them into the fight.",
+     "look": "White wheeled workbench with clamps, folded wings and two thin arms."
+    },
+    {
+     "id": "a3-creature-9",
+     "name": "Counterfeit Conductor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/about-us/orchestra/",
+     "blurb": "Interrupts the crew and sweeps the floor with its instrument arms.",
+     "look": "Black coat-shaped machine with a brass horn, drum and long baton arm."
+    },
+    {
+     "id": "a3-creature-10",
+     "name": "Touring Packer",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/sustainability/",
+     "blurb": "Boxes up scenery to protect other machines.",
+     "look": "Large brown crate on wheels with folding panels and heavy rope arms."
+    },
+    {
+     "id": "a3-creature-11",
+     "name": "Casting Loom",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "breach",
+      "strike"
+     ],
+     "source": "/contact-us/",
+     "blurb": "Sends costume copies forward and tears through shields.",
+     "look": "Tall iron loom with dangling blue ribbons and four hooked arms."
+    },
+    {
+     "id": "a3-creature-12",
+     "name": "Perfect Company",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "breach"
+     ],
+     "source": "/about-us/",
+     "blurb": "Conducts copies, sweeps the stage and breaks shields as the crew disrupts its count.",
+     "look": "Stage-sized brass conductor with a circular skirt of scenery, instrument arms and a cluster of blank masks."
+    },
+    {
+     "id": "a3-creature-13",
+     "name": "Dance Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/move-with-us/dance-for-health/",
+     "blurb": "Helps the crew regroup at their own pace.",
+     "look": "Figure in loose green clothes carrying a soft padded bag."
+    },
+    {
+     "id": "a3-creature-14",
+     "name": "Orchestra Helper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/about-us/orchestra/",
+     "blurb": "Uses a changing rhythm to protect the crew.",
+     "look": "Figure in a dark blue jacket carrying a round drum and two wooden sticks."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-event-1",
+     "source": "/about-us/orchestra/",
+     "look": "A black instrument case rests among empty wooden chairs.",
+     "title": "Locked baton",
+     "text": "A baton taps inside a locked case. Empty chairs answer out of order.",
+     "options": [
+      {
+       "label": "Open the case",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The baton is free, but the sprung lock snaps shut on a hand."
+      },
+      {
+       "label": "Pay the locksmith",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The locksmith opens the case without a struggle."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-2",
+     "source": "/class/dynamic-drawing/",
+     "look": "A charcoal figure on a cream sheet points toward a blue curtain.",
+     "title": "Moving sketch",
+     "text": "A sketch gestures toward a curtain. Behind it are supplies and a damaged floor.",
+     "options": [
+      {
+       "label": "Cross for supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren finds bandages in the supplies."
+      },
+      {
+       "label": "Sell the sketch",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "A collector pays for the lively drawing."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-3",
+     "source": "/class/balletfit/",
+     "look": "A pale wooden barre on wheels trails a pouch and a coin bag.",
+     "title": "Rolling barre",
+     "text": "A moving barre has caught a bag of coins and a medical pouch. Only one is within reach.",
+     "options": [
+      {
+       "label": "Grab the pouch",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren uses the contents on the crew."
+      },
+      {
+       "label": "Grab the coins",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew catches the bag before it rolls away."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-4",
+     "source": "/sustainability/",
+     "look": "A large crate opens into a miniature painted stage.",
+     "title": "Tour crate",
+     "text": "A crate unfolds scenery across the corridor. A rigger offers help.",
+     "options": [
+      {
+       "label": "Fold it by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The corridor opens after a bruising struggle."
+      },
+      {
+       "label": "Pay the rigger",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The rigger folds the scenery safely."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-5",
+     "source": "/move-with-us/dance-for-health/",
+     "look": "A ring of simple chairs surrounds an open wooden floor.",
+     "title": "Different rhythms",
+     "text": "Volunteers invite the tired crew to move at their own pace.",
+     "options": [
+      {
+       "label": "Take a rest",
+       "effect": {
+        "type": "heal",
+        "amount": 0.3
+       },
+       "result": "The quiet rhythm helps the crew recover."
+      },
+      {
+       "label": "Learn their timing",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The crew learns to make room for one another."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-6",
+     "source": "/whats-on/",
+     "look": "Empty chairs surround a round stage with blue rotating panels.",
+     "title": "Turning stage",
+     "text": "Taking a seat rotates the scenery. A loose fitting glints underneath.",
+     "options": [
+      {
+       "label": "Take the fitting",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "A stagehand buys the spare fitting."
+      },
+      {
+       "label": "Study the rotation",
+       "effect": {
+        "type": "routine",
+        "id": "sweep"
+       },
+       "result": "The crew learns to turn a wide movement into an attack."
+      }
+     ]
+    }
+   ],
+   "name": "English National Ballet",
+   "url": "https://www.ballet.org.uk/"
+  }
+ ],
+ "id": "2026-12-22",
+ "seed": 454396166
+}

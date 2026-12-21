@@ -1,0 +1,992 @@
+{
+  "host": "www.cambridgefolk.org.uk",
+  "url": "https://www.cambridgefolk.org.uk/",
+  "crawledAt": "2026-12-21T22:03:57.175Z",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Cambridge Folk",
+      "section": "home",
+      "excerpt": "These pages are intended to tell you about the folky things you can do in and around Cambridge, Cambridgeshire. If you wanted Cambridge, MA, USA then try here . If you wanted the Cambridge Folk Festiv",
+      "headings": [
+        "Welcome to the Cambridge folk home page",
+        "Dance",
+        "English/American",
+        "Morris",
+        "Scottish",
+        "French",
+        "Early Dance",
+        "Line Dance, Square Dance",
+        "Ceilidh Bands",
+        "Music and Song",
+        "Clubs",
+        "Sessions",
+        "Annual folk music course at Burwell",
+        "Further afield",
+        "Links"
+      ],
+      "links": [
+        "/dance_index/dance_index.html",
+        "/contra/",
+        "/Histon/Histon.html",
+        "/Squares/index.html",
+        "/random.html",
+        "/polkaround/",
+        "/cdcb/",
+        "/training/",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/dance_index/dance_index.html",
+      "title": "English Country Dance Database",
+      "section": "dance_index",
+      "excerpt": "This is an index of country dances and where they are published. It is intended to cover English (Traditional/Ceilidh and Playford) and American Contra/Traditional Squares. It is not intended to cover",
+      "headings": [],
+      "links": [
+        "/dance_index/search_rules.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/contra/",
+      "title": "Cambridge Contra Dance",
+      "section": "contra",
+      "excerpt": "Hello, we dance American Contra dances in Cambridge (as in Cambridgeshire, England, not Gloucestershire or New Zealand or any other Cambridge you might have come across). We meet fortnightly on Friday",
+      "headings": [
+        "Cambridge Contra Dance"
+      ],
+      "links": [
+        "/cdn-cgi/l/email-protection",
+        "/contra/programme.html",
+        "/contra/what_is_contra.html",
+        "/contra/dances/",
+        "/contra/twenty.html"
+      ]
+    },
+    {
+      "path": "/Histon/Histon.html",
+      "title": "Oakington and Histon Country Dance Club",
+      "section": "Histon",
+      "excerpt": "We meet one Friday a month, from September to July, in Histon Methodist Church Hall, High Street, Histon. CB24 9JD , from 8.00-10.00 p.m; normally we have live music We charge:- Adults: £4.00, Accompa",
+      "headings": [
+        "Oakington and Histon Country Dance Club"
+      ],
+      "links": [
+        "/Histon/history.html"
+      ]
+    },
+    {
+      "path": "/Squares/index.html",
+      "title": "Cam-Squares",
+      "section": "Squares",
+      "excerpt": "We dance Modern Western Square Dances in Cambridge, UK We meet at City Church near Newmarket Road Tesco at 8pm until 10pm on selected Friday nights Sign up to our mailing list by mailing either Vicky ",
+      "headings": [
+        "Cam-Squares"
+      ],
+      "links": [
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/random.html",
+      "title": "Random stuff",
+      "section": "random.html",
+      "excerpt": "This is supposed to be a dumping ground for vaguely interesting stuff that the search engines can index for us. A summary of the regular dance week and weekend festivals you might want to go to in Eng",
+      "headings": [
+        "Random stuff so the search engines can find it"
+      ],
+      "links": [
+        "/articles/dance_festivals.html",
+        "/articles/CDMs.html",
+        "/ivfdf/running_ivfdf.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/polkaround/",
+      "title": "Polka Round",
+      "section": "polkaround",
+      "excerpt": "The Cambridgeshire Feast Dances and The Comberton Broom Dance Duple-minor Longways Dances: Birds-a-building Cross Hand Polka Double Change Sides Gypsies in the Wood Triple-minor Longways or Sets for 3",
+      "headings": [
+        "Polka Round"
+      ],
+      "links": [
+        "/polkaround/introduction.html",
+        "/polkaround/birdsabuilding.html",
+        "/polkaround/crosshandpolka.html",
+        "/polkaround/doublechangesides.html",
+        "/polkaround/gypsiesinthewood.html",
+        "/polkaround/collegehornpipe.html",
+        "/polkaround/sixhandreel.html",
+        "/polkaround/upthemiddle.html",
+        "/polkaround/broomdanceintro.html",
+        "/polkaround/broomdance.html",
+        "/polkaround/glossary.html"
+      ]
+    },
+    {
+      "path": "/cdcb/",
+      "title": "The Country Dance Club Book",
+      "section": "cdcb",
+      "excerpt": "ISBN 978 0 95191323 A4 154 pages, soft cover",
+      "headings": [
+        "The Country Dance Club Book"
+      ],
+      "links": [
+        "/cdcb/titles.html",
+        "/cdcb/errata.html",
+        "/cdcb/links.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/training/",
+      "title": "Folk Dance training Page",
+      "section": "training",
+      "excerpt": "These pages are intended to contain articles on teaching folk dance and how to organise dances and clubs.",
+      "headings": [
+        "Folk Dance training Page"
+      ],
+      "links": [
+        "/index.html",
+        "/training/tips.html",
+        "/training/TGWorkshopNotes.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/dance_index/search_rules.html",
+      "title": "Database Search Rules",
+      "section": "dance_index",
+      "excerpt": "The search rules are roughly Take the supplied search string and Strip out ' characters Split everything into words Throw away duplicate words Ignore the, a, an, etc. Match all words against dance (au",
+      "headings": [],
+      "links": []
+    },
+    {
+      "path": "/contra/programme.html",
+      "title": "Cambridge Contra Dance -- Meeting dates",
+      "section": "contra",
+      "excerpt": "We meet fortnightly on Friday evenings in St Andrew's Hall, St Andrew's Road, Chesterton, CB4 1DH from 8 to 10:15 pm.",
+      "headings": [
+        "Cambridge Contra Dance -- Meeting Dates"
+      ],
+      "links": [
+        "/contra/programmes/1995.html",
+        "/contra/programmes/1996.html",
+        "/contra/programmes/1997.html",
+        "/contra/programmes/1998.html",
+        "/contra/programmes/1999.html",
+        "/contra/programmes/2000.html",
+        "/contra/programmes/2001.html",
+        "/contra/programmes/2002.html",
+        "/contra/programmes/2003.html",
+        "/contra/programmes/2004.html",
+        "/contra/programmes/2005.html",
+        "/contra/programmes/2006.html",
+        "/contra/programmes/2007.html",
+        "/contra/programmes/2008.html",
+        "/contra/programmes/2009.html",
+        "/contra/programmes/2010.html",
+        "/contra/programmes/2011.html",
+        "/contra/programmes/2012.html",
+        "/contra/programmes/2013.html",
+        "/contra/programmes/2014.html",
+        "/contra/programmes/2015.html",
+        "/contra/programmes/2016.html",
+        "/contra/programmes/2017.html",
+        "/contra/programmes/2018.html",
+        "/contra/programmes/2019.html",
+        "/contra/programmes/2020.html",
+        "/contra/programmes/2021.html",
+        "/contra/programmes/2022.html",
+        "/contra/programmes/2023.html",
+        "/contra/programmes/2024.html",
+        "/contra/programmes/2025.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/contra/what_is_contra.html",
+      "title": "What is Contra Dance?",
+      "section": "contra",
+      "excerpt": "Contra dances are the American idea of Country Dances. They are popular in America because they are easy enough for beginners to join in, but varied enough to keep experts interested. Traditionally we",
+      "headings": [
+        "What is Contra Dance"
+      ],
+      "links": [
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/contra/dances/",
+      "title": "Dance index",
+      "section": "contra",
+      "excerpt": "Please bear in mind that while most dance authors are very happy for their dances to be enjoyed by as many people as possible by being made readily available to the world it would be unethical to abus",
+      "headings": [
+        "Contra Dances",
+        "Other dance collections"
+      ],
+      "links": [
+        "/contra/dances/ethics.html",
+        "/contra/dances/margot_gunzenhauser/fourteenth_november.html",
+        "/contra/dances/steve_schnur/twenty_fourth_of_june.html",
+        "/contra/dances/erik_hoffman/number_three.html",
+        "/contra/dances/steve_zakon/three_33_33.html",
+        "/contra/dances/midwest_folklore/19_glenaulin.html",
+        "/contra/dances/erik_hoffman/thirty_two_at_buchon.html",
+        "/contra/dances/ninety_four_south_st.html",
+        "/contra/dances/ted_sannella/alamo_square.html",
+        "/contra/dances/almost_alls_well.html",
+        "/contra/dances/al_olson/alone_at_the_end.html",
+        "/contra/dances/tony_saletan/amicable_settlement.html",
+        "/contra/dances/gene_hubert/angular_momentum.html",
+        "/contra/dances/annes_a_bride_tonight.html",
+        "/contra/dances/ted_sannella/anniversary_reel.html",
+        "/contra/dances/mike_richardson/another_jig_will_do.html",
+        "/contra/dances/ted_sannella/apothecary_reel.html",
+        "/contra/dances/arkansas_traveller.html",
+        "/contra/dances/midwest_folklore/attack_of_the_killer_tomatoes.html",
+        "/contra/dances/midwest_folklore/adpd.html",
+        "/contra/dances/ted_sannella/be_my_valentine.html",
+        "/contra/dances/ted_sannella/beaver_lake_jig.html",
+        "/contra/dances/herbie_gaudreau/becket_reel.html",
+        "/contra/dances/dan_pearl/beneficial_tradition.html",
+        "/contra/dances/tony_parkes/betty_macs_reel.html",
+        "/contra/dances/ted_sannella/bicentennial_reel.html",
+        "/contra/dances/gene_hubert/birthday_dance.html",
+        "/contra/dances/midwest_folklore/blackberry_trace.html",
+        "/contra/dances/blackthorn_reel.html",
+        "/contra/dances/bluemont_reel.html",
+        "/contra/dances/bobs_befuddlement.html",
+        "/contra/dances/becky_hill/box_the_gnat_contra.html",
+        "/contra/dances/steve_schnur/breathless_contra.html",
+        "/contra/dances/dan_pearl/brimmer_and_may_reel.html",
+        "/contra/dances/ralph_page/british_sorrow.html",
+        "/contra/dances/gene_hubert/butter.html",
+        "/contra/dances/margot_gunzenhauser/california_cloverleaf.html",
+        "/contra/dances/al_olson/carina.html",
+        "/contra/dances/ted_sannella/callers_wife.html",
+        "/contra/dances/hugh_stewart/cambridge_reel.html",
+        "/contra/dances/camilles_quadrille.html",
+        "/contra/dances/don_armstrong/caribbean_contra.html",
+        "/contra/dances/david_cottle/caspian_tern.html",
+        "/contra/dances/gene_hubert/centrifugal_hey.html",
+        "/contra/dances/ken_bonner/chaos_in_room_6.html",
+        "/contra/dances/cherokee_shuffle.html",
+        "/contra/dances/chorus_jig.html",
+        "/contra/dances/tom_hinds/christmas_eve_quadrille.html",
+        "/contra/dances/ralph_page/christmas_hornpipe.html",
+        "/contra/dances/ted_sannella/circle_34_pass_through.html",
+        "/contra/dances/larry_jennings/common_tern.html",
+        "/contra/dances/connoisseurs_contra.html",
+        "/contra/dances/don_armstrong/constant_contra.html",
+        "/contra/dances/don_ward/constellation_square.html",
+        "/contra/dances/mark_elvins/contra_complications.html",
+        "/contra/dances/mark_elvins/contra_flow.html",
+        "/contra/dances/gene_hubert/counter_flow.html",
+        "/contra/dances/john_chapman/crowcombe_274.html",
+        "/contra/dances/dancers_surprise.html",
+        "/contra/dances/becky_hill/dancing_bear.html",
+        "/contra/dances/dancing_sailors.html",
+        "/contra/dances/ralph_page/dandies_hornpipe.html",
+        "/contra/dances/devils_dream.html",
+        "/contra/dances/dicks_no_name_reel.html",
+        "/contra/dances/dixie_twirl_contra.html",
+        "/contra/dances/ted_sannella/do_si_do_face_sides.html",
+        "/contra/dances/don_ward/dons_dance_1.html",
+        "/contra/dances/tony_parkes/duck_thru_swing.html",
+        "/contra/dances/duds_reel.html",
+        "/contra/dances/hugh_stewart/e_and_k.html",
+        "/contra/dances/endless_summer.html",
+        "/contra/dances/roger_whynot/erics_fiddle.html",
+        "/contra/dances/dan_pearl/eye_of_the_storm.html",
+        "/contra/dances/fairfield_fancy.html",
+        "/contra/dances/fairport_harbour.html",
+        "/contra/dances/farewell_to_wightman.html",
+        "/contra/dances/ted_sannella/fiddleheads.html",
+        "/contra/dances/philippe_callens/fiddlers_fancy.html",
+        "/contra/dances/john_meechan/fiddles_on_fire.html",
+        "/contra/dances/tony_parkes/flirtation_reel.html",
+        "/contra/dances/flk_mixer.html",
+        "/contra/dances/gene_hubert/flowers_of_april.html",
+        "/contra/dances/ted_sannella/fluid_drive.html",
+        "/contra/dances/ted_sannella/follow_the_leader.html",
+        "/contra/dances/tony_parkes/four_good_turns.html",
+        "/contra/dances/ted_sannella/four_lets_go.html",
+        "/contra/dances/tony_parkes/friday_night_fever.html",
+        "/contra/dances/frosty_morning.html",
+        "/contra/dances/gene_hubert/gang_of_four.html",
+        "/contra/dances/ralph_page/gents_and_corners.html",
+        "/contra/dances/good_friday.html",
+        "/contra/dances/cary_ravitz/gypsy_star.html",
+        "/contra/dances/ham_hoagie.html",
+        "/contra/dances/pat_shaw/hamburger_special.html",
+        "/contra/dances/midwest_folklore/happy_as_a_cold_pig.html",
+        "/contra/dances/harke_planet.html",
+        "/contra/dances/hello_cambridge.html",
+        "/contra/dances/mark_elvins/here_goes.html",
+        "/contra/dances/tony_parkes/heres_to_the_fiddler.html",
+        "/contra/dances/ted_sannella/holiday_jig.html",
+        "/contra/dances/becky_hill/honeymoon.html",
+        "/contra/dances/hulls_victory.html",
+        "/contra/dances/tony_parkes/inflation_reel.html",
+        "/contra/dances/joy.html",
+        "/contra/dances/joys_of_quebec.html",
+        "/contra/dances/joys_of_quebec2.html",
+        "/contra/dances/judah_jig.html",
+        "/contra/dances/carol_ormand/jurassic_redheads.html",
+        "/contra/dances/roger_whynot/karins_quadrille.html",
+        "/contra/dances/merilee_karr/katies_trip_to_starbase_12.html",
+        "/contra/dances/becky_hill/kopps_on_the_loose.html",
+        "/contra/dances/ted_sannella/labor_day_quadrille.html",
+        "/contra/dances/larrys_square.html",
+        "/contra/dances/merilee_karr/the_left_hand.html",
+        "/contra/dances/pat_shaw/levi_jackson_rag.html",
+        "/contra/dances/pat_shaw/long_pond.html",
+        "/contra/dances/ted_sannella/love_and_kisses.html",
+        "/contra/dances/dan_pearl/love_of_my_life.html",
+        "/contra/dances/gene_hubert/lucys_dance.html",
+        "/contra/dances/erik_hoffman/made_up_tonight.html",
+        "/contra/dances/hugh_stewart/magenta_cambridge.html",
+        "/contra/dances/herbie_gaudreau/malden_reel.html",
+        "/contra/dances/hugh_stewart/mayhem_and_brownies.html",
+        "/contra/dances/pat_shaw/merrilly_we_dance_and_sing.html",
+        "/contra/dances/midwest_folklore/midwest_folklore.html",
+        "/contra/dances/mill_creek.html",
+        "/contra/dances/cary_ravitz/millennium_hug.html",
+        "/contra/dances/ralph_page/monadnock_reel.html",
+        "/contra/dances/michael_fuerst/more_summer_haze.html",
+        "/contra/dances/john_meechan/movers_and_shakers.html",
+        "/contra/dances/ted_sannella/nearest_lady.html",
+        "/contra/dances/herbie_gaudreau/needham_special.html",
+        "/contra/dances/ted_sannella/newlyweds_reel.html",
+        "/contra/dances/gene_hubert/nice_combination.html",
+        "/contra/dances/penn_fix/north_cascades.html",
+        "/contra/dances/tony_parkes/north_shore_mixer.html",
+        "/contra/dances/mike_richardson/number_11.html",
+        "/contra/dances/ron_beeson/oklahoma_swing.html",
+        "/contra/dances/ted_sannella/one_for_the_money.html",
+        "/contra/dances/pasta_machine.html",
+        "/contra/dances/mike_richardson/pearl_anniversary_whirl.html",
+        "/contra/dances/penn_fix/pearly_gates.html",
+        "/contra/dances/tony_parkes/peekaboo.html",
+        "/contra/dances/gene_hubert/pell_mell_reel.html",
+        "/contra/dances/petronella.html",
+        "/contra/dances/gene_hubert/petronella_swing.html",
+        "/contra/dances/ted_sannella/phoenix.html",
+        "/contra/dances/mike_richardson/pieces_of_eight.html",
+        "/contra/dances/ted_sannella/pioneer_polka_quadrille.html",
+        "/contra/dances/ted_sannella/playful_gypsy.html",
+        "/contra/dances/mike_richardson/pre_op_reel.html",
+        "/contra/dances/gene_hubert/proper_symmetry.html",
+        "/contra/dances/philippe_callens/pull_the_gents.html",
+        "/contra/dances/mike_richardson/purple_heys.html",
+        "/contra/dances/push_and_shove.html",
+        "/contra/dances/ted_sannella/reading_reel.html",
+        "/contra/dances/redwing.html",
+        "/contra/dances/ted_sannella/reel_your_partner.html",
+        "/contra/dances/dan_pearl/the_rendezvous.html",
+        "/contra/dances/gene_hubert/reunion.html",
+        "/contra/dances/gene_hubert/the_ritz.html",
+        "/contra/dances/don_armstrong/roadrunner.html",
+        "/contra/dances/tony_parkes/rockport_reel.html",
+        "/contra/dances/roger_whynot/rogers_grand_chain.html",
+        "/contra/dances/mike_richardson/roll_down.html",
+        "/contra/dances/midwest_folklore/roll_in_the_hey.html",
+        "/contra/dances/road_to_boston.html",
+        "/contra/dances/rory_omore.html",
+        "/contra/dances/ken_bonner/sailors_two.html",
+        "/contra/dances/ralph_page/st_lawrence_jig.html",
+        "/contra/dances/ted_sannella/salute_to_larry_jennings.html",
+        "/contra/dances/ted_sannella/scout_house_reel.html",
+        "/contra/dances/margot_gunzenhauser/seasons_greetings.html",
+        "/contra/dances/ted_sannella/signs_of_spring.html",
+        "/contra/dances/penn_fix/settlement_swing.html",
+        "/contra/dances/tony_parkes/shadracks_delight.html",
+        "/contra/dances/mike_richardson/shipping_and_receiving.html",
+        "/contra/dances/shoot_the_moon.html",
+        "/contra/dances/philippe_callens/shuttle_contra.html",
+        "/contra/dances/six_pass_through.html",
+        "/contra/dances/snake_river_reel.html",
+        "/contra/dances/snowbound.html",
+        "/contra/dances/spoke_in_the_wheel.html",
+        "/contra/dances/tony_parkes/spring_fever.html",
+        "/contra/dances/gary_roodman/square_line_special.html",
+        "/contra/dances/michael_fuerst/star_birth.html",
+        "/contra/dances/mike_richardson/star_trek.html",
+        "/contra/dances/stars_and_stripes.html",
+        "/contra/dances/mike_richardson/summer_night_in_seattle.html",
+        "/contra/dances/gene_hubert/summer_of_84.html",
+        "/contra/dances/symmetrical_force.html",
+        "/contra/dances/tony_parkes/synchromesh_square.html",
+        "/contra/dances/gene_hubert/tamboro_jig.html",
+        "/contra/dances/ted_sannella/teds_34_chain.html",
+        "/contra/dances/ted_sannella/teds_triplet_3.html",
+        "/contra/dances/ted_sannella/teds_triplet_4.html",
+        "/contra/dances/ted_sannella/teds_triplet_5.html",
+        "/contra/dances/ted_sannella/teds_triplet_7.html",
+        "/contra/dances/ted_sannella/teds_triplet_14.html",
+        "/contra/dances/ted_sannella/teds_triplet_15.html",
+        "/contra/dances/ted_sannella/teds_triplet_21.html",
+        "/contra/dances/ted_sannella/teds_triplet_24.html",
+        "/contra/dances/ted_sannella/teds_triplet_40.html",
+        "/contra/dances/mike_richardson/textiles_or_furs.html",
+        "/contra/dances/ted_sannella/three_to_get_ready.html",
+        "/contra/dances/ralph_page/timber_salvage_reel.html",
+        "/contra/dances/gary_roodman/top_of_the_deck.html",
+        "/contra/dances/ted_sannella/tourist.html",
+        "/contra/dances/travelling_blind.html",
+        "/contra/dances/steve_zakon/trip_to_lambertville.html",
+        "/contra/dances/triskaidekaphobia.html",
+        "/contra/dances/trust_me_boys.html",
+        "/contra/dances/jonathan_southard/two_happy_fiddlers.html",
+        "/contra/dances/brian_jones/tuesday_child.html",
+        "/contra/dances/twiddely_diddely.html",
+        "/contra/dances/vacuum_square.html",
+        "/contra/dances/ted_sannella/virginia_reel_square.html",
+        "/contra/dances/gary_roodman/waiting_on_the_corner.html",
+        "/contra/dances/wedding_rings.html",
+        "/contra/dances/ron_beeson/weston_super_square.html",
+        "/contra/dances/white_coppice.html",
+        "/contra/dances/mike_richardson/will_ye_no_come_back.html",
+        "/contra/dances/willie_and_owen.html",
+        "/contra/dances/steve_schnur/winter_of_82.html",
+        "/contra/dances/steve_zakon/with_thanks_to_the_dean.html",
+        "/contra/dances/ruth_ungar/wizards_walk.html",
+        "/contra/dances/tony_parkes/woods_hole_jig.html",
+        "/contra/dances/ted_sannella/yankee_reel.html",
+        "/contra/dances/michael_fuerst4.html",
+        "/contra/dances/index.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/contra/twenty.html",
+      "title": "Cambridge Contra Dance -- 20th Birthday Party",
+      "section": "contra",
+      "excerpt": "Cambridge Contra Dance -- 20th Birthday party [email protected]",
+      "headings": [
+        "Cambridge Contra Dance -- 20th Birthday party"
+      ],
+      "links": [
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/Histon/history.html",
+      "title": "Oakington and Histon Country Dance Club",
+      "section": "Histon",
+      "excerpt": "Oakington and Histon Country Dance Club dances we have done Show cumulative totals instead.",
+      "headings": [
+        "Oakington and Histon Country Dance Club dances we have done"
+      ],
+      "links": [
+        "/Histon/Histon.html",
+        "/Histon/cumulative_history.html"
+      ]
+    },
+    {
+      "path": "/articles/dance_festivals.html",
+      "title": "Country Dance festival calendar in the UK",
+      "section": "articles",
+      "excerpt": "A couple of people have asked me for this, so I may as well put it on the Web This is supposed to be a list of dance weekends or weeks people might want to go to in England. IVFDF (Inter Varsity Folk ",
+      "headings": [
+        "Country Dance festival calendar in the UK"
+      ],
+      "links": [
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/articles/CDMs.html",
+      "title": "Community Dances Manual recordings - track listings",
+      "section": "articles",
+      "excerpt": "The Community Dances Manuals were issued by EFDSS in the 50s and 60s, and 1977 they started issuing corresponding recordings on LPs. These have been reissued on CD. See here for track listings for the",
+      "headings": [
+        "Community Dances Manual recordings",
+        "CDM 1 - Blue Mountain Band",
+        "CDM 2 - The Woodley Yeomen",
+        "CDM 3 - David White and his Band",
+        "CDM 4 - Four Leaf Clover",
+        "CDM 5 - The Ranchers",
+        "CDM 6 - Orange and Blue",
+        "CDM 7 - The Falconers"
+      ],
+      "links": [
+        "/articles/EFDSS_BR.html"
+      ]
+    },
+    {
+      "path": "/ivfdf/running_ivfdf.html",
+      "title": "How to run an IVFDF",
+      "section": "ivfdf",
+      "excerpt": "We have now run IVFDF twice in Cambridge (in 1997, and again in 2001). In 1997 we cursed the previous organisers bitterly for failing to give us answers to these sorts of questions. In 2001 we cursed ",
+      "headings": [],
+      "links": [
+        "/ivfdf/running_ivfdf1.html",
+        "/ivfdf/running_ivfdf2.html",
+        "/ivfdf/running_ivfdf3.html",
+        "/ivfdf/running_ivfdf4.html",
+        "/ivfdf/running_ivfdf5.html",
+        "/ivfdf/running_ivfdf6.html",
+        "/ivfdf/running_ivfdf7.html"
+      ]
+    },
+    {
+      "path": "/polkaround/introduction.html",
+      "title": "The Cambridgeshire Feast Dances",
+      "section": "polkaround",
+      "excerpt": "My research of the Cambridgeshire Feast Dances was assisted by my friend, the late Russell Wortley, and much of my knowledge comes from my own family and other people who lived and danced in the villa",
+      "headings": [
+        "The Cambridgeshire Feast Dances",
+        "Acknowledgements",
+        "References"
+      ],
+      "links": []
+    },
+    {
+      "path": "/polkaround/birdsabuilding.html",
+      "title": "Birds-a-building (Polka Round)",
+      "section": "polkaround",
+      "excerpt": "Noted by Joseph Needham and Arthur Peck, 1932 A1 and A2 First and second couples move round the four sides of a square, passing partner right shoulder and giving right hands, shoulder high, then pass ",
+      "headings": [
+        "Birds-a-building"
+      ],
+      "links": []
+    },
+    {
+      "path": "/polkaround/crosshandpolka.html",
+      "title": "The Cross Hand Polka (Polka Round)",
+      "section": "polkaround",
+      "excerpt": "A1 First man turns second woman once round with right hands to places and then once round with left hand. C/P A2 First woman and second man do the same. B1 First couple lead down and back to places. W",
+      "headings": [
+        "The Cross Hand Polka"
+      ],
+      "links": []
+    },
+    {
+      "path": "/polkaround/doublechangesides.html",
+      "title": "Double Change Sides (Polka Round)",
+      "section": "polkaround",
+      "excerpt": "A1 First and second woman take inside hands (shoulder high) and lead forward and back between the men - 4 bars. First and second men lead forward and back between the women - 4 bars. W/S A2 Repeat A1.",
+      "headings": [
+        "Double Change Sides"
+      ],
+      "links": []
+    },
+    {
+      "path": "/polkaround/gypsiesinthewood.html",
+      "title": "Gypsies in the Wood (Polka Round)",
+      "section": "polkaround",
+      "excerpt": "A1 First couple and second woman take hands 3 and circle 4 bars clockwise and 4 bars counter-clock. C/P A2 First couple and second man take hands 3 and circle 4 bars counter-clock and 4 bars clockwise",
+      "headings": [
+        "Gypsies in the Wood"
+      ],
+      "links": []
+    },
+    {
+      "path": "/polkaround/collegehornpipe.html",
+      "title": "The College Hornpipe (Polka Round)",
+      "section": "polkaround",
+      "excerpt": "A1 Take hands 6 and circle left - 8 bars. C/P A2 Circle back to right - 8 bars. B1 All face up, men place arm round partner's waist while women place left hand on man's right shoulder. C/P Double cast",
+      "headings": [
+        "The College Hornpipe"
+      ],
+      "links": []
+    },
+    {
+      "path": "/polkaround/sixhandreel.html",
+      "title": "Six Hand Reel (Polka Round)",
+      "section": "polkaround",
+      "excerpt": "A1 and B1 First couple cross over right shoulder and dance all round second and third couple passing right shoulder below third couple back to places - 16 bars. C/P A2 First couple lead down and back ",
+      "headings": [
+        "Six Hand Reel (I)",
+        "Six Hand Reel (II)"
+      ],
+      "links": []
+    },
+    {
+      "path": "/cdcb/titles.html",
+      "title": "The Country Dance Club Book - Dances",
+      "section": "cdcb",
+      "excerpt": "The Country Dance Club Book Contents Apley House Astonished Archaeologist Balance the Star Belfast Duck Beneficial Tradition The Bishop The Bonny Breast Knot The Bonny Cuckoo Boston Tea Party Braes of",
+      "headings": [
+        "The Country Dance Club Book Contents"
+      ],
+      "links": [
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/cdcb/errata.html",
+      "title": "The Country Dance Club Book -- Errata",
+      "section": "cdcb",
+      "excerpt": "It was bound to happen, but several people have reported mistakes. The worst one is the dance Twenty-Fourth of June, by Steve Schnur. The dance I gave is a perfectly good dance, but it is not the vers",
+      "headings": [
+        "The Country Dance Club Book - Errata"
+      ],
+      "links": [
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/cdcb/links.html",
+      "title": "The Country Dance Club Book Links to other sites",
+      "section": "cdcb",
+      "excerpt": "The Country Dance Club Book - page of links to other sites The English Folk Dance and Song Society The national society in the UK The Country Dance and Song Society The United States equivalent The Du",
+      "headings": [
+        "The Country Dance Club Book - page of links to other sites",
+        "Useful links",
+        "Mailing lists",
+        "Shops",
+        "Nice people who gave me permission to include their dances or tunes"
+      ],
+      "links": [
+        "/dance_index/dance_index.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/index.html",
+      "title": "Cambridge Folk",
+      "section": "index.html",
+      "excerpt": "These pages are intended to tell you about the folky things you can do in and around Cambridge, Cambridgeshire. If you wanted Cambridge, MA, USA then try here . If you wanted the Cambridge Folk Festiv",
+      "headings": [
+        "Welcome to the Cambridge folk home page",
+        "Dance",
+        "English/American",
+        "Morris",
+        "Scottish",
+        "French",
+        "Early Dance",
+        "Line Dance, Square Dance",
+        "Ceilidh Bands",
+        "Music and Song",
+        "Clubs",
+        "Sessions",
+        "Annual folk music course at Burwell",
+        "Further afield",
+        "Links"
+      ],
+      "links": [
+        "/dance_index/dance_index.html",
+        "/contra/",
+        "/Histon/Histon.html",
+        "/Squares/index.html",
+        "/random.html",
+        "/polkaround/",
+        "/cdcb/",
+        "/training/",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/training/tips.html",
+      "title": "Teaching Tips",
+      "section": "training",
+      "excerpt": "A set of links to suggestions on how to teach particular bits and pieces. Please don't try to inflict this lot on your victims all at once. Maybe if they are at an advertised \"dance technique\" worksho",
+      "headings": [
+        "Teaching Tips"
+      ],
+      "links": [
+        "/index.html",
+        "/training/index.html",
+        "/training/polka.html",
+        "/training/rant.html",
+        "/training/swing.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/training/TGWorkshopNotes.html",
+      "title": "Barndance workshop notes",
+      "section": "training",
+      "excerpt": "Subsequently I have received comments from other experienced callers In hornpipe dances like Mock Turtle Hornpipe you can suggest a different stepping for each part of the dance: step hop, 1-2-3-hop, ",
+      "headings": [
+        "Notes from a Caller's Workshop",
+        "Keeping It Interesting",
+        "Clear Calling Works",
+        "Preventing Mistakes",
+        "Use The Space",
+        "Programming",
+        "Calling",
+        "Working with the Band",
+        "Some subsequent comments",
+        "\"tell them a story\" [ see above ]",
+        "Rules for Calling [ see above ]",
+        "Bands and repertoires [ see above ]"
+      ],
+      "links": [
+        "/training/TGWorkshopNotes.html",
+        "/training/index.html"
+      ]
+    },
+    {
+      "path": "/contra/programmes/1995.html",
+      "title": "Cambridge Contra Dance -- Meeting dates",
+      "section": "contra",
+      "excerpt": "We meet fortnightly on Friday evenings in St Augustine's Church Hall, Richmond Road from 8 to 10:15 pm.",
+      "headings": [
+        "Cambridge Contra Dance -- Meeting Dates"
+      ],
+      "links": [
+        "/contra/programmes/19951124.html",
+        "/contra/programmes/19951208.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/contra/programmes/1996.html",
+      "title": "Cambridge Contra Dance -- Meeting dates",
+      "section": "contra",
+      "excerpt": "We meet fortnightly on Friday evenings in St Augustine's Church Hall, Richmond Road from 8 to 10:15 pm. January 12th 1996 January 26th 1996 February 9th 1996 February 23rd 1996 March 8th 1996 March 22",
+      "headings": [
+        "Cambridge Contra Dance -- Meeting Dates -- 1996"
+      ],
+      "links": [
+        "/contra/programmes/19960112.html",
+        "/contra/programmes/19960126.html",
+        "/contra/programmes/19960209.html",
+        "/contra/programmes/19960223.html",
+        "/contra/programmes/19960308.html",
+        "/contra/programmes/19960322.html",
+        "/contra/programmes/19960412.html",
+        "/contra/programmes/19960426.html",
+        "/contra/programmes/19960510.html",
+        "/contra/programmes/19960607.html",
+        "/contra/programmes/19960621.html",
+        "/contra/programmes/19960705.html",
+        "/contra/programmes/19960906.html",
+        "/contra/programmes/19960920.html",
+        "/contra/programmes/19961018.html",
+        "/contra/programmes/19961115.html",
+        "/contra/programmes/19961129.html",
+        "/contra/programmes/19961213.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/contra/programmes/1997.html",
+      "title": "Cambridge Contra Dance -- Meeting dates",
+      "section": "contra",
+      "excerpt": "We meet fortnightly on Friday evenings in St Augustine's Church Hall, Richmond Road from 8 to 10:15 pm. January 10th 1997 January 24th 1997 February 7th 1997 February 21st 1997 March 7th 1997 March 21",
+      "headings": [
+        "Cambridge Contra Dance -- Meeting Dates -- 1997"
+      ],
+      "links": [
+        "/contra/programmes/19970110.html",
+        "/contra/programmes/19970124.html",
+        "/contra/programmes/19970207.html",
+        "/contra/programmes/19970221.html",
+        "/contra/programmes/19970307.html",
+        "/contra/programmes/19970321.html",
+        "/contra/programmes/19970418.html",
+        "/contra/programmes/19970516.html",
+        "/contra/programmes/19970530.html",
+        "/contra/programmes/19970613.html",
+        "/contra/programmes/19970627.html",
+        "/contra/programmes/19970711.html",
+        "/contra/programmes/19970725.html",
+        "/contra/programmes/19970912.html",
+        "/contra/programmes/19970926.html",
+        "/contra/programmes/19971024.html",
+        "/contra/programmes/19971107.html",
+        "/contra/programmes/19971121.html",
+        "/contra/programmes/19971205.html",
+        "/contra/programmes/19971219.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/Histon/cumulative_history.html",
+      "title": "Histon Country Dance Club",
+      "section": "Histon",
+      "excerpt": "Histon Country Dance Club dances we have done Show dances by week instead.",
+      "headings": [
+        "Histon Country Dance Club dances we have done"
+      ],
+      "links": [
+        "/Histon/Histon.html",
+        "/Histon/history.html"
+      ]
+    },
+    {
+      "path": "/articles/EFDSS_BR.html",
+      "title": "EFDSS BR recordings - track listings",
+      "section": "articles",
+      "excerpt": "EFDSS released various LPs in the BR sequence in the 1970s and 80s. BR 1 and 2 were recordings by the Greensleeves band of assorted ceilidh dances BR 3 was a Greensleeves recording released in 1973 - ",
+      "headings": [
+        "Barn Dance recordings",
+        "BR 1 - Barn Dance - Greensleeves",
+        "BR 2 - Barn Dance Two -Greensleeves",
+        "BR 3 - English Folk Dancing in the Primary School -Greensleeves",
+        "BR4 - Callers' Choice - The Ranchers",
+        "BR 5 - English Country Dances For Young Folk -Greensleeves",
+        "BR6 - Sold Out - Flowers and Frolics",
+        "BR7 - Captain's Ceilidh - Wild Thyme",
+        "BR 8 - Barn Dance Singalong - Greensleeves"
+      ],
+      "links": [
+        "/articles/CDMs.html"
+      ]
+    },
+    {
+      "path": "/ivfdf/running_ivfdf1.html",
+      "title": "Setting up IVFDF",
+      "section": "ivfdf",
+      "excerpt": "In practice a particular group will decide they would like to run IVFDF. In Cambridge we have been careful to keep IVFDF separate from any particular existing club, but the group that wanted to run it",
+      "headings": [
+        "Committee organisation",
+        "Money",
+        "Treasurer's Notes",
+        "Publicity",
+        "T shirts, badges",
+        "Venues"
+      ],
+      "links": []
+    },
+    {
+      "path": "/ivfdf/running_ivfdf2.html",
+      "title": "Deciding on your programme for IVFDF",
+      "section": "ivfdf",
+      "excerpt": "We actually asked ourselves two questions here:- On Friday evening we wanted a standard ceilidh, with something a bit different, starting later to take the load off the ceilidh as people arrived durin",
+      "headings": [
+        "Programme",
+        "Workshops"
+      ],
+      "links": []
+    },
+    {
+      "path": "/ivfdf/running_ivfdf3.html",
+      "title": "As IVFDF approaches",
+      "section": "ivfdf",
+      "excerpt": "The duties were basically manning reception, manning a workshop, or manning a dance (we had that as start/middle/end duties to allow for helping to set up and clear up afterwards). There were various ",
+      "headings": [
+        "Stewards",
+        "Printed programme",
+        "Food and drink",
+        "First Aid"
+      ],
+      "links": [
+        "/ivfdf/running_ivfdf3a.html"
+      ]
+    },
+    {
+      "path": "/ivfdf/running_ivfdf4.html",
+      "title": "The festival build-up",
+      "section": "ivfdf",
+      "excerpt": "In 2001 we were better organised and kept much more in touch with the school, partly because what we wanted was more complicated and needed more to-ing and fro-ing. In the end we had three guided tour",
+      "headings": [
+        "A week before",
+        "Signs",
+        "PA",
+        "Reception"
+      ],
+      "links": []
+    },
+    {
+      "path": "/ivfdf/running_ivfdf5.html",
+      "title": "During the festival",
+      "section": "ivfdf",
+      "excerpt": "The caretaker was also very pleased with the way we cleared up after the festival. We had quite a lot of volunteers to help move furniture back to where it belonged; we did a complete clear-up of dead",
+      "headings": [
+        "The Caretaker",
+        "Morris tours",
+        "Rep's Meeting",
+        "Display Ceilidh",
+        "Survivors Ceilidh",
+        "Organising yourself",
+        "Crises"
+      ],
+      "links": []
+    },
+    {
+      "path": "/ivfdf/running_ivfdf6.html",
+      "title": "Random afterthoughts",
+      "section": "ivfdf",
+      "excerpt": "I was suprised by the amount of lost property; mostly jerseys people had taken off as they got hot, but plenty of other stuff too. There is no mechanism for constructive criticism. In a sense IVFDF ne",
+      "headings": [
+        "Random points in retrospect"
+      ],
+      "links": []
+    },
+    {
+      "path": "/ivfdf/running_ivfdf7.html",
+      "title": "Detailed numbers",
+      "section": "ivfdf",
+      "excerpt": "Ticket sales In advance On the door Waged Unwaged Waged Unwaged Weekend 176 122 54 44 Stewards Weekend 20 19 workshops/afternoon ceilidhs 51 -0 32 -0 Saturday evening 30 7 37 10 Friday evening 5 -0 It",
+      "headings": [
+        "Detailed numbers"
+      ],
+      "links": []
+    },
+    {
+      "path": "/training/index.html",
+      "title": "Folk Dance training Page",
+      "section": "training",
+      "excerpt": "These pages are intended to contain articles on teaching folk dance and how to organise dances and clubs.",
+      "headings": [
+        "Folk Dance training Page"
+      ],
+      "links": [
+        "/index.html",
+        "/training/tips.html",
+        "/training/TGWorkshopNotes.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/training/polka.html",
+      "title": "Teaching Tips - Polka",
+      "section": "training",
+      "excerpt": "Teaching Tips - Polka Cambridge Folk Home Page Training page Teaching Tips Method one With suitable music playing: take a two-hand hold with a partner and gallop to one side for eight and back (this i",
+      "headings": [
+        "Teaching Tips - Polka",
+        "Method one",
+        "Method two"
+      ],
+      "links": [
+        "/index.html",
+        "/training/index.html",
+        "/training/tips.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/training/rant.html",
+      "title": "Teaching Tips - Rant",
+      "section": "training",
+      "excerpt": "Demonstrate with an enthusiastic enough \"pick it up\" that you hop as you do so.",
+      "headings": [
+        "Teaching Tips - Rant",
+        "Method one",
+        "Method two"
+      ],
+      "links": [
+        "/index.html",
+        "/training/index.html",
+        "/training/tips.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "path": "/training/swing.html",
+      "title": "Teaching Tips - Swinging",
+      "section": "training",
+      "excerpt": "Teaching Tips - Swinging Cambridge Folk Home Page Training page Teaching Tips Method one Explain that you swing with your weight on your right foot, but have to use your left foot to move. Demonstrate",
+      "headings": [
+        "Teaching Tips - Swinging",
+        "Method one",
+        "Method two",
+        "Holds"
+      ],
+      "links": [
+        "/index.html",
+        "/training/index.html",
+        "/training/tips.html",
+        "/cdn-cgi/l/email-protection"
+      ]
+    }
+  ]
+}

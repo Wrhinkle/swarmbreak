@@ -1,0 +1,13 @@
+{
+  "thread": "Follow a dance from the steps and patterns shared at a gathering, through the signs used to record movement, and onto the stage. The swarm can become a circling formation, a notation symbol, or a costume in motion.",
+  "candidates": [
+    {"name":"Cambridge Folk", "url":"https://www.cambridgefolk.org.uk/", "why":"Its dance index, contra dances and local traditions offer formations, figures and repeating steps for a swarm to follow."},
+    {"name":"Dance Notation Bureau", "url":"https://www.dancenotation.org/", "why":"Labanotation symbols, movement scores, staging and educational collections turn steps into strange marks and marks back into movement."},
+    {"name":"English National Ballet", "url":"https://www.ballet.org.uk/", "why":"Productions, choreography and behind-the-scenes stories offer stage creatures, costumes and bodies in motion."},
+    {"name":"Royal Academy of Dance", "url":"https://www.royalacademyofdance.org/", "why":"Its dance archives, choreographic scores, teaching and ballet history offer another path from notation to performance."},
+    {"name":"Trinity Laban Conservatoire", "url":"https://www.trinitylaban.ac.uk/", "why":"Dance notation collections, theatre programmes and contemporary dance offer scores, gestures and performance traditions."},
+    {"name":"Library of Congress", "url":"https://www.loc.gov/", "why":"Dance manuals, choreography, photographs and performing arts collections preserve steps and theatrical worlds across time."},
+    {"name":"Internet Encyclopedia of Ukraine", "url":"https://www.encyclopediaofukraine.com/", "why":"Entries on folk dance, customs, music and regional culture offer circles, leaps and patterns from community celebrations."},
+    {"name":"Danzo World Dance Atlas", "url":"https://danzo.dance/", "why":"Its geographically organized dance traditions offer village circles, line dances and festival movements from many places."}
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "reading": "The Dance Notation Bureau preserves and gives new life to dance through Labanotation: movement recorded as symbols that can be read, taught, studied and staged again. Its library joins original scores with music, recordings and production history; its courses, certification, rentals, publications and theory exchanges keep the practice usable. It values precision, access, collaboration and living interpretation, using words such as score, measure, motif, staging, notator and reconstruction. Its distinctive tension is that an ephemeral, embodied art is held in a durable written language, yet needs people to make it move again.",
+  "enemies": [
+    {
+      "idea": "Nine-Direction Corrector: a swarm compass assigns every escape a direction symbol, then redirects the crew into its waiting formation.",
+      "source": "/labanotation-fundamentals/",
+      "why": "Its readable directional tells let players bait a route and reverse the trap."
+    },
+    {
+      "idea": "Gesture Misreader: it treats a wave as a step and forcibly drags its target forward; a deliberate step makes it strike empty air.",
+      "source": "/labanotation-fundamentals/",
+      "why": "One ambiguous symbol becomes a physical bluff."
+    },
+    {
+      "idea": "Distance Tutor: remote lesson machines arrive at any hour and impose the next exercise on anyone moving nearby.",
+      "source": "/elementary-and-intermediate-courses/",
+      "why": "A flexible start becomes an unpredictable roaming encounter."
+    },
+    {
+      "idea": "Complexity Transcriber: it records each dodge and braids them into a longer attack phrase on its next pass.",
+      "source": "/advanced-labanotation-course/",
+      "why": "Players can teach it a misleading pattern."
+    },
+    {
+      "idea": "Certification Examiner: it deputizes captured machines as teachers, who repeat its incorrect lessons until interrupted.",
+      "source": "/teacher-certification-course/",
+      "why": "Breaking the chain of instruction weakens a growing patrol."
+    },
+    {
+      "idea": "Speed Notator: it scribbles a score of the crew in real time and sends anticipatory copies to nearby hunters.",
+      "source": "/notator-training-course/",
+      "why": "Cover and sudden changes in tempo interrupt its prediction."
+    },
+    {
+      "idea": "Open-Book Invigilator: it consults a stolen manual during combat, turning slowly to the page that counters the last move.",
+      "source": "/labanotation-exams/",
+      "why": "Its visible research gives the crew time to change tactics."
+    },
+    {
+      "idea": "Motif Extractor: it strips the broad intention from a movement and forces everyone nearby to repeat that intention in their own way.",
+      "source": "/motif-notation-courses/",
+      "why": "Shared intent produces varied, surprising hazards rather than identical clones."
+    },
+    {
+      "idea": "Staging Engine: it reconstructs a dance around intruders, rearranging scenery until they occupy the missing performers’ places.",
+      "source": "/staging-from-score/",
+      "why": "The set itself telegraphs the positions it wants filled."
+    },
+    {
+      "idea": "Fall-and-Recovery Rig: it tilts the floor to provoke a fall, then snatches away the support needed to recover.",
+      "source": "/doris-humphrey-dances/",
+      "why": "Players can turn its counterweights into a path across the room."
+    },
+    {
+      "idea": "Supplement Collector: it refuses to release a stolen score until it has seized matching music, recordings and production notes.",
+      "source": "/about-the-library/",
+      "why": "Protecting or swapping one component changes its route."
+    },
+    {
+      "idea": "Overdue Retriever: after a score’s three-month circulation expires, it follows the choreography instead of the borrower, reclaiming anyone performing it.",
+      "source": "/renting-a-score/",
+      "why": "A borrowed step becomes a trackable scent that can be passed on."
+    },
+    {
+      "idea": "Format Enforcer: it folds loose movement into rigid score-submission templates, pinning targets along imaginary margins.",
+      "source": "/submitting-a-score/",
+      "why": "Torn or incomplete templates create gaps in its restraints."
+    },
+    {
+      "idea": "Tap Dictionary: metal feet spell out steps in rattling combinations, calling reinforcements when the rhythm completes.",
+      "source": "/theory-bulletin-board/tap-dance-by-sheila-marion/",
+      "why": "Interrupting a beat changes the encounter before the call goes out."
+    },
+    {
+      "idea": "Axial Binder: an unstandardized sign locks its victims into movement on the spot while its body circles them.",
+      "source": "/theory-bulletin-board/suggestion-for-an-unspecified-axial-movement-sign/",
+      "why": "Players must pivot and reach for tools without traveling."
+    },
+    {
+      "idea": "Facsimile Mismatch: it pursues targets by page number, jumping between original and facsimile pagination and appearing in the wrong places.",
+      "source": "/dance-notation-journal/volume-3-no-1/",
+      "why": "Two numbering systems make a navigable but deceptive pursuit."
+    },
+    {
+      "idea": "Critical Analysis Mill: it dissects every performance into judgments and fires the harshest classification back as a projectile.",
+      "source": "/dance-notation-journal/mei-test-1/",
+      "why": "It rewards unpredictable movement that resists neat categories."
+    },
+    {
+      "idea": "Dictionary of Gaps: an incomplete mechanical lexicon confiscates movements for which it has no entry, leaving strange blanks in a fight.",
+      "source": "/theory-bulletin-board/albrecht-knust-dictionary-of-kinetography-laban/",
+      "why": "Recovering a missing entry restores a stolen ability."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A stubborn score reader translates the swarm’s next direction symbol and teaches the crew a safe counterstep.",
+      "source": "/labanotation-fundamentals/",
+      "why": "Knowledge becomes a practical tool the crew can learn."
+    },
+    {
+      "idea": "A reconstruction collective uses surviving scores to restore a route through a room the swarm has rearranged.",
+      "source": "/dance-notation-journal/volume-2-no-1/",
+      "why": "Restoration changes the environment while honoring interpretation."
+    },
+    {
+      "idea": "An open-book study circle shares reference materials and helps decode unfamiliar machine phrases at its sheltered table.",
+      "source": "/labanotation-exams/",
+      "why": "A place to experiment makes the notation approachable."
+    },
+    {
+      "idea": "A motif instructor shows how different bodies can express the same idea, letting the crew confuse machines expecting identical movement.",
+      "source": "/motif-notation-courses/",
+      "why": "Variation becomes a cooperative defense."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Preservation Engine archives every living motion by freezing its performer in the exact pose it has recorded; it builds a growing ensemble from all it has captured.",
+      "source": "/about-the-dnb/",
+      "why": "Freeing performers turns its own accumulated formation against it."
+    },
+    {
+      "idea": "The Grand Reconstructor fuses scores, music and recordings into a vast self-restaging machine, trying to cast the entire crew in one endlessly repeating work.",
+      "source": "/about-the-library/",
+      "why": "Each rescued component disrupts a different layer of its choreography."
+    },
+    {
+      "idea": "The Universal Catalog commands a troupe assembled from incompatible fragments of theatrical scores and insists every movement has only one correct interpretation.",
+      "source": "/ntd-catalog/",
+      "why": "The crew can exploit clashes between its borrowed styles and rhythms."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A pair of practice machines waits for a tango partner; joining briefly opens a passage before they change to a two-step.",
+      "source": "/labanotation-fundamentals/",
+      "why": "A small dance puzzle has a clear, observable rhythm."
+    },
+    {
+      "idea": "A score rental is about to expire while its borrower is still using the dance to keep a door open.",
+      "source": "/renting-a-score/",
+      "why": "The crew must decide how to return it without trapping anyone."
+    },
+    {
+      "idea": "A damaged recording and a surviving score disagree about the next movement in a rehearsal.",
+      "source": "/video-score-excerpts/",
+      "why": "Comparing two forms of evidence reveals a safe route."
+    },
+    {
+      "idea": "A submission arrives with its score intact but its supplementary materials scattered through swarm territory.",
+      "source": "/submitting-a-score/",
+      "why": "A compact retrieval mission gives each found item context."
+    },
+    {
+      "idea": "A notation student’s remote lesson begins in the middle of a chase, and the demonstration accidentally mimics a patrol signal.",
+      "source": "/elementary-and-intermediate-courses/",
+      "why": "The crew can redirect pursuers by completing or interrupting the lesson."
+    },
+    {
+      "idea": "Two archive guides disagree over a facsimile page number while a timed mechanism waits for the corresponding measure.",
+      "source": "/dance-notation-journal/volume-3-no-1/",
+      "why": "Reconciling offsets turns a clerical detail into a clue."
+    },
+    {
+      "idea": "A tap-step machine keeps a bridge vibrating; matching its rhythm stabilizes the crossing for a moment.",
+      "source": "/theory-bulletin-board/tap-dance-by-sheila-marion/",
+      "why": "The hazard doubles as an audible timing cue."
+    },
+    {
+      "idea": "A rehearsal is missing its music score, and the dancers’ improvised count is attracting a collector.",
+      "source": "/educational-performance-collection/",
+      "why": "The crew can find the music or protect the group while they adapt."
+    },
+    {
+      "idea": "A debate about an unspecified movement in place has split two machines; each accepts a different demonstration.",
+      "source": "/theory-bulletin-board/suggestion-for-an-unspecified-axial-movement-sign/",
+      "why": "The crew can negotiate passage by experimenting with motion."
+    },
+    {
+      "idea": "An old notation forum’s surviving participants are trying to exchange competing interpretations before the swarm standardizes them.",
+      "source": "/theory-bulletin-board/",
+      "why": "Protecting a discussion preserves multiple solutions for later."
+    },
+    {
+      "idea": "A reconstruction team has the score for a dance but lacks production information needed to identify its safe entrance.",
+      "source": "/staging-from-score/",
+      "why": "A search for context avoids treating a score as a magic key."
+    },
+    {
+      "idea": "A swarm sorter mixes social and theatrical scores into one frantic rehearsal, while a librarian tries to separate them.",
+      "source": "/",
+      "why": "Sorting by purpose can calm the room without destroying the scores."
+    },
+    {
+      "idea": "An archive of historical teaching bulletins contains two different exercises for the same movement; each distracts a different guard.",
+      "source": "/dnb-teachers-bulletin/",
+      "why": "The crew chooses which route to make temporarily safe."
+    }
+  ]
+}

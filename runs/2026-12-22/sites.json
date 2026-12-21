@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.cambridgefolk.org.uk",
+   "name": "Cambridge Folk",
+   "url": "https://www.cambridgefolk.org.uk/",
+   "file": "runs/2026-12-22/sites/www.cambridgefolk.org.uk.json"
+  },
+  {
+   "host": "www.dancenotation.org",
+   "name": "Dance Notation Bureau",
+   "url": "https://www.dancenotation.org/",
+   "file": "runs/2026-12-22/sites/www.dancenotation.org.json"
+  },
+  {
+   "host": "www.ballet.org.uk",
+   "name": "English National Ballet",
+   "url": "https://www.ballet.org.uk/",
+   "file": "runs/2026-12-22/sites/www.ballet.org.uk.json"
+  }
+ ]
+}
