@@ -1,0 +1,13 @@
+{
+  "thread": "Travel through Roman Britain from a town house and its everyday objects to a fort on the frontier, then uncover the traces of Roman life in a city's collections. The swarm can become a mosaic, a portable shrine, a sandal, or a fragment of pottery.",
+  "candidates": [
+    {"name": "Canterbury Museums and Galleries", "url": "https://canterburymuseums.co.uk/", "why": "A Roman town house, mosaics, glass and figurines bring a provincial town and its inhabitants to life."},
+    {"name": "North East Museums", "url": "https://www.northeastmuseums.org.uk/", "why": "Segedunum's fort yields a portable shrine, ring mail, spearheads and a stone toilet seat, alongside the region's archaeological collections."},
+    {"name": "London Museum", "url": "https://www.londonmuseum.org.uk/", "why": "Roman London's leatherwork, pottery and sculptures offer a city full of objects with shapes and stories of their own."},
+    {"name": "TANIT National Archaeology Collection", "url": "https://arqueoxarxa.colleccions.cat/en/", "why": "Roman amphorae, theatrical masks and mosaics connect objects to the places where they were found across Catalonia."},
+    {"name": "British Archaeology at the Ashmolean", "url": "https://britisharchaeology.ashmus.ox.ac.uk/", "why": "Collection highlights, archives and resources include Roman pots and a bronze imperial head, alongside finds from across Britain."},
+    {"name": "Gallo-Roman Museum", "url": "https://galloromeinsmuseum.be/en/", "why": "A regional collection of thousands of archaeological objects follows people and their belongings from prehistory into the Roman world."},
+    {"name": "The Wilson Art Gallery and Museum", "url": "https://wilsonmuseum.org.uk/", "why": "Roman villa household objects and archaeological finds from the Cotswolds evoke everyday life beyond the frontier forts."},
+    {"name": "Ashmolean Museum", "url": "https://ashmolean.web.ox.ac.uk/", "why": "Roman and Romano-British collections contain sculpture, inscriptions, pottery and objects of daily life and trade."}
+  ]
+}

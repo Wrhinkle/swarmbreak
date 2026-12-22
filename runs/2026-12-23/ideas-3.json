@@ -1,0 +1,206 @@
+{
+  "reading": "London Museum is a charity and city storyteller, sharing London’s past, present and future through collections, research, exhibitions, schools and community work. Its language is welcoming and lively: Londoners, stories, hidden treasures, grit and glitter, river, port and people. It values free access, learning, care for objects and communities shaping their own representation, including difficult histories. Its distinctive places matter: the former Smithfield market with ironwork and railways beneath it, Docklands’ warehouse and Sailortown, and an archaeological store spanning excavations across Greater London. Everyday food, music and family play sit alongside an immense archive and many overlapping accounts of the city.",
+  "enemies": [
+    {
+      "idea": "Phoenix columns unbolt themselves from the market roof and march in formation, rebuilding their cage around intruders.",
+      "source": "/blog/smithfield-market-the-iron-legacy-of-sir-horace-jones/",
+      "why": "Every column removed changes both the enemy and the room."
+    },
+    {
+      "idea": "Goods-train shunters route intruders onto freight wagons and dispatch them beneath the market.",
+      "source": "/blog/smithfield-and-the-underground-railways/",
+      "why": "Switching points turns pursuit into a moving rail puzzle."
+    },
+    {
+      "idea": "A fatberg collector rolls through passages, gathering scrap into an ever larger, sticky armoured body.",
+      "source": "/smithfield/free-galleries/",
+      "why": "Its armour is also the debris crews can use against it."
+    },
+    {
+      "idea": "Roman shopkeepers weigh visitors as merchandise and try to package them for sale.",
+      "source": "/smithfield/free-galleries/",
+      "why": "Tampering with the scales changes whom they pursue."
+    },
+    {
+      "idea": "Warehouse stackers keep reorganising cargo into towering walls, burying anyone in the wrong aisle.",
+      "source": "/docklands/",
+      "why": "The maze grows visibly and can be toppled."
+    },
+    {
+      "idea": "Sailortown lamplighters extinguish safe routes and fold winding streets back on themselves.",
+      "source": "/docklands/visit/families/",
+      "why": "A chase becomes a navigation contest with light."
+    },
+    {
+      "idea": "Mudlark dredgers sift the floor for historical fragments and classify anything moving as a find.",
+      "source": "/docklands/visit/families/",
+      "why": "Decoys can distract their meticulous sorting."
+    },
+    {
+      "idea": "An archaeological archive sorter seals living people into crates according to the layer where it found them.",
+      "source": "/stores/",
+      "why": "A rescue requires finding the right crate in an expanding stack."
+    },
+    {
+      "idea": "Switchboard spiders connect unrelated voices until every request becomes an order to hunt.",
+      "source": "/blog/things-do-london-museum-smithfield/",
+      "why": "Pulling cords rewires their behaviour mid-encounter."
+    },
+    {
+      "idea": "Bell chime sentries wake on the hour and locate movement by its echo.",
+      "source": "/blog/things-do-london-museum-smithfield/",
+      "why": "The crew can time a crossing or make a false noise."
+    },
+    {
+      "idea": "A cocoa-room dispenser forces a ceaseless tea service, spraying scalding cocoa in strict courses.",
+      "source": "/smithfield/visit/shop-eat-drink/",
+      "why": "Its predictable service sequence creates openings."
+    },
+    {
+      "idea": "A music collector steals rhythms from footsteps and sends them back as pulses that make people march in step.",
+      "source": "/whats-on/sound-of-london-dj-collective/",
+      "why": "Changing pace disrupts the attack."
+    },
+    {
+      "idea": "A classroom archaeology machine digs through floors in search of Londinium, treating anything above its target layer as spoil.",
+      "source": "/whats-on/family-show-digging-roman-london/",
+      "why": "The floor itself disappears while buried routes open."
+    },
+    {
+      "idea": "An object conservator wraps every moving thing in protective packing, immobilising it for its own preservation.",
+      "source": "/support-us/donate/",
+      "why": "The packing can shield a crew member until it becomes a trap."
+    },
+    {
+      "idea": "A patron flock of mechanical birds swarms around anyone carrying a rare object and tries to carry it away.",
+      "source": "/support-us/memberships/",
+      "why": "Dropping or trading the object redirects the flock."
+    },
+    {
+      "idea": "A Victorian brickwork restorer replaces gaps with new masonry, sealing doors and trapping tools in the wall.",
+      "source": "/blog/",
+      "why": "The crew must create openings faster than it repairs them."
+    },
+    {
+      "idea": "A gift-acceptance automaton accepts every object offered, then hunts for the rest of its supposed set.",
+      "source": "/about/policies/",
+      "why": "A deliberately incomplete offering can lure it away."
+    },
+    {
+      "idea": "A festive carol mechanism drives artificial snow into Sailortown until the streets become an icy maze.",
+      "source": "/whats-on/victorian-santas-grotto/",
+      "why": "Sound reveals the machine while snow changes the terrain."
+    },
+    {
+      "idea": "A picture researcher projects fragments of historic rooms over the present, concealing real obstacles behind convincing scenes.",
+      "source": "/commercial/picture-library/",
+      "why": "Moving the light reveals which walls are real."
+    },
+    {
+      "idea": "A layers-of-London excavator pulls stair treads apart and sorts them by era while people are standing on them.",
+      "source": "/blog/things-do-london-museum-smithfield/",
+      "why": "The shifting staircase makes height and timing matter."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A cooperative of mudlark scouts retrieves small lost tools from the margins and knows safe paths through the silt.",
+      "source": "/docklands/visit/families/",
+      "why": "A missing item becomes a reason to earn local trust."
+    },
+    {
+      "idea": "Community associates keep a chorus of different accounts alive; their competing memories interrupt the swarm’s single official version.",
+      "source": "/schools-communities/engagement/",
+      "why": "The crew must protect several voices instead of one machine."
+    },
+    {
+      "idea": "A patient access guide communicates routes in signs and visual cues when sound attracts the swarm.",
+      "source": "/docklands/visit/access/",
+      "why": "Quiet communication turns a limitation into a tactical advantage."
+    },
+    {
+      "idea": "A teachers’ network shares hands-on archaeology methods for identifying safe layers and unstable ground.",
+      "source": "/schools-communities/schools/",
+      "why": "Knowledge makes the dangerous excavation navigable."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The City Accumulator: a seven-million-item archive engine that collects whole streets and assigns every person a shelf. Its armour is made of mutually tangled objects from different eras.",
+      "source": "/support-us/donate/",
+      "why": "Freeing objects alters its defences and restores pieces of the city."
+    },
+    {
+      "idea": "The Market of All Times: an iron-roofed swarm that runs a subterranean freight network beneath a port warehouse, sorting the past and present into cargo.",
+      "source": "/about/our-locations/",
+      "why": "Its roof, railway and warehouse are connected stages that crews can disrupt in different orders."
+    },
+    {
+      "idea": "The One Story: a storyteller machine that edits the many voices of London into a single loop and sends its fragments out as obedient narrators.",
+      "source": "/",
+      "why": "Returning contradictory accounts weakens its hold without erasing the stories."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A stuck switchboard keeps connecting a crew to the sound of a passing train; reroute the calls to hear a warning hidden beneath the rumble.",
+      "source": "/blog/things-do-london-museum-smithfield/",
+      "why": "A playful listening puzzle rewards experimentation."
+    },
+    {
+      "idea": "A crate from a London excavation is about to be shelved in the wrong layer; its contents point toward a safer underground route.",
+      "source": "/stores/",
+      "why": "A small act of care yields a practical reward."
+    },
+    {
+      "idea": "Two community groups give different accounts of the same object while a swarm collector approaches. Make room for both before it takes the object.",
+      "source": "/schools-communities/engagement/engagement-charter/",
+      "why": "The solution preserves disagreement instead of picking a winner."
+    },
+    {
+      "idea": "At the market, a shunter offers a ride but its points are set for a sealed siding. A crew can alter the track before boarding.",
+      "source": "/blog/smithfield-and-the-underground-railways/",
+      "why": "A quick choice changes the route ahead."
+    },
+    {
+      "idea": "A phoenix column is holding up a damaged roof while its neighbours try to walk away. Brace the roof or persuade the column to stay.",
+      "source": "/blog/smithfield-market-the-iron-legacy-of-sir-horace-jones/",
+      "why": "The obstacle is also a vital support."
+    },
+    {
+      "idea": "An unattended cocoa service fills cups in an endless sequence; one cup hides a small part needed to stop the dispenser.",
+      "source": "/smithfield/visit/shop-eat-drink/",
+      "why": "A gentle timing challenge sits inside the chaos."
+    },
+    {
+      "idea": "A mudlark offers a recovered key in exchange for help retrieving a different find from rising water.",
+      "source": "/docklands/visit/families/",
+      "why": "A trade creates an immediate rescue puzzle."
+    },
+    {
+      "idea": "The hourly bell is about to sound while echo-sensitive sentries search nearby. Cross now or deliberately ring another object to draw them off.",
+      "source": "/blog/things-do-london-museum-smithfield/",
+      "why": "A short deadline makes noise a useful resource."
+    },
+    {
+      "idea": "An object from a forgotten London legend whispers conflicting directions; matching its tale to nearby objects reveals which direction is safe.",
+      "source": "/whats-on/playdates/",
+      "why": "The environment tells a small story that can be solved."
+    },
+    {
+      "idea": "A DJ loop has trapped a machine crowd in synchronized steps. Add a different rhythm to open a path through the dancers.",
+      "source": "/whats-on/sound-of-london-dj-collective/",
+      "why": "The crew can solve an encounter through sound and timing."
+    },
+    {
+      "idea": "A Roman excavation has exposed a hidden passage, but its sorting machine is filling it back in. Hold the opening long enough to explore.",
+      "source": "/whats-on/family-show-digging-roman-london/",
+      "why": "A temporary opportunity invites a fast expedition."
+    },
+    {
+      "idea": "In the Reflections Room, the swarm is drowning out recorded accounts with inventory numbers. Restore the quiet so a lost fragment can be heard.",
+      "source": "/docklands/free-galleries/",
+      "why": "A pause for listening becomes a meaningful act of resistance."
+    }
+  ]
+}

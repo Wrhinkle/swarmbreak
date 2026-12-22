@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "canterburymuseums.co.uk",
+   "name": "Canterbury Museums and Galleries",
+   "url": "https://canterburymuseums.co.uk/",
+   "file": "runs/2026-12-23/sites/canterburymuseums.co.uk.json"
+  },
+  {
+   "host": "www.northeastmuseums.org.uk",
+   "name": "North East Museums",
+   "url": "https://www.northeastmuseums.org.uk/",
+   "file": "runs/2026-12-23/sites/www.northeastmuseums.org.uk.json"
+  },
+  {
+   "host": "www.londonmuseum.org.uk",
+   "name": "London Museum",
+   "url": "https://www.londonmuseum.org.uk/",
+   "file": "runs/2026-12-23/sites/www.londonmuseum.org.uk.json"
+  }
+ ]
+}

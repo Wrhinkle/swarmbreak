@@ -1,0 +1,1137 @@
+{
+ "title": "The Shape of a Warning",
+ "swarm": {
+  "name": "The Gatherers",
+  "blurb": "A swarm of fragments that collects, carries and sorts pieces of the past."
+ },
+ "arc": "The Gatherers fill a Roman house with objects, and the crew assumes they are collecting trophies. At the frontier Wren, Ox and Kestrel discover the swarm is protecting fragments of an incomplete warning. It follows the missing pieces to a city archive, where it forces conflicting accounts into one version. The discarded accounts reveal the warning: a single fixed account leaves out people and details needed to understand a place. The crew stops the sorting and keeps the different accounts together.",
+ "acts": [
+  {
+   "theme": "The gathering house",
+   "story": {
+    "intro": "The swarm fills a Roman house with objects. Wren checks the damage. Ox holds the doorway while Kestrel looks for a seam.",
+    "chapters": [
+     {
+      "title": "Tiles",
+      "text": "Loose tiles gather around anything that moves. The crew thinks the swarm wants a collection."
+     },
+     {
+      "title": "Heat",
+      "text": "Warm channels run beneath the floor. Wren finds that the machines are keeping fragments intact, even when it slows them down."
+     },
+     {
+      "title": "The outline",
+      "text": "The fragments form parts of a gate. Kestrel cannot tell whether it is a target or a warning."
+     }
+    ],
+    "bossIntro": "The house closes its doors and gathers its tiles. Ox raises his shield against the hot floor.",
+    "outro": "The house falls quiet. Its fragments move north, following the outline of a gate."
+   },
+   "creatures": [
+    {
+     "id": "a1-tile-nipper",
+     "name": "Tile Nipper",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/canterbury-roman-museum/whats-on/",
+     "blurb": "Loose tesserae divide under pressure and nip at boots.",
+     "look": "A low cluster of cream and charcoal stone cubes with tiny jointed legs."
+    },
+    {
+     "id": "a1-glass-ringer",
+     "name": "Glass Ringer",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/canterbury-roman-museum/explore-canterbury-roman-museum/",
+     "blurb": "Its ringing calls other fragments. Silence it early.",
+     "look": "A clear glass vessel on thin brass legs, with a swinging pebble inside."
+    },
+    {
+     "id": "a1-stone-dog",
+     "name": "Stone Dog",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/collections/the-beaney/the-garden-room/",
+     "blurb": "It rolls after its own tail and builds up speed.",
+     "look": "A squat grey carved dog curled into a wheel, with chipped stone paws."
+    },
+    {
+     "id": "a1-colour-sorter",
+     "name": "Colour Sorter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/collections/the-beaney/colour-and-camouflage/",
+     "blurb": "It marks targets for the collection.",
+     "look": "A brass frame with overlapping blue and yellow glass wings and a pointed beak."
+    },
+    {
+     "id": "a1-loan-handler",
+     "name": "Loan Handler",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/loan-boxes/",
+     "blurb": "It takes tools for a collection that nobody requested.",
+     "look": "A wooden jointed handler with canvas pockets and oversized white gloves."
+    },
+    {
+     "id": "a1-hypocaust-stoker",
+     "name": "Hypocaust Stoker",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/canterbury-roman-museum/explore-canterbury-roman-museum/",
+     "blurb": "It drives heat through the occupied house.",
+     "look": "A squat soot-black furnace on terracotta legs with a glowing orange vent."
+    },
+    {
+     "id": "a1-brooch-binder",
+     "name": "Brooch Binder",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/collections/the-beaney/explorers-and-collectors/",
+     "blurb": "Its fastening protects damaged collectors. Break through its cover.",
+     "look": "A broad silver disc on wire legs, with a long hinged pin."
+    },
+    {
+     "id": "a1-cabinet-mimic",
+     "name": "Cabinet Mimic",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/learn/at-home-creative-activities/",
+     "blurb": "It copies the crew\u2019s work while gathering spare parts.",
+     "look": "A small oak cabinet on four spindly legs, drawers full of brass tools."
+    },
+    {
+     "id": "a1-mosaic-maker",
+     "name": "Mosaic Maker",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/canterbury-roman-museum/whats-on/",
+     "blurb": "It assembles more tile creatures behind a stone guard.",
+     "look": "A broad clay figure with square stone fingers and a tray of loose tiles."
+    },
+    {
+     "id": "a1-lattice-keeper",
+     "name": "Lattice Keeper",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/collections/the-beaney/materials-and-masters/",
+     "blurb": "Its woven cage shields the house\u2019s collectors.",
+     "look": "A tall ivory lattice basket walking on six bent glass rods."
+    },
+    {
+     "id": "a1-thread-unraveller",
+     "name": "Thread Unraveller",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/events/canterbury-and-the-bayeaux-tapestry-unravelling-the-history/",
+     "blurb": "It pulls paths apart and interrupts the crew.",
+     "look": "A long cream thread serpent with a wooden shuttle for a head."
+    },
+    {
+     "id": "a1-buried-house",
+     "name": "Buried House",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/canterbury-roman-museum/",
+     "blurb": "The house gathers tiles and guards its heated floor. Its departing fragments carry an outline of a gate.",
+     "look": "A low stone house on thick clay legs, its open roof full of mosaic tiles and orange furnace light."
+    },
+    {
+     "id": "a1-loan-keeper",
+     "name": "Loan Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/loan-boxes/",
+     "blurb": "Lends replicas and keeps fragile originals safe.",
+     "look": "A canvas-coated figure with a padded wooden case and a round wicker shield."
+    },
+    {
+     "id": "a1-fragment-guide",
+     "name": "Fragment Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/support/volunteering/",
+     "blurb": "Knows which fragments fit and helps mend damaged gear.",
+     "look": "A small figure in a blue work apron carrying a tray and repair brush."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-event-1",
+     "source": "/loan-boxes/",
+     "look": "An open wooden box with a padded replica and a small stone vessel.",
+     "title": "Swapped box",
+     "text": "A keeper has a replica and an original in the wrong packing.",
+     "options": [
+      {
+       "label": "Spend supplies repacking",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The original travels safely."
+      },
+      {
+       "label": "Take time to compare",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A sharp edge catches your hand, but the packing is correct."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-2",
+     "source": "/canterbury-roman-museum/whats-on/",
+     "look": "A cream tile arrow beside an orange-lit gap in stone.",
+     "title": "Hot mosaic",
+     "text": "A tile arrow points toward a hot opening.",
+     "options": [
+      {
+       "label": "Reach inside",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "You retrieve a useful fitting and burn your hand."
+      },
+      {
+       "label": "Wait for it to cool",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "You spend supplies sheltering while the tiles cool."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-3",
+     "source": "/collections/the-beaney/colour-and-camouflage/",
+     "look": "A row of coloured wings in a glass case with one empty space.",
+     "title": "Missing colour",
+     "text": "A gap in the display offers a route. A loose specimen lies nearby.",
+     "options": [
+      {
+       "label": "Restore the display",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "You use a spare case to secure it."
+      },
+      {
+       "label": "Slip through the gap",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The patrol catches you at the far side."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-4",
+     "source": "/collections/the-beaney/the-garden-room/",
+     "look": "A grey stone dog curled around a small closed pouch.",
+     "title": "Circling dog",
+     "text": "A stone dog rolls around a dropped cache.",
+     "options": [
+      {
+       "label": "Stop the dog",
+       "effect": {
+        "type": "damage",
+        "amount": 0.2
+       },
+       "result": "You catch the cache and a heavy stone paw."
+      },
+      {
+       "label": "Leave it rolling",
+       "effect": {
+        "type": "gold",
+        "amount": -15
+       },
+       "result": "You spend supplies finding another way around."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-5",
+     "source": "/the-beaney/accessibility/",
+     "look": "A raised wooden floor model beside a small listening device.",
+     "title": "Two routes",
+     "text": "A raised model and an audio guide describe different layouts.",
+     "options": [
+      {
+       "label": "Compare both routes",
+       "effect": {
+        "type": "gold",
+        "amount": -15
+       },
+       "result": "A replacement battery lets you reconcile them."
+      },
+      {
+       "label": "Test the passage",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You find the exit after a hard fall."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-6",
+     "source": "/collections/the-beaney/materials-and-masters/",
+     "look": "A small wooden house with metal parts protruding from its rooms.",
+     "title": "Tiny rooms",
+     "text": "Full-size spare parts are wedged inside a miniature house.",
+     "options": [
+      {
+       "label": "Dismantle carefully",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "You buy packing and save the rooms."
+      },
+      {
+       "label": "Pull the parts free",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A splinter catches you as the parts come loose."
+      }
+     ]
+    }
+   ],
+   "name": "Canterbury Museums and Galleries",
+   "url": "https://canterburymuseums.co.uk/"
+  },
+  {
+   "theme": "The moving frontier",
+   "story": {
+    "intro": "The swarm reaches a fort and builds a gate of its own. Ox expects a barricade. Wren notices the fragments are arranged facing outward.",
+    "chapters": [
+     {
+      "title": "Approach",
+      "text": "The gate machines collect tools and seal routes. The crew follows the moving fragments toward the frontier."
+     },
+     {
+      "title": "The turn",
+      "text": "Kestrel opens a carrier and finds damaged fragments packed for protection. The swarm is not gathering trophies. It is trying to carry a warning."
+     },
+     {
+      "title": "A missing piece",
+      "text": "The warning is incomplete. Its machines guard the gap as if a closed gate could substitute for an answer."
+     }
+    ],
+    "bossIntro": "A gate on wheels blocks the route. It calls defenders and charges whenever the crew nears the fragments.",
+    "outro": "The engine breaks apart. Wren finds a route to a city archive among the fragments. The missing piece may be there."
+   },
+   "creatures": [
+    {
+     "id": "a2-herb-snipper",
+     "name": "Herb Snipper",
+     "tier": "easy",
+     "bodyPlan": "plant",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/arbeia/whats-on/roman-garden",
+     "blurb": "Clips useful supplies while hiding in the herbs.",
+     "look": "A green bundle of leaves on root legs with bronze shears."
+    },
+    {
+     "id": "a2-mouse-courier",
+     "name": "Mouse Courier",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/greatnorthmuseum/whats-on/mouse-house",
+     "blurb": "Carries decoys and calls the patrol to them.",
+     "look": "A small tin mouse with a long coiled tail and a blue cargo box."
+    },
+    {
+     "id": "a2-turbine-skimmer",
+     "name": "Turbine Skimmer",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/discoverymuseum/about/turbinia",
+     "blurb": "It accelerates along the fort approaches.",
+     "look": "A narrow silver hull on wheels with a bronze turbine at its stern."
+    },
+    {
+     "id": "a2-gate-jaw",
+     "name": "Gate Jaw",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach"
+     ],
+     "source": "/arbeia/about/the-west-gate",
+     "blurb": "A gate that guards itself and bites through shields.",
+     "look": "Two grey stone gate towers joined by an iron jaw and heavy feet."
+    },
+    {
+     "id": "a2-courtyard-drone",
+     "name": "Courtyard Drone",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/arbeia/about/commanding-officers-house",
+     "blurb": "It recruits tiles to block the way to the gate.",
+     "look": "A flat cream mosaic disc with four copper wings and a dark stone eye."
+    },
+    {
+     "id": "a2-fossil-assembler",
+     "name": "Fossil Assembler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/greatnorthmuseum/whats-on/fossil-stories",
+     "blurb": "Repairs its companions with spare joints.",
+     "look": "A wheeled iron rack with bone-shaped arms and a box of pale fragments."
+    },
+    {
+     "id": "a2-force-tester",
+     "name": "Force Tester",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/discoverymuseum/whats-on/science-maze",
+     "blurb": "Its repeated pulses interrupt the crew\u2019s attacks.",
+     "look": "A brass tripod with a blue pendulum and two opposing paddles."
+    },
+    {
+     "id": "a2-collection-sorter",
+     "name": "Collection Sorter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/collections",
+     "blurb": "It takes equipment out of circulation for safekeeping.",
+     "look": "A square wooden trolley with canvas straps and a pair of gripping arms."
+    },
+    {
+     "id": "a2-kiln-breeder",
+     "name": "Kiln Breeder",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike+"
+     ],
+     "source": "/visit/plan-your-2026-north-east-england-exhibitions-events",
+     "blurb": "Fires shards into reinforcements. Rush the kiln.",
+     "look": "A round orange clay kiln on six ceramic legs, with shards stacked in its mouth."
+    },
+    {
+     "id": "a2-wrapping-engine",
+     "name": "Wrapping Engine",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/greatnorthmuseum/whats-on/ancient-egypt",
+     "blurb": "It wraps other machines in protective layers.",
+     "look": "A wooden frame on wheels with cream cloth reels and padded arms."
+    },
+    {
+     "id": "a2-tapestry-loom",
+     "name": "Tapestry Loom",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike+"
+     ],
+     "source": "/visit/plan-your-2026-north-east-england-exhibitions-events",
+     "blurb": "It pins the crew to a predicted route.",
+     "look": "A tall oak loom with taut blue threads and a swinging wooden shuttle."
+    },
+    {
+     "id": "a2-frontier-engine",
+     "name": "Frontier Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "charge",
+      "spawn"
+     ],
+     "source": "/visit",
+     "blurb": "The roaming gate calls defenders and charges anyone who approaches. Its collected fragments form a warning, not a border.",
+     "look": "A moving stone gate on iron wheels, with a bronze turbine and tile-filled hoppers."
+    },
+    {
+     "id": "a2-garden-keeper",
+     "name": "Garden Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/arbeia/whats-on/roman-garden",
+     "blurb": "Herbs and steady hands keep the crew moving.",
+     "look": "A green-coated gardener with a wicker basket and a small pruning knife."
+    },
+    {
+     "id": "a2-science-demonstrator",
+     "name": "Science Demonstrator",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/discoverymuseum/whats-on/science-maze",
+     "blurb": "Tests the machines and interrupts their signals.",
+     "look": "A figure in a tan apron carrying a brass pendulum and a wooden mallet."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-event-1",
+     "source": "/arbeia/whats-on/roman-garden",
+     "look": "Green herbs in a stone bed beside bronze shears.",
+     "title": "Herb bed",
+     "text": "A fragrant bed can conceal your passage or draw machines away.",
+     "options": [
+      {
+       "label": "Gather a bundle",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A harvester catches you among the stems."
+      },
+      {
+       "label": "Make a scent trail",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "You leave supplies as bait along the trail."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-2",
+     "source": "/discoverymuseum/about/turbinia",
+     "look": "A silver wheeled hull wedged between stone blocks.",
+     "title": "Narrow turn",
+     "text": "A turbine machine is jammed across the route.",
+     "options": [
+      {
+       "label": "Push it free",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "It moves and clips you on the way out."
+      },
+      {
+       "label": "Build a ramp",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "Your supplies make a safe crossing."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-3",
+     "source": "/greatnorthmuseum/whats-on/fossil-stories",
+     "look": "Pale model bones and a long tail on a dark floor.",
+     "title": "Loose tail",
+     "text": "An assembler has scattered a model skeleton.",
+     "options": [
+      {
+       "label": "Fit the tail",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The assembler strikes before you finish."
+      },
+      {
+       "label": "Leave a decoy",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "A bundle of supplies keeps it occupied."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-4",
+     "source": "/greatnorthmuseum/whats-on/planetarium",
+     "look": "A brass ticking device beneath a dark dome dotted with lights.",
+     "title": "Ticking tool",
+     "text": "A sound-seeking machine follows a ticking tool.",
+     "options": [
+      {
+       "label": "Throw the tool",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The machine follows your discarded equipment."
+      },
+      {
+       "label": "Muffle it by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You stop the ticking but pinch your fingers."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-5",
+     "source": "/arbeia/about/commanding-officers-house",
+     "look": "A stone courtyard with four open doors and a tiled centre.",
+     "title": "Looping courtyard",
+     "text": "The doors keep returning the crew to the same room.",
+     "options": [
+      {
+       "label": "Cross the open centre",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "A tile drone catches you in the open."
+      },
+      {
+       "label": "Brace a door",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "Your supplies hold the door long enough to pass."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-6",
+     "source": "/discoverymuseum/whats-on/science-maze",
+     "look": "A brass pendulum facing a pair of stone doors.",
+     "title": "Reverse force",
+     "text": "A machine reverses its push each time it is used.",
+     "options": [
+      {
+       "label": "Test it by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The first push hurts, but the second opens the route."
+      },
+      {
+       "label": "Build a test weight",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "A bundle of supplies takes the first push."
+      }
+     ]
+    }
+   ],
+   "name": "North East Museums",
+   "url": "https://www.northeastmuseums.org.uk/"
+  },
+  {
+   "theme": "The single account",
+   "story": {
+    "intro": "The swarm reaches the city collections. It searches for the missing warning, then begins sorting every account into one approved version.",
+    "chapters": [
+     {
+      "title": "The archive",
+      "text": "Crates and streets are being sorted together. The crew follows fragments through the moving shelves."
+     },
+     {
+      "title": "Different voices",
+      "text": "Accounts of the same objects disagree. Kestrel finds the machine discarding each account that does not fit its chosen version."
+     },
+     {
+      "title": "The warning",
+      "text": "Wren puts the discarded pieces together. The warning is that a single fixed account leaves out the people and details needed to understand a place."
+     }
+    ],
+    "bossIntro": "The archive engine sends its fragments after the crew. Ox holds the line while Wren and Kestrel recover the accounts it keeps rejecting.",
+    "outro": "The engine stops sorting. The crew leaves the accounts together, including the ones that disagree. The swarm disperses among the fragments."
+   },
+   "creatures": [
+    {
+     "id": "a3-mud-sifter",
+     "name": "Mud Sifter",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/docklands/visit/families/",
+     "blurb": "It picks up loose tools as if they were finds.",
+     "look": "A shallow brass sieve on four muddy legs with a hinged scoop."
+    },
+    {
+     "id": "a3-bell-sentry",
+     "name": "Bell Sentry",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/blog/things-do-london-museum-smithfield/",
+     "blurb": "It follows echoes through the market.",
+     "look": "A small bronze bell on three iron legs with a swinging clapper."
+    },
+    {
+     "id": "a3-packing-roller",
+     "name": "Packing Roller",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/support-us/donate/",
+     "blurb": "It wraps damaged machines before they can be stopped.",
+     "look": "A low wooden cart with cream packing rolls and two padded arms."
+    },
+    {
+     "id": "a3-warehouse-stacker",
+     "name": "Warehouse Stacker",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/docklands/",
+     "blurb": "It builds cover from cargo.",
+     "look": "A broad timber trolley with boxy shoulders and a lifting fork."
+    },
+    {
+     "id": "a3-switchboard-spider",
+     "name": "Switchboard Spider",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/blog/things-do-london-museum-smithfield/",
+     "blurb": "It tangles signals and interrupts the crew.",
+     "look": "A black iron switchboard on eight wire legs with dangling copper plugs."
+    },
+    {
+     "id": "a3-archive-sorter",
+     "name": "Archive Sorter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/stores/",
+     "blurb": "It calls crate carriers to put everything in its assigned place.",
+     "look": "A tall oak cabinet on wheels with brass arms and open square drawers."
+    },
+    {
+     "id": "a3-iron-column",
+     "name": "Iron Column",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach"
+     ],
+     "source": "/blog/smithfield-market-the-iron-legacy-of-sir-horace-jones/",
+     "blurb": "It shields the archive and breaks through the crew\u2019s guard.",
+     "look": "A dark green iron column with clawed feet and a branching capital."
+    },
+    {
+     "id": "a3-rhythm-collector",
+     "name": "Rhythm Collector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/whats-on/sound-of-london-dj-collective/",
+     "blurb": "It copies a rhythm and returns it as an attack.",
+     "look": "A round brass drum on thin legs with two swinging beaters."
+    },
+    {
+     "id": "a3-rail-shunter",
+     "name": "Rail Shunter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach"
+     ],
+     "source": "/blog/smithfield-and-the-underground-railways/",
+     "blurb": "It drives through shields along the archive tracks.",
+     "look": "A squat black rail engine with a broad buffer and brass wheels."
+    },
+    {
+     "id": "a3-brick-restorer",
+     "name": "Brick Restorer",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/blog/",
+     "blurb": "It repairs damaged defences faster than the crew can dismantle them.",
+     "look": "A terracotta brick tower with jointed mortar arms and a stone trowel."
+    },
+    {
+     "id": "a3-excavation-machine",
+     "name": "Excavation Machine",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike+"
+     ],
+     "source": "/whats-on/family-show-digging-roman-london/",
+     "blurb": "It digs up fragments and sends them to defend the archive.",
+     "look": "A yellow wheeled digger with a wide toothed scoop and trays of pottery shards."
+    },
+    {
+     "id": "a3-one-story",
+     "name": "One Story",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "patch+"
+     ],
+     "source": "/",
+     "blurb": "It sends out obedient fragments, sweeps the crew and repairs its version. The competing accounts it suppresses reveal the missing warning.",
+     "look": "An enormous dark iron cabinet with a circular stone face, many open drawers and pale fragments spilling from its arms."
+    },
+    {
+     "id": "a3-mudlark-scout",
+     "name": "Mudlark Scout",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "thief",
+     "routines": [
+      "strike",
+      "purge"
+     ],
+     "source": "/docklands/visit/families/",
+     "blurb": "Finds lost tools and clears fouled equipment.",
+     "look": "A small figure in brown waders carrying a sieve and a hooked pole."
+    },
+    {
+     "id": "a3-access-guide",
+     "name": "Access Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/docklands/visit/access/",
+     "blurb": "Uses quiet signals and shields others on the route.",
+     "look": "A figure in a blue coat holding a round shield and a folded canvas flag."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-event-1",
+     "source": "/stores/",
+     "look": "A wooden crate above stacked trays of pottery fragments.",
+     "title": "Wrong shelf",
+     "text": "A crate is about to be stored in the wrong layer.",
+     "options": [
+      {
+       "label": "Carry it down",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The heavy crate scrapes your arm."
+      },
+      {
+       "label": "Build a cradle",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "Your supplies keep the contents steady."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-2",
+     "source": "/blog/smithfield-and-the-underground-railways/",
+     "look": "Black rails splitting beside a heavy iron lever.",
+     "title": "Sealed siding",
+     "text": "A shunter waits with its points set toward a dead end.",
+     "options": [
+      {
+       "label": "Shift the points",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The lever bites, but the route is clear."
+      },
+      {
+       "label": "Lay a bypass",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "Your spare materials make a safe crossing."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-3",
+     "source": "/blog/smithfield-market-the-iron-legacy-of-sir-horace-jones/",
+     "look": "A dark green iron column beneath a sagging roof beam.",
+     "title": "Loose roof",
+     "text": "A moving column is the only thing holding up a roof.",
+     "options": [
+      {
+       "label": "Hold the column",
+       "effect": {
+        "type": "damage",
+        "amount": 0.2
+       },
+       "result": "The roof settles, but the weight hurts."
+      },
+      {
+       "label": "Brace the roof",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "Your supplies hold the roof in place."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-4",
+     "source": "/docklands/visit/families/",
+     "look": "A brass key beside a muddy pool and a half-submerged pot.",
+     "title": "Rising water",
+     "text": "A scout offers a key if you help recover another find.",
+     "options": [
+      {
+       "label": "Wade in",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "You return with the find and soaked boots."
+      },
+      {
+       "label": "Make a hook",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "You spend supplies to retrieve it from dry ground."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-5",
+     "source": "/whats-on/sound-of-london-dj-collective/",
+     "look": "A brass drum surrounded by small wheeled machines.",
+     "title": "Broken rhythm",
+     "text": "A machine crowd blocks the route, marching to a loop.",
+     "options": [
+      {
+       "label": "Interrupt the beat",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crowd breaks formation after knocking you aside."
+      },
+      {
+       "label": "Build a second beater",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "Your supplies make a counter-rhythm."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-6",
+     "source": "/schools-communities/engagement/engagement-charter/",
+     "look": "Two open plain paper folders beside a small clay bowl.",
+     "title": "Two accounts",
+     "text": "Two accounts of an object disagree. A collector is approaching.",
+     "options": [
+      {
+       "label": "Protect both records",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You take a blow while moving them to safety."
+      },
+      {
+       "label": "Pack them separately",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "Your supplies keep both accounts safe."
+      }
+     ]
+    }
+   ],
+   "name": "London Museum",
+   "url": "https://www.londonmuseum.org.uk/"
+  }
+ ],
+ "id": "2026-12-23",
+ "seed": 652371243
+}

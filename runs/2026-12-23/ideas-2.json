@@ -1,0 +1,181 @@
+{
+  "reading": "North East Museums brings together twelve museums and galleries, Roman forts, industrial heritage, natural history, art and archives across North East England. It preserves and researches collections while inviting families, learners and communities to explore, make, play and share local stories. Its language moves between collections, galleries, discoveries, trails, workshops and the lives and legacies of the region. Its distinctive character is the collision of Roman frontier, Tyne engineering, mining, bagpipes, decorative arts, fossils and contemporary creativity across real places, with accessibility and hands-on participation woven through the offer.",
+  "enemies": [
+    {
+      "idea": "The West Gate has grown telescoping stone jaws; it demands every traveller enter as a Roman supply wagon and folds itself shut around anyone who cannot fit.",
+      "source": "/arbeia/about/the-west-gate",
+      "why": "A familiar fortification becomes a spatial puzzle with a ridiculous loophole."
+    },
+    {
+      "idea": "A courtyard house rearranges its luxurious rooms to keep intruders perpetually approaching the commanding officer, while mosaic drones patrol the changing thresholds.",
+      "source": "/arbeia/about/commanding-officers-house",
+      "why": "The architecture itself makes pursuit and navigation the fight."
+    },
+    {
+      "idea": "Roman herb harvesters sort travellers into cooking, medicine or decoration and snip off equipment to fit their chosen use.",
+      "source": "/arbeia/whats-on/roman-garden",
+      "why": "Three competing plant uses give the crew distinct hazards to exploit."
+    },
+    {
+      "idea": "A steam-turbine skimmer based on Turbinia accelerates whenever it is watched, overshooting corners and cutting the floor into fast channels.",
+      "source": "/discoverymuseum/about/turbinia",
+      "why": "Speed becomes both its threat and its exploitable weakness."
+    },
+    {
+      "idea": "Science Maze experimenters swap the direction of a force whenever anyone repeats a successful action.",
+      "source": "/discoverymuseum/whats-on/science-maze",
+      "why": "The crew must experiment instead of relying on a single tactic."
+    },
+    {
+      "idea": "Street-sweepers from Newcastle Story replace the ground underfoot with streets from different centuries, trapping targets in an unfinished timeline.",
+      "source": "/discoverymuseum/whats-on/newcastle-story",
+      "why": "Changing eras create shifting routes and cover."
+    },
+    {
+      "idea": "A fossil assembler builds a full-size skeletal predator from mismatched bones; remove a joint and it substitutes a completely different fossil.",
+      "source": "/greatnorthmuseum/whats-on/fossil-stories",
+      "why": "Every disassembly changes the creature’s movement."
+    },
+    {
+      "idea": "A black-hole navigator from the planetarium’s audio journey follows sound, pulling loose objects toward the loudest crew member.",
+      "source": "/greatnorthmuseum/whats-on/planetarium",
+      "why": "Sound becomes a lure and a navigational tool."
+    },
+    {
+      "idea": "Preservation machines inspired by mummification wrap moving equipment to keep it perfectly unchanged, sealing useful tools in layers of bandage.",
+      "source": "/greatnorthmuseum/whats-on/ancient-egypt",
+      "why": "The swarm twists preservation into immobilisation without targeting human remains."
+    },
+    {
+      "idea": "The Potter’s Canvas kiln crawls on ceramic legs, painting new limbs onto discarded shards and firing them into helpers.",
+      "source": "/visit/plan-your-2026-north-east-england-exhibitions-events",
+      "why": "Painting and ceramics combine into a replenishing enemy with a visible supply."
+    },
+    {
+      "idea": "A tapestry loom stitches the crew’s next few moves into a long cloth, then sends thread soldiers to enforce the depicted outcome.",
+      "source": "/visit/plan-your-2026-north-east-england-exhibitions-events",
+      "why": "Cutting or altering the forecast offers a playful counter."
+    },
+    {
+      "idea": "A bagpipe drone holds a single note until nearby machines fall into step, then changes pitch to make them charge in formation.",
+      "source": "/visit",
+      "why": "Interrupting the drone breaks a coordinated assault."
+    },
+    {
+      "idea": "A railway shunter lays short rails ahead of itself and steals rails behind, turning a straight chase into a moving track puzzle.",
+      "source": "/visit",
+      "why": "The crew can redirect its route by rearranging track."
+    },
+    {
+      "idea": "A collections sorter classifies every tool it sees as an artefact and carries it away for conservation, leaving the crew to retrieve their own gear.",
+      "source": "/collections",
+      "why": "A protective museum duty becomes a nonlethal theft problem."
+    },
+    {
+      "idea": "The Tyneside Challenge inventor assembles contradictory industrial inventions into a machine that keeps solving the last problem the crew had.",
+      "source": "/discoverymuseum/whats-on/tyneside-challenge",
+      "why": "Changing tactics makes its elaborate solutions obsolete."
+    },
+    {
+      "idea": "A tiny mechanical mouse ferries dinosaur-shaped decoys through tunnels too small for larger machines, drawing patrols toward the crew.",
+      "source": "/greatnorthmuseum/whats-on/mouse-house",
+      "why": "Small scale and misleading tracks reward observation."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Roman garden keepers cultivate pungent herbs that mask the crew’s scent from swarm trackers and share cuttings for safe routes.",
+      "source": "/arbeia/whats-on/roman-garden",
+      "why": "A sensory garden becomes practical field support."
+    },
+    {
+      "idea": "The remaining science demonstrators help crews test swarm devices on a safe rig and discover what changes each effect.",
+      "source": "/discoverymuseum/whats-on/science-maze",
+      "why": "Hands-on learning becomes a way to solve encounters."
+    },
+    {
+      "idea": "Collections conservators rescue damaged objects and repair equipment with reversible techniques, asking crews to recover scattered materials.",
+      "source": "/collections",
+      "why": "Preservation gives the crew a reason to retrieve rather than destroy."
+    },
+    {
+      "idea": "Early-years play leaders hide a safe route in a miniature Tyneside model and guide families through it.",
+      "source": "/visit/under-5s",
+      "why": "A space for exploration becomes a network of refuge."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Collector is a many-venue swarm intelligence that tries to preserve the whole region by freezing every living story into a fixed exhibit; its art, fort, railway and fossil arms each demand a different response.",
+      "source": "/",
+      "why": "The organisation’s breadth becomes a multi-stage conflict over living heritage."
+    },
+    {
+      "idea": "The Frontier of Invention fuses a Roman gate, steam turbine and railway into a roaming fortress that expands its borders whenever it discovers a new route.",
+      "source": "/visit",
+      "why": "Roman frontier and industrial movement combine into a boss whose arena grows."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A herb bed releases a powerful scent as harvesters close in; crews can gather a masking bundle or use it to lead the machines away.",
+      "source": "/arbeia/whats-on/roman-garden",
+      "why": "A small choice turns the same resource into cover or bait."
+    },
+    {
+      "idea": "A turbine skimmer is stranded in a narrow turn and needs a clear run; freeing it opens the passage but restarts its patrol.",
+      "source": "/discoverymuseum/about/turbinia",
+      "why": "The obstacle is also a future threat."
+    },
+    {
+      "idea": "A fossil skeleton has lost its tail to an assembler; returning the correct bones distracts it long enough to cross.",
+      "source": "/greatnorthmuseum/whats-on/fossil-stories",
+      "why": "Observation creates a peaceful opening."
+    },
+    {
+      "idea": "A planetarium soundscape draws a black-hole navigator toward a ticking tool; the crew can silence the tool or throw it to make a diversion.",
+      "source": "/greatnorthmuseum/whats-on/planetarium",
+      "why": "Simple sound choices change the encounter."
+    },
+    {
+      "idea": "A courtyard keeps returning travellers to the same decorated room; a route through the open centre avoids the looping doors.",
+      "source": "/arbeia/about/commanding-officers-house",
+      "why": "A spatial riddle fits a reconstructed house."
+    },
+    {
+      "idea": "A half-finished tapestry depicts the crew at a locked gate; adding an open gate to the cloth briefly changes the machines’ plan.",
+      "source": "/visit/plan-your-2026-north-east-england-exhibitions-events",
+      "why": "Making art directly changes the situation."
+    },
+    {
+      "idea": "A miniature museum trolley has become stuck between two patrols; escorting it supplies a refuge with hands-on activities and spare materials.",
+      "source": "/visit/under-5s",
+      "why": "A modest rescue supports the people still using the place."
+    },
+    {
+      "idea": "An experiment produces the opposite result each time it is repeated; the crew must use the reversal to open a blocked route.",
+      "source": "/discoverymuseum/whats-on/science-maze",
+      "why": "A compact experiment rewards testing."
+    },
+    {
+      "idea": "A collector has taken a useful tool for safekeeping; it will exchange it for a carefully packed damaged object.",
+      "source": "/collections",
+      "why": "A negotiation turns preservation into a trade."
+    },
+    {
+      "idea": "A broken bagpipe drone repeats one note, keeping distant machines marching in circles; repairing or stopping it changes the patrol pattern.",
+      "source": "/visit",
+      "why": "Either choice reshapes the nearby route."
+    },
+    {
+      "idea": "A railway shunter has laid a loop around a supply cache; shift one loose rail to send it away without confronting it.",
+      "source": "/visit",
+      "why": "A physical track puzzle gives a quiet solution."
+    },
+    {
+      "idea": "Two streets from different periods overlap; a landmark on each lets the crew choose which route survives the next shift.",
+      "source": "/discoverymuseum/whats-on/newcastle-story",
+      "why": "Local history becomes navigable terrain."
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "reading": "Canterbury Museums & Galleries joins the Beaney House of Art & Knowledge—museum, art gallery, library and visitor information centre—with the Canterbury Roman Museum, built around buried traces of the city. It cares about public access, family discovery, schools, handling objects, creativity, community partnerships and wellbeing as well as preserving and interpreting collections. Its vocabulary is welcoming and participatory: explore, immerse, learn, make, handle, discover and get closer. Its character comes from the collision of Roman domestic technology and mosaics with natural history arranged as a rainbow, Canterbury-linked art and pilgrim objects, a library, changing exhibitions, loan boxes, sensory access and the Smallfilms gallery. The crawl also contains practical visit, support, membership, staffing and policy information, alongside news and online learning.",
+  "enemies": [
+    {
+      "idea": "Rainbow Sorters pull colours from clothing to slot intruders into the natural history spectrum; crossing a colour boundary changes which sorter pursues you.",
+      "source": "/collections/the-beaney/colour-and-camouflage/",
+      "why": "A gallery arrangement becomes a shifting tactical map."
+    },
+    {
+      "idea": "Owl-butterfly decoys open enormous false eyes on their wings, making sentries chase their own reflections while the swarm slips past.",
+      "source": "/collections/the-beaney/colour-and-camouflage/",
+      "why": "The camouflage exhibit turns seeing into a liability."
+    },
+    {
+      "idea": "A stone dog chasing its tail rolls through corridors, gathering speed until a crew interrupts its circular route.",
+      "source": "/collections/the-beaney/the-garden-room/",
+      "why": "A single carved pose becomes an intelligible moving hazard."
+    },
+    {
+      "idea": "Aurochs skull drones lock horns into doorways and rebuild themselves from scattered fragments when left alone.",
+      "source": "/collections/the-beaney/the-garden-room/",
+      "why": "Fragmented remains make a fight about controlling the pieces."
+    },
+    {
+      "idea": "Replica loan-box handlers swap real tools for convincing copies, then demand every borrowed object back before allowing passage.",
+      "source": "/loan-boxes/",
+      "why": "Handling and the real-versus-replica distinction become a bluff."
+    },
+    {
+      "idea": "Mosaic makers break the floor into crawling tesserae that rebuild a portrait of whoever steps on them, pinning their feet in the image.",
+      "source": "/canterbury-roman-museum/whats-on/",
+      "why": "A hands-on activity creates an arena that rearranges underfoot."
+    },
+    {
+      "idea": "Hypocaust stokers route heat under the floor toward footsteps, leaving safe tiles cold until the fire changes course.",
+      "source": "/canterbury-roman-museum/explore-canterbury-roman-museum/",
+      "why": "Roman underfloor heating becomes a readable pursuit puzzle."
+    },
+    {
+      "idea": "Glassware collectors ring delicate vessels to summon reinforcements; a quiet approach or careful catch prevents the alarm.",
+      "source": "/canterbury-roman-museum/explore-canterbury-roman-museum/",
+      "why": "Fragility offers a nonviolent counterplay to an alarm."
+    },
+    {
+      "idea": "The scabbard hunts separately from its dagger, locking around a crew member’s equipment while the blade searches for its missing sheath.",
+      "source": "/collections/the-beaney/explorers-and-collectors/",
+      "why": "Two matching artefacts make a coordinated enemy pair."
+    },
+    {
+      "idea": "A silver disc brooch fastens doors, tools and armour together into a single jangling knot.",
+      "source": "/collections/the-beaney/explorers-and-collectors/",
+      "why": "A fastening becomes a spatial trap with an obvious release point."
+    },
+    {
+      "idea": "A Venus flower basket machine grows a rigid lattice around moving objects, leaving openings too small for the things it captures.",
+      "source": "/collections/the-beaney/materials-and-masters/",
+      "why": "The basket’s delicate structure becomes a cage to navigate."
+    },
+    {
+      "idea": "Dolls-house furnishers shrink usable space by rapidly assembling tiny rooms around full-size visitors.",
+      "source": "/collections/the-beaney/materials-and-masters/",
+      "why": "Domestic craft produces an absurd maze that can be dismantled."
+    },
+    {
+      "idea": "Pilgrim badge gatherers stamp each traveller with a different destination and redirect them down competing routes.",
+      "source": "/collections/the-beaney/people-places/",
+      "why": "Souvenirs of journeys become a playful navigation hazard."
+    },
+    {
+      "idea": "Workshop quizmasters demand answers about a mismatched collection; every wrong answer releases a new object from the wrong era.",
+      "source": "/learn/online-museum-quizzes/",
+      "why": "Crossed historical categories make mistakes alter the encounter."
+    },
+    {
+      "idea": "Toga and soldier outfitters swarm unattended gear, dressing its owner for a parade and marching them out of formation.",
+      "source": "/whats-on/",
+      "why": "Dress-up becomes a battle for freedom of movement."
+    },
+    {
+      "idea": "The cross-curricular tutor splices a Roman mosaic lesson into natural history and sends tile-winged specimens after anyone who separates the subjects.",
+      "source": "/learn/",
+      "why": "The site’s educational breadth makes a surprising hybrid enemy."
+    },
+    {
+      "idea": "The tapestry unraveller pulls narrative threads from one scene and stitches them into another, changing the route through a corridor as it works.",
+      "source": "/events/canterbury-and-the-bayeaux-tapestry-unravelling-the-history/",
+      "why": "Hidden stories become a visible and interruptible mechanism."
+    },
+    {
+      "idea": "A collection-enquiry machine tags anything unidentified as an accession and tries to shelve it, including the crew’s supplies.",
+      "source": "/info/collections-and-image-enquiries/",
+      "why": "A helpful research service becomes an overeager collector."
+    },
+    {
+      "idea": "Membership ushers multiply the Plus 1 attached to a single pass, sending a chain of mechanical guests through every doorway.",
+      "source": "/support/membership/",
+      "why": "A specific membership category produces a comic crowd-control problem."
+    },
+    {
+      "idea": "Cabinet makers collect odd scraps from the crew and assemble a miniature imitation of their equipment that tries to take the originals.",
+      "source": "/learn/at-home-creative-activities/",
+      "why": "A make-your-own curiosity cabinet becomes a scavenging rival."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Touchable guides use raised models and audio descriptions to show safe routes when the swarm scrambles visual signs.",
+      "source": "/the-beaney/accessibility/",
+      "why": "Accessible interpretation gives the crew more than one way to navigate."
+    },
+    {
+      "idea": "Collections volunteers identify which fragments belong together and can safely reassemble a damaged route marker.",
+      "source": "/support/volunteering/",
+      "why": "Careful knowledge and teamwork counter the swarm’s indiscriminate collecting."
+    },
+    {
+      "idea": "The singing group holds a steady rhythm that helps allies coordinate while noisy machines lose track of individual footsteps.",
+      "source": "/the-beaney/health-and-wellbeing/",
+      "why": "A wellbeing activity becomes collective support without turning participants into a joke."
+    },
+    {
+      "idea": "A travelling loan-box keeper lends a replica tool for a risky task while safeguarding the irreplaceable original.",
+      "source": "/loan-boxes/",
+      "why": "Handling collections becomes a practical choice with stakes."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The House of Art & Knowledge: a many-room curator engine sorts everything it encounters into art, nature, library or visitor information, rotating its defences each time the crew changes its classification.",
+      "source": "/the-beaney/",
+      "why": "The Beaney’s unusual combination of civic roles becomes a layered encounter."
+    },
+    {
+      "idea": "The Buried Town House: a machine occupying the Roman remains heats the floor, deploys mosaic tiles and rebuilds rooms around intruders; disabling its systems exposes the archaeology it has enclosed.",
+      "source": "/canterbury-roman-museum/",
+      "why": "The museum’s setting and domestic Roman collections unite in a location-sized boss."
+    },
+    {
+      "idea": "The Grand Loan: a roaming collector assembles a false museum from objects borrowed across the district and keeps requesting one more piece; returning its labelled objects to their owners dismantles it.",
+      "source": "/loan-boxes/",
+      "why": "The museum’s outreach becomes a boss defeated through restitution rather than destruction."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A loan box arrives with one real artefact and one replica swapped in their packing; its keeper asks the crew to compare the clues before returning it.",
+      "source": "/loan-boxes/",
+      "why": "A small mystery grows from object handling."
+    },
+    {
+      "idea": "A miniature mosaic keeps rebuilding an arrow toward a heat source beneath the floor; following it may find a trapped tool or a stoker.",
+      "source": "/canterbury-roman-museum/whats-on/",
+      "why": "A craft offers both a clue and a risk."
+    },
+    {
+      "idea": "A rainbow display has lost one colour, leaving a safe gap in the sorter patrol until a crew restores the missing specimen.",
+      "source": "/collections/the-beaney/colour-and-camouflage/",
+      "why": "The crew chooses between an immediate route and repairing the collection."
+    },
+    {
+      "idea": "A stone dog is stuck circling a dropped key; stopping it opens a shortcut but alerts nearby collectors.",
+      "source": "/collections/the-beaney/the-garden-room/",
+      "why": "A recognisable object creates a compact choice."
+    },
+    {
+      "idea": "An audio description and a raised model disagree because the room has been rearranged; comparing both reveals a hidden exit.",
+      "source": "/the-beaney/accessibility/",
+      "why": "Two useful ways of understanding space combine into a puzzle."
+    },
+    {
+      "idea": "A group setting up a singing session needs a quiet room; redirecting a noisy patrol earns the crew a coordinated signal later.",
+      "source": "/the-beaney/health-and-wellbeing/",
+      "why": "A community activity becomes a mutually helpful encounter."
+    },
+    {
+      "idea": "A machine has packed a doll’s house with full-size spare parts; the crew can recover them by taking apart its carefully arranged rooms.",
+      "source": "/collections/the-beaney/materials-and-masters/",
+      "why": "Scale and careful handling make scavenging distinctive."
+    },
+    {
+      "idea": "A badge-stamping machine offers three pilgrim routes, but one stamp points backwards; testing the routes reveals a safe loop.",
+      "source": "/collections/the-beaney/people-places/",
+      "why": "A souvenir becomes a compact wayfinding puzzle."
+    },
+    {
+      "idea": "A workshop tutor has mixed Roman technology with everyday-life objects and asks the crew to reunite tools with their uses before its next lesson.",
+      "source": "/canterbury-roman-museum/learning-at-the-roman-museum/",
+      "why": "Object interpretation opens a peaceful solution."
+    },
+    {
+      "idea": "A loose tapestry thread is stitching two distant doorways together; cut it for a shortcut now or trace it to recover the missing scene.",
+      "source": "/events/canterbury-and-the-bayeaux-tapestry-unravelling-the-history/",
+      "why": "Unravelling history becomes a choice between speed and discovery."
+    },
+    {
+      "idea": "A quiet-hour guide is trying to steer a group through a suddenly noisy gallery; the crew can silence a rattling machine long enough for them to pass.",
+      "source": "/the-beaney/plan-your-visit/",
+      "why": "A real visitor preference creates an immediate protective task."
+    },
+    {
+      "idea": "A curiosity cabinet contains an ordinary crew item labelled as an exotic find; convincing its maker to trade avoids triggering its collection alarm.",
+      "source": "/learn/at-home-creative-activities/",
+      "why": "The home activity makes a light negotiation encounter."
+    },
+    {
+      "idea": "A drainage trench has exposed an old threshold and a swarm tunnel side by side; the crew can shore up the fragile edge before investigating.",
+      "source": "/canterbury-roman-museum/about-the-roman-museum/",
+      "why": "The museum’s discovery through digging inspires a careful exploration scene."
+    },
+    {
+      "idea": "Two exhibition artworks cast different colours over the same passage; arranging them together reveals a route that neither shows alone.",
+      "source": "/events/revealed-light/",
+      "why": "Artistic exchange becomes a cooperative visual puzzle."
+    }
+  ]
+}
