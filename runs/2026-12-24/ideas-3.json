@@ -1,0 +1,216 @@
+{
+  "reading": "The Cuneiform Digital Library Initiative makes the form and content of ancient Middle Eastern cuneiform accessible, bringing together researchers, curators, institutions and the public. It cares about preserving artifacts and their provenance, careful scholarship, open access, corrections and contributions. Its vocabulary runs from tablets, seals, impressions, obverse and reverse to transliteration, annotation, witnesses, composites, periods, catalogues and linked data. It is distinctive in treating a physical inscription, its images, competing readings, scholarly reconstructions and the history of edits as connected evidence rather than a single finished text.",
+  "enemies": [
+    {
+      "idea": "Cylinder seal rollers stamp fictional ownership onto floors and equipment; anything bearing their impression rolls obediently after them.",
+      "source": "/artifacts/seals",
+      "why": "The crew can turn a stolen impression against its owner."
+    },
+    {
+      "idea": "A literary composite stalks on mismatched tablet fragments, replacing a damaged limb with whichever surviving witness contradicts the last attack.",
+      "source": "/artifacts/composites/Literary",
+      "why": "Finding and separating its witnesses changes the fight."
+    },
+    {
+      "idea": "Royal inscription engines proclaim every room conquered, then build walls to make the boast true.",
+      "source": "/artifacts/composites/Royal",
+      "why": "Interrupting a proclamation leaves a useful gap in the walls."
+    },
+    {
+      "idea": "Lexical list centipedes rename tools as they pass; a renamed door key briefly behaves like the word it was assigned.",
+      "source": "/artifacts/composites/Lexical",
+      "why": "Players can bait a dangerous misclassification."
+    },
+    {
+      "idea": "Scientific composite surveyors rebuild incomplete measurements around moving targets, drawing lethal geometric boundaries.",
+      "source": "/artifacts/composites/Scientific",
+      "why": "Movement makes their inferred boundaries unreliable."
+    },
+    {
+      "idea": "A three-language inscription sentinel repeats a command in three scripts; each repetition adds a different mechanical constraint.",
+      "source": "/postings/186",
+      "why": "Silencing one language breaks its combined command."
+    },
+    {
+      "idea": "Triple counters lay out right triangles as tripwires, adjusting their legs whenever the crew disturbs a corner.",
+      "source": "/postings/214",
+      "why": "A geometry puzzle becomes a moving battlefield."
+    },
+    {
+      "idea": "A king-list prism rotates through imagined reigns, appointing nearby machines rulers whose orders expire on its next turn.",
+      "source": "/postings/188",
+      "why": "Surviving until the next rotation can reverse the hierarchy."
+    },
+    {
+      "idea": "Law-stela bailiffs carve improvised rules into clay and seize anything that violates the newest rule.",
+      "source": "/postings/185",
+      "why": "The crew can read and exploit the rule before it changes."
+    },
+    {
+      "idea": "Period-frequency hounds hunt the rarest sound in a crew member’s speech, changing quarry when a sound becomes common.",
+      "source": "/resources/compare-text-to-token-list",
+      "why": "Communication itself becomes a tactical resource."
+    },
+    {
+      "idea": "Morphology inspectors latch onto machines and break their motions into approved parts, immobilizing anything they cannot parse.",
+      "source": "/resources/check-cdli-conll",
+      "why": "Improvised motion can confuse the inspectors."
+    },
+    {
+      "idea": "Merge crabs clamp two objects together, forcing the second object’s markings and behavior onto the first object’s frame.",
+      "source": "/resources/merge-conll",
+      "why": "A hazardous hybrid can also be engineered as a tool."
+    },
+    {
+      "idea": "Linked-data spiders pull taut threads between anything they judge related, dragging unrelated objects together through mistaken associations.",
+      "source": "/resources/sparql",
+      "why": "Cutting or rerouting relationships reshapes the arena."
+    },
+    {
+      "idea": "Reconstruction beetles assemble missing tablet surfaces from fragments, filling gaps with machinery that attacks its own shadow.",
+      "source": "/3dviewer",
+      "why": "Light and incomplete pieces offer ways past."
+    },
+    {
+      "idea": "Catalogue validators reject objects with missing provenance and haul them away to a growing heap of unresolved entries.",
+      "source": "/artifacts-updates/add",
+      "why": "A false but plausible trail can redirect a patrol."
+    },
+    {
+      "idea": "Preprint mimics test unfinished theories as temporary physical laws, abandoning each when enough evidence contradicts it.",
+      "source": "/articles/cdlp",
+      "why": "Experimenting against the current rule is the way to defeat it."
+    },
+    {
+      "idea": "Seal-impression scavengers steal a crew member’s fictional role, then convince other machines to treat the scavenger as that role.",
+      "source": "/artifacts/seals",
+      "why": "Recovering the impression restores access and creates a social puzzle."
+    },
+    {
+      "idea": "Obverse-reverse flippers turn over floor slabs whenever observed, revealing a different set of hazards on each face.",
+      "source": "/articles/cdlj/2025-1",
+      "why": "A crew can coordinate sightlines to choose the safer face."
+    },
+    {
+      "idea": "Token-list locusts consume signs from one period and leave only signs belonging to another, scrambling nearby instructions.",
+      "source": "/resources/token-lists",
+      "why": "Protecting a few key signs preserves a safe route."
+    },
+    {
+      "idea": "Prosopography knots bind fictional names to roles and activities, assigning everyone nearby an unwanted part in a mechanical procession.",
+      "source": "/articles/cdlj/2026-2",
+      "why": "Changing a role or document can release the procession."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Witness fragments retain incompatible readings and expose where the swarm has invented certainty; reunite them to reveal a safe route.",
+      "source": "/artifacts/composites/Literary",
+      "why": "Disagreement becomes useful evidence."
+    },
+    {
+      "idea": "A small annotation automaton marks uncertain signs instead of guessing, warning the crew where an inscription may be a trap.",
+      "source": "/inscriptions/add",
+      "why": "Its honest uncertainty invites careful choices."
+    },
+    {
+      "idea": "A dispersed network of museum and research keepers shares copies of damaged records between safe rooms.",
+      "source": "/about",
+      "why": "Protecting one courier can restore knowledge in another area."
+    },
+    {
+      "idea": "A reconstruction drone projects both surviving tablet faces and highlights where a fragment is missing.",
+      "source": "/3dviewer",
+      "why": "The crew can use its light to navigate and solve spatial puzzles."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Complete Archive is a towering composite made from witnesses, seals and catalog records; it tries to make every living thing fit a single flawless reconstruction. Its exposed joints are contradictory surviving fragments.",
+      "source": "/resources/index",
+      "why": "The climax turns the site’s interconnected scholarship into a fight over uncertainty."
+    },
+    {
+      "idea": "The Sovereign Catalogue crowns itself with a rotating king list and issues seal-stamped decrees assigning every object a permanent owner and place. Freeing its captured evidence makes its orders conflict.",
+      "source": "/postings/188",
+      "why": "The crew dismantles a whole bureaucracy by making its records disagree."
+    },
+    {
+      "idea": "The Grand Collator flips between obverse and reverse forms, rebuilding itself from each tablet edition until the crew preserves the distinct witnesses instead of letting it merge them.",
+      "source": "/articles/cdlj/2025-1",
+      "why": "Different phases reward observation and preservation over destruction."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A seal roller has stamped a supply cart as its property; the crew can lift the clay impression without damaging the cargo.",
+      "source": "/artifacts/seals",
+      "why": "A delicate rescue rewards a steady hand."
+    },
+    {
+      "idea": "Two witness fragments offer opposite routes through a chamber, and each can explain only the damage it actually preserves.",
+      "source": "/artifacts/composites/Literary",
+      "why": "The crew must weigh incomplete evidence."
+    },
+    {
+      "idea": "A triangle counter has fenced a water cache inside a shifting right triangle. Moving one marker changes the safe side.",
+      "source": "/postings/214",
+      "why": "A compact spatial puzzle guards a useful reward."
+    },
+    {
+      "idea": "A prism declares a new reign and every nearby machine pauses to choose a new leader.",
+      "source": "/postings/188",
+      "why": "A brief changing of the guard offers a stealth window."
+    },
+    {
+      "idea": "An annotation drone asks the crew to distinguish a clear mark from a damaged one before it will open a shelter.",
+      "source": "/inscriptions/add",
+      "why": "Admitting uncertainty is a valid solution."
+    },
+    {
+      "idea": "A validator is carrying an unprovenanced fragment toward the scrap heap while a keeper races to find its matching record.",
+      "source": "/artifacts-updates/add",
+      "why": "The crew can buy time or find evidence."
+    },
+    {
+      "idea": "A merge crab has attached a lantern’s light to a cart’s wheels; every turn sweeps the corridor with a revealing beam.",
+      "source": "/resources/merge-conll",
+      "why": "A malfunction is both an obstacle and a portable signal."
+    },
+    {
+      "idea": "A frequency hound ignores a quiet crew until a repeated code word becomes rare again among the swarm’s own noises.",
+      "source": "/resources/compare-text-to-token-list",
+      "why": "The crew can alter the soundscape to slip past."
+    },
+    {
+      "idea": "Three inscription sentinels issue conflicting commands in different scripts, leaving a narrow interval when none agrees on a target.",
+      "source": "/postings/186",
+      "why": "Timing matters more than translation expertise."
+    },
+    {
+      "idea": "A reconstruction drone projects a missing edge onto a broken bridge; the projection is helpful but cannot bear weight.",
+      "source": "/3dviewer",
+      "why": "The distinction between a model and an object makes a fair trap."
+    },
+    {
+      "idea": "A linked-data spider has tied a supply crate to a distant bell; moving the crate will summon a patrol unless the thread is rerouted.",
+      "source": "/resources/sparql",
+      "why": "The crew can turn the alarm into a distraction."
+    },
+    {
+      "idea": "A lexical centipede has renamed a fictional key as a spoon, and a nearby lock is waiting for something described as a key.",
+      "source": "/artifacts/composites/Lexical",
+      "why": "A playful naming puzzle offers several possible solutions."
+    },
+    {
+      "idea": "A preprint mimic announces a tentative rule that shadows cannot cross; testing it with a loose object exposes an exception.",
+      "source": "/articles/cdlp",
+      "why": "A low-stakes experiment reveals how to proceed."
+    },
+    {
+      "idea": "A keeper offers two readings of a damaged sign; the swarm attacks whichever one is presented as certain.",
+      "source": "/resources/index",
+      "why": "The safest response is to preserve both possibilities."
+    }
+  ]
+}

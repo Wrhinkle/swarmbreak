@@ -1,0 +1,206 @@
+{
+  "reading": "The Penn Museum in Philadelphia researches, preserves and shares archaeology and anthropology, connecting objects and fieldwork to people past and present. Its vocabulary moves between galleries, excavations, curatorial sections, collections, conservation, provenance, community and shared humanity. It is distinctive for the breadth of its collections and its own expeditions, the scientific teaching laboratories alongside public galleries, and its attention to access, living communities and responsible care. Tours, family evenings, festivals and student programs make the museum a place of activity as well as preservation.",
+  "enemies": [
+    {
+      "idea": "A conservation swarm seals moving people in protective microclimates, treating every breath as a threat to an exhibit.",
+      "source": "/about-collections/object-conservation",
+      "why": "Its protective shells create barriers that can be cracked or redirected."
+    },
+    {
+      "idea": "Registrar drones assign accession numbers to crew gear, then carry anything with a number into storage.",
+      "source": "/about-collections/registrars-office",
+      "why": "Players can use false numbers to lure the collectors."
+    },
+    {
+      "idea": "Finding-aid worms unroll through the archive, cross-referencing corridors until the way out becomes a different entry.",
+      "source": "/about-collections/museum-archives",
+      "why": "Navigation becomes a puzzle about following and breaking references."
+    },
+    {
+      "idea": "Reproduction machines make copies of the crew at escalating resolutions, each copy mimicking the last action it witnessed.",
+      "source": "/about-collections/rights-and-permissions",
+      "why": "A fight becomes a game of feeding the copies bad instructions."
+    },
+    {
+      "idea": "Rotunda climbers assemble a ninety-foot moving scaffold around visitors, hoisting them toward the ceiling as monumental art.",
+      "source": "/on-view/galleries-exhibitions/asia-galleries",
+      "why": "The vertical arena grows during the encounter."
+    },
+    {
+      "idea": "Miniature glass-vessel drones distill footsteps into fog while marble-relief machines press silhouettes flat against walls.",
+      "source": "/on-view/galleries-exhibitions/rome-gallery",
+      "why": "Small mobile enemies cooperate with slow, dangerous wall traps."
+    },
+    {
+      "idea": "Coin-stamping machines extend a mechanical empire one floor tile at a time, accepting only their own newly minted currency.",
+      "source": "/on-view/galleries-exhibitions/greece-gallery",
+      "why": "A spreading territory can be interrupted by stealing its coin supply."
+    },
+    {
+      "idea": "Terracotta vessel assemblers trap equipment in clay and fire it into brittle, rolling armor.",
+      "source": "/on-view/galleries-exhibitions/etruscan-gallery",
+      "why": "The crew can smash the armor to recover gear or turn it against the machines."
+    },
+    {
+      "idea": "Crossroads surveyors re-route every traveler toward a different invented trade route, swapping destinations at each intersection.",
+      "source": "/on-view/galleries-exhibitions/eastern-mediterranean-gallery",
+      "why": "Their changing routes make pursuit and escape unpredictable."
+    },
+    {
+      "idea": "Egyptian-blue tracers mark every surface they touch and chase any unmarked object as an undocumented specimen.",
+      "source": "/research/our-research",
+      "why": "The crew can paint decoys or deliberately draw pursuit away."
+    },
+    {
+      "idea": "Archaeobotany sifters harvest any loose seeds and sort living gardens into rigid strata of mechanical soil.",
+      "source": "/sites/caam/",
+      "why": "Saving a garden requires disrupting the layers without crushing the seeds."
+    },
+    {
+      "idea": "Badge-makers award compulsory explorer badges that broadcast the wearer’s position to hunting machines.",
+      "source": "/events/scout-programs",
+      "why": "The badges can be planted on decoys to send patrols elsewhere."
+    },
+    {
+      "idea": "After-dark game keepers challenge intruders to gallery activities and lock the exits whenever anyone breaks their shifting rules.",
+      "source": "/events/up-late-with-the-sphinx",
+      "why": "Learning and exploiting the rules offers a route past combat."
+    },
+    {
+      "idea": "A tour conductor compresses living, working and preparing for eternity into a single relentless itinerary, marching visitors from task to task.",
+      "source": "/calendar/1761/guided-tour",
+      "why": "The crew can interrupt the procession by changing the order of its stops."
+    },
+    {
+      "idea": "An archive-film projector swarm casts old expedition silhouettes that pull present-day tools into their projected scenes.",
+      "source": "/about-collections/museum-archives",
+      "why": "Light and shadow become physical terrain to manipulate."
+    },
+    {
+      "idea": "A monumental-conservation crane endlessly braces a moving target, building a cage of supports around anything it decides is unstable.",
+      "source": "/about-collections/object-conservation",
+      "why": "Its own braces can be used to climb over it."
+    },
+    {
+      "idea": "A cataloging swarm divides a mixed pile of tools among its competing curatorial sections, each claiming a different piece.",
+      "source": "/about-collections/curatorial-sections",
+      "why": "Rival collectors can be made to interfere with one another."
+    },
+    {
+      "idea": "Artifact-in-action manipulators copy the motions of craft but keep assembling the wrong materials into grasping mechanical hands.",
+      "source": "/calendar/1762/artifacts-in-action-virtual-lecture",
+      "why": "Interrupting a repeated motion changes what the hands build."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Community heritage stewards coordinate safe routes and decide together where recovered objects should go.",
+      "source": "/sites/chc/",
+      "why": "Their local knowledge gives the crew allies with their own priorities."
+    },
+    {
+      "idea": "A conservation team uses reversible supports to free trapped objects and stabilize paths through damaged galleries.",
+      "source": "/about-collections/object-conservation",
+      "why": "Careful rescue opens routes that brute force could destroy."
+    },
+    {
+      "idea": "Student laboratory mentors identify pigments and plant fragments that reveal where the swarm has been.",
+      "source": "/sites/caam/",
+      "why": "Evidence turns into a practical tracking tool."
+    },
+    {
+      "idea": "A multilingual access team relays directions in several forms and helps stranded visitors navigate a shifting building.",
+      "source": "/visit/accessibility",
+      "why": "Rescue depends on communicating and keeping routes usable."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Universal Accession: a vast cataloging engine attempts to classify the whole museum, including its living defenders, as one finished collection.",
+      "source": "/about-collections/curatorial-sections",
+      "why": "Its competing sections expose vulnerabilities when their classifications disagree."
+    },
+    {
+      "idea": "The False Shared Humanity: a composite machine stitches fragments of many galleries into one compulsory story and erases anything that does not fit.",
+      "source": "/about/our-strategic-vision-and-plan",
+      "why": "The crew defeats its single story by restoring distinct voices and connections."
+    },
+    {
+      "idea": "The Forever Conservator builds an airtight museum around itself, suspending every object and person in a supposedly perfect moment.",
+      "source": "/about-collections/object-conservation",
+      "why": "The fight turns on opening controlled paths through layers of protection."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A loose reel of expedition film is being dragged toward a projector; recover it before the archive machines splice it into their route map.",
+      "source": "/about-collections/museum-archives",
+      "why": "A chase offers a choice between a shortcut and protecting a fragile record."
+    },
+    {
+      "idea": "Two registrar drones both claim the same recovered tool and pull in opposite directions while its owner waits.",
+      "source": "/about-collections/registrars-office",
+      "why": "A small dispute can be solved by changing their records or distracting them."
+    },
+    {
+      "idea": "A machine tries to fit a giant brace around a tiny limestone fragment while a conservator asks for help supporting it by hand.",
+      "source": "/about-collections/object-conservation",
+      "why": "The crew must slow a dangerous rescue and handle a delicate object."
+    },
+    {
+      "idea": "A trail of blue pigment leads to a laboratory, but the swarm has painted a second trail to its nest.",
+      "source": "/sites/caam/",
+      "why": "Close observation can distinguish a clue from a lure."
+    },
+    {
+      "idea": "An after-dark gallery game continues with no players; its machines will open a passage if someone completes their odd scavenger hunt.",
+      "source": "/events/up-late-with-the-sphinx",
+      "why": "A playful detour can avoid a direct confrontation."
+    },
+    {
+      "idea": "A workshop badge machine keeps mailing badges to empty rooms; each badge could mark a safe route or attract a patrol.",
+      "source": "/events/scout-programs",
+      "why": "A useful signal has a cost and invites experimentation."
+    },
+    {
+      "idea": "A guided procession pauses at a choice between work, worship and preparations for eternity, unable to decide which comes first.",
+      "source": "/calendar/1761/guided-tour",
+      "why": "The crew can rearrange the itinerary to create a brief opening."
+    },
+    {
+      "idea": "A community heritage team asks for an escort while it moves a recovered object to a place chosen by its community.",
+      "source": "/sites/chc/",
+      "why": "The crew supports people making their own decisions rather than claiming the object."
+    },
+    {
+      "idea": "In the rotunda, machines are stacking scaffolds to reach the ceiling; a falling brace threatens the only clear route below.",
+      "source": "/on-view/galleries-exhibitions/asia-galleries",
+      "why": "A vertical hazard creates a timed rescue."
+    },
+    {
+      "idea": "A group of student storytellers has saved a collection of flavor memories, but a sorting machine keeps mixing the accounts together.",
+      "source": "/learn/teens",
+      "why": "Restoring each account rewards listening and careful matching."
+    },
+    {
+      "idea": "The swarm has sorted a handful of seeds into layers of dirt; a lab mentor needs the crew to retrieve them without mixing the layers.",
+      "source": "/sites/caam/",
+      "why": "An excavation in miniature turns patience into a tactical choice."
+    },
+    {
+      "idea": "A reproduction machine offers a perfect copy of a lost tool, but every use makes another copy of the machine itself.",
+      "source": "/about-collections/rights-and-permissions",
+      "why": "Immediate convenience creates a growing problem."
+    },
+    {
+      "idea": "A sensory-friendly refuge loses its quiet when a swarm patrol begins echoing through the passage; visitors need another accessible route.",
+      "source": "/visit/accessibility",
+      "why": "The crew must control noise while clearing a usable escape."
+    },
+    {
+      "idea": "A festival of cultural traditions is interrupted by a machine that tries to merge every performance into a single repeating beat.",
+      "source": "/events/culturefest",
+      "why": "The crew can restore separate rhythms to confuse its timing."
+    }
+  ]
+}

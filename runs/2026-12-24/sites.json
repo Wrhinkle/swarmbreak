@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "isac.uchicago.edu",
+   "name": "Institute for the Study of Ancient Cultures",
+   "url": "https://isac.uchicago.edu/",
+   "file": "runs/2026-12-24/sites/isac.uchicago.edu.json"
+  },
+  {
+   "host": "www.penn.museum",
+   "name": "Penn Museum",
+   "url": "https://www.penn.museum/",
+   "file": "runs/2026-12-24/sites/www.penn.museum.json"
+  },
+  {
+   "host": "cdli.earth",
+   "name": "Cuneiform Digital Library Initiative",
+   "url": "https://cdli.earth/",
+   "file": "runs/2026-12-24/sites/cdli.earth.json"
+  }
+ ]
+}

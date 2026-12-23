@@ -1,0 +1,196 @@
+{
+  "reading": "UChicago ISAC combines a museum of ancient Middle Eastern cultures with research, collections, archives, a library, conservation, publications and public education. Its vocabulary joins galleries, tablets, excavations, landscapes, heritage preservation and material culture with field trips, docents and family workshops. Its unusual character is the meeting of hands-on care and scholarly reconstruction: objects and fragments are studied, preserved, published and taught across regions and periods. The crawl mostly repeats a generic visit excerpt, so these ideas draw on page titles and linked subjects rather than assuming unseen details.",
+  "enemies": [
+    {
+      "idea": "Tablet impressors stamp moving clay plates onto the floor; each mark orders nearby drones to converge.",
+      "source": "/tablet-collection",
+      "why": "Scraping out a sign changes the battlefield."
+    },
+    {
+      "idea": "Conservation mites mend machines by scavenging metal from anything moving.",
+      "source": "/conservation",
+      "why": "Their repairs telegraph what they will dismantle next."
+    },
+    {
+      "idea": "Archive sorters seize objects and bury them in nested boxes whenever they cannot identify their provenance.",
+      "source": "/about-the-archives",
+      "why": "A captured tool can be recovered by following its trail of boxes."
+    },
+    {
+      "idea": "Landscape surveyors redraw routes as contour lines and herd intruders into imaginary valleys.",
+      "source": "/research-projects/center-ancient-middle-eastern-landscapes-camel",
+      "why": "Changing elevation breaks their encirclement."
+    },
+    {
+      "idea": "Data correlators fuse unrelated fragments into false matches, assembling dangerous hybrids from nearby debris.",
+      "source": "/research-projects/data-research-center",
+      "why": "Separating their source fragments undoes the monster."
+    },
+    {
+      "idea": "Permission wardens confiscate any object whose owner cannot produce a matching token.",
+      "source": "/access-permissions",
+      "why": "A puzzle of changing custody replaces a straightforward fight."
+    },
+    {
+      "idea": "Bestiary machines switch animal-shaped armor as they encounter new movement patterns.",
+      "source": "/publications/bestiary-ancient-nubia",
+      "why": "The crew can bait a form with a particular weakness."
+    },
+    {
+      "idea": "Industrial kilns consume broken drones and fire replacements in batches.",
+      "source": "/publications/industry-and-industrialism-late-antique-and-early-islamic-near-east",
+      "why": "Interrupting the firing cycle changes the next wave."
+    },
+    {
+      "idea": "Hieroglyph and demotic scribes inscribe competing commands on the same machine, making it lurch between orders.",
+      "source": "/events/arce-isac-joint-lecture-how-write-hieroglyphs-and-demotic-education-and-expertise-egyptian",
+      "why": "The crew can exploit a mistranslation."
+    },
+    {
+      "idea": "Feast servers lay out conductive dishes for a storm-powered engine and chase anyone who removes a place setting.",
+      "source": "/publications/armawiya-and-stormgods-feast-archaeology-adventure-ancient-anatolia",
+      "why": "Rearranging the table redirects the electrical discharge."
+    },
+    {
+      "idea": "Megiddo ivory colorists spray every moving shape with pigment and dispatch hunters after a chosen color.",
+      "source": "/megiddo-gallery",
+      "why": "Trading colored coverings can scramble pursuit."
+    },
+    {
+      "idea": "Mesopotamian writing instructors press wedge marks into soft ground that become marching routes for patrols.",
+      "source": "/mesopotamian-gallery",
+      "why": "An extra wedge can send a patrol in circles."
+    },
+    {
+      "idea": "Heritage preservation drones encase entire rooms in protective shells, trapping their occupants inside.",
+      "source": "/research-projects/chicago-center-cultural-heritage-preservation-c3hp",
+      "why": "A well-meant protective reflex becomes a timed rescue."
+    },
+    {
+      "idea": "A library retriever stacks volumes into rolling barricades around anything it considers overdue.",
+      "source": "/using-the-library",
+      "why": "Returning a decoy item opens a gap."
+    },
+    {
+      "idea": "Discovery-tour guides lead wandering drones in fixed circuits and recruit anyone who falls into step.",
+      "source": "/events/isac-discovery-tours-19",
+      "why": "Crossing the route at the wrong time attracts an entire procession."
+    },
+    {
+      "idea": "Khorsabad court sentinels extend mechanical thresholds wherever they stand and challenge anyone crossing them.",
+      "source": "/khorsabad-court-gallery",
+      "why": "The crew can move the boundary by luring the sentinel."
+    },
+    {
+      "idea": "Fragment assemblers scour the floor for matching edges and try to join the crew’s gear into their reconstruction.",
+      "source": "/about-the-collections",
+      "why": "A deliberate false fit jams the assembly."
+    },
+    {
+      "idea": "Field-trip chaperone drones count everyone repeatedly and corral any group whose number changes.",
+      "source": "/k-12-fieldtrips",
+      "why": "Splitting and rejoining becomes a tactical risk."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Conservators shelter fragile objects behind removable braces and can stabilize a damaged tool.",
+      "source": "/conservation",
+      "why": "Their careful work creates a safe pause under pressure."
+    },
+    {
+      "idea": "Docents remember routes through the galleries and guide crews around moving patrols.",
+      "source": "/docent-program",
+      "why": "Their knowledge rewards patient conversation."
+    },
+    {
+      "idea": "Archive workers keep independent records that expose the swarm’s false matches.",
+      "source": "/using-the-archives",
+      "why": "Evidence can undo an enemy classification."
+    },
+    {
+      "idea": "Family workshop learners share simple signs that confuse the swarm’s scribes.",
+      "source": "/events/intro-hieroglyphs-youth-and-family-workshop",
+      "why": "A small lesson becomes a practical tool."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Total Collection: a mobile storehouse that absorbs gallery machines and rearranges them by place and period, sealing each phase behind a different exhibit.",
+      "source": "/about-the-collections",
+      "why": "A site-wide struggle becomes a sequence of distinct geographic tactics."
+    },
+    {
+      "idea": "The Preservation Engine: a vast survey-and-conservation machine that treats all change as damage and tries to immobilize the entire museum.",
+      "source": "/research-projects/chicago-center-cultural-heritage-preservation-c3hp",
+      "why": "The crew must restore movement without destroying what it protects."
+    },
+    {
+      "idea": "The False Dictionary: a tablet-studded engine that translates every disagreement into an order for more drones.",
+      "source": "/tablet-collection",
+      "why": "Contradictory inscriptions can turn its own commands against it."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A sorter has boxed a crew member’s compass with unrelated fragments; recover it before the box joins a departing cart.",
+      "source": "/about-the-archives",
+      "why": "A small retrieval has a moving deadline."
+    },
+    {
+      "idea": "A survey drone maps a corridor as a river and lays a bridge to nowhere.",
+      "source": "/research-projects/center-ancient-middle-eastern-landscapes-camel",
+      "why": "The false map offers an unexpected route across a gap."
+    },
+    {
+      "idea": "A kiln is about to fire a batch containing a useful key; cool it before the next patrol arrives.",
+      "source": "/publications/industry-and-industrialism-late-antique-and-early-islamic-near-east",
+      "why": "A salvage choice interrupts enemy production."
+    },
+    {
+      "idea": "Two scribes issue different orders to one door guard; add a sign while they argue.",
+      "source": "/events/arce-isac-joint-lecture-how-write-hieroglyphs-and-demotic-education-and-expertise-egyptian",
+      "why": "Language becomes a stealth opportunity."
+    },
+    {
+      "idea": "A conservator needs a brace held in place while a protective shell closes around a damaged object.",
+      "source": "/conservation",
+      "why": "The crew must choose how to hold a position."
+    },
+    {
+      "idea": "A bestiary machine copies the movement of a passing bird-shaped drone and abandons its post.",
+      "source": "/publications/bestiary-ancient-nubia",
+      "why": "Careful observation reveals an opening."
+    },
+    {
+      "idea": "A feast table conducts a storm charge between its dishes; moving one setting gives a trapped group a safe path.",
+      "source": "/publications/armawiya-and-stormgods-feast-archaeology-adventure-ancient-anatolia",
+      "why": "A spatial puzzle makes a rescue possible."
+    },
+    {
+      "idea": "A docent has a route through three galleries but needs someone to distract the court sentinel.",
+      "source": "/docent-program",
+      "why": "Cooperation changes a dangerous patrol into a timed crossing."
+    },
+    {
+      "idea": "A retriever offers a borrowed book in exchange for a missing volume that a drone is using as armor.",
+      "source": "/using-the-library",
+      "why": "A trade creates a noncombat objective."
+    },
+    {
+      "idea": "A workshop learner has drawn a sign that sends scribes away, but the mark is fading.",
+      "source": "/events/intro-hieroglyphs-youth-and-family-workshop",
+      "why": "Copying it buys a brief safe passage."
+    },
+    {
+      "idea": "A colorist marks an ally’s coat; wash or cover the color before hunters arrive.",
+      "source": "/megiddo-gallery",
+      "why": "The crew can solve pursuit with the environment."
+    },
+    {
+      "idea": "A data correlator has matched two unrelated fragments and is building a patrol from both.",
+      "source": "/research-projects/data-research-center",
+      "why": "Returning either fragment to its proper group stops the assembly."
+    }
+  ]
+}

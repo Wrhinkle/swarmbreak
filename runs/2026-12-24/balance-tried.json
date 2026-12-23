@@ -1,0 +1,71 @@
+{
+  "scale": 0.6,
+  "rates": [
+    {
+      "policy": "novice",
+      "winRate": 0,
+      "avgFloor": 47,
+      "fightSeconds": 38.05841757239492,
+      "killers": {
+        "act-3-complete-archive": 800
+      }
+    },
+    {
+      "policy": "typical, random route",
+      "winRate": 0,
+      "avgFloor": 46.795,
+      "fightSeconds": 37.22280380952381,
+      "killers": {
+        "act-3-complete-archive": 790,
+        "act-3-reconstruction-beetle+act-3-triangle-counter": 3,
+        "act-3-royal-inscriber+act-3-seal-roller": 1,
+        "act-2-rotunda-climber": 6
+      }
+    },
+    {
+      "policy": "typical, no routine edits",
+      "winRate": 0,
+      "avgFloor": 47,
+      "fightSeconds": 37.407422190140544,
+      "killers": {
+        "act-3-complete-archive": 800
+      }
+    },
+    {
+      "policy": "typical",
+      "winRate": 0,
+      "avgFloor": 46.89375,
+      "fightSeconds": 36.50150462469631,
+      "killers": {
+        "act-3-complete-archive": 792,
+        "act-3-reconstruction-beetle+act-3-triangle-counter": 1,
+        "act-3-lexical-centipede": 1,
+        "act-3-inscription-sentinel": 1,
+        "act-2-universal-accession": 1,
+        "act-3-triangle-counter+act-3-seal-roller": 3,
+        "act-3-royal-inscriber+act-3-seal-roller": 1
+      }
+    },
+    {
+      "policy": "expert",
+      "winRate": 0,
+      "avgFloor": 47,
+      "fightSeconds": 36.37680988816951,
+      "killers": {
+        "act-3-complete-archive": 60
+      }
+    }
+  ],
+  "witnesses": [],
+  "problems": [
+    "No winning game found starting from first-floor column 0: the run may be impossible from there",
+    "No winning game found starting from first-floor column 1: the run may be impossible from there",
+    "No winning game found starting from first-floor column 2: the run may be impossible from there",
+    "Typical player clears 0%; the target is 40%-60%",
+    "Expert 0% is too close to typical 0%: playing well doesn't pay enough",
+    "Novice 0% is too close to typical 0%: decisions don't matter enough",
+    "Route choice changes the clear rate by only 0%",
+    "Routine edits change the clear rate by only 0%",
+    "act-3-complete-archive causes 99% of typical losses"
+  ]
+}

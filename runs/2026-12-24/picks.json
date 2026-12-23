@@ -1,0 +1,13 @@
+{
+  "thread": "Travel through ancient Mesopotamia from the cities and objects of everyday life to clay tablets and the signs pressed into them. The swarm can become a glazed lion, a cylinder seal, a school tablet, or a wedge-shaped mark.",
+  "candidates": [
+    {"name": "Institute for the Study of Ancient Cultures", "url": "https://isac.uchicago.edu/", "why": "Mesopotamian galleries, excavated cities, glazed lions, statues, and household objects give the swarm places and bodies to inhabit."},
+    {"name": "Penn Museum", "url": "https://www.penn.museum/", "why": "Its Middle East collections bring out cylinder seals, pottery, musical instruments, and the excavated objects of ancient cities."},
+    {"name": "Cuneiform Digital Library Initiative", "url": "https://cdli.earth/", "why": "Clay tablets, envelopes, inscriptions, and the many wedge-shaped signs of cuneiform turn records and stories into creatures."},
+    {"name": "Yale Babylonian Collection", "url": "https://babylonian-collection.yale.edu/", "why": "Tablets, seals, ancient recipes, and school exercises reveal the small objects and activities behind an ancient archive."},
+    {"name": "Spurlock Museum of World Cultures", "url": "https://www.spurlock.illinois.edu/", "why": "Its Mesopotamian tablet collection includes school texts, administrative records, and literary fragments alongside a wider collection of artifacts."},
+    {"name": "The Metropolitan Museum of Art", "url": "https://www.metmuseum.org/", "why": "Ancient Near Eastern collections include carved seals, reliefs, vessels, and fantastical animal forms."},
+    {"name": "Library of Congress", "url": "https://www.loc.gov/", "why": "Its cuneiform collection includes clay tablets, cones, brick fragments, and seal impressions, including round student tablets."},
+    {"name": "Getty", "url": "https://www.getty.edu/", "why": "Collections and conservation resources offer ancient objects, materials, and the tools used to study and preserve them."}
+  ]
+}

@@ -1,0 +1,1139 @@
+{
+ "title": "The Missing Mark",
+ "swarm": {
+  "name": "The Collators",
+  "blurb": "A swarm of gatherers and record makers follows a trail of clay marks, joining what it finds."
+ },
+ "arc": "The Collators seem to be collecting and immobilizing objects at the first site. At the second, the crew discovers that the swarm is really pursuing connections between their records, forcing disagreements into one account. At the third, separate tablet witnesses reveal its purpose: reconstructing a lost instruction in its own record. The evidence cannot establish a single reading. Wren, Ox and Kestrel free the witnesses and leave the gap unresolved, ending the swarm\u2019s search for a definitive answer.",
+ "acts": [
+  {
+   "theme": "Collection and preservation",
+   "story": {
+    "intro": "The swarm has filled the galleries with boxes. Wren finds tools packed beside broken machines. Ox opens a route while Kestrel follows the fresh clay marks.",
+    "chapters": [
+     {
+      "title": "Gathered",
+      "text": "The machines take fragments and equipment alike. Wren notices that they wrap both with the same care."
+     },
+     {
+      "title": "Sorted",
+      "text": "Boxes move toward a central frame. Ox holds a passage while Kestrel pries apart a false join."
+     },
+     {
+      "title": "Sealed",
+      "text": "The frame closes around anything that moves. Wren finds a wedge mark repeated on its braces. The swarm seems intent on keeping everything still."
+     }
+    ],
+    "bossIntro": "The Preservation Engine folds its shields around the collection. Ox tests a seam. The engine sends a bronze arm through it.",
+    "outro": "The engine stops. Inside, Kestrel finds a map made of linked marks. The next site is marked, but none of the boxes is listed as a destination."
+   },
+   "creatures": [
+    {
+     "id": "act-1-clay-tracker",
+     "name": "Clay Tracker",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/mesopotamian-gallery",
+     "blurb": "It follows marks pressed into the floor.",
+     "look": "A squat sand-colored clay dog with wedge grooves and stubby legs."
+    },
+    {
+     "id": "act-1-pigment-mite",
+     "name": "Pigment Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/megiddo-gallery",
+     "blurb": "It marks targets for the gallery hunters.",
+     "look": "A cloud of blue and ochre specks with tiny hooked legs."
+    },
+    {
+     "id": "act-1-box-nipper",
+     "name": "Box Nipper",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/about-the-archives",
+     "blurb": "It steals loose tools for sorting.",
+     "look": "A small tan box on four brass legs with a hinged jaw."
+    },
+    {
+     "id": "act-1-mending-mite",
+     "name": "Mending Mite",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/conservation",
+     "blurb": "Kill the repair crew before its patient recovers.",
+     "look": "Pale brass insects carry scraps of wire between needle jaws."
+    },
+    {
+     "id": "act-1-threshold-guard",
+     "name": "Threshold Guard",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/khorsabad-court-gallery",
+     "blurb": "It protects the machines crossing its threshold.",
+     "look": "A square blue stone figure bears a wide bronze door as a shield."
+    },
+    {
+     "id": "act-1-tablet-impressor",
+     "name": "Tablet Impressor",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/tablet-collection",
+     "blurb": "Its fresh marks call more machines.",
+     "look": "A clay slab on jointed legs presses wedges with a copper stylus."
+    },
+    {
+     "id": "act-1-contour-herder",
+     "name": "Contour Herder",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/research-projects/center-ancient-middle-eastern-landscapes-camel",
+     "blurb": "Its shifting lines interrupt the crew.",
+     "look": "A tan tripod carries rotating rings and a pointed survey rod."
+    },
+    {
+     "id": "act-1-fragment-matcher",
+     "name": "Fragment Matcher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/about-the-collections",
+     "blurb": "Break its false joins before it divides.",
+     "look": "A pair of mismatched stone claws grips a body of loose shards."
+    },
+    {
+     "id": "act-1-kiln-carrier",
+     "name": "Kiln Carrier",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/publications/industry-and-industrialism-late-antique-and-early-islamic-near-east",
+     "blurb": "It fires replacements from broken parts.",
+     "look": "A squat black kiln walks on copper legs, glowing orange at its seams."
+    },
+    {
+     "id": "act-1-archive-sorter",
+     "name": "Archive Sorter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "brace",
+      "strike"
+     ],
+     "source": "/about-the-archives",
+     "blurb": "It protects its boxes while taking the crew\u2019s supplies.",
+     "look": "A tall stack of tan boxes moves on spindly bronze legs."
+    },
+    {
+     "id": "act-1-bestiary-guard",
+     "name": "Bestiary Guard",
+     "tier": "elite",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "breach"
+     ],
+     "source": "/publications/bestiary-ancient-nubia",
+     "blurb": "Its borrowed plates shelter nearby machines.",
+     "look": "A blue stone lion with layered ivory plates and a hinged jaw."
+    },
+    {
+     "id": "act-1-preservation-engine",
+     "name": "Preservation Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike+"
+     ],
+     "source": "/research-projects/chicago-center-cultural-heritage-preservation-c3hp",
+     "blurb": "It seals moving objects into a collection, then strikes through the gaps.",
+     "look": "A towering bronze frame carries clay shelves behind overlapping blue shields."
+    },
+    {
+     "id": "act-1-gallery-conservator",
+     "name": "Gallery Conservator",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/conservation",
+     "blurb": "Careful hands keep the crew moving.",
+     "look": "A small figure in a tan apron holds a padded brace and a brush."
+    },
+    {
+     "id": "act-1-gallery-guide",
+     "name": "Gallery Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/docent-program",
+     "blurb": "The guide knows where the gallery paths open.",
+     "look": "A blue-coated guide holds a folding bronze pointer and round shield."
+    }
+   ],
+   "events": [
+    {
+     "id": "act-1-boxed-compass",
+     "source": "/about-the-archives",
+     "look": "A tan box with a brass compass caught among broken clay fragments.",
+     "title": "Boxed Compass",
+     "text": "A sorter has packed the compass with loose fragments.",
+     "options": [
+      {
+       "label": "Pull the box apart",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Sharp edges cut the crew, but the compass is free."
+      },
+      {
+       "label": "Buy the box",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The sorter releases the box for spare gold."
+      }
+     ]
+    },
+    {
+     "id": "act-1-bridge-to-nowhere",
+     "source": "/research-projects/center-ancient-middle-eastern-landscapes-camel",
+     "look": "A narrow blue bridge spans a dark gap beneath a brass tripod.",
+     "title": "Bridge to Nowhere",
+     "text": "A survey drone has laid a bridge across a gap.",
+     "options": [
+      {
+       "label": "Cross the shaky bridge",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The bridge holds, though a loose rail strikes the crew."
+      },
+      {
+       "label": "Trade for a safe crossing",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The drone anchors the bridge in exchange for gold."
+      }
+     ]
+    },
+    {
+     "id": "act-1-hot-kiln",
+     "source": "/publications/industry-and-industrialism-late-antique-and-early-islamic-near-east",
+     "look": "An orange kiln glows around a bronze fitting inside its open mouth.",
+     "title": "Hot Kiln",
+     "text": "A useful fitting sits inside a firing kiln.",
+     "options": [
+      {
+       "label": "Reach in quickly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.2
+       },
+       "result": "The fitting comes free. The crew takes a burn."
+      },
+      {
+       "label": "Study the firing cycle",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The crew learns how to brace against the heat."
+      }
+     ]
+    },
+    {
+     "id": "act-1-hold-the-brace",
+     "source": "/conservation",
+     "look": "A padded wooden brace props up a cracked ochre vessel.",
+     "title": "Hold the Brace",
+     "text": "A conservator needs help steadying a damaged object.",
+     "options": [
+      {
+       "label": "Hold it by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The object is safe; the brace pinches hard."
+      },
+      {
+       "label": "Leave a spare support",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The conservator uses the purchased support."
+      }
+     ]
+    },
+    {
+     "id": "act-1-sentinel-crossing",
+     "source": "/docent-program",
+     "look": "A brass sentinel stands by a stone doorway as a small decoy rolls past.",
+     "title": "Sentinel Crossing",
+     "text": "A guide needs a distraction to lead visitors past a guard.",
+     "options": [
+      {
+       "label": "Draw its attention",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The visitors pass while the crew takes a hit."
+      },
+      {
+       "label": "Pay for a decoy",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "A rolling decoy draws the guard away."
+      }
+     ]
+    },
+    {
+     "id": "act-1-overdue-volume",
+     "source": "/using-the-library",
+     "look": "A thick brown book is wedged beneath a bronze machine\u2019s arm.",
+     "title": "Overdue Volume",
+     "text": "A retriever wants its missing volume back.",
+     "options": [
+      {
+       "label": "Recover the armored book",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew returns the book after a rough tussle."
+      },
+      {
+       "label": "Offer replacement materials",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The retriever accepts the materials and releases its borrowed volume."
+      }
+     ]
+    }
+   ],
+   "name": "Institute for the Study of Ancient Cultures",
+   "url": "https://isac.uchicago.edu/"
+  },
+  {
+   "theme": "Connections and classification",
+   "story": {
+    "intro": "The swarm has reached a second collection. This time it tags objects and follows their connections. Ox doubts it came for the boxes.",
+    "chapters": [
+     {
+      "title": "Tagged",
+      "text": "Registrars label tools and fragments. Wren finds the same mark on objects stored far apart."
+     },
+     {
+      "title": "Crossed Lines",
+      "text": "Kestrel separates two incorrectly joined records. The machines stop chasing the objects and rush to repair the link. They are collecting connections, not possessions."
+     },
+     {
+      "title": "One Account",
+      "text": "The swarm joins incompatible records anyway. Ox holds off its collectors while Wren saves two different accounts of the same object."
+     }
+    ],
+    "bossIntro": "Universal Accession gathers the records into one moving cabinet. It calls collectors to fill each gap and swings its shelves at the crew.",
+    "outro": "The cabinet opens. Its map points onward to an archive of tablets and readings. Wren keeps the conflicting accounts separate; both may matter there."
+   },
+   "creatures": [
+    {
+     "id": "act-2-badge-beetle",
+     "name": "Badge Beetle",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/events/scout-programs",
+     "blurb": "Their markers draw attention to the crew.",
+     "look": "Little brass beetles carry round blue discs on their backs."
+    },
+    {
+     "id": "act-2-glass-drifter",
+     "name": "Glass Drifter",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/on-view/galleries-exhibitions/rome-gallery",
+     "blurb": "Its drifting fog interrupts a careful move.",
+     "look": "A clear blue glass bulb floats on thin copper wings."
+    },
+    {
+     "id": "act-2-coin-roller",
+     "name": "Coin Roller",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/on-view/galleries-exhibitions/greece-gallery",
+     "blurb": "It collects the crew\u2019s loose gold.",
+     "look": "A bronze wheel with tiny gripping arms rolls on its rim."
+    },
+    {
+     "id": "act-2-registrar",
+     "name": "Registrar",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/about-collections/registrars-office",
+     "blurb": "It labels equipment and takes it away.",
+     "look": "A brass clerk with long pincers carries a stack of blank clay tags."
+    },
+    {
+     "id": "act-2-brace-crane",
+     "name": "Brace Crane",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/about-collections/object-conservation",
+     "blurb": "It braces other machines against attack.",
+     "look": "A cream crane on four wheels unfolds broad padded arms."
+    },
+    {
+     "id": "act-2-archive-worm",
+     "name": "Archive Worm",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/about-collections/museum-archives",
+     "blurb": "Its unrolling references bring more machines.",
+     "look": "A segmented brown ribbon coils around brass wheels and spools."
+    },
+    {
+     "id": "act-2-copy-machine",
+     "name": "Copy Machine",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/about-collections/rights-and-permissions",
+     "blurb": "It repeats what the crew does.",
+     "look": "A polished silver oval stands on jointed bronze legs."
+    },
+    {
+     "id": "act-2-seed-sifter",
+     "name": "Seed Sifter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/sites/caam/",
+     "blurb": "It repairs machines with carefully sorted parts.",
+     "look": "A green sieve on wooden legs carries little pouches and a curved scoop."
+    },
+    {
+     "id": "act-2-vessel-roller",
+     "name": "Vessel Roller",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "charge"
+     ],
+     "source": "/on-view/galleries-exhibitions/etruscan-gallery",
+     "blurb": "Its brittle shell breaks into more attackers.",
+     "look": "A large ochre clay pot rolls on a rim with smaller pots nested inside."
+    },
+    {
+     "id": "act-2-rotunda-climber",
+     "name": "Rotunda Climber",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "brace",
+      "charge"
+     ],
+     "source": "/on-view/galleries-exhibitions/asia-galleries",
+     "blurb": "Its braced frame builds momentum before it charges.",
+     "look": "A tall lattice of bronze scaffolding moves on four hooked feet."
+    },
+    {
+     "id": "act-2-section-collector",
+     "name": "Section Collector",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "strike"
+     ],
+     "source": "/about-collections/curatorial-sections",
+     "blurb": "It calls collectors and shields them as they sort.",
+     "look": "Three brass arms rise from a wheeled chest of divided compartments."
+    },
+    {
+     "id": "act-2-universal-accession",
+     "name": "Universal Accession",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/about-collections/curatorial-sections",
+     "blurb": "It calls collectors, protects itself and sweeps the crew aside while seeking links between objects.",
+     "look": "A huge bronze catalog chest walks on six legs, shelves fanning out like wings."
+    },
+    {
+     "id": "act-2-conservation-partner",
+     "name": "Conservation Partner",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/about-collections/object-conservation",
+     "blurb": "Reversible braces keep a path open.",
+     "look": "A cream-coated figure carries a padded support and a compact tool case."
+    },
+    {
+     "id": "act-2-lab-mentor",
+     "name": "Lab Mentor",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/sites/caam/",
+     "blurb": "The mentor follows traces the machines miss.",
+     "look": "A green-aproned figure holds a brass magnifier and a small lamp."
+    }
+   ],
+   "events": [
+    {
+     "id": "act-2-loose-reel",
+     "source": "/about-collections/museum-archives",
+     "look": "A dark film reel rolls toward the jaws of a brass projector.",
+     "title": "Loose Reel",
+     "text": "A film reel rolls toward a projector.",
+     "options": [
+      {
+       "label": "Catch it under the machine",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The reel is safe, but the frame scrapes the crew."
+      },
+      {
+       "label": "Hire a retrieval cart",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The cart stops the reel before it reaches the projector."
+      }
+     ]
+    },
+    {
+     "id": "act-2-two-registrars",
+     "source": "/about-collections/registrars-office",
+     "look": "Two brass pincers pull opposite ends of a small iron tool.",
+     "title": "Two Registrars",
+     "text": "Two machines pull a tool in opposite directions.",
+     "options": [
+      {
+       "label": "Intervene by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The tool comes free, with a bruised hand to show for it."
+      },
+      {
+       "label": "Purchase a duplicate tag",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "Each registrar accepts a tag and releases the tool."
+      }
+     ]
+    },
+    {
+     "id": "act-2-tiny-fragment",
+     "source": "/about-collections/object-conservation",
+     "look": "A massive cream brace leans over a tiny pale stone fragment.",
+     "title": "Tiny Fragment",
+     "text": "A huge brace threatens a small fragment.",
+     "options": [
+      {
+       "label": "Steady the brace",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The fragment survives; the brace catches a sleeve."
+      },
+      {
+       "label": "Supply a padded support",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The conservator replaces the brace with a gentler support."
+      }
+     ]
+    },
+    {
+     "id": "act-2-blue-trails",
+     "source": "/sites/caam/",
+     "look": "Two blue pigment trails split across a pale stone floor.",
+     "title": "Blue Trails",
+     "text": "Two pigment trails lead away from the gallery.",
+     "options": [
+      {
+       "label": "Follow the bright trail",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "It leads through a patrol, but the crew finds the lab."
+      },
+      {
+       "label": "Pay for a pigment comparison",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "A mentor identifies the trail to the lab."
+      }
+     ]
+    },
+    {
+     "id": "act-2-gallery-game",
+     "source": "/events/up-late-with-the-sphinx",
+     "look": "A brass game machine stands among scattered clay tokens.",
+     "title": "Gallery Game",
+     "text": "A machine offers a passage to anyone who completes its game.",
+     "options": [
+      {
+       "label": "Race the clock",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew wins the passage after a hard scramble."
+      },
+      {
+       "label": "Buy a hint",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The hint points to the final object."
+      }
+     ]
+    },
+    {
+     "id": "act-2-an-escort",
+     "source": "/sites/chc/",
+     "look": "A padded crate sits on a handcart beside a broad shield.",
+     "title": "An Escort",
+     "text": "A heritage team is moving an object to a place its community chose.",
+     "options": [
+      {
+       "label": "Shield the team",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The team arrives safely; the crew absorbs a blow."
+      },
+      {
+       "label": "Fund a diversion",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "A hired diversion clears the route."
+      }
+     ]
+    }
+   ],
+   "name": "Penn Museum",
+   "url": "https://www.penn.museum/"
+  },
+  {
+   "theme": "Tablets and uncertain readings",
+   "story": {
+    "intro": "The trail ends among tablets, seals and readings. Kestrel finds the same wedge mark on a broken reconstruction. The swarm is trying to fill its missing part.",
+    "chapters": [
+     {
+      "title": "Witnesses",
+      "text": "Separate fragments preserve different portions of a text. Wren compares them with the saved accounts and finds no complete original."
+     },
+     {
+      "title": "The Gap",
+      "text": "The swarm joins every version into one. Ox guards a witness while Kestrel frees another from a false fit."
+     },
+     {
+      "title": "An Answer",
+      "text": "The repeated mark is a gap in the swarm\u2019s own record. It gathered objects and links to reconstruct a lost instruction. The surviving witnesses disagree, so no single answer can be established."
+     }
+    ],
+    "bossIntro": "The Complete Archive pulls the witnesses into its frame and prints copies of its guess. Ox braces for the sweep. Kestrel goes for the joints.",
+    "outro": "The frame falls open. Wren keeps the witnesses apart and marks the missing instruction as uncertain. Without a single answer to enforce, the swarm stops collecting. The crew leaves the records with their keepers."
+   },
+   "creatures": [
+    {
+     "id": "act-3-token-locust",
+     "name": "Token Locust",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/resources/token-lists",
+     "blurb": "They carry signs away from their context.",
+     "look": "Ochre clay locusts have wedge-shaped wings and copper legs."
+    },
+    {
+     "id": "act-3-seal-roller",
+     "name": "Seal Roller",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/artifacts/seals",
+     "blurb": "It stamps and takes unattended supplies.",
+     "look": "A small green stone cylinder rolls on brass axles with two gripping arms."
+    },
+    {
+     "id": "act-3-triangle-counter",
+     "name": "Triangle Counter",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/postings/214",
+     "blurb": "It closes the distance along a shifting edge.",
+     "look": "Three slim tan rods form a walking triangle around a bronze hub."
+    },
+    {
+     "id": "act-3-linked-spider",
+     "name": "Linked Spider",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/resources/sparql",
+     "blurb": "It tangles unrelated objects together.",
+     "look": "A bronze spider pulls thin blue threads from a round clay body."
+    },
+    {
+     "id": "act-3-reconstruction-beetle",
+     "name": "Reconstruction Beetle",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/3dviewer",
+     "blurb": "It patches damaged machines with guessed pieces.",
+     "look": "A pale clay beetle carries loose tablet fragments under a brass shell."
+    },
+    {
+     "id": "act-3-royal-inscriber",
+     "name": "Royal Inscriber",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/artifacts/composites/Royal",
+     "blurb": "It builds barriers around its proclaimed domain.",
+     "look": "A tall ochre tablet on legs raises a broad stone slab as a shield."
+    },
+    {
+     "id": "act-3-lexical-centipede",
+     "name": "Lexical Centipede",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/artifacts/composites/Lexical",
+     "blurb": "It calls more machines as it sorts names.",
+     "look": "A long chain of blue clay segments moves on many bronze legs."
+    },
+    {
+     "id": "act-3-merge-crab",
+     "name": "Merge Crab",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/resources/merge-conll",
+     "blurb": "Its forced joins split into separate threats.",
+     "look": "A copper crab carries two unmatched clay plates in wide claws."
+    },
+    {
+     "id": "act-3-literary-composite",
+     "name": "Literary Composite",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "brace",
+      "strike+"
+     ],
+     "source": "/artifacts/composites/Literary",
+     "blurb": "It imitates attacks and braces its mismatched parts.",
+     "look": "A tall figure of mismatched tan tablet shards has one blue stone arm."
+    },
+    {
+     "id": "act-3-king-list-prism",
+     "name": "King List Prism",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "strike"
+     ],
+     "source": "/postings/188",
+     "blurb": "It appoints and protects fresh machines.",
+     "look": "A tall brown clay prism rotates on a bronze base with three articulated legs."
+    },
+    {
+     "id": "act-3-inscription-sentinel",
+     "name": "Inscription Sentinel",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "breach",
+      "strike+"
+     ],
+     "source": "/postings/186",
+     "blurb": "Its conflicting commands interrupt the crew and break shields.",
+     "look": "Three stacked stone faces turn on a copper pillar with heavy arms."
+    },
+    {
+     "id": "act-3-complete-archive",
+     "name": "Complete Archive",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "bruiser",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/resources/index",
+     "blurb": "It summons copies, braces its frame and sweeps the room to force every witness into one account.",
+     "look": "A towering lattice of blue stone and bronze holds separate clay fragments in open frames."
+    },
+    {
+     "id": "act-3-witness-fragment",
+     "name": "Witness Fragment",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/artifacts/composites/Literary",
+     "blurb": "It protects the crew while keeping its own account.",
+     "look": "A floating tan tablet shard with a blue edge carries a small bronze shield."
+    },
+    {
+     "id": "act-3-annotation-drone",
+     "name": "Annotation Drone",
+     "tier": "ally",
+     "bodyPlan": "flier",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/inscriptions/add",
+     "blurb": "It marks gaps and repairs the crew without guessing.",
+     "look": "A cream clay disc with copper wings carries a fine pointed stylus."
+    }
+   ],
+   "events": [
+    {
+     "id": "act-3-stamped-cart",
+     "source": "/artifacts/seals",
+     "look": "A green stone seal rests against a wooden cart piled with supplies.",
+     "title": "Stamped Cart",
+     "text": "A seal roller has claimed a supply cart.",
+     "options": [
+      {
+       "label": "Lift the impression",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The cart is free, but the roller clips the crew."
+      },
+      {
+       "label": "Buy a replacement seal",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The roller accepts the new seal and releases the cart."
+      }
+     ]
+    },
+    {
+     "id": "act-3-two-witnesses",
+     "source": "/artifacts/composites/Literary",
+     "look": "Two broken clay fragments lie on a map with diverging paths.",
+     "title": "Two Witnesses",
+     "text": "Two fragments suggest different routes through a chamber.",
+     "options": [
+      {
+       "label": "Take the narrow route",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew squeezes through falling grit."
+      },
+      {
+       "label": "Pay for a guide rope",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The rope makes the longer route safe."
+      }
+     ]
+    },
+    {
+     "id": "act-3-triangle-cache",
+     "source": "/postings/214",
+     "look": "Three bronze rods surround a blue water jar on the floor.",
+     "title": "Triangle Cache",
+     "text": "A shifting triangle fences in a water cache.",
+     "options": [
+      {
+       "label": "Move a marker",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The cache opens as a rod strikes the crew."
+      },
+      {
+       "label": "Buy a long hook",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The hook moves the marker from a safe distance."
+      }
+     ]
+    },
+    {
+     "id": "act-3-uncertain-sign",
+     "source": "/inscriptions/add",
+     "look": "A small clay drone holds a magnifier over a chipped tablet.",
+     "title": "Uncertain Sign",
+     "text": "An annotation drone asks how to handle a damaged mark.",
+     "options": [
+      {
+       "label": "Inspect it closely",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew marks it uncertain after a sharp fragment slips."
+      },
+      {
+       "label": "Trade for a magnifier",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The magnifier shows the damage; the drone marks the sign uncertain."
+      }
+     ]
+    },
+    {
+     "id": "act-3-scrap-heap",
+     "source": "/artifacts-updates/add",
+     "look": "A brass claw carries a clay fragment above a heap of broken pieces.",
+     "title": "Scrap Heap",
+     "text": "A validator carries a fragment toward the scrap heap.",
+     "options": [
+      {
+       "label": "Stop the machine",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The keeper retrieves the fragment while the crew takes a hit."
+      },
+      {
+       "label": "Fund a record search",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The keeper finds a record and persuades the validator to release it."
+      }
+     ]
+    },
+    {
+     "id": "the-linked-crate",
+     "source": "/resources/sparql",
+     "look": "A bronze spider ties a wooden crate to a distant bell with a taut blue thread.",
+     "title": "The Linked Crate",
+     "text": "A spider tied a supply crate to a distant alarm bell.",
+     "options": [
+      {
+       "label": "Cut the taut thread",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The snapped thread lashes the crew; the crate is free."
+      },
+      {
+       "label": "Buy a pulley",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The crew reroutes the thread and moves the crate quietly."
+      }
+     ]
+    }
+   ],
+   "name": "Cuneiform Digital Library Initiative",
+   "url": "https://cdli.earth/"
+  }
+ ],
+ "id": "2026-12-24",
+ "seed": 29431062
+}
