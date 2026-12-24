@@ -4,29 +4,29 @@
     {
       "policy": "novice",
       "winRate": 0,
-      "avgFloor": 47,
-      "fightSeconds": 38.05841757239492,
+      "avgFloor": 46.985,
+      "fightSeconds": 37.15837864557587,
       "killers": {
-        "act-3-complete-archive": 800
+        "act-3-complete-archive": 796,
+        "act-3-royal-inscriber+act-3-token-locust": 4
       }
     },
     {
       "policy": "typical, random route",
       "winRate": 0,
-      "avgFloor": 46.795,
-      "fightSeconds": 37.22280380952381,
+      "avgFloor": 46.97,
+      "fightSeconds": 36.17601482994741,
       "killers": {
-        "act-3-complete-archive": 790,
-        "act-3-reconstruction-beetle+act-3-triangle-counter": 3,
+        "act-3-complete-archive": 798,
         "act-3-royal-inscriber+act-3-seal-roller": 1,
-        "act-2-rotunda-climber": 6
+        "act-2-universal-accession": 1
       }
     },
     {
       "policy": "typical, no routine edits",
       "winRate": 0,
       "avgFloor": 47,
-      "fightSeconds": 37.407422190140544,
+      "fightSeconds": 36.88821347883541,
       "killers": {
         "act-3-complete-archive": 800
       }
@@ -34,23 +34,22 @@
     {
       "policy": "typical",
       "winRate": 0,
-      "avgFloor": 46.89375,
-      "fightSeconds": 36.50150462469631,
+      "avgFloor": 46.91625,
+      "fightSeconds": 35.878674610999184,
       "killers": {
-        "act-3-complete-archive": 792,
-        "act-3-reconstruction-beetle+act-3-triangle-counter": 1,
-        "act-3-lexical-centipede": 1,
+        "act-3-complete-archive": 794,
+        "act-3-merge-crab+act-3-triangle-counter": 1,
         "act-3-inscription-sentinel": 1,
-        "act-2-universal-accession": 1,
-        "act-3-triangle-counter+act-3-seal-roller": 3,
-        "act-3-royal-inscriber+act-3-seal-roller": 1
+        "act-3-linked-spider+act-3-seal-roller": 1,
+        "act-3-triangle-counter": 2,
+        "act-2-universal-accession": 1
       }
     },
     {
       "policy": "expert",
       "winRate": 0,
       "avgFloor": 47,
-      "fightSeconds": 36.37680988816951,
+      "fightSeconds": 34.809399167162404,
       "killers": {
         "act-3-complete-archive": 60
       }
