@@ -1,0 +1,206 @@
+{
+  "reading": "The National Association of Watch & Clock Collectors brings collectors, craftspeople and researchers together around horology: the art, science and history of timekeeping. Its museum preserves timepieces from many eras, its library keeps technical and company records, its school teaches hands-on servicing, and local and special-interest chapters share knowledge through marts, meetings and publications. It cares about preservation, careful identification, public education and passing practical skills on. Its vocabulary includes movements, wheels, pinions, time-and-strike, 400-day clocks, serial numbers, chapters, marts and the Bulletin. What makes it distinctive is the collision of tiny workshop precision with public tower clocks, traveling clocks, a vast archive and a sociable network of highly specific collecting interests.",
+  "enemies": [
+    {
+      "idea": "Regula Brood: a cuckoo mechanism sends scouts out every hour; they return carrying stolen parts to wind their one-day nest.",
+      "source": "/event/cuckoo-clock-repair-basics/",
+      "why": "A predictable call signals danger and gives the crew a chance to intercept the returning birds."
+    },
+    {
+      "idea": "The Disassembler repeatedly takes apart anything that ticks, laying the pieces in an immaculate ring before rebuilding them into a hunter.",
+      "source": "/event/introduction-to-antique-clocks/",
+      "why": "The scattered parts offer a brief chance to interrupt its assembly."
+    },
+    {
+      "idea": "Precision Examiner measures tiny deviations between footsteps and an observatory clock, firing whenever a visitor falls out of beat.",
+      "source": "/past-exhibits/precision-clock-gallery/",
+      "why": "Moving to a rhythm or deliberately confusing its reference clock changes the fight."
+    },
+    {
+      "idea": "Dashboard Navigator steals steering wheels and forces vehicles onto a route calculated from the wrong clock.",
+      "source": "/past-exhibits/time-on-the-road-gallery/",
+      "why": "A chase can be won by correcting its time rather than outpacing it."
+    },
+    {
+      "idea": "Tower Bell Warden broadcasts the swarm’s chosen hour across the district; each strike wakes another patrol.",
+      "source": "/past-exhibits/public-time-gallery/",
+      "why": "Silencing its strike train changes the whole encounter space."
+    },
+    {
+      "idea": "Serial Number Hound stamps a number onto every object it catches and drags matching numbers to the swarm’s vault.",
+      "source": "/research/company-records/hamilton-serial-number-search/",
+      "why": "Swapping stamped tags lets a crew misdirect a relentless tracker."
+    },
+    {
+      "idea": "The Overdue Librarian claims borrowed minutes as overdue books, slowing anyone whose loan it thinks has expired.",
+      "source": "/research/",
+      "why": "Its lending rules create a puzzle about returning or renewing stolen time."
+    },
+    {
+      "idea": "The Spotter surveys public clocks and replaces each face with a swarm-controlled sentinel that watches the street.",
+      "source": "/research/nawcc-spot-a-clock/",
+      "why": "The crew can spot the surveyor’s route and rescue a clock before it becomes another lookout."
+    },
+    {
+      "idea": "Pinion Mill crawls on freshly cut wheels, shaving teeth from nearby mechanisms to make more of its own.",
+      "source": "/event-category/school-workshop/",
+      "why": "Its supply of teeth is both its ammunition and a trail to follow."
+    },
+    {
+      "idea": "The Time Recorder punches a card for every movement and penalizes anyone who arrives one tick late to its invented shift.",
+      "source": "/local-chapters/special-interest-chapters/",
+      "why": "The patrol can be fooled by manipulating its shift schedule."
+    },
+    {
+      "idea": "The Supplement Binder keeps adding pages to itself until an 18-page pamphlet becomes a crushing mechanical accordion.",
+      "source": "/publications/bulletin-supplements/",
+      "why": "Players can pull out a section to reduce its reach but risk releasing trapped knowledge."
+    },
+    {
+      "idea": "The Awards Jury pins heavy golden circles on everyone it judges insufficiently accomplished, then hunts those unable to stand.",
+      "source": "/about/member-recognition-awards/",
+      "why": "Its absurd criteria can be satisfied, challenged or turned against it."
+    },
+    {
+      "idea": "The Minutes Taker records each action as a binding board decision and forces the room to repeat it until the minutes are corrected.",
+      "source": "/about/document-library/",
+      "why": "A single reckless move becomes a looping obstacle that can be amended."
+    },
+    {
+      "idea": "The Reference Clerk identifies people as clock models and tries to remove the parts that do not fit its catalog entry.",
+      "source": "/research/research-requests/",
+      "why": "Offering contradictory identifying details creates openings."
+    },
+    {
+      "idea": "The Analog Echo spills damaged transfers into the room, replaying a swarm attack several seconds after the original.",
+      "source": "/research/nawcc-digital-video-archive/",
+      "why": "A visible delay lets the crew dodge or lure enemies into their own echoes."
+    },
+    {
+      "idea": "The 400-Day Sentinel slowly winds a huge spring for an enormously powerful strike, guarded by impatient little alarm clocks.",
+      "source": "/local-chapters/special-interest-chapters/",
+      "why": "The slow windup creates a long-term threat and a clear objective."
+    },
+    {
+      "idea": "The Chapter Lecturer projects a lesson on servicing movements while its tools attempt the procedure on the crew.",
+      "source": "/about/chapter-support/",
+      "why": "Listening reveals the next tool and how to interrupt it."
+    },
+    {
+      "idea": "The Endnote Leech attaches claims to objects and follows each reference to consume the source, leaving trails of missing history.",
+      "source": "/publications/submission-guidelines/",
+      "why": "Following its chain of references leads to both a weakness and endangered records."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Open Bench volunteers diagnose a damaged device and suggest a repair from whatever the crew brings.",
+      "source": "/event/chapter-1-one-day-hands-on-workshop-2/",
+      "why": "A practical meeting point turns salvage into useful choices."
+    },
+    {
+      "idea": "A network of local chapters sends runners with specialist knowledge when one region loses its clocks.",
+      "source": "/local-chapters/",
+      "why": "Help depends on keeping routes between scattered communities open."
+    },
+    {
+      "idea": "Collections interns rescue and label endangered objects, marking safe routes through the museum with discreet accession tags.",
+      "source": "/visit/internships/",
+      "why": "Their quiet preservation work gives exploration a human purpose."
+    },
+    {
+      "idea": "A workshop mentor teaches the crew to disassemble and reassemble a captured movement without destroying its useful parts.",
+      "source": "/event/introduction-to-antique-clocks/",
+      "why": "A skill learned in a safe space opens nonviolent solutions later."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Conservator has fused museum clocks, library records and workshop tools into a single collection engine; it intends to preserve every moment by stopping everything inside it.",
+      "source": "/collections/collecting-philosophy/",
+      "why": "Its phases move from cataloging targets to dismantling them to locking them in an immaculate stopped display."
+    },
+    {
+      "idea": "The Master Clock turns the chapter network into a continent-wide mechanism, synchronizing tower clocks and recruiting specialist machines to enforce one universal hour.",
+      "source": "/local-chapters/",
+      "why": "The crew can weaken it by freeing different chapters and restoring their independent rhythms."
+    },
+    {
+      "idea": "The Horology Schoolmaster assembles a body from time-only, strike and wristwatch movements and treats the entire world as a defective clock to be serviced.",
+      "source": "/education/",
+      "why": "Each movement has a distinct repair procedure that can disable a phase."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A family celebration rings in the new year at noon; the swarm insists noon must repeat until every clock agrees.",
+      "source": "/event/new-years-at-noon/",
+      "why": "The crew can coordinate the clocks or protect the party through several increasingly chaotic countdowns."
+    },
+    {
+      "idea": "At an open bench, a visitor’s troublesome clock turns out to contain a tiny swarm scout that has stolen the repair tools.",
+      "source": "/event/chapter-1-one-day-hands-on-workshop-2/",
+      "why": "A cooperative diagnosis becomes a small chase across the workbench."
+    },
+    {
+      "idea": "Two cuckoo clocks with different winding intervals are arguing through their calls, accidentally summoning patrols at different times.",
+      "source": "/event/cuckoo-clock-repair-basics/",
+      "why": "Resetting either movement changes the patrol schedule."
+    },
+    {
+      "idea": "A public clock has stopped and its neighborhood has lost the meeting time for a chapter rescue.",
+      "source": "/research/nawcc-spot-a-clock/",
+      "why": "Repairing the clock reunites people and gives the crew local guidance."
+    },
+    {
+      "idea": "A crate of donated timepieces arrives just as the swarm starts sorting every object into its own collection.",
+      "source": "/donate-old/donate-objects/",
+      "why": "The crew must identify and protect the crate before the machines carry it away."
+    },
+    {
+      "idea": "At a collector mart, two traders have unknowingly exchanged the matching wheel and pinion needed to open a safe route.",
+      "source": "/events/",
+      "why": "Negotiation and observation can solve a mechanical obstacle."
+    },
+    {
+      "idea": "A researcher asks for help identifying a watch, while a machine repeatedly mistakes its serial number for a destination.",
+      "source": "/research/company-records/",
+      "why": "Following the mistaken delivery reveals a useful cache."
+    },
+    {
+      "idea": "A tower clock is about to strike, but the hammer has jammed with a trapped swarm scout inside.",
+      "source": "/past-exhibits/public-time-gallery/",
+      "why": "Freeing it quietly or letting the bell ring has different consequences."
+    },
+    {
+      "idea": "A portable sundial guides travelers correctly in sunlight but a swarm vehicle casts a moving shadow over the route.",
+      "source": "/past-exhibits/time-on-the-road-gallery/",
+      "why": "The crew can move the obstruction or improvise another reference."
+    },
+    {
+      "idea": "A wooden movement brought to a restoration workshop has been fitted with metal teeth that are grinding its original wheels away.",
+      "source": "/event-category/school-workshop/",
+      "why": "A careful replacement saves the artifact and earns a specialist ally."
+    },
+    {
+      "idea": "A damaged analog recording repeats a lecturer’s gesture without the sound, concealing the order of a repair.",
+      "source": "/research/nawcc-digital-video-archive/",
+      "why": "Matching gestures to tools reveals a usable technique."
+    },
+    {
+      "idea": "A chapter reporter tries to document a workshop while a mechanical note-taker keeps attributing every repair to the swarm.",
+      "source": "/publications/chapter-highlights-submission/",
+      "why": "Protecting the real account preserves clues for another chapter."
+    },
+    {
+      "idea": "The 400-day clock has nearly run down; a small community depends on its slow oscillation to avoid the swarm’s fast patrol rhythm.",
+      "source": "/local-chapters/special-interest-chapters/",
+      "why": "Winding it buys safety, but its exposed spring draws attention."
+    },
+    {
+      "idea": "A box of uncataloged books is headed to the wrong seasonal library room while a retrieval machine follows the old schedule.",
+      "source": "/research/",
+      "why": "A modest rescue offers a choice between recovering research and avoiding the machine."
+    }
+  ]
+}

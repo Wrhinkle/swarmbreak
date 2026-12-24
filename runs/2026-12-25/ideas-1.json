@@ -1,0 +1,216 @@
+{
+  "reading": "An international digital museum and research catalogue of clocks, watches and timekeeping instruments, connecting actual objects to their makers, mechanisms, histories and collections. It cares about evidence, provenance, clear explanations and admitting uncertainty; it distinguishes strong marks and records from weak stylistic clues. Its language is that of movements, calibres, escapements, oscillators, complications, beats and power reserves. Its distinctive breadth joins global traditions and centuries of objects to practical identification, calculators, lessons and hands-on simulations, while acknowledging that the name on a dial need not identify its maker.",
+  "enemies": [
+    {
+      "idea": "Crown-wheel scavenger catches equipment between saw teeth and two alternating pallets, releasing it only on the wrong beat.",
+      "source": "/encyclopedia/verge-escapement",
+      "why": "A readable alternating attack makes timing a route to recovery."
+    },
+    {
+      "idea": "Recoil anchor drags anyone it catches backward each time its pendulum reverses.",
+      "source": "/encyclopedia/anchor-escapement",
+      "why": "The crew can use the recoil to pull it into hazards."
+    },
+    {
+      "idea": "Deadbeat sentry locks a corridor motionless, then lunges from its inclined impulse face.",
+      "source": "/encyclopedia/deadbeat-escapement",
+      "why": "Its two pallet faces telegraph distinct defense and attack phases."
+    },
+    {
+      "idea": "Hollow-cylinder trap rolls over a target and lets wedge teeth enter through its open side.",
+      "source": "/encyclopedia/cylinder-escapement",
+      "why": "Approaching from the closed side turns a cage into cover."
+    },
+    {
+      "idea": "Duplex collector tags prey with long locking teeth before short impulse teeth propel it away.",
+      "source": "/encyclopedia/duplex-escapement",
+      "why": "Breaking the lock interrupts a two-stage kidnapping."
+    },
+    {
+      "idea": "Comma-pallet skater strikes in one direction and slips harmlessly over obstacles on its return.",
+      "source": "/encyclopedia/virgule-escapement",
+      "why": "Its punctuation-shaped silhouette and one-way attack invite a chase."
+    },
+    {
+      "idea": "Calibre assessor counts jewels, measures crew and listens to heartbeats, then presses people into interchangeable movement plates.",
+      "source": "/movements",
+      "why": "False classification creates a rescue puzzle based on disrupting measurements."
+    },
+    {
+      "idea": "Hallmark hound ranks every object by its strongest mark and pursues anyone carrying contradictory evidence.",
+      "source": "/identification",
+      "why": "A fake clue can redirect it, but stronger evidence overrides the decoy."
+    },
+    {
+      "idea": "Dating clamp narrows its jaws with every visible clue, including one confidently wrong clue.",
+      "source": "/identification/dating",
+      "why": "Removing a false clue widens the escape rather than requiring more force."
+    },
+    {
+      "idea": "Fusee translator changes its own name between languages and summons another body for each synonym.",
+      "source": "/glossary",
+      "why": "Recognizing the same mechanism behind different names reveals the shared weak point."
+    },
+    {
+      "idea": "Unequal-hour wadokei patrol stretches its watch at night and compresses it by day, trapping crews in shifting intervals.",
+      "source": "/international/japanese",
+      "why": "Patrol windows change with the light, creating a moving schedule puzzle."
+    },
+    {
+      "idea": "Water-driven armillary stalker turns observation rings to pin moving targets to predicted celestial positions.",
+      "source": "/international/chinese",
+      "why": "Crew can upset its water supply to make its predictions drift."
+    },
+    {
+      "idea": "Temperature-compensation pendulum hunts heat, shifting its opposing rods until its swing reaches across the room.",
+      "source": "/magazine/pendulum-clocks-history-and-identification",
+      "why": "Changing the room temperature changes the attack geometry."
+    },
+    {
+      "idea": "Decimal-hour reformer cuts a day into ten oversized intervals and confiscates any clock that disagrees.",
+      "source": "/international/french",
+      "why": "Competing time systems create gaps in its patrol."
+    },
+    {
+      "idea": "Railroad-time enforcer synchronizes nearby machines and punishes any that beat out of step.",
+      "source": "/international/american",
+      "why": "Throwing one clock out of beat cascades into friendly fire."
+    },
+    {
+      "idea": "Comparison examiner forces two captured mechanisms side by side and strips the one with the shorter power reserve for parts.",
+      "source": "/movements",
+      "why": "A rescue can hinge on feeding energy to the apparent loser."
+    },
+    {
+      "idea": "Tourbillon cage spins around its prey to average away every escape direction.",
+      "source": "/lab",
+      "why": "A rotating safe spot rewards observation of its cycle."
+    },
+    {
+      "idea": "Minute repeater mimic strikes the time in stolen voices, drawing listeners toward an ambush.",
+      "source": "/academy",
+      "why": "The chime encodes a tell that careful listeners can spot."
+    },
+    {
+      "idea": "Case-and-movement broker swaps outer shells between swarm bodies, making their apparent identities unreliable.",
+      "source": "/international/american",
+      "why": "Players can identify the true machine by its beat instead of its case."
+    },
+    {
+      "idea": "Catalogue binder assembles unmatched watches into a single creature and insists all its contradictory parts are original.",
+      "source": "/academy",
+      "why": "Exposing the mismatched components makes it shed useful pieces."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "An uncertainty keeper marks disputed dates as ranges, shielding allies from the swarm’s demand for a single answer.",
+      "source": "/about",
+      "why": "Honest uncertainty becomes practical camouflage."
+    },
+    {
+      "idea": "A patient beat-setter listens for uneven tick and tock and helps disabled mechanisms regain a steady rhythm.",
+      "source": "/tools/clock-troubleshooter",
+      "why": "The crew can restore allies by listening and adjusting their position."
+    },
+    {
+      "idea": "A terminology guide knows the same component by several workshop names and translates swarm commands.",
+      "source": "/glossary",
+      "why": "Different traditions become a way to understand and redirect enemies."
+    },
+    {
+      "idea": "A simulation apprentice isolates one variable at a time to discover how a seized mechanism behaves.",
+      "source": "/lab",
+      "why": "Experimentation offers concrete clues without requiring a perfect guess."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Master Movement links a power source, gear train, escapement, oscillator and display into a city-sized machine that rations everyone’s actions in equal steps.",
+      "source": "/encyclopedia",
+      "why": "Each stage is a different encounter, and changing the rhythm reshapes the whole fight."
+    },
+    {
+      "idea": "The Atlas of Certainty fuses catalogue, dating clues and maker signatures into a many-faced adjudicator that assigns everything one definitive origin and confiscates anything that contradicts it.",
+      "source": "/identification",
+      "why": "Contradictory evidence and preserved uncertainty let the crew dismantle its authority."
+    },
+    {
+      "idea": "The Twelve-Era Engine advances through successive oscillators, replacing slow foliot sweeps with pendulum arcs and rapid quartz pulses as it tries to make every era obey one beat.",
+      "source": "/history",
+      "why": "Its changing phases turn the history of accuracy into distinct challenges."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A stopped clock blocks a passage; its uneven tick and tock reveal that its case was knocked off level.",
+      "source": "/tools/clock-troubleshooter",
+      "why": "Listening and leveling open a route without smashing the clock."
+    },
+    {
+      "idea": "Two captured movements are being compared; the swarm will dismantle the one whose power reserve expires first.",
+      "source": "/movements",
+      "why": "The crew must decide how to wind or swap the movements before the comparison ends."
+    },
+    {
+      "idea": "An identifier has trapped a harmless object because its visible clues conflict; one clue belongs to a replacement case.",
+      "source": "/identification/dating",
+      "why": "Finding the altered part breaks a falsely narrow verdict."
+    },
+    {
+      "idea": "A pendulum experiment keeps changing length while the crew crosses a room, shifting the timing of a swinging bridge.",
+      "source": "/lab",
+      "why": "Observing one variable yields a safe crossing rhythm."
+    },
+    {
+      "idea": "A water-driven astronomical ring points to a false star whenever its supply is diverted into a swarm forge.",
+      "source": "/international/chinese",
+      "why": "Restoring the water creates a navigation aid and deprives the forge of power."
+    },
+    {
+      "idea": "A Japanese unequal-hour clock offers passage only during its short daytime hour; shadows from a moving machine keep changing the interval.",
+      "source": "/international/japanese",
+      "why": "The crew can manipulate the light or wait for a safer window."
+    },
+    {
+      "idea": "A multilingual workshop has three warnings for the same fusee, and the swarm treats each as a separate threat.",
+      "source": "/glossary",
+      "why": "Recognizing synonyms lets the crew issue a single effective warning."
+    },
+    {
+      "idea": "A repeater chimes a different time from the hands while a swarm patrol follows the sound.",
+      "source": "/academy",
+      "why": "The crew can choose whether to repair the chime or use it as a lure."
+    },
+    {
+      "idea": "A signed dial has been fitted to an unrelated movement, and a collector drone is about to seize the wrong mechanism.",
+      "source": "/makers",
+      "why": "Checking inside the case saves the real target and creates a decoy."
+    },
+    {
+      "idea": "A decimal dial and a twelve-hour dial dispute when a gate should open; each drives half of its lock.",
+      "source": "/international/french",
+      "why": "Matching their actual cycles solves the disagreement."
+    },
+    {
+      "idea": "A batch of interchangeable plates moves down a production line toward a captured ally who does not fit.",
+      "source": "/international/american",
+      "why": "Swapping a plate can jam the line long enough for a rescue."
+    },
+    {
+      "idea": "A catalogue guardian has two plausible dates for an object and refuses to let either be erased.",
+      "source": "/about",
+      "why": "Protecting both possibilities defeats a certainty-seeking patrol."
+    },
+    {
+      "idea": "A gear train turns a door backward because one wheel was added by the swarm.",
+      "source": "/encyclopedia",
+      "why": "Tracing the chain reveals which wheel to remove or bypass."
+    },
+    {
+      "idea": "A quartz pulse and a slow pendulum are both trying to govern the same crossing.",
+      "source": "/history",
+      "why": "Choosing which rhythm to follow changes the safe path."
+    }
+  ]
+}

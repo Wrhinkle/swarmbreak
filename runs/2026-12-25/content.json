@@ -1,0 +1,1221 @@
+{
+ "title": "The Different Beats",
+ "swarm": {
+  "name": "The Stillwork",
+  "blurb": "A swarm of clockwork collectors that carries parts and records from one site to the next."
+ },
+ "arc": "The Stillwork first appears to be forcing public clocks onto one beat. At the research society, the crew discovers it is trying to preserve timepieces and their histories, but rejects repairs and uncertainty. It carries its collection to a museum workshop, where its final plan is to stop every mechanism forever. Wren, Ox and Kestrel break open the display so the clocks can keep running and their records can remain in human hands.",
+ "acts": [
+  {
+   "theme": "The shared beat",
+   "story": {
+    "intro": "The swarm has seized the large clocks. Their pendulums now swing together. Ox takes the first blow on his shield. Wren checks the people sheltering behind it. Kestrel looks for the connecting rods.",
+    "chapters": [
+     {
+      "title": "One beat",
+      "text": "The clocks drive smaller machines in step. The crew finds parts gathered at the same rate as the pendulums swing."
+     },
+     {
+      "title": "A measured answer",
+      "text": "Wren finds a working movement with mismatched parts. The swarm tries to remove it anyway. Kestrel keeps the parts together."
+     },
+     {
+      "title": "The common drive",
+      "text": "Ox traces the rods toward a central movement. The swarm seems to want every clock to keep the same time."
+     }
+    ],
+    "bossIntro": "The Master Movement draws its power through a guarded frame. Its pendulum sweeps the floor. The crew must break its rhythm.",
+    "outro": "The movement stops, but the swarm carries its collected parts away. Among them Wren finds a label with two dates. Both have been carefully kept."
+   },
+   "creatures": [
+    {
+     "id": "a1-crown-scavenger",
+     "name": "Crown Scavenger",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/encyclopedia/verge-escapement",
+     "blurb": "Its teeth snatch loose parts between beats.",
+     "look": "A squat brass animal with a crown of saw teeth and four narrow black legs."
+    },
+    {
+     "id": "a1-recoil-anchor",
+     "name": "Recoil Anchor",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/encyclopedia/anchor-escapement",
+     "blurb": "It rocks back before driving its anchor forward.",
+     "look": "A dark iron anchor on two jointed legs, with a long swinging copper weight."
+    },
+    {
+     "id": "a1-comma-skater",
+     "name": "Comma Skater",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/encyclopedia/virgule-escapement",
+     "blurb": "Its return stroke trips anyone following too closely.",
+     "look": "A silver comma-shaped blade skating on one blue wheel."
+    },
+    {
+     "id": "a1-cylinder-trap",
+     "name": "Cylinder Trap",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/encyclopedia/cylinder-escapement",
+     "blurb": "Its hollow shell protects the machinery inside.",
+     "look": "A black hollow cylinder with a slit, brass teeth and stubby feet."
+    },
+    {
+     "id": "a1-fusee-translator",
+     "name": "Fusee Translator",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/glossary",
+     "blurb": "It calls in copies when its gears turn.",
+     "look": "A cone of brass thread on spindly legs, surrounded by small loose wheels."
+    },
+    {
+     "id": "a1-hallmark-hound",
+     "name": "Hallmark Hound",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/identification",
+     "blurb": "It steals anything that contradicts its chosen mark.",
+     "look": "A lean iron hound with a square stamp for a muzzle and bright brass paws."
+    },
+    {
+     "id": "a1-dating-clamp",
+     "name": "Dating Clamp",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/identification/dating",
+     "blurb": "Its jaws close around a single date and refuse other evidence.",
+     "look": "Two bronze jaws on a wheeled frame with a red pointer between them."
+    },
+    {
+     "id": "a1-water-ring",
+     "name": "Water Ring",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/international/chinese",
+     "blurb": "Its rotating rings protect nearby machines.",
+     "look": "Three blue-green metal rings around a dripping brass sphere on jointed feet."
+    },
+    {
+     "id": "a1-unequal-patrol",
+     "name": "Unequal Patrol",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/international/japanese",
+     "blurb": "It changes pace between long and short intervals.",
+     "look": "A tall wooden clock body with two uneven ivory arms and narrow feet."
+    },
+    {
+     "id": "a1-rail-enforcer",
+     "name": "Rail Enforcer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/international/american",
+     "blurb": "It forces other machines onto its chosen beat.",
+     "look": "A black iron clock on wheels with copper rods linking its four arms."
+    },
+    {
+     "id": "a1-reserve-examiner",
+     "name": "Reserve Examiner",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/movements",
+     "blurb": "It winds damaged swarm machinery before returning to its comparison.",
+     "look": "A brass caliper with two glass reservoirs and a winding key on its back."
+    },
+    {
+     "id": "a1-tourbillon-cage",
+     "name": "Tourbillon Cage",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach"
+     ],
+     "source": "/lab",
+     "blurb": "Its revolving frame guards a sharp central pin.",
+     "look": "A silver spherical cage spinning around a dark central spike."
+    },
+    {
+     "id": "a1-heat-pendulum",
+     "name": "Heat Pendulum",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/magazine/pendulum-clocks-history-and-identification",
+     "blurb": "Its long rods swing across the crew as the room warms.",
+     "look": "A tall pendulum of alternating copper and steel rods with a broad round weight."
+    },
+    {
+     "id": "a1-master-movement",
+     "name": "Master Movement",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "bruiser",
+     "routines": [
+      "sweep+",
+      "strike",
+      "brace"
+     ],
+     "source": "/encyclopedia",
+     "blurb": "Its linked wheels force every swing onto one beat. Break through its guarded frame.",
+     "look": "A towering brass gear train on iron legs, with a wide pendulum and a single blue glass eye."
+    },
+    {
+     "id": "a1-uncertainty-keeper",
+     "name": "Uncertainty Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/about",
+     "blurb": "Keeps disputed clues together instead of choosing too soon.",
+     "look": "A small figure in a tan coat holding two unmarked wooden markers and a round shield."
+    },
+    {
+     "id": "a1-beat-setter",
+     "name": "Beat Setter",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/tools/clock-troubleshooter",
+     "blurb": "Listens for uneven beats and helps damaged companions recover.",
+     "look": "A stocky figure in a blue apron carrying a tuning fork and a canvas tool roll."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-event-1",
+     "source": "/tools/clock-troubleshooter",
+     "look": "A tilted wooden clock beside a brass tool on a stone floor.",
+     "title": "Stopped clock",
+     "text": "The case is tilted and the passage is blocked. There is time to rest or recover a tool from the frame.",
+     "options": [
+      {
+       "label": "Rest beside it",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew takes a short rest."
+      },
+      {
+       "label": "Salvage the tool",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The tool fetches 25 gold."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-2",
+     "source": "/movements",
+     "look": "Two brass mechanisms and a small winding key on a dark workbench.",
+     "title": "Two movements",
+     "text": "Two mechanisms need attention. A spare winding key and a repair lesson are both available.",
+     "options": [
+      {
+       "label": "Take the key",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The spare key is worth 30 gold."
+      },
+      {
+       "label": "Study the repair",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "The crew learns Patch."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-3",
+     "source": "/identification/dating",
+     "look": "A bronze clamp around a wooden case with loose gears nearby.",
+     "title": "Conflicting dates",
+     "text": "A clamp holds a case with conflicting clues. A loose fitting can be sold, or its mechanism studied.",
+     "options": [
+      {
+       "label": "Sell the fitting",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The fitting brings 20 gold."
+      },
+      {
+       "label": "Study the clamp",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The crew learns Brace."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-4",
+     "source": "/lab",
+     "look": "A long pendulum above a narrow wooden bridge.",
+     "title": "Swinging bridge",
+     "text": "A spare part is within reach. The crew can recover it or take time to rest.",
+     "options": [
+      {
+       "label": "Salvage the spare part",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The spare part brings 25 gold."
+      },
+      {
+       "label": "Rest before crossing",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew rests until the swing slows."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-5",
+     "source": "/international/chinese",
+     "look": "A blue water channel winding around brass rings and a valve.",
+     "title": "Diverted water",
+     "text": "Water spills past an astronomical ring. A brass valve and a useful lesson are within reach.",
+     "options": [
+      {
+       "label": "Take the valve",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The valve brings 25 gold."
+      },
+      {
+       "label": "Study the rings",
+       "effect": {
+        "type": "routine",
+        "id": "sweep"
+       },
+       "result": "The crew learns Sweep."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-6",
+     "source": "/glossary",
+     "look": "A workbench with brass gears and an open wooden box.",
+     "title": "Workshop words",
+     "text": "A workshop has several names for one part. A guide offers either a lesson or a spare part.",
+     "options": [
+      {
+       "label": "Take the spare",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The spare brings 20 gold."
+      },
+      {
+       "label": "Learn the technique",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The crew learns Purge."
+      }
+     ]
+    }
+   ],
+   "name": "Horology Atlas",
+   "url": "https://atlas.watchmuseum.org/"
+  },
+  {
+   "theme": "The disputed record",
+   "story": {
+    "intro": "The trail leads to researchers and their clocks. The swarm takes records as well as parts. Kestrel expects another drive shaft. Wren finds a stack of competing histories.",
+    "chapters": [
+     {
+      "title": "Small mechanisms",
+      "text": "Watch parts disappear into the swarm. Ox finds that it has left working replacements behind in some cases."
+     },
+     {
+      "title": "The turn",
+      "text": "The records show that the swarm is trying to preserve clocks, not simply synchronize them. It treats every repair and uncertain date as damage to be corrected."
+     },
+     {
+      "title": "A rigid record",
+      "text": "The crew follows the taken histories toward a catalogue. Wren keeps the conflicting accounts together. Kestrel finds a seam in its shelving."
+     }
+    ],
+    "bossIntro": "The Perfect Catalogue calls defenders and rearranges its shelves. It will bury every account that disagrees with its own.",
+    "outro": "The shelves open. The swarm takes the surviving records to a collection and workshop. Ox brings the crew after it before the doors close."
+   },
+   "creatures": [
+    {
+     "id": "a2-engraving-mite",
+     "name": "Engraving Mite",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/groups/wristwatch-group/",
+     "blurb": "It cuts grooves underfoot and interrupts the crew.",
+     "look": "A tiny steel beetle with a copper cutting wheel and six black legs."
+    },
+    {
+     "id": "a2-balance-swarm",
+     "name": "Balance Swarm",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/blog/the-first-watch-with-no-balance/",
+     "blurb": "Its small parts scatter and regroup in the seams.",
+     "look": "A cloud of tiny silver watch wheels with thin black legs."
+    },
+    {
+     "id": "a2-water-siphon",
+     "name": "Water Siphon",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/events/london-lectures/",
+     "blurb": "It drains supplies into its graduated body.",
+     "look": "A blue glass tube with brass jaws and a coiled rubber tail."
+    },
+    {
+     "id": "a2-master-impulse",
+     "name": "Master Impulse",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/groups/electrical-horology-group/",
+     "blurb": "Its pulses call other clocks into the fight.",
+     "look": "A boxy iron controller with copper wire limbs and a glowing amber coil."
+    },
+    {
+     "id": "a2-turret-surveyor",
+     "name": "Turret Surveyor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/groups/turret-clock-group/",
+     "blurb": "It marks clock faces and shields the machines fitting them.",
+     "look": "A tall wooden tripod with a brass clock face and broad hinged metal panels."
+    },
+    {
+     "id": "a2-originality-collector",
+     "name": "Originality Collector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/groups/wristwatch-group/",
+     "blurb": "It steals replacement parts from working machines.",
+     "look": "A silver clamp on jointed legs carrying a sack of mismatched wheels."
+    },
+    {
+     "id": "a2-reaction-chronoscope",
+     "name": "Reaction Chronoscope",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/blog/measuring-the-mind/",
+     "blurb": "It times the crew and interrupts anyone who hesitates.",
+     "look": "A brass drum with a thin black needle and two long spring arms."
+    },
+    {
+     "id": "a2-sandglass-digger",
+     "name": "Sandglass Digger",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/events/london-lectures/",
+     "blurb": "It spills a second body when its glass is broken.",
+     "look": "An amber sandglass on four digging claws, with a dark iron frame."
+    },
+    {
+     "id": "a2-index-stitcher",
+     "name": "Index Stitcher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/publications/the-journal/indexes/",
+     "blurb": "It stitches related scraps into new swarm bodies.",
+     "look": "A wheeled wooden frame with a large needle and trailing strips of cream paper."
+    },
+    {
+     "id": "a2-archive-cataloguer",
+     "name": "Archive Cataloguer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach"
+     ],
+     "source": "/resources/archive-collections/",
+     "blurb": "It locks captured objects behind heavy sliding panels.",
+     "look": "A rolling oak cabinet with brass drawer handles and two broad metal shutters."
+    },
+    {
+     "id": "a2-belfry-smith",
+     "name": "Belfry Smith",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/blog/the-birth-of-a-dynasty-of-blacksmiths-and-turret-clockmakers/",
+     "blurb": "It hammers stolen scrap into repairs for its allies.",
+     "look": "A soot-black iron figure with a square copper hammer and a glowing furnace chest."
+    },
+    {
+     "id": "a2-underground-synchronizer",
+     "name": "Underground Synchronizer",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "sweep"
+     ],
+     "source": "/shop/books/time-london-underground/",
+     "blurb": "Its wires pull several mechanisms onto the same signal.",
+     "look": "A low black control box on many wheels, trailing thick copper cables."
+    },
+    {
+     "id": "a2-workshop-jaws",
+     "name": "Workshop Jaws",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "bruiser",
+     "routines": [
+      "charge",
+      "finish"
+     ],
+     "source": "/shop/books/clockmaking-on-lothbury/",
+     "blurb": "Linked jaws pass captured parts toward the archive.",
+     "look": "A long chain of wooden workbenches with hinged iron jaws and brass wheels."
+    },
+    {
+     "id": "a2-perfect-catalogue",
+     "name": "Perfect Catalogue",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "sweep+"
+     ],
+     "source": "/resources/archive-collections/",
+     "blurb": "It rewrites its shelves while calling defenders and sweeping away conflicting evidence.",
+     "look": "An enormous oak cabinet on iron legs, with revolving brass shelves and a wide steel arm."
+    },
+    {
+     "id": "a2-dial-circle",
+     "name": "Dial Circle",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/blog/a-dial-with-a-story/",
+     "blurb": "They compare damaged dials and mend what they can.",
+     "look": "A figure in a grey vest carrying a round unmarked dial and a small repair kit."
+    },
+    {
+     "id": "a2-tower-volunteer",
+     "name": "Tower Volunteer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/groups/turret-clock-group/about-the-turret-clock-group/",
+     "blurb": "They isolate the hands from a dangerous tower movement.",
+     "look": "A sturdy figure in a brown work coat with a rope coil and a square steel shield."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-event-1",
+     "source": "/groups/turret-clock-group/",
+     "look": "A tilted wooden clock beside a brass tool on a stone floor.",
+     "title": "Tower hands",
+     "text": "A tower face has a disconnected hand. A volunteer offers a shield lesson or a spare fitting.",
+     "options": [
+      {
+       "label": "Take the fitting",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The fitting brings 25 gold."
+      },
+      {
+       "label": "Learn to cover",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The crew learns Cover."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-2",
+     "source": "/events/london-lectures/",
+     "look": "Two brass mechanisms and a small winding key on a dark workbench.",
+     "title": "Blackout lecture",
+     "text": "In the dark, the crew can rest or use a lamp to examine a box of parts.",
+     "options": [
+      {
+       "label": "Rest in the dark",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew catches its breath."
+      },
+      {
+       "label": "Open the box",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The useful parts bring 20 gold."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-3",
+     "source": "/shop/journal-reprints-whole-volumes/",
+     "look": "A bronze clamp around a wooden case with loose gears nearby.",
+     "title": "Loose journals",
+     "text": "Scattered diagrams show a repair technique. A brass binding lies nearby.",
+     "options": [
+      {
+       "label": "Take the binding",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The binding brings 25 gold."
+      },
+      {
+       "label": "Read the diagrams",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "The crew learns Patch."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-4",
+     "source": "/shop/books/time-london-underground/",
+     "look": "A long pendulum above a narrow wooden bridge.",
+     "title": "Station clock",
+     "text": "A spare part is within reach. The crew can recover it or take time to rest.",
+     "options": [
+      {
+       "label": "Salvage the spare part",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The spare part brings 25 gold."
+      },
+      {
+       "label": "Wait and rest",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew rests beside the clock."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-5",
+     "source": "/groups/electrical-horology-group/",
+     "look": "A blue water channel winding around brass rings and a valve.",
+     "title": "Live wires",
+     "text": "An old controller still pulses. Its casing holds a spare coil and a diagram.",
+     "options": [
+      {
+       "label": "Take the coil",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The coil brings 30 gold."
+      },
+      {
+       "label": "Study the diagram",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "The crew learns Jam."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-6",
+     "source": "/resources/women-and-horology/",
+     "look": "A workbench with brass gears and an open wooden box.",
+     "title": "Maker\u2019s tools",
+     "text": "A case contains tools and a diagram of their use. There is room to carry one.",
+     "options": [
+      {
+       "label": "Take the tools",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The tools bring 30 gold."
+      },
+      {
+       "label": "Study the diagram",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "The crew learns Breach."
+      }
+     ]
+    }
+   ],
+   "name": "Antiquarian Horological Society",
+   "url": "https://www.ahsoc.org/"
+  },
+  {
+   "theme": "A working collection",
+   "story": {
+    "intro": "The collection holds clocks, tools and the records from the previous site. The swarm is assembling a permanent display. Wren sees that the clocks inside have stopped.",
+    "chapters": [
+     {
+      "title": "Parts on the move",
+      "text": "Scouts carry working parts to the display. Kestrel frees what she can without breaking the movements."
+     },
+     {
+      "title": "The cost of keeping",
+      "text": "The swarm removes repairs and seals objects away. Ox holds a workshop door while Wren helps a mentor keep a clock running."
+     },
+     {
+      "title": "A place for change",
+      "text": "The records explain the swarm\u2019s plan: stop every mechanism to preserve it forever. The crew follows its collectors to the display engine."
+     }
+    ],
+    "bossIntro": "The Grand Conservator winds its key. Collectors gather around it. Its sweeping arms clear a space for the crew inside the case.",
+    "outro": "The case opens and its key runs down. The clocks keep their different beats. Wren returns the records to the keepers. Ox props the door open. Kestrel leaves the broken lock where everyone can see it."
+   },
+   "creatures": [
+    {
+     "id": "a3-cuckoo-scout",
+     "name": "Cuckoo Scout",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/event/cuckoo-clock-repair-basics/",
+     "blurb": "It calls more scouts to carry parts to the nest.",
+     "look": "A small wooden bird with blue wings, a brass beak and a clockwork spring tail."
+    },
+    {
+     "id": "a3-serial-hound",
+     "name": "Serial Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/research/company-records/hamilton-serial-number-search/",
+     "blurb": "It carries tagged objects toward the collection.",
+     "look": "A brass hound with an ink-black square muzzle and four narrow legs."
+    },
+    {
+     "id": "a3-pinion-mill",
+     "name": "Pinion Mill",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/event-category/school-workshop/",
+     "blurb": "It sheds small toothed wheels as it breaks apart.",
+     "look": "A low iron crawler with rows of silver pinions and a copper cutting jaw."
+    },
+    {
+     "id": "a3-disassembler",
+     "name": "Disassembler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/event/introduction-to-antique-clocks/",
+     "blurb": "It pins a target while its tools take the mechanism apart.",
+     "look": "A steel frame with six jointed tool arms and a shallow circular tray."
+    },
+    {
+     "id": "a3-precision-examiner",
+     "name": "Precision Examiner",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/past-exhibits/precision-clock-gallery/",
+     "blurb": "It winds up when footsteps miss its chosen beat.",
+     "look": "A narrow brass clock on needle legs with a long black measuring arm."
+    },
+    {
+     "id": "a3-tower-bell-warden",
+     "name": "Tower Bell Warden",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/past-exhibits/public-time-gallery/",
+     "blurb": "Its bell calls patrols to protect the collection.",
+     "look": "A squat iron bell on four legs with a swinging copper hammer."
+    },
+    {
+     "id": "a3-overdue-librarian",
+     "name": "Overdue Librarian",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/research/",
+     "blurb": "It marks working mechanisms for removal to the vault.",
+     "look": "A wooden trolley with hinged brass arms and stacked cream-colored cards."
+    },
+    {
+     "id": "a3-supplement-binder",
+     "name": "Supplement Binder",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/publications/bulletin-supplements/",
+     "blurb": "Its folded panels close around vulnerable machinery.",
+     "look": "A broad accordion of tan boards with iron hinges and two square feet."
+    },
+    {
+     "id": "a3-analog-echo",
+     "name": "Analog Echo",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/research/nawcc-digital-video-archive/",
+     "blurb": "It repeats an opponent\u2019s actions from its damaged recording.",
+     "look": "A translucent smoky grey mass threaded with curling brown tape and silver reels."
+    },
+    {
+     "id": "a3-chapter-lecturer",
+     "name": "Chapter Lecturer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/about/chapter-support/",
+     "blurb": "Its repair tools restore nearby swarm machines.",
+     "look": "A wooden easel on wheels with three brass tool arms and a round glass lens."
+    },
+    {
+     "id": "a3-four-hundred-day-sentinel",
+     "name": "Four Hundred Day Sentinel",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "finish"
+     ],
+     "source": "/local-chapters/special-interest-chapters/",
+     "blurb": "Its slowly winding spring prepares a punishing blow.",
+     "look": "A tall glass dome enclosing a brass spring, carried on four iron legs."
+    },
+    {
+     "id": "a3-minutes-taker",
+     "name": "Minutes Taker",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "jam"
+     ],
+     "source": "/about/document-library/",
+     "blurb": "It repeats actions and interrupts attempts to change them.",
+     "look": "A black metal desk on wheels with a long hinged steel arm and a roll of blank paper."
+    },
+    {
+     "id": "a3-reference-clerk",
+     "name": "Reference Clerk",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach"
+     ],
+     "source": "/research/research-requests/",
+     "blurb": "It protects the machines that remove mismatched parts.",
+     "look": "A square oak cabinet with brass pincers and a broad grey metal shield."
+    },
+    {
+     "id": "a3-grand-conservator",
+     "name": "Grand Conservator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "charge"
+     ],
+     "source": "/collections/collecting-philosophy/",
+     "blurb": "It summons collectors, sweeps the crew aside and winds up to seal them in its stopped display.",
+     "look": "A towering glass display case on iron legs, packed with brass wheels and carrying a huge winding key."
+    },
+    {
+     "id": "a3-bench-mentor",
+     "name": "Bench Mentor",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/event/introduction-to-antique-clocks/",
+     "blurb": "Teaches careful repair and keeps the crew moving.",
+     "look": "A figure in a dark blue apron holding tweezers and a small wooden parts tray."
+    },
+    {
+     "id": "a3-chapter-runner",
+     "name": "Chapter Runner",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/local-chapters/",
+     "blurb": "Carries tools between workshops and protects companions on the road.",
+     "look": "A lean figure in a green canvas coat with a round brass shield and a tool satchel."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-event-1",
+     "source": "/event/new-years-at-noon/",
+     "look": "A tilted wooden clock beside a brass tool on a stone floor.",
+     "title": "Noon celebration",
+     "text": "The clocks disagree during a celebration. The crew can stop for food or collect a discarded fitting.",
+     "options": [
+      {
+       "label": "Share the food",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew eats and rests."
+      },
+      {
+       "label": "Take the fitting",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The fitting brings 25 gold."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-2",
+     "source": "/event/chapter-1-one-day-hands-on-workshop-2/",
+     "look": "Two brass mechanisms and a small winding key on a dark workbench.",
+     "title": "Open bench",
+     "text": "A workshop offers a repair lesson or a spare tool.",
+     "options": [
+      {
+       "label": "Take the tool",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The tool brings 25 gold."
+      },
+      {
+       "label": "Learn the repair",
+       "effect": {
+        "type": "routine",
+        "id": "patch+"
+       },
+       "result": "The crew learns Early Patch."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-3",
+     "source": "/event/cuckoo-clock-repair-basics/",
+     "look": "A bronze clamp around a wooden case with loose gears nearby.",
+     "title": "Cuckoo calls",
+     "text": "Two clocks call at different intervals. A loose spring and a lesson in timing are available.",
+     "options": [
+      {
+       "label": "Take the spring",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The spring brings 20 gold."
+      },
+      {
+       "label": "Study the timing",
+       "effect": {
+        "type": "routine",
+        "id": "finish"
+       },
+       "result": "The crew learns Finish Them."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-4",
+     "source": "/donate-old/donate-objects/",
+     "look": "A long pendulum above a narrow wooden bridge.",
+     "title": "Donated crate",
+     "text": "A crate contains a spare case and a repair manual. The crew can carry one.",
+     "options": [
+      {
+       "label": "Take the case",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The case brings 30 gold."
+      },
+      {
+       "label": "Read the manual",
+       "effect": {
+        "type": "routine",
+        "id": "triage"
+       },
+       "result": "The crew learns Triage."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-5",
+     "source": "/past-exhibits/public-time-gallery/",
+     "look": "A blue water channel winding around brass rings and a valve.",
+     "title": "Jammed hammer",
+     "text": "A spare part is within reach. The crew can recover it or take time to rest.",
+     "options": [
+      {
+       "label": "Salvage the spare part",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The spare part brings 25 gold."
+      },
+      {
+       "label": "Wait and rest",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew rests until the hammer settles."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-6",
+     "source": "/research/nawcc-digital-video-archive/",
+     "look": "A workbench with brass gears and an open wooden box.",
+     "title": "Damaged recording",
+     "text": "A silent recording shows a repair gesture. A metal reel lies beside it.",
+     "options": [
+      {
+       "label": "Take the reel",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The reel brings 25 gold."
+      },
+      {
+       "label": "Copy the gesture",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The crew learns Purge."
+      }
+     ]
+    }
+   ],
+   "name": "National Association of Watch and Clock Collectors",
+   "url": "https://www.nawcc.org/"
+  }
+ ],
+ "id": "2026-12-25",
+ "seed": 1451255367
+}

@@ -1,0 +1,45 @@
+{
+  "thread": "Follow timekeeping from the large clocks that governed shared spaces into the tiny mechanisms of portable watches, then into the workshops and collections that preserve them. The swarm can become a swinging pendulum, a toothed escapement, or a pocket watch with a world inside.",
+  "candidates": [
+    {
+      "name": "Horology Atlas",
+      "url": "https://atlas.watchmuseum.org/",
+      "why": "Clocks, pocket watches, movements and instruments sit alongside an illustrated encyclopedia of timekeeping mechanisms."
+    },
+    {
+      "name": "The Clockmakers’ Company",
+      "url": "https://www.clockmakers.org/",
+      "why": "A historic clockmakers’ guild opens a world of watches, marine timekeepers, engraving and the tools of the craft."
+    },
+    {
+      "name": "Museums Victoria Collections",
+      "url": "https://collections.museumsvictoria.com.au/",
+      "why": "Its horology collection includes table clocks, pocket watches, regulators and clockmaking trade literature, each with stories of its own."
+    },
+    {
+      "name": "Antiquarian Horological Society",
+      "url": "https://www.ahsoc.org/",
+      "why": "Research, collections and specialist interests explore the diverse mechanisms and traditions of historic timekeeping."
+    },
+    {
+      "name": "National Association of Watch and Clock Collectors",
+      "url": "https://www.nawcc.org/",
+      "why": "Museum galleries follow tall clocks, pocket watches, electric clocks and marine chronometers through changing technology."
+    },
+    {
+      "name": "Comtoise Clocks Online Museum",
+      "url": "https://www.morbier-clocks.de/",
+      "why": "Hundreds of French longcase clocks offer painted faces, ornate crests, weights and ticking mechanisms across generations."
+    },
+    {
+      "name": "Museum of Timekeeping",
+      "url": "https://www.museumoftimekeeping.org.uk/",
+      "why": "Giant wooden clocks, escapement models, watches and horological tools give the swarm parts to assemble and animate."
+    },
+    {
+      "name": "Clock and Watch Museum Winterthur",
+      "url": "https://www.uhrenmuseumwinterthur.ch/",
+      "why": "Iron house clocks, pendulum clocks and pocket watches reveal a variety of cases, faces and moving parts."
+    }
+  ]
+}

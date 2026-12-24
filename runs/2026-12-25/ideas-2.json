@@ -1,0 +1,206 @@
+{
+  "reading": "The Antiquarian Horological Society is a learned society founded in 1953 for the art and history of measuring time. It shares research through a quarterly journal, archives, a library, talks, tours, awards and regional and specialist groups. Its vocabulary moves comfortably between movements, dials, chronometers, master clocks, turret clocks, electrical timekeeping, indexes and primary sources. It cares about craftsmanship, evidence, conservation and sharing knowledge, from overlooked makers to public clocks. Its distinctive range runs from tiny wristwatch mechanisms to towers and synchronized transport, and from living-world signs of time to the social histories behind objects.",
+  "enemies": [
+    {
+      "idea": "Damage to the master clock makes its electrical impulses conscript every nearby clock into a marching, synchronized patrol.",
+      "source": "/groups/electrical-horology-group/",
+      "why": "Cutting one wire changes the formation, but risks waking another circuit."
+    },
+    {
+      "idea": "A turret-clock surveyor tags buildings as missing entries, then installs giant hands that sweep streets clear for its measurements.",
+      "source": "/groups/turret-clock-group/",
+      "why": "Its chalk marks telegraph where the next sweep will fall."
+    },
+    {
+      "idea": "An engine-turning mite engraves repeating grooves into floors and armor until everything in its path locks together.",
+      "source": "/groups/wristwatch-group/",
+      "why": "The decorative pattern doubles as a visible trap that can be broken."
+    },
+    {
+      "idea": "A collector of originality strips replacement parts from any machine it judges insufficiently authentic, including useful tools.",
+      "source": "/groups/wristwatch-group/",
+      "why": "Crews can distract it with convincing old components."
+    },
+    {
+      "idea": "A balance-free watch swarm miniaturizes itself into seams, then assembles extra complications around a captured object.",
+      "source": "/blog/the-first-watch-with-no-balance/",
+      "why": "A tiny infiltration becomes a spatial puzzle as parts multiply."
+    },
+    {
+      "idea": "A chronoscope measures reactions in thousandths of a second and punishes every movement slower than its impossible threshold.",
+      "source": "/blog/measuring-the-mind/",
+      "why": "Standing still and acting on its reset beat turns its precision against it."
+    },
+    {
+      "idea": "A water-clock siphon drains puddles and reservoirs into graduated chambers, releasing sudden timed floods.",
+      "source": "/events/london-lectures/",
+      "why": "Players can see the rising water and reroute it before the release."
+    },
+    {
+      "idea": "A sandglass excavator flips itself when its upper chamber empties, reversing which side of a room is buried.",
+      "source": "/events/london-lectures/",
+      "why": "The countdown is physical and the reversal changes the terrain."
+    },
+    {
+      "idea": "An underground synchronizer forces every door and platform mechanism to an invented timetable, trapping anything that misses its beat.",
+      "source": "/shop/books/time-london-underground/",
+      "why": "Reading the false schedule lets a crew cross between pulses."
+    },
+    {
+      "idea": "An archive cataloguer rolls along eighty metres of shelving, classifying living intruders as objects and boxing them by subject.",
+      "source": "/resources/archive-collections/",
+      "why": "Its rigid categories can be confused with mixed collections."
+    },
+    {
+      "idea": "A cumulative index hunts every mention of a subject and stitches the matching pages into a pursuing paper trail.",
+      "source": "/publications/the-journal/indexes/",
+      "why": "Changing the subject literally breaks its chain of pursuit."
+    },
+    {
+      "idea": "A belfry blacksmith forges stolen scrap into new tower-clock parts and sends the unfinished mechanisms clattering downhill.",
+      "source": "/blog/the-birth-of-a-dynasty-of-blacksmiths-and-turret-clockmakers/",
+      "why": "Its forge is both a production line and a tempting source of spare parts."
+    },
+    {
+      "idea": "A spandrel network passes secret signals between clock-dial corners, summoning reinforcements whenever matching ornaments face one another.",
+      "source": "/blog/spandrels-as-religious-networking/",
+      "why": "Turning a dial interrupts the network without smashing the clock."
+    },
+    {
+      "idea": "A tower guardian stretches fine tension wires across access routes, treating every visitor as a threat to the clock.",
+      "source": "/publications/the-journal/recent-issues/",
+      "why": "The nearly invisible obstacle can be revealed by dust or light."
+    },
+    {
+      "idea": "A street of clockmaking workshops has become a linked row of mechanical jaws, each passing captured material to the next bench.",
+      "source": "/shop/books/clockmaking-on-lothbury/",
+      "why": "Breaking the workshop sequence frees its current cargo."
+    },
+    {
+      "idea": "A false-attribution examiner stamps objects with invented maker histories and attacks any evidence that contradicts them.",
+      "source": "/blog/handley-and-moore-were-not-apprentices-of-either-aynsworth-or-john-thwaites/",
+      "why": "Contradictory records become practical tools in a fight."
+    },
+    {
+      "idea": "A chapter-ring sentinel gives a clock only thirty hours of freedom before winding its hands around the nearest working mechanism.",
+      "source": "/blog/spandrels-as-religious-networking/",
+      "why": "Its limited running time offers a route past if the crew can wait it out."
+    },
+    {
+      "idea": "A celestial-to-terrestrial regulator drags a moving spotlight across the ground and orders everything underneath to follow its imagined heavens.",
+      "source": "/shop/books/",
+      "why": "The shifting beam creates a mobile hazard with predictable cycles."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A survivor-led bring-and-discuss circle studies damaged dials and identifies the swarm mechanisms hidden inside.",
+      "source": "/blog/a-dial-with-a-story/",
+      "why": "Bringing a curious object earns a useful clue instead of a generic reward."
+    },
+    {
+      "idea": "Researchers following engraved names on barrel bridges rescue overlooked makers’ records and mark safe routes with tiny bridge-shaped signs.",
+      "source": "/resources/women-and-horology/",
+      "why": "A small inscription becomes a way to find a wider network of help."
+    },
+    {
+      "idea": "Turret-clock volunteers know how to isolate a tower movement from its hands and can turn a dangerous belfry into a lookout.",
+      "source": "/groups/turret-clock-group/about-the-turret-clock-group/",
+      "why": "Their practical knowledge changes the battlefield without destroying its history."
+    },
+    {
+      "idea": "A library keeper preserves research guides and helps compare conflicting claims about captured mechanisms.",
+      "source": "/resources/library/",
+      "why": "Research supplies specific countermeasures and rewards careful observation."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Master Clock has connected wristwatches, tower clocks and electrical controllers into one enforced beat; its protected heart can only be reached while the three networks fall out of step.",
+      "source": "/groups/",
+      "why": "Each specialist tradition supplies a different phase of the encounter."
+    },
+    {
+      "idea": "The Perfect Catalogue is an archive-sized machine that tries to freeze every clock and person into a definitive history, rewriting its own indexes when challenged.",
+      "source": "/resources/archive-collections/",
+      "why": "Contradictory evidence and moving mechanisms undermine its claim to completeness."
+    },
+    {
+      "idea": "The Transatlantic Regulator pulls distant clock networks onto one tyrannical hour, stretching an ocean of moving clock hands between its two control towers.",
+      "source": "/events/annual-meeting/",
+      "why": "The crew must coordinate actions at both ends while the route itself shifts."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A tower strikes different hours on each face; a volunteer asks the crew to find which hand has become disconnected before the next bell.",
+      "source": "/groups/turret-clock-group/",
+      "why": "A sound cue and visible hands make a compact mechanical mystery."
+    },
+    {
+      "idea": "A lecture on telling time by living signs continues during a blackout; the crew can use shadows and plants to choose when to cross a patrol route.",
+      "source": "/events/london-lectures/",
+      "why": "Nonmechanical timekeeping offers an unexpected advantage."
+    },
+    {
+      "idea": "Four unbound journal issues have been scattered through a workshop; reunited, their diagrams reveal a safe way around a seized movement.",
+      "source": "/shop/journal-reprints-whole-volumes/",
+      "why": "The crew assembles a practical clue from a physical set."
+    },
+    {
+      "idea": "An apprentice has made a beautiful final project that the swarm wants for parts; escort it to a friendly workshop for judging.",
+      "source": "/resources/prizes-and-awards/",
+      "why": "Protecting craft has a concrete fragile objective."
+    },
+    {
+      "idea": "A station clock and a train mechanism disagree; choosing which to reset opens one passage while closing another.",
+      "source": "/shop/books/time-london-underground/",
+      "why": "A synchronization problem creates an immediate route choice."
+    },
+    {
+      "idea": "A catalogue drawer lists a clock under two incompatible names; checking the movement itself reveals the correct shelf and a hidden tool.",
+      "source": "/resources/archive-collections/",
+      "why": "Evidence on the object settles a small archival puzzle."
+    },
+    {
+      "idea": "An electrical clock sends pulses into an abandoned room; following the wires reveals a still-working master controller and an improvised refuge.",
+      "source": "/groups/electrical-horology-group/",
+      "why": "A threatening signal leads to a useful discovery."
+    },
+    {
+      "idea": "A tour party is stranded between two belfries whose bells alternately activate the swarm; guide them across in the quiet interval.",
+      "source": "/groups/turret-clock-group/tcg-recent-meetings-and-tours/tour-of-edinburgh/",
+      "why": "The bells provide an audible window for a rescue."
+    },
+    {
+      "idea": "A damaged dial bears a puzzling inscription; local enthusiasts offer competing interpretations and ask to see its reverse before deciding.",
+      "source": "/blog/a-dial-with-a-story/",
+      "why": "The crew can turn an overlooked object into a shared discovery."
+    },
+    {
+      "idea": "A sandglass leaks into a water clock, jamming both; separating them restores a reliable countdown for a nearby crossing.",
+      "source": "/events/london-lectures/",
+      "why": "Two historical timekeepers make a tactile repair puzzle."
+    },
+    {
+      "idea": "A maker’s name engraved inside a movement points to a forgotten cache of tools; the crew must open the case without damaging the inscription.",
+      "source": "/resources/women-and-horology/",
+      "why": "Careful handling preserves both a clue and a piece of history."
+    },
+    {
+      "idea": "An old watch case contains a modern replacement part that a collector drone is about to remove; persuade or distract it long enough to save the working watch.",
+      "source": "/groups/wristwatch-group/",
+      "why": "The tension between originality and usefulness becomes a choice in play."
+    },
+    {
+      "idea": "A regional group signals from a distant tower with an uneven sequence of chimes, asking for a missing component.",
+      "source": "/events/regional-sections/",
+      "why": "Decoding the signal connects isolated survivors across the map."
+    },
+    {
+      "idea": "A short-duration timer repeatedly stops at the same fraction of a second; reproducing its pulse unlocks a door controller.",
+      "source": "/blog/measuring-the-mind/",
+      "why": "The tiny interval becomes an audible rhythm puzzle."
+    }
+  ]
+}

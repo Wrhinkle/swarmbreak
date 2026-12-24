@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "atlas.watchmuseum.org",
+   "name": "Horology Atlas",
+   "url": "https://atlas.watchmuseum.org/",
+   "file": "runs/2026-12-25/sites/atlas.watchmuseum.org.json"
+  },
+  {
+   "host": "www.ahsoc.org",
+   "name": "Antiquarian Horological Society",
+   "url": "https://www.ahsoc.org/",
+   "file": "runs/2026-12-25/sites/www.ahsoc.org.json"
+  },
+  {
+   "host": "www.nawcc.org",
+   "name": "National Association of Watch and Clock Collectors",
+   "url": "https://www.nawcc.org/",
+   "file": "runs/2026-12-25/sites/www.nawcc.org.json"
+  }
+ ]
+}
