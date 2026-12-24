@@ -4,66 +4,75 @@
     {
       "policy": "novice",
       "winRate": 0,
-      "avgFloor": 15.0025,
-      "fightSeconds": 43.355412566237696,
+      "avgFloor": 14.73375,
+      "fightSeconds": 45.50732387227572,
       "killers": {
-        "a1-master-movement": 798,
-        "a2-balance-swarm": 2
+        "a1-master-movement": 721,
+        "a1-fusee-translator+a1-hallmark-hound+a1-comma-skater": 73,
+        "a2-balance-swarm": 5,
+        "a2-engraving-mite": 1
       }
     },
     {
       "policy": "typical, random route",
-      "winRate": 0.3875,
-      "avgFloor": 27.71375,
-      "fightSeconds": 54.32435576597903,
+      "winRate": 0.33,
+      "avgFloor": 25.69,
+      "fightSeconds": 56.1373597552091,
       "killers": {
-        "a1-master-movement": 439,
-        "a2-belfry-smith": 14,
-        "a2-engraving-mite+a2-water-siphon": 29,
-        "a2-balance-swarm+a2-water-siphon": 3,
-        "a1-fusee-translator+a1-crown-scavenger": 1,
-        "a1-rail-enforcer+a1-crown-scavenger": 1,
-        "a3-four-hundred-day-sentinel": 1,
-        "a2-engraving-mite": 1,
+        "a1-master-movement": 440,
+        "a1-fusee-translator+a1-hallmark-hound+a1-comma-skater": 43,
+        "a1-water-ring+a1-hallmark-hound+a1-recoil-anchor": 4,
+        "a2-belfry-smith": 26,
+        "a2-underground-synchronizer": 3,
+        "a2-engraving-mite+a2-balance-swarm": 7,
+        "a1-heat-pendulum": 1,
+        "a2-index-stitcher+a2-water-siphon": 2,
+        "a1-rail-enforcer+a1-unequal-patrol+a1-crown-scavenger": 1,
+        "a2-balance-swarm+a2-water-siphon": 2,
+        "a1-cylinder-trap+a1-fusee-translator+a1-hallmark-hound": 1,
+        "a2-balance-swarm": 1,
+        "a2-water-siphon": 2,
+        "a1-water-ring+a1-comma-skater+a1-recoil-anchor": 2,
         "a2-workshop-jaws": 1
       }
     },
     {
       "policy": "typical, no routine edits",
-      "winRate": 0.00125,
-      "avgFloor": 15.0475,
-      "fightSeconds": 42.602253339771444,
+      "winRate": 0.0075,
+      "avgFloor": 15.21,
+      "fightSeconds": 43.72667964946446,
       "killers": {
-        "a1-master-movement": 793,
-        "a2-engraving-mite": 3,
-        "a2-engraving-mite+a2-water-siphon": 2,
-        "a2-balance-swarm": 1
+        "a1-master-movement": 774,
+        "a2-balance-swarm": 5,
+        "a1-fusee-translator+a1-hallmark-hound+a1-comma-skater": 11,
+        "a2-engraving-mite": 1,
+        "a2-engraving-mite+a2-balance-swarm": 3
       }
     },
     {
       "policy": "typical",
-      "winRate": 0.6675,
-      "avgFloor": 36.485,
-      "fightSeconds": 54.76594164456233,
+      "winRate": 0.64375,
+      "avgFloor": 35.66125,
+      "fightSeconds": 56.63602816217528,
       "killers": {
-        "a1-master-movement": 254,
-        "a2-belfry-smith": 3,
-        "a3-overdue-librarian+a3-serial-hound": 1,
-        "a2-engraving-mite+a2-water-siphon": 3,
+        "a1-master-movement": 265,
         "a3-chapter-lecturer+a3-serial-hound+a3-pinion-mill": 1,
-        "a2-water-siphon": 2,
-        "a2-balance-swarm+a2-water-siphon": 1,
-        "a1-rail-enforcer+a1-crown-scavenger": 1
+        "a1-water-ring+a1-comma-skater+a1-recoil-anchor": 1,
+        "a2-belfry-smith": 4,
+        "a2-balance-swarm": 1,
+        "a1-fusee-translator+a1-hallmark-hound+a1-comma-skater": 3,
+        "a1-rail-enforcer+a1-unequal-patrol+a1-crown-scavenger": 6,
+        "a2-engraving-mite+a2-balance-swarm": 2,
+        "a2-engraving-mite": 1,
+        "a3-tower-bell-warden+a3-pinion-mill": 1
       }
     },
     {
       "policy": "expert",
-      "winRate": 0.8833333333333333,
-      "avgFloor": 43.266666666666666,
-      "fightSeconds": 55.85122282608695,
-      "killers": {
-        "a1-master-movement": 7
-      }
+      "winRate": 1,
+      "avgFloor": 47,
+      "fightSeconds": 58.39342604298356,
+      "killers": {}
     }
   ],
   "witnesses": [
@@ -75,12 +84,12 @@
         "f0x0",
         "f1x0",
         "f2x0",
-        "f3x0",
-        "f4x1",
-        "f5x1",
-        "f6x1",
+        "f3x1",
+        "f4x2",
+        "f5x2",
+        "f6x2",
         "f7x2",
-        "f8x1",
+        "f8x2",
         "f9x1",
         "f10x2",
         "f11x2",
@@ -88,23 +97,23 @@
         "f13x0",
         "f14x0",
         "boss",
-        "f0x1",
-        "f1x1",
+        "f0x0",
+        "f1x0",
         "f2x1",
         "f3x1",
-        "f4x1",
-        "f5x1",
-        "f6x0",
-        "f7x0",
+        "f4x2",
+        "f5x2",
+        "f6x2",
+        "f7x2",
         "f8x1",
         "f9x2",
         "f10x2",
         "f11x2",
         "f12x2",
         "f13x1",
-        "f14x1",
+        "f14x0",
         "boss",
-        "f0x0",
+        "f0x1",
         "f1x0",
         "f2x0",
         "f3x0",
@@ -116,9 +125,9 @@
         "f9x0",
         "f10x1",
         "f11x1",
-        "f12x0",
-        "f13x0",
-        "f14x0",
+        "f12x2",
+        "f13x2",
+        "f14x2",
         "boss"
       ]
     },
@@ -234,7 +243,7 @@
     }
   ],
   "problems": [
-    "Typical player clears 67%; the target is 40%-60%",
-    "a1-master-movement causes 95% of typical losses"
+    "Typical player clears 64%; the target is 40%-60%",
+    "a1-master-movement causes 93% of typical losses"
   ]
 }
