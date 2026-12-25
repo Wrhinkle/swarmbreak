@@ -1,0 +1,196 @@
+{
+  "reading": "Diatoms of North America is a collaborative, image-based taxonomic and ecological reference for microscopic diatoms. It values reliable identification, scientific review, accessible education, and shared work by specialists, students and the public. Its vocabulary is unusually physical and precise: frustules, valves, raphes, striae, centric symmetry, genera, species, autecology and voucher material. It combines an extensive living catalog with practical microscopy methods, training, environmental assessment and projects ranging from virtual slides to aquatic biodiversity. The contrast between tiny intricately patterned silica forms and the immense labor of naming, measuring and comparing them gives this place its character.",
+  "enemies": [
+    {
+      "idea": "Horn gauge: a machine wearing Acanthoceras horns spans a passage and impales anything that fails its length test.",
+      "source": "/species/52446/acanthoceras_zachariasii",
+      "why": "The horns are both a measuring instrument and a moving obstacle."
+    },
+    {
+      "idea": "Inflata switchback: a two-faced machine glides on its raphe side, then flips to a rapheless armored shield.",
+      "source": "/species/47810/achnanthes_inflata",
+      "why": "The two different valves give it a readable attack and defense cycle."
+    },
+    {
+      "idea": "Undulorostrata wave-cutter: three bulges travel down its shell before it lashes its sinuous raphe across the floor.",
+      "source": "/species/47851/achnanthes_undulorostrata",
+      "why": "Its shape telegraphs the path of a sweeping attack."
+    },
+    {
+      "idea": "Felinophila growth press: it crams scrap into a small lanceolate shell until three bulges pop out and release miniature copies.",
+      "source": "/species/47820/achnanthes_felinophila",
+      "why": "Changing shape as it grows gives the crew a window to interrupt reproduction."
+    },
+    {
+      "idea": "Maui bend-scouts: slightly crooked valve machines follow straight survey lines but drift around corners into ambush positions.",
+      "source": "/species/47836/achnanthes_mauiensis",
+      "why": "A subtle asymmetry becomes an unpredictable patrol pattern."
+    },
+    {
+      "idea": "Tumescens clamp: rounded ends close around a target while its rectangular central area stamps a capture mark.",
+      "source": "/species/47843/achnanthes_tumescens",
+      "why": "The center and ends create distinct weak points."
+    },
+    {
+      "idea": "Longboard skater: a swollen-centered shell slides sideways and uses its expanded central area as a broad scoop for loose equipment.",
+      "source": "/species/47827/achnanthes_longboardia",
+      "why": "A fast thief turns the terrain into a chase."
+    },
+    {
+      "idea": "Centric rosette: a stationary radial valve rotates spines and ports like a turret, relying on minions to move it.",
+      "source": "/morphology",
+      "why": "Its lack of motility makes positioning and disarming it a puzzle."
+    },
+    {
+      "idea": "Stria counter: a lens-drone scores every surface in lines per ten micrometers, cutting new grooves when the count is wrong.",
+      "source": "/practitioners/how-to-measure-striae",
+      "why": "Its destructive corrections can be redirected onto armor."
+    },
+    {
+      "idea": "Rotational census wheel: it counts repeated spines and ports, manufacturing another weapon whenever its count comes up short.",
+      "source": "/practitioners/how-are-striae-measured-in-centric-diatoms",
+      "why": "Removing weapons can backfire unless the counting mechanism is stopped."
+    },
+    {
+      "idea": "Sample cleaner: a chemical-tank automaton strips organic material from anything it classifies as a sample.",
+      "source": "/practitioners/how-to-clean-diatom-samples",
+      "why": "Players can lure it toward swarm growth while protecting living allies."
+    },
+    {
+      "idea": "Slide mounter: it traps targets between transparent plates, arranging them in a permanent strewn collection.",
+      "source": "/practitioners/how-to-make-permanent-diatom-microslides",
+      "why": "Rescuing a trapped teammate becomes a timed spatial challenge."
+    },
+    {
+      "idea": "Synonym bailiff: a misfiled taxon machine alternates between two names and seizes anyone whose identification does not match its current ruling.",
+      "source": "/practitioners/editorial-review-board-notes",
+      "why": "Its changing identity creates a social and tactical opening."
+    },
+    {
+      "idea": "Fixed-count collector: it cannot stop until it has gathered its quota, even if it must count the same captive repeatedly.",
+      "source": "/news/webinar-consideration-of-fixed-count-and-observed-expected-approaches-in-assessment",
+      "why": "A fake or duplicated count can distract its patrol."
+    },
+    {
+      "idea": "Sequence snatcher: it tries to attach every specimen to a reference sequence, welding mismatched parts together when evidence is missing.",
+      "source": "/news/webinar-coming-together-to-isolate",
+      "why": "Wrong matches make strange composite enemies that can be pulled apart."
+    },
+    {
+      "idea": "Herbarium depositor: a glass-armored porter collects specimens and seals them in storage drawers, including active machinery and crew gear.",
+      "source": "/news/webinar-ansp-diatom-herbarium-using-the-symbiota-database-and-preparing-samples-and-slides-for-deposition",
+      "why": "Its mobile drawers hold both hazards and useful salvage."
+    },
+    {
+      "idea": "Virtual slide projector: a swarm lens enlarges archived diatoms into solid patterned barriers that move with its focus.",
+      "source": "/projects/virtual-microscopy-is-a-reality-national-science-foundation",
+      "why": "Changing focus changes the battlefield."
+    },
+    {
+      "idea": "Authorship standardizer: a stamp machine overwrites every label in reach, confusing allied identification signals.",
+      "source": "/practitioners/standardization-of-taxon-authorship-names",
+      "why": "The crew can exploit its need to normalize labels with decoys."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A public biodiversity circle shares observations through improvised lenses and marks safe routes by the diatoms found there.",
+      "source": "/projects/mydiatoms-org-public-science-project-exploring-diatom-diversity",
+      "why": "Ordinary observers become a distributed early-warning network."
+    },
+    {
+      "idea": "A retained virtual slide archive lets the crew compare shell patterns and expose swarm disguises.",
+      "source": "/projects/virtual-microscopy-is-a-reality-national-science-foundation",
+      "why": "Knowledge rewards careful observation without needing special equipment."
+    },
+    {
+      "idea": "A field training group teaches crews to distinguish a real specimen from a machine imitation by its valve features.",
+      "source": "/projects/ecology-and-systematics-of-diatoms-course-2024",
+      "why": "Learning a visual skill opens safer routes."
+    },
+    {
+      "idea": "Independent reviewers compare conflicting identifications and can challenge a swarm classification.",
+      "source": "/review-board",
+      "why": "A second opinion can undo a machine verdict."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Taxonomaton assembles a cathedral-sized frustule from mismatched genera and tries to force the entire landscape into one definitive classification. Its exposed seams change as the crew presents contradictory specimens.",
+      "source": "/",
+      "why": "The site-wide pursuit of consistent taxonomy becomes a battle about evidence and revision."
+    },
+    {
+      "idea": "The Multimetric Regent turns freshwater assessment into a conquest engine, demanding the expected assemblage and manufacturing it by capturing everything else. Its fixed-count collectors guard the machinery that sets the target.",
+      "source": "/news/webinar-consideration-of-fixed-count-and-observed-expected-approaches-in-assessment",
+      "why": "A measurement system becomes an enemy that can be defeated by breaking its assumptions."
+    },
+    {
+      "idea": "The Frustule Atlas is a rotating giant of centric and raphe-bearing valves; each face summons a different morphology and exposes a different seam.",
+      "source": "/morphology",
+      "why": "The whole catalog becomes a shifting, legible multi-phase encounter."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A cleaner is approaching a sample that contains both living diatoms and a swarm seed; separate them before it strips everything.",
+      "source": "/practitioners/how-to-clean-diatom-samples",
+      "why": "A small rescue has a useful salvage reward."
+    },
+    {
+      "idea": "Two patrols argue over the old and new name of one captured specimen; the crew can exploit the disagreement to get past.",
+      "source": "/practitioners/editorial-review-board-notes",
+      "why": "Taxonomic uncertainty creates a nonviolent opening."
+    },
+    {
+      "idea": "A slide mount begins to set around a borrowed tool; pry it loose before the hardening plate locks it away.",
+      "source": "/practitioners/how-to-make-permanent-diatom-microslides",
+      "why": "A familiar preparation becomes a quick physical puzzle."
+    },
+    {
+      "idea": "A stranded lens projects a virtual slide across a bridge, making its magnified patterns into shifting stepping stones.",
+      "source": "/projects/virtual-microscopy-is-a-reality-national-science-foundation",
+      "why": "Focus and footing combine in a traversal challenge."
+    },
+    {
+      "idea": "A field circle asks for help comparing two water samples while scouts hover nearby, waiting to steal whichever is identified first.",
+      "source": "/projects/mydiatoms-org-public-science-project-exploring-diatom-diversity",
+      "why": "The crew must protect the observation process."
+    },
+    {
+      "idea": "A radial counter has mistaken spokes on a wheel for valve features and is adding dangerous extra spokes.",
+      "source": "/practitioners/how-are-striae-measured-in-centric-diatoms",
+      "why": "A harmless object becomes an escalating machine hazard."
+    },
+    {
+      "idea": "A horned shell is wedged across a narrow channel; free it to reopen the route or use it as a barricade.",
+      "source": "/species/52446/acanthoceras_zachariasii",
+      "why": "The same obstacle offers two useful choices."
+    },
+    {
+      "idea": "An assessment collector keeps counting a pile of shells and refuses to leave until its fixed quota is met.",
+      "source": "/news/webinar-consideration-of-fixed-count-and-observed-expected-approaches-in-assessment",
+      "why": "A decoy pile may open a safe passage."
+    },
+    {
+      "idea": "An archive porter drops a drawer of unlabeled specimens; matching two shell shapes restores a route map hidden beneath them.",
+      "source": "/news/webinar-ansp-diatom-herbarium-using-the-symbiota-database-and-preparing-samples-and-slides-for-deposition",
+      "why": "A quick identification puzzle yields navigation information."
+    },
+    {
+      "idea": "A reference sequencer is about to attach the wrong sequence to a specimen; disconnect its clamp or find the matching sample.",
+      "source": "/news/webinar-coming-together-to-isolate",
+      "why": "The crew can prevent a new composite machine."
+    },
+    {
+      "idea": "A centric turret cannot move but blocks a dock; shifting its floating platform turns its fire away from the crossing.",
+      "source": "/morphology",
+      "why": "The enemy’s lack of mobility becomes a solution."
+    },
+    {
+      "idea": "A Great Lakes monitoring station reports incompatible readings from two sites; visiting both reveals a swarm courier swapping samples.",
+      "source": "/projects/great-lakes-inventory-and-monitoring-network-glkn",
+      "why": "The investigation turns a discrepancy into a chase."
+    }
+  ]
+}

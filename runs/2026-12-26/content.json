@@ -1,0 +1,1180 @@
+{
+ "title": "A Lake in Pieces",
+ "swarm": {
+  "name": "The Keepers",
+  "blurb": "Collectors, pumps and lenses following an old instruction to preserve a vanished lake."
+ },
+ "arc": "The Keepers appear to be making every lake match a single clean reading. At the diatom archive, the crew learns that their real task is to reconstruct a lake that lost species, using shells and living specimens as evidence. At the microscopy workshop, their final method becomes clear: hold everything still in one permanent image. Wren, Ox and Kestrel break the camera and preserve the records as separate observations, freeing the living specimens.",
+ "acts": [
+  {
+   "theme": "The sealed watershed",
+   "story": {
+    "intro": "The crew follows missing water samples to a lake where every reading comes back identical. Wren checks the bottles. Ox keeps the sampling path open. Kestrel finds fresh cuts in the intake pipes.",
+    "chapters": [
+     {
+      "title": "One reading",
+      "text": "Monitors report different conditions, but the swarm files every sample as clean. Wren keeps the original bottles."
+     },
+     {
+      "title": "A level lake",
+      "text": "Pumps hold the water at one height. Ox shelters a pool watcher while Kestrel traces the hoses toward a sealed model."
+     },
+     {
+      "title": "The wrong shape",
+      "text": "Collectors reject anything that does not fit their reference. The crew finds a route to the machine setting that reference."
+     }
+    ],
+    "bossIntro": "The Watershed Curator seals its reservoir and turns its arms on the crew. The lake model inside contains only one kind of life.",
+    "outro": "The reservoir opens. Its samples flow back into the lake. Among the machinery, Wren finds a request for glass shells from another collection."
+   },
+   "creatures": [
+    {
+     "id": "a1-beaded-coil",
+     "name": "Beaded Coil",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/CyanoKey/Anabaena.html",
+     "blurb": "articulated Anabaena machines stretch and recoil around a target, then split their chains to surround it.",
+     "look": "A string of blue-green metal beads flexes around a dark spring."
+    },
+    {
+     "id": "a1-raft-skimmer",
+     "name": "Raft Skimmer",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/CyanoKey/Aphanizomenon.html",
+     "blurb": "parallel Aphanizomenon filaments lock together into a moving bridge that folds around anything crossing.",
+     "look": "Four pale green rods lashed into a flat raft with tiny paddles."
+    },
+    {
+     "id": "a1-leaf-stripper",
+     "name": "Leaf Stripper",
+     "tier": "easy",
+     "bodyPlan": "plant",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/phycokey/Choices/Anomalous_Items/Aquatic_macrophytes/submerged_leaves/Submerged_leaves_key.html",
+     "blurb": "machines modeled on underwater foliage shed armor to slip through narrow gaps and snag ankles.",
+     "look": "A narrow olive leaf with jointed black legs and a hooked tip."
+    },
+    {
+     "id": "a1-granulator",
+     "name": "Granulator",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/CyanoKey/Microcystis.html",
+     "blurb": "a colonial machine breaks into granular scouts that reassemble around a water sample.",
+     "look": "A cluster of teal spheres held in a clear jelly sac."
+    },
+    {
+     "id": "a1-sunburst",
+     "name": "Sunburst",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/CyanoKey/Gloeotrichia.html",
+     "blurb": "a central colony sends radial filament harpoons outward, then reels scrap into its core.",
+     "look": "A dark green hub with long gold-tipped radial needles."
+    },
+    {
+     "id": "a1-mucilage-mimic",
+     "name": "Mucilage Mimic",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/CyanoKey/Woronichinia.html",
+     "blurb": "Woronichinia-like colonies nest smaller machines within a sticky envelope and impersonate other colonies.",
+     "look": "A cloudy blue jelly dome enclosing several small metal spheres."
+    },
+    {
+     "id": "a1-canopy-guard",
+     "name": "Canopy Guard",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/phycokey/Choices/Anomalous_Items/Aquatic_macrophytes/floating_leaves/Floating_leaves_key.html",
+     "blurb": "buoyant leaf machines spread across surface tension and flip over when a boat disturbs them.",
+     "look": "A round floating green leaf with a hinged bronze underside."
+    },
+    {
+     "id": "a1-sample-confiscator",
+     "name": "Sample Confiscator",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/programs/CCMP/CCMP.html",
+     "blurb": "a corrupted citizen cyanobacteria sampler steals every vial and replaces it with a uniform green reference.",
+     "look": "A brass box on stilt legs with a rack of glass vials."
+    },
+    {
+     "id": "a1-toxin-auditor",
+     "name": "Toxin Auditor",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/programs/Biotoxins/biotoxins.htm",
+     "blurb": "a biotoxin instrument marks clean water as dangerous and directs its drones to monopolize it.",
+     "look": "A square gray instrument with a glass tube and two pincer arms."
+    },
+    {
+     "id": "a1-watershed-surveyor",
+     "name": "Watershed Surveyor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/programs/Appliedlim/appliedlimno.htm",
+     "blurb": "a GIS mapping machine redraws drainage boundaries around travelers and sends them downhill toward its collectors.",
+     "look": "A squat tripod with a rotating silver contour wheel and spindly arms."
+    },
+    {
+     "id": "a1-season-pump",
+     "name": "Season Pump",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/Vernal_Pool_Page/html/data.html",
+     "blurb": "a vernal-pool machine pumps meltwater away to keep its pool permanently at its preferred spring level.",
+     "look": "A mossy iron pump with two hoses and a translucent water chamber."
+    },
+    {
+     "id": "a1-sonar-phantom",
+     "name": "Sonar Phantom",
+     "tier": "elite",
+     "bodyPlan": "swarm",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/UFO.html",
+     "blurb": "a submerged swarm throws back impossible echoes while creeping into the blind spots between pings.",
+     "look": "A crescent of small dark blue discs surrounding a pale pulsing ring."
+    },
+    {
+     "id": "a1-ally-1",
+     "name": "Lake Monitor",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/programs/LLMP/nhllmp.htm",
+     "blurb": "Volunteer lake monitors keep independent readings in waterproof field notebooks and know where a machine report contradicts the lake.",
+     "look": "A figure in a yellow raincoat carries a waterproof notebook and a vial rack."
+    },
+    {
+     "id": "a1-ally-2",
+     "name": "Pool Watcher",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/Vernal_Pool_Page/html/data.html",
+     "blurb": "Vernal-pool watchers track seasonal water and shelter tiny organisms in a pool the pumps have missed.",
+     "look": "A figure in green waders carries a shallow basin and a round wooden shield."
+    },
+    {
+     "id": "a1-boss",
+     "name": "Watershed Curator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike",
+      "cover"
+     ],
+     "source": "/programs.htm",
+     "blurb": "It guards a sealed lake model and forces every sample into the same reading. Break its guard to reach the reservoir.",
+     "look": "A broad iron raft bears a glass reservoir, jointed sampling arms and a circular shield."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-event-1",
+     "source": "/programs/CCMP/CCMP.html",
+     "look": "Glass bottles drift beside a green filament raft in dark water.",
+     "title": "Drifting bottles",
+     "text": "A raft carries a monitor\u2019s samples downstream. The current is quick.",
+     "options": [
+      {
+       "label": "Dive for the bottles",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You recover the samples and scrape a knee."
+      },
+      {
+       "label": "Buy a boat hook",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The hook brings the bottles in without a swim."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-2",
+     "source": "/Vernal_Pool_Page/html/organisms.html",
+     "look": "A metal hose empties a shallow pool beside tiny pale swimmers.",
+     "title": "Shrinking pool",
+     "text": "A pump is draining a temporary pool. Its occupants need water.",
+     "options": [
+      {
+       "label": "Plug the hose",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The hose snaps against you, but the pool holds."
+      },
+      {
+       "label": "Pay for a bypass",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "A spare pipe sends water back to the pool."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-3",
+     "source": "/CyanoKey/Woronichinia.html",
+     "look": "Two round green colonies float side by side in a narrow channel.",
+     "title": "Two colonies",
+     "text": "One colony is a machine. Both block the channel.",
+     "options": [
+      {
+       "label": "Cut through the outer edge",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The machine lashes out before the channel opens."
+      },
+      {
+       "label": "Use a sample net",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The net separates the colonies and tears in the process."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-4",
+     "source": "/phycokey/Choices/Anomalous_Items/Aquatic_macrophytes/floating_leaves/Floating_leaves_key.html",
+     "look": "A brass instrument rests on broad floating green leaves.",
+     "title": "Floating instrument",
+     "text": "A survey tool sits on an unstable mat of leaves.",
+     "options": [
+      {
+       "label": "Cross the leaves",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The leaves flip, but you retrieve the tool."
+      },
+      {
+       "label": "Trade for a replacement",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "A monitor supplies a spare and marks the mat for later."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-5",
+     "source": "/UFO.html",
+     "look": "A small buoy floats beside concentric rings on dark water.",
+     "title": "Repeating echo",
+     "text": "A regular echo follows the shore. A salvage buoy bobs nearby.",
+     "options": [
+      {
+       "label": "Follow the echo",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A concealed disc clips you as you recover the buoy."
+      },
+      {
+       "label": "Tow the buoy in",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "You bring in the buoy and sell its spare fittings."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-6",
+     "source": "/programs/LLMP/nhllmp.htm",
+     "look": "Two glass vials and a small bandage lie on a wet wooden bench.",
+     "title": "Conflicting samples",
+     "text": "A monitor has two readings and a damaged kit.",
+     "options": [
+      {
+       "label": "Use your supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The monitor repairs the kit and shares a clean bandage."
+      },
+      {
+       "label": "Use the spare bandage",
+       "effect": {
+        "type": "heal",
+        "amount": 0.1
+       },
+       "result": "You patch up while the monitor keeps the damaged kit."
+      }
+     ]
+    }
+   ],
+   "name": "UNH Center for Freshwater Biology",
+   "url": "https://cfb.unh.edu/"
+  },
+  {
+   "theme": "The glass archive",
+   "story": {
+    "intro": "The crew follows the request to an archive of diatom shapes. Collectors are taking shells and living specimens alike.",
+    "chapters": [
+     {
+      "title": "Missing pieces",
+      "text": "Kestrel finds empty slots cut to match different shell shapes. The swarm is filling a collection, not simply clearing the water."
+     },
+     {
+      "title": "A change of purpose",
+      "text": "Wren compares old records. The swarm began collecting after its reference lake lost species. It is trying to reconstruct what disappeared."
+     },
+     {
+      "title": "A record that moves",
+      "text": "Ox protects the observers as they compare living samples with old slides. The archive demands a complete set, even when the missing organisms are still alive."
+     }
+    ],
+    "bossIntro": "The Frustule Atlas closes its glass guard and sends collectors after the crew. Its empty slots keep turning into the light.",
+    "outro": "The Atlas stops. Its records point to an imaging workshop, where the swarm intends to make one permanent picture from the specimens it has taken."
+   },
+   "creatures": [
+    {
+     "id": "a2-horn-gauge",
+     "name": "Horn Gauge",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/species/52446/acanthoceras_zachariasii",
+     "blurb": "a machine wearing Acanthoceras horns spans a passage and impales anything that fails its length test.",
+     "look": "A clear elongated shell with four long ivory horns and tiny feet."
+    },
+    {
+     "id": "a2-inflata-switchback",
+     "name": "Inflata Switchback",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/species/47810/achnanthes_inflata",
+     "blurb": "a two-faced machine glides on its raphe side, then flips to a rapheless armored shield.",
+     "look": "A small glass oval with one flat side, one ridged side and six legs."
+    },
+    {
+     "id": "a2-wave-cutter",
+     "name": "Wave Cutter",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "bruiser",
+     "routines": [
+      "strike"
+     ],
+     "source": "/species/47851/achnanthes_undulorostrata",
+     "blurb": "three bulges travel down its shell before it lashes its sinuous raphe across the floor.",
+     "look": "A slender amber glass blade with three rounded humps."
+    },
+    {
+     "id": "a2-growth-press",
+     "name": "Growth Press",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/species/47820/achnanthes_felinophila",
+     "blurb": "it crams scrap into a small lanceolate shell until three bulges pop out and release miniature copies.",
+     "look": "A green glass spindle squeezed between two dark iron jaws."
+    },
+    {
+     "id": "a2-bend-scout",
+     "name": "Bend Scout",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/species/47836/achnanthes_mauiensis",
+     "blurb": "slightly crooked valve machines follow straight survey lines but drift around corners into ambush positions.",
+     "look": "A crooked clear capsule with a copper eye and jointed legs."
+    },
+    {
+     "id": "a2-tumescens-clamp",
+     "name": "Tumescens Clamp",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/species/47843/achnanthes_tumescens",
+     "blurb": "rounded ends close around a target while its rectangular central area stamps a capture mark.",
+     "look": "Two rounded glass jaws around a bright blue rectangular hinge."
+    },
+    {
+     "id": "a2-longboard-skater",
+     "name": "Longboard Skater",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/species/47827/achnanthes_longboardia",
+     "blurb": "a swollen-centered shell slides sideways and uses its expanded central area as a broad scoop for loose equipment.",
+     "look": "A long silver board with a swollen glass center and four wheels."
+    },
+    {
+     "id": "a2-centric-rosette",
+     "name": "Centric Rosette",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/morphology",
+     "blurb": "a stationary radial valve rotates spines and ports like a turret, relying on minions to move it.",
+     "look": "A golden circular valve with radiating ribs and small needle ports."
+    },
+    {
+     "id": "a2-sample-cleaner",
+     "name": "Sample Cleaner",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/practitioners/how-to-clean-diatom-samples",
+     "blurb": "a chemical-tank automaton strips organic material from anything it classifies as a sample.",
+     "look": "A squat steel tank with clear tubes and a rotating brush."
+    },
+    {
+     "id": "a2-slide-mounter",
+     "name": "Slide Mounter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/practitioners/how-to-make-permanent-diatom-microslides",
+     "blurb": "it traps targets between transparent plates, arranging them in a permanent strewn collection.",
+     "look": "Two square glass plates on bronze arms, joined by a screw."
+    },
+    {
+     "id": "a2-census-wheel",
+     "name": "Census Wheel",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/practitioners/how-are-striae-measured-in-centric-diatoms",
+     "blurb": "it counts repeated spines and ports, manufacturing another weapon whenever its count comes up short.",
+     "look": "A wide amber wheel with radial spokes and little sockets."
+    },
+    {
+     "id": "a2-archive-porter",
+     "name": "Archive Porter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/news/webinar-ansp-diatom-herbarium-using-the-symbiota-database-and-preparing-samples-and-slides-for-deposition",
+     "blurb": "a glass-armored porter collects specimens and seals them in storage drawers, including active machinery and crew gear.",
+     "look": "A glass-armored beetle carrying stacked wooden specimen drawers."
+    },
+    {
+     "id": "a2-ally-1",
+     "name": "Field Observer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/projects/mydiatoms-org-public-science-project-exploring-diatom-diversity",
+     "blurb": "A public biodiversity circle shares observations through improvised lenses and marks safe routes by the diatoms found there.",
+     "look": "A figure in a blue coat holds a hand lens and a small water flask."
+    },
+    {
+     "id": "a2-ally-2",
+     "name": "Slide Reviewer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/review-board",
+     "blurb": "Independent reviewers compare conflicting identifications and can challenge a swarm classification.",
+     "look": "A figure in gray work clothes carries two glass slides and a padded case."
+    },
+    {
+     "id": "a2-boss",
+     "name": "Frustule Atlas",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike+"
+     ],
+     "source": "/morphology",
+     "blurb": "Its rotating valves summon collectors to fill gaps in an impossible archive. Crack the guard and stop the collectors.",
+     "look": "A towering wheel of clear ribbed glass valves turns on a black steel axle."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-event-1",
+     "source": "/practitioners/how-to-clean-diatom-samples",
+     "look": "A glass dish holds green cells and a dark metal bead near a steel nozzle.",
+     "title": "Mixed sample",
+     "text": "A cleaner approaches a dish containing life and a swarm seed.",
+     "options": [
+      {
+       "label": "Lift the living sample",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The cleaner catches your hand, but the sample is safe."
+      },
+      {
+       "label": "Replace the dish",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "A fresh dish gives you time to separate the contents."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-2",
+     "source": "/practitioners/editorial-review-board-notes",
+     "look": "A small glass cage sits between two mismatched brass machines.",
+     "title": "Two names",
+     "text": "Patrols disagree over a captured specimen. Both want a fee to release it.",
+     "options": [
+      {
+       "label": "Pay the first patrol",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The first patrol releases the specimen."
+      },
+      {
+       "label": "Force the cage open",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You free the specimen under a glancing blow."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-3",
+     "source": "/practitioners/how-to-make-permanent-diatom-microslides",
+     "look": "A metal tool lies beneath a square glass plate on a workbench.",
+     "title": "Setting slide",
+     "text": "A borrowed tool is trapped under a plate that is beginning to set.",
+     "options": [
+      {
+       "label": "Pry it loose",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The plate cuts your hand as the tool comes free."
+      },
+      {
+       "label": "Replace the tool",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "You leave the plate intact and buy a replacement."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-4",
+     "source": "/projects/virtual-microscopy-is-a-reality-national-science-foundation",
+     "look": "A narrow bridge crosses dark water under an enormous glass lens.",
+     "title": "Projected bridge",
+     "text": "A lens throws shifting patterns across a narrow crossing.",
+     "options": [
+      {
+       "label": "Cross the bright shapes",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "A slipping pattern bruises you, but you cross."
+      },
+      {
+       "label": "Rent a guide rope",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The rope keeps your footing steady."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-5",
+     "source": "/projects/mydiatoms-org-public-science-project-exploring-diatom-diversity",
+     "look": "Two vials stand on a table beneath a hovering metal scout.",
+     "title": "Sample comparison",
+     "text": "Observers need help protecting two samples from scouts.",
+     "options": [
+      {
+       "label": "Hold the scouts off",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The observers finish their comparison while you take a hit."
+      },
+      {
+       "label": "Fund a covered case",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The samples stay hidden inside the new case."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-6",
+     "source": "/practitioners/how-are-striae-measured-in-centric-diatoms",
+     "look": "An amber wheel sprouts long silver spokes beside a small machine.",
+     "title": "Radial counter",
+     "text": "A counter keeps adding sharp spokes to a wheel.",
+     "options": [
+      {
+       "label": "Break its feed",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A loose spoke catches you before the machine stops."
+      },
+      {
+       "label": "Sell the spare spokes",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "You remove and sell the loose spokes while the counter resets."
+      }
+     ]
+    }
+   ],
+   "name": "Diatoms of North America",
+   "url": "https://diatoms.org/"
+  },
+  {
+   "theme": "The still image",
+   "story": {
+    "intro": "The crew reaches a workshop of lenses and slides. The swarm is assembling the records into one image, with living things held in place.",
+    "chapters": [
+     {
+      "title": "Borrowed views",
+      "text": "Different lenses show different parts of a specimen. Wren sees the swarm discard each view that does not match the others."
+     },
+     {
+      "title": "The held breath",
+      "text": "Ox helps free a specimen from a slide. The swarm replaces it with another, trying to keep the image unchanged."
+     },
+     {
+      "title": "A useful disagreement",
+      "text": "Kestrel finds seams between the stitched frames. The crew carries independent observations to the camera, where each new view exposes another mismatch."
+     }
+    ],
+    "bossIntro": "The Perfect Image opens its shutters. It will keep collecting and holding things still until every view agrees. Its lens has other plans for the crew.",
+    "outro": "The lens breaks and the plates fall apart. The records survive as separate views; the captured specimens can move again. The swarm wanted to preserve a lost lake, but mistook a fixed picture for the living place."
+   },
+   "creatures": [
+    {
+     "id": "a3-compound-collector",
+     "name": "Compound Collector",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/starting/compound",
+     "blurb": "Compound collectors magnify a target in two stages, then trap the oversized silhouette between lens barrels.",
+     "look": "Two brass lens barrels on jointed legs hold a clear glass clamp."
+    },
+    {
+     "id": "a3-stereo-stalker",
+     "name": "Stereo Stalker",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/starting/stereo",
+     "blurb": "Stereo stalkers view each eye from a different angle and hide in the gap between their two views.",
+     "look": "A low black metal hound with two widely spaced glass eyes."
+    },
+    {
+     "id": "a3-lamp-scout",
+     "name": "Lamp Scout",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/resources/kohler",
+     "blurb": "K\u00f6hler lamplighters pursue uneven shadows, turning every sheltered place into a glaring interrogation field.",
+     "look": "A hovering brass lamp with a round white aperture and three fins."
+    },
+    {
+     "id": "a3-stacking-machine",
+     "name": "Stacking Machine",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/resources/stacking-and-stitching",
+     "blurb": "Stacking machines shave a scene into focus planes and assemble a fake, perfectly sharp creature from whatever moved between shots.",
+     "look": "A silver camera on a tall rail with many thin glass plates."
+    },
+    {
+     "id": "a3-stitcher",
+     "name": "Stitcher",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/resources/stacking-and-stitching",
+     "blurb": "Stitchers sew separate views into a vast false landscape, with dangerous seams where rooms disagree.",
+     "look": "A long segmented ribbon of mismatched blue and gold metal panels."
+    },
+    {
+     "id": "a3-disc-beetle",
+     "name": "Disc Beetle",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/resources/rheinberg",
+     "blurb": "Rheinberg disc beetles cast different colours through their centres and rims, disguising hazards as beautiful specimens.",
+     "look": "A dark beetle carrying concentric turquoise and yellow glass discs."
+    },
+    {
+     "id": "a3-resolution-hound",
+     "name": "Resolution Hound",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike+"
+     ],
+     "source": "/resources/advanced-photomicrography",
+     "blurb": "Resolution hounds treat anything they cannot distinguish as one object, fusing nearby machines into larger hunters.",
+     "look": "A bulky steel hound with a split lens and heavy square paws."
+    },
+    {
+     "id": "a3-slide-maker",
+     "name": "Slide Maker",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/members/meetings/reports-2022/2022-slidemaking",
+     "blurb": "Slide makers press anything interesting between glass plates, then label the result before it can escape.",
+     "look": "A brass frame with two broad clear plates and a screw clamp."
+    },
+    {
+     "id": "a3-camera-adapter",
+     "name": "Camera Adapter",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/starting/microscopes-digital-photography",
+     "blurb": "A digital camera adapter clamps itself to any eye-like sensor and records a distorted view back to the swarm.",
+     "look": "A black cylindrical camera coupling with a single blue lens and hooked arms."
+    },
+    {
+     "id": "a3-antique-collector",
+     "name": "Antique Collector",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/starting/antique-microscopes-slides",
+     "blurb": "Antique brass collectors replace working parts with older fittings until a machine becomes a beautiful, immobile exhibit.",
+     "look": "A copper tripod bearing a brass microscope and a tray of gears."
+    },
+    {
+     "id": "a3-sensor-cloud",
+     "name": "Sensor Cloud",
+     "tier": "elite",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+"
+     ],
+     "source": "/resources/advanced-photomicrography",
+     "blurb": "A sensor swarm hunts for bright highlights and clips them into featureless white traps.",
+     "look": "A cloud of black square shutters around a bright white glass core."
+    },
+    {
+     "id": "a3-archive-imp",
+     "name": "Archive Imp",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike+"
+     ],
+     "source": "/resources/littleimp",
+     "blurb": "An archive imp reconstructs missing antique instruments from catalogues but fits incompatible parts into chimeric machines.",
+     "look": "A small brass figure with mismatched lens barrels and crooked joints."
+    },
+    {
+     "id": "a3-ally-1",
+     "name": "Outreach Guide",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/about/outreach",
+     "blurb": "A patient outreach demonstrator lends a hand lens that reveals swarm markings without triggering the larger instruments.",
+     "look": "A figure in a green apron holds a hand lens and a compact first aid box."
+    },
+    {
+     "id": "a3-ally-2",
+     "name": "Slide Maker",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/members/meetings/reports-2022/2022-slidemaking",
+     "blurb": "A workshop slide maker frees trapped specimens by carefully separating their covers and preserving their labels.",
+     "look": "A figure in a tan workshop coat carries glass tongs and a padded tray."
+    },
+    {
+     "id": "a3-boss",
+     "name": "Perfect Image",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/resources/stacking-and-stitching",
+     "blurb": "It summons shutters and sweeps the field to hold its last image still. Break the lens before the collectors close in.",
+     "look": "A towering brass camera carries overlapping glass plates, a wide white lens and a ring of black shutters."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-event-1",
+     "source": "/resources/stacking-and-stitching",
+     "look": "Two mismatched blue and gold wall panels meet beside a narrow door.",
+     "title": "Stitched corridor",
+     "text": "A corridor loops at a mismatched seam.",
+     "options": [
+      {
+       "label": "Pull the panels apart",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A sharp edge catches you, but the hidden door opens."
+      },
+      {
+       "label": "Buy a cutting tool",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The tool opens the seam cleanly."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-2",
+     "source": "/resources/kohler",
+     "look": "A brass lamp shines toward a small canvas shelter.",
+     "title": "Bright refuge",
+     "text": "Lamps are flooding a shelter with light.",
+     "options": [
+      {
+       "label": "Block a lamp",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The hot housing burns your hand; the shelter stays dark."
+      },
+      {
+       "label": "Buy a shade",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "A metal shade restores a patch of darkness."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-3",
+     "source": "/resources/rheinberg",
+     "look": "A turquoise glass disc lies in a yellow beam on a workshop floor.",
+     "title": "Colour disc",
+     "text": "A fallen disc hides a patrol in colored light.",
+     "options": [
+      {
+       "label": "Reach through the beam",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A patrol claw nicks you as you move the disc."
+      },
+      {
+       "label": "Trade for a filter",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The filter reveals the patrol and clears a path."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-4",
+     "source": "/members/meetings/reports-2022/2022-slidemaking",
+     "look": "A clear square cover rests over a tiny green swimmer on a slide.",
+     "title": "Trapped specimen",
+     "text": "A living specimen taps under a fresh cover glass.",
+     "options": [
+      {
+       "label": "Lift the glass quickly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The glass cuts you, and the specimen escapes."
+      },
+      {
+       "label": "Use a fine separator",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The purchased tool lifts the glass without breaking it."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-5",
+     "source": "/starting/microscopes-digital-photography",
+     "look": "A black camera adapter hangs from a brass pipe above muddy tracks.",
+     "title": "Camera adapter",
+     "text": "An adapter broadcasts the crew\u2019s tracks. Its lens is valuable.",
+     "options": [
+      {
+       "label": "Pull it down",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The mount strikes you, but the transmission stops."
+      },
+      {
+       "label": "Sell the lens",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "You detach the lens and sell it; the transmission ends."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-6",
+     "source": "/members/meetings/reports-2021/2021-penkridge-autumn",
+     "look": "A coil of copper wire surrounds a blue lens and several small metal beetles.",
+     "title": "Wire nest",
+     "text": "A nest holds a useful lens among dormant machines.",
+     "options": [
+      {
+       "label": "Reach in carefully",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A waking claw scratches you as you recover the lens."
+      },
+      {
+       "label": "Sell the spare wire",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "You collect loose wire from the edge and leave the nest intact."
+      }
+     ]
+    }
+   ],
+   "name": "Quekett Microscopical Club",
+   "url": "https://www.quekett.org/"
+  }
+ ],
+ "id": "2026-12-26",
+ "seed": 1774457959
+}

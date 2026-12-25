@@ -1,0 +1,206 @@
+{
+  "reading": "The Quekett Microscopical Club is an international community of amateur and professional microscopists who share knowledge, teach beginners, run meetings and outreach, collect and study specimens, and make images. It values curiosity, practical skill, accessible equipment, citizen science and a long continuity of shared work: its journal dates to 1868. Its vocabulary ranges from compound and stereo microscopes, slides and specimens to objectives, illumination, photomicrography, stacking and stitching. The unusual mix of hands-on natural history, historical instruments, optical technique, creative imaging and sociable amateur expertise makes the site feel like a workshop and field club as well as an archive.",
+  "enemies": [
+    {
+      "idea": "Compound collectors magnify a target in two stages, then trap the oversized silhouette between lens barrels.",
+      "source": "/starting/compound",
+      "why": "Breaking either stage changes the danger and frees space."
+    },
+    {
+      "idea": "Stereo stalkers view each eye from a different angle and hide in the gap between their two views.",
+      "source": "/starting/stereo",
+      "why": "A crew can disrupt their depth perception by splitting up."
+    },
+    {
+      "idea": "Stacking machines shave a scene into focus planes and assemble a fake, perfectly sharp creature from whatever moved between shots.",
+      "source": "/resources/stacking-and-stitching",
+      "why": "The monster changes depending on what the crew does during capture."
+    },
+    {
+      "idea": "Stitchers sew separate views into a vast false landscape, with dangerous seams where rooms disagree.",
+      "source": "/resources/stacking-and-stitching",
+      "why": "Navigating means finding the joins rather than fighting every piece."
+    },
+    {
+      "idea": "Köhler lamplighters pursue uneven shadows, turning every sheltered place into a glaring interrogation field.",
+      "source": "/resources/kohler",
+      "why": "Moving a lamp or aperture can create a temporary refuge."
+    },
+    {
+      "idea": "Rheinberg disc beetles cast different colours through their centres and rims, disguising hazards as beautiful specimens.",
+      "source": "/resources/rheinberg",
+      "why": "Swapping colours reveals hidden shapes and changes the battlefield."
+    },
+    {
+      "idea": "Resolution hounds treat anything they cannot distinguish as one object, fusing nearby machines into larger hunters.",
+      "source": "/resources/advanced-photomicrography",
+      "why": "Distance and optical interference prevent an escalating fusion."
+    },
+    {
+      "idea": "A sensor swarm hunts for bright highlights and clips them into featureless white traps.",
+      "source": "/resources/advanced-photomicrography",
+      "why": "The crew can bait it with a bright decoy."
+    },
+    {
+      "idea": "Slide makers press anything interesting between glass plates, then label the result before it can escape.",
+      "source": "/members/meetings/reports-2022/2022-slidemaking",
+      "why": "Interrupting preparation at different stages offers different rescue opportunities."
+    },
+    {
+      "idea": "Antique brass collectors replace working parts with older fittings until a machine becomes a beautiful, immobile exhibit.",
+      "source": "/starting/antique-microscopes-slides",
+      "why": "Their own obsession makes useful spare parts tempting bait."
+    },
+    {
+      "idea": "Three-dimensional anaglyph predators split into red and cyan halves that attack from slightly different positions.",
+      "source": "/members/meetings/reports-2021/2021-penkridge-autumn",
+      "why": "Aligning the two halves exposes the vulnerable whole."
+    },
+    {
+      "idea": "Bird-nest scavengers weave wire and recovered fibres into decoy nests around captured equipment.",
+      "source": "/members/meetings/reports-2021/2021-penkridge-autumn",
+      "why": "Each nest is both a puzzle and a possible supply cache."
+    },
+    {
+      "idea": "The measurement patrol stretches measuring scales across corridors and arrests anything that does not fit its chosen units.",
+      "source": "/members/meetings/reports-2021/2021-world",
+      "why": "Changing scale turns an overwhelming obstacle into a tiny one."
+    },
+    {
+      "idea": "Silver-staining ciliates paint moving machines with reflective tracer, making them visible to distant hunters.",
+      "source": "/members/meetings/reports-2021/2021-world",
+      "why": "The crew must decide whether to clean the mark or lure the hunters away."
+    },
+    {
+      "idea": "A digital camera adapter clamps itself to any eye-like sensor and records a distorted view back to the swarm.",
+      "source": "/starting/microscopes-digital-photography",
+      "why": "Covering or redirecting its view can feed the swarm a convincing false trail."
+    },
+    {
+      "idea": "A specimen-holder crab grips anything placed on its stage and rotates it relentlessly in search of a better view.",
+      "source": "/starting/stereo",
+      "why": "Its predictable rotations create openings for an escape."
+    },
+    {
+      "idea": "A photomicrograph competition jury crops away everything outside its preferred composition, including the crew’s escape route.",
+      "source": "/about/news",
+      "why": "The crew can manipulate the composition to expose a safe exit."
+    },
+    {
+      "idea": "A collector of microscopic life sweeps up whole puddle communities in a mechanical sampling net, mistaking movement for a request to be catalogued.",
+      "source": "/starting/microscopic-life",
+      "why": "Freeing the catch releases unpredictable tiny allies and distractions."
+    },
+    {
+      "idea": "An archive imp reconstructs missing antique instruments from catalogues but fits incompatible parts into chimeric machines.",
+      "source": "/resources/littleimp",
+      "why": "Each hybrid has a strange combination of functions and a mismatched weak joint."
+    },
+    {
+      "idea": "Toy-scope mimics promise an easy first look, then shrink the observer’s field of view to a pinhole.",
+      "source": "/starting/children",
+      "why": "They lure the curious into an encounter where navigation becomes the challenge."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A patient outreach demonstrator lends a hand lens that reveals swarm markings without triggering the larger instruments.",
+      "source": "/about/outreach",
+      "why": "A modest tool rewards close observation."
+    },
+    {
+      "idea": "A citizen-science survey team compares independent observations to identify where swarm specimens are being moved.",
+      "source": "/",
+      "why": "The crew can contribute findings to build a useful map."
+    },
+    {
+      "idea": "A workshop slide maker frees trapped specimens by carefully separating their covers and preserving their labels.",
+      "source": "/members/meetings/reports-2022/2022-slidemaking",
+      "why": "Rescues are practical, delicate and repeatable."
+    },
+    {
+      "idea": "An amateur and a professional share their different skills to repair a damaged microscope and find a safe route.",
+      "source": "/about/who",
+      "why": "Cooperation gives the crew two complementary perspectives."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Microscopium is a roaming compound instrument built from generations of brass and digital optics; it magnifies every living thing into a specimen and commands collectors to mount it.",
+      "source": "/starting/antique-microscopes-slides",
+      "why": "Its interchangeable optical stages make a multi-phase confrontation."
+    },
+    {
+      "idea": "The Perfect Image is a distributed intelligence that stacks moments, stitches places and adjusts illumination until the whole world is one motionless, flawless photograph.",
+      "source": "/resources/stacking-and-stitching",
+      "why": "The crew must introduce movement and disagreement between views to undo its control."
+    },
+    {
+      "idea": "The Endless Meeting is a swarm council that catalogs all discoveries, sends out collecting parties and refuses to adjourn until nothing remains unexamined.",
+      "source": "/about/reports",
+      "why": "Turning its own shared observations against it can break its consensus."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A newly stitched corridor leads back to itself; its mismatched focus planes reveal a door that was left out.",
+      "source": "/resources/stacking-and-stitching",
+      "why": "A visual navigation puzzle has a concrete clue."
+    },
+    {
+      "idea": "A lamp squad is painstakingly making a dark refuge uniformly bright while its occupants try to keep one patch in shadow.",
+      "source": "/resources/kohler",
+      "why": "A small intervention can save a hiding place."
+    },
+    {
+      "idea": "A colour disc has fallen into a beam, making harmless dust look dangerous and a machine patrol almost invisible.",
+      "source": "/resources/rheinberg",
+      "why": "Changing the disc transforms what the crew can see."
+    },
+    {
+      "idea": "A specimen on a fresh slide taps from under the cover glass as the label-writing machine approaches.",
+      "source": "/members/meetings/reports-2022/2022-slidemaking",
+      "why": "A timed rescue offers a choice between speed and care."
+    },
+    {
+      "idea": "A discarded camera adapter is transmitting a magnified view of the crew’s tracks to a nearby patrol.",
+      "source": "/starting/microscopes-digital-photography",
+      "why": "Redirecting it can set an ambush or create a diversion."
+    },
+    {
+      "idea": "Two stereo scouts disagree about the depth of a gap and wait for someone to resolve it.",
+      "source": "/starting/stereo",
+      "why": "The crew can cross, trick them or use their confusion."
+    },
+    {
+      "idea": "A travelling outreach bench offers a first look at a water drop, but a collector machine is approaching the same puddle.",
+      "source": "/about/outreach",
+      "why": "Protecting a moment of discovery has a clear immediate objective."
+    },
+    {
+      "idea": "A brass instrument is being rebuilt with mismatched catalogue parts; its ownerless mechanism keeps requesting the wrong objective.",
+      "source": "/resources/littleimp",
+      "why": "Finding a compatible piece may earn a useful tool."
+    },
+    {
+      "idea": "A two-stage magnifier has enlarged a tiny crack into a passable arch, but the second lens is beginning to drift.",
+      "source": "/starting/compound",
+      "why": "A fleeting route invites a careful crossing."
+    },
+    {
+      "idea": "A swarm jury is arranging specimens for a photograph; one small survivor is trying to move before the exposure.",
+      "source": "/resources/advanced-photomicrography",
+      "why": "The crew can spoil the shot to provide cover."
+    },
+    {
+      "idea": "Survey volunteers have contradictory reports of a moving swarm colony and need one more observation to locate it.",
+      "source": "/",
+      "why": "The crew can help without fighting."
+    },
+    {
+      "idea": "A nest of recovered wire contains both a useful lens and a clutch of dormant scavenger machines.",
+      "source": "/members/meetings/reports-2021/2021-penkridge-autumn",
+      "why": "Taking the lens quietly becomes a tactile challenge."
+    }
+  ]
+}

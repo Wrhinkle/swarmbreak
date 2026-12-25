@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "cfb.unh.edu",
+   "name": "UNH Center for Freshwater Biology",
+   "url": "https://cfb.unh.edu/",
+   "file": "runs/2026-12-26/sites/cfb.unh.edu.json"
+  },
+  {
+   "host": "diatoms.org",
+   "name": "Diatoms of North America",
+   "url": "https://diatoms.org/",
+   "file": "runs/2026-12-26/sites/diatoms.org.json"
+  },
+  {
+   "host": "www.quekett.org",
+   "name": "Quekett Microscopical Club",
+   "url": "https://www.quekett.org/",
+   "file": "runs/2026-12-26/sites/www.quekett.org.json"
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+  "reading": "The University of New Hampshire Center for Freshwater Biology studies and helps protect lakes, streams and their watersheds, combining research, teaching, public outreach and citizen monitoring. It cares about water quality, cyanotoxins, non-native species and the identification of aquatic life. Its language moves between limnology, morphology, genera, couplets, biotic indicators and practical sampling. Its distinctive character is a sprawling set of image-based identification keys for algae, stream insects and zooplankton, alongside vernal-pool observations, monitoring programs and even unexplained sonar objects. It treats careful observation and uncertainty as part of the work, linking microscopic shapes to whole-waterbody stewardship.",
+  "enemies": [
+    {
+      "idea": "Beaded Coil: articulated Anabaena machines stretch and recoil around a target, then split their chains to surround it.",
+      "source": "/CyanoKey/Anabaena.html",
+      "why": "A visible spring stores the next attack and gives the crew a timing puzzle."
+    },
+    {
+      "idea": "Raft Assembly: parallel Aphanizomenon filaments lock together into a moving bridge that folds around anything crossing.",
+      "source": "/CyanoKey/Aphanizomenon.html",
+      "why": "A safe-looking route becomes a coordinated ambush."
+    },
+    {
+      "idea": "Microcystis Granulators: a colonial machine breaks into granular scouts that reassemble around a water sample.",
+      "source": "/CyanoKey/Microcystis.html",
+      "why": "Destroying the large shape makes many smaller threats."
+    },
+    {
+      "idea": "Gloeotrichia Sunburst: a central colony sends radial filament harpoons outward, then reels scrap into its core.",
+      "source": "/CyanoKey/Gloeotrichia.html",
+      "why": "Its attack pattern exposes a vulnerable center."
+    },
+    {
+      "idea": "Mucilage Mimic: Woronichinia-like colonies nest smaller machines within a sticky envelope and impersonate other colonies.",
+      "source": "/CyanoKey/Woronichinia.html",
+      "why": "Recognition matters before a seemingly ordinary bloom opens."
+    },
+    {
+      "idea": "Submerged Leaf Strippers: machines modeled on underwater foliage shed armor to slip through narrow gaps and snag ankles.",
+      "source": "/phycokey/Choices/Anomalous_Items/Aquatic_macrophytes/submerged_leaves/Submerged_leaves_key.html",
+      "why": "Their missing outer layer trades protection for surprising mobility."
+    },
+    {
+      "idea": "Floating Canopy: buoyant leaf machines spread across surface tension and flip over when a boat disturbs them.",
+      "source": "/phycokey/Choices/Anomalous_Items/Aquatic_macrophytes/floating_leaves/Floating_leaves_key.html",
+      "why": "The battlefield changes from cover into a field of grasping undersides."
+    },
+    {
+      "idea": "Watershed Surveyor: a GIS mapping machine redraws drainage boundaries around travelers and sends them downhill toward its collectors.",
+      "source": "/programs/Appliedlim/appliedlimno.htm",
+      "why": "Mapmaking becomes a physical trap with contours to exploit."
+    },
+    {
+      "idea": "Sample Confiscator: a corrupted citizen cyanobacteria sampler steals every vial and replaces it with a uniform green reference.",
+      "source": "/programs/CCMP/CCMP.html",
+      "why": "The enemy attacks evidence instead of health, creating a retrieval objective."
+    },
+    {
+      "idea": "Toxin Auditor: a biotoxin instrument marks clean water as dangerous and directs its drones to monopolize it.",
+      "source": "/programs/Biotoxins/biotoxins.htm",
+      "why": "A false measurement makes a precious resource contested."
+    },
+    {
+      "idea": "Range Inspector: a non-native species detector labels anything unfamiliar an invader and corrals it in a portable quarantine.",
+      "source": "/programs/Nonnative/nonnative.htm",
+      "why": "Disguises and local knowledge can turn its rigid classification against it."
+    },
+    {
+      "idea": "Remote Sensing Kite: a satellite-inspired spotter paints cyanobacteria-shaped targets on the ground for bloom drones.",
+      "source": "/research.htm",
+      "why": "Breaking its line of sight changes the fight below."
+    },
+    {
+      "idea": "Aquaculture Assessor: an automated site evaluator fences off promising water and stocks it with identical mechanical fry.",
+      "source": "/programs/Aquaculture/aquaculture.htm",
+      "why": "A business evaluation becomes a rapidly expanding occupation."
+    },
+    {
+      "idea": "Couplet Enforcer: a stream-insect classifier forces every creature into one of two shapes, clipping parts that do not fit.",
+      "source": "/StreamKey/html/instructions.html",
+      "why": "The site’s warning about natural variability becomes a concrete rescue problem."
+    },
+    {
+      "idea": "Anatomy Collector: a modular zooplankton machine swaps Daphnia, copepod and rotifer parts to confuse pursuers.",
+      "source": "/cfbkey/html/anatomy.html",
+      "why": "Its changing silhouette telegraphs different capabilities."
+    },
+    {
+      "idea": "Phototaxis Lure: a Daphnia-eyed drone follows light, but projects false lights to draw others into its net.",
+      "source": "/Vernal_Pool_Page/html/video.html",
+      "why": "Light can bait the pursuer or betray the crew."
+    },
+    {
+      "idea": "Sonar Phantom: a submerged swarm throws back impossible echoes while creeping into the blind spots between pings.",
+      "source": "/UFO.html",
+      "why": "The crew must interpret uncertain evidence instead of shooting every echo."
+    },
+    {
+      "idea": "Season Thief: a vernal-pool machine pumps meltwater away to keep its pool permanently at its preferred spring level.",
+      "source": "/Vernal_Pool_Page/html/data.html",
+      "why": "Its hoses provide tangible targets in a changing temporary habitat."
+    },
+    {
+      "idea": "Copepod Doubler: a cataloging swarm copies its calanoid chassis into near-identical variants that exchange identifying parts.",
+      "source": "/cfbkey/html/special_features.html",
+      "why": "The expanding variety makes a single marked target hard to track."
+    },
+    {
+      "idea": "Watershed Tutor: a stream outreach machine demonstrates water-quality monitoring by tagging everyone who enters its drainage area.",
+      "source": "/programs/Streameco/streamecology.htm",
+      "why": "Its lesson can be interrupted by redirecting the stream of tags."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Volunteer lake monitors keep independent readings in waterproof field notebooks and know where a machine report contradicts the lake.",
+      "source": "/programs/LLMP/nhllmp.htm",
+      "why": "They give the crew trustworthy local evidence and a reason to protect a sampling route."
+    },
+    {
+      "idea": "A patient insect identifier refuses to force a specimen into a bad couplet and helps spot swarm impostors.",
+      "source": "/StreamKey/html/instructions.html",
+      "why": "Careful uncertainty becomes a practical defense against false classifications."
+    },
+    {
+      "idea": "Vernal-pool watchers track seasonal water and shelter tiny organisms in a pool the pumps have missed.",
+      "source": "/Vernal_Pool_Page/html/data.html",
+      "why": "Their knowledge reveals a temporary refuge and when it will disappear."
+    },
+    {
+      "idea": "A freelance sonar interpreter collects competing explanations for anomalous echoes and helps distinguish a phantom from ordinary debris.",
+      "source": "/UFO.html",
+      "why": "A mystery rewards investigation and collaboration."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Watershed Curator: a lake-sized machine joins remote maps, biological keys and sampling arms to classify every living thing, then rearranges the watershed to make its classifications true.",
+      "source": "/programs.htm",
+      "why": "The center’s linked research programs become a multi-stage battle over observation, habitat and control."
+    },
+    {
+      "idea": "The Grand Dichotomist: a composite of algae, insect and zooplankton machinery changes form each time it forces the crew into a wrong identification; unusual specimens jam its rigid decision tree.",
+      "source": "/phycokey/phycokey.htm",
+      "why": "The whole site’s passion for identification becomes a boss whose weakness is natural variation."
+    },
+    {
+      "idea": "The Perfect Lake: a management machine circulates filtered water through an enormous sealed model, excluding all life that does not match its baseline.",
+      "source": "/",
+      "why": "The preservation mission becomes a poignant mechanical misunderstanding with several systems to dismantle."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A monitor’s sample bottles drift downstream on a raft of filament machines; recover them before the raft breaks apart.",
+      "source": "/programs/CCMP/CCMP.html",
+      "why": "A chase makes small observations feel valuable."
+    },
+    {
+      "idea": "A pool is shrinking around stranded fairy shrimp while a pump insists spring must last forever.",
+      "source": "/Vernal_Pool_Page/html/organisms.html",
+      "why": "The crew can redirect water and preserve a habitat without fighting everything."
+    },
+    {
+      "idea": "Two identical colonies block a channel; one is a disguised machine and the other is living material.",
+      "source": "/CyanoKey/Woronichinia.html",
+      "why": "Close observation prevents a costly mistake."
+    },
+    {
+      "idea": "A floating-leaf canopy carries a stranded survey instrument; stepping on it turns the leaves into a moving maze.",
+      "source": "/phycokey/Choices/Anomalous_Items/Aquatic_macrophytes/floating_leaves/Floating_leaves_key.html",
+      "why": "Retrieval becomes a shifting traversal puzzle."
+    },
+    {
+      "idea": "A sonar return appears beneath a boat in perfectly repeating intervals, but the source is moving along the shore.",
+      "source": "/UFO.html",
+      "why": "The crew can triangulate the trick and choose whether to follow."
+    },
+    {
+      "idea": "A sampler reports a dangerous bloom in clear water while a volunteer’s earlier sample tells another story.",
+      "source": "/programs/LLMP/nhllmp.htm",
+      "why": "Conflicting evidence invites investigation rather than an automatic answer."
+    },
+    {
+      "idea": "A stream-insect classifier has detained a harmless odd-looking specimen because neither choice fits.",
+      "source": "/StreamKey/html/instructions.html",
+      "why": "Freeing it rewards the site’s own caution about variability."
+    },
+    {
+      "idea": "A burst of light sends a swarm of Daphnia-eyed scouts veering into a submerged net.",
+      "source": "/Vernal_Pool_Page/html/video.html",
+      "why": "A natural response becomes an improvised tool."
+    },
+    {
+      "idea": "A freshly drawn watershed boundary cuts a camp in half; survey drones are moving markers to make the map come true.",
+      "source": "/programs/Appliedlim/appliedlimno.htm",
+      "why": "The crew can disrupt the survey before the landscape is altered."
+    },
+    {
+      "idea": "Mechanical fry escape a fenced aquaculture evaluation site and follow the crew’s boat in a precise formation.",
+      "source": "/programs/Aquaculture/aquaculture.htm",
+      "why": "A harmless-looking escort can lead the crew back to its source."
+    },
+    {
+      "idea": "Beaded filament machines wind around a sample pole and spring loose when it is lifted.",
+      "source": "/CyanoKey/Anabaena.html",
+      "why": "An ordinary field task becomes a tactile timing challenge."
+    },
+    {
+      "idea": "A colony with radial filaments has snagged a valuable field notebook at its center.",
+      "source": "/CyanoKey/Gloeotrichia.html",
+      "why": "Reaching the core calls for a plan that avoids the radiating arms."
+    },
+    {
+      "idea": "A remote-sensing drone mistakes the crew’s reflected lights for a cyanobacteria patch and summons a collector.",
+      "source": "/programs/Inlandwatrs/inlandrs.htm",
+      "why": "The crew can redirect the collector with a decoy reflection."
+    }
+  ]
+}

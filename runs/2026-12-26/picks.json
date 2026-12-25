@@ -1,0 +1,13 @@
+{
+  "thread": "Dip into a pond and discover the tiny swimmers and grazers hidden in a drop of water. Follow them into a world of green algae and intricately patterned glass-walled diatoms, then find their traces preserved in stone.",
+  "candidates": [
+    {"name":"UNH Center for Freshwater Biology", "url":"https://cfb.unh.edu/", "why":"Linked identification keys reveal rotifers, water fleas, copepods, phytoplankton and other miniature pond inhabitants."},
+    {"name":"Algae of the Outer Hebrides", "url":"https://www.outerhebridesalgae.uk/", "why":"Island records and galleries introduce symmetrical desmids, freshwater algae, cyanobacteria and diatoms with remarkable shapes."},
+    {"name":"Diatoms of North America", "url":"https://diatoms.org/", "why":"Species accounts and visual morphology groups offer a multitude of glassy cells, from needle shapes to ornate circular forms."},
+    {"name":"Quekett Microscopical Club", "url":"https://www.quekett.org/", "why":"Microscopes, pond collecting, slide-making and images of microscopic life open the journey into the hidden world."},
+    {"name":"The Algal Atlas", "url":"https://openfielddata.org/algalatlas/", "why":"An illustrated freshwater algal index and methods for collecting and identifying specimens reveal colonies, filaments and individual cells."},
+    {"name":"UCL Micropalaeontology Unit", "url":"https://www.ucl.ac.uk/GeolSci/micropal/", "why":"Images and guides to microfossils bring the journey into deep time, with diatoms and other tiny organisms preserved in sediment."},
+    {"name":"Croatian National Diatom Collection", "url":"https://www.diatoms.biol.pmf.hr/diatoms/", "why":"Diatom species, microscope images, collection material and river projects show the varied shapes and habitats of silica cases."},
+    {"name":"Microbehunter Microscopy", "url":"https://www.microbehunter.com/", "why":"Microscopy guides, galleries and an extensive article archive offer instruments, slides and close-up encounters with small life."}
+  ]
+}
