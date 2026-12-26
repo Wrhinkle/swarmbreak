@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "artandolfaction.com",
+   "name": "Institute for Art and Olfaction",
+   "url": "https://artandolfaction.com/",
+   "file": "runs/2026-12-27/sites/artandolfaction.com.json"
+  },
+  {
+   "host": "www.osmotheque.fr",
+   "name": "Osmoth\u00e8que",
+   "url": "https://www.osmotheque.fr/",
+   "file": "runs/2026-12-27/sites/www.osmotheque.fr.json"
+  },
+  {
+   "host": "museudelperfum.com",
+   "name": "Museu del Perfum",
+   "url": "https://museudelperfum.com/en/",
+   "file": "runs/2026-12-27/sites/museudelperfum.com.json"
+  }
+ ]
+}

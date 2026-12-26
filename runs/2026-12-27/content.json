@@ -1,0 +1,1137 @@
+{
+ "title": "A Place for the Scent",
+ "swarm": {
+  "name": "The Keepers",
+  "blurb": "A swarm of samplers and packing machines collecting scents for a home it can carry."
+ },
+ "arc": "The Keepers first appear to be stealing ingredients to impose a single formula. At the scent archive, the crew learns that the swarm is trying to preserve fragile scents, but has been capturing their living sources. It seeks durable vessels for copies at the final collection. Wren proves a copy can survive independently, Kestrel opens the moving archive, and Ox protects the rescue. The swarm accepts a home for the copies that can be opened, and releases the sources.",
+ "acts": [
+  {
+   "theme": "Materials forced into one accord",
+   "story": {
+    "intro": "The swarm takes samples from the lab. Wren checks the empty trays for injuries. Ox holds the door while Kestrel follows a trail of mismatched scents.",
+    "chapters": [
+     {
+      "title": "Raw notes",
+      "text": "The swarm gathers ingredients from every shelf. Kestrel finds that each trail ends at a mixing line."
+     },
+     {
+      "title": "A fixed formula",
+      "text": "The machines press different materials into the same accord. Wren saves a damaged sampler and finds a storage mark inside it."
+     },
+     {
+      "title": "The next shipment",
+      "text": "The mark points toward a scent archive. Ox blocks a conveyor while the crew follows the outgoing bottles."
+     }
+    ],
+    "bossIntro": "The Grand Accord draws its ingredient lines tight. It sends out more samplers and shields the mixture. Kestrel looks for the seam in its casing.",
+    "outro": "The machine breaks open. Its bottles contain careful copies, not stolen supplies. Wren finds a destination on the packing slip: a conservatory."
+   },
+   "creatures": [
+    {
+     "id": "a1-pipette-mite",
+     "name": "Pipette Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/educationatiao/open-sessions/",
+     "blurb": "Steals supplies while the larger samplers work.",
+     "look": "A cluster of clear pipettes on tiny brass legs, with amber drops in their tips."
+    },
+    {
+     "id": "a1-starter-sprayer",
+     "name": "Starter Sprayer",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/educationatiao/perfume-101/",
+     "blurb": "Marks the crew for the mixing line.",
+     "look": "A squat blue atomizer with a rubber bulb and two thin metal arms."
+    },
+    {
+     "id": "a1-clay-courier",
+     "name": "Clay Courier",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/exhibitions/olfactory-peregrinations-cristian-marianciuc/",
+     "blurb": "Carries a brittle scent record straight through a fight.",
+     "look": "A tan clay tablet on four spindly legs, with a curled ribbon of pale vapor."
+    },
+    {
+     "id": "a1-accord-weaver",
+     "name": "Accord Weaver",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/educationatiao/accord-building-classes/",
+     "blurb": "Covers injured samplers with woven scent bands.",
+     "look": "A brass loom on jointed legs, threading translucent yellow ribbons between two spools."
+    },
+    {
+     "id": "a1-material-tutor",
+     "name": "Material Tutor",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/educationatiao/materials-course/",
+     "blurb": "Repairs other machines with measured drops.",
+     "look": "A narrow copper figure with a rack of colored glass vials instead of a head."
+    },
+    {
+     "id": "a1-reference-sorter",
+     "name": "Reference Sorter",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/projects/iaocollections/",
+     "blurb": "Calls samplers to catalogue any unfamiliar scent.",
+     "look": "A wheeled oak cabinet with open drawers full of tiny glass bottles."
+    },
+    {
+     "id": "a1-rainbow-atomizer",
+     "name": "Rainbow Atomizer",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/events/",
+     "blurb": "Interrupts the crew under a haze of scent.",
+     "look": "A silver flying nozzle with broad iridescent glass fins and a trailing mist."
+    },
+    {
+     "id": "a1-floral-mimic",
+     "name": "Floral Mimic",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/events/list/page/2/",
+     "blurb": "Copies an opponent beneath its layered petals.",
+     "look": "A white flower with three rings of stiff petals around a mirrored steel center."
+    },
+    {
+     "id": "a1-chypre-refiner",
+     "name": "Chypre Refiner",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "strike+"
+     ],
+     "source": "/events/month/",
+     "blurb": "Forces its way through shields to strip away stray notes.",
+     "look": "A tall green bronze press with a broad crushing plate and bundles of moss at its feet."
+    },
+    {
+     "id": "a1-accelerator",
+     "name": "Accelerator",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/accelerator/",
+     "blurb": "Makes duplicate samplers behind a guarded housing.",
+     "look": "A square orange machine with a spinning carousel and a wide chute."
+    },
+    {
+     "id": "a1-scent-chorus",
+     "name": "Scent Chorus",
+     "tier": "elite",
+     "bodyPlan": "swarm",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "jam",
+      "strike"
+     ],
+     "source": "/olfactory-art-symposium-with-smell-it/",
+     "blurb": "Keeps the formation together and interrupts its attackers.",
+     "look": "A ring of small ivory horns on hovering black frames, linked by blue vapor."
+    },
+    {
+     "id": "a1-grand-accord",
+     "name": "Grand Accord",
+     "tier": "boss",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "strike+"
+     ],
+     "source": "/projects/",
+     "blurb": "It guards its mixture and sends samplers to finish the formula.",
+     "look": "A towering brass blending organ with glass tubes, a circular mixing bowl and six jointed arms."
+    },
+    {
+     "id": "a1-lab-experimenter",
+     "name": "Lab Experimenter",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/educationatiao/open-sessions/",
+     "blurb": "Shares a stabilizing blend with the crew.",
+     "look": "A small figure in a blue apron carrying a tray of stoppered glass tubes."
+    },
+    {
+     "id": "a1-collection-keeper",
+     "name": "Collection Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/projects/iaocollections/",
+     "blurb": "Protects samples and those carrying them.",
+     "look": "A gray-coated figure with a round cork shield and a padded specimen case."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-choice-1",
+     "source": "/educationatiao/open-sessions/",
+     "look": "Glass vials and a brass tray on a worn workbench, with a curl of pale vapor.",
+     "title": "A choice of materials",
+     "text": "Two blenders disagree about a warning scent. The crew can spend supplies on a shared sample or push through the fumes.",
+     "options": [
+      {
+       "label": "Fund the sample",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The crew spends the supplies."
+      },
+      {
+       "label": "Take the fume-filled route",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes damage."
+      }
+     ]
+    },
+    {
+     "id": "a1-choice-2",
+     "source": "/events/",
+     "look": "A narrow passage with a tilted glass vessel and scattered packing material.",
+     "title": "A difficult passage",
+     "text": "A metallic trail forks around a hot atomizer. One route costs supplies; the other crosses the spray.",
+     "options": [
+      {
+       "label": "Buy a filter",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The crew spends the supplies."
+      },
+      {
+       "label": "Cross the spray",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes damage."
+      }
+     ]
+    },
+    {
+     "id": "a1-choice-3",
+     "source": "/projects/iaocollections/",
+     "look": "A wooden case beside a small brass machine under warm light.",
+     "title": "A useful find",
+     "text": "A sample rolls beneath a locked shelf. Kestrel can pry it loose or pay for a spare key.",
+     "options": [
+      {
+       "label": "Pry it loose",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes damage."
+      },
+      {
+       "label": "Buy the key",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew spends the supplies."
+      }
+     ]
+    },
+    {
+     "id": "a1-choice-4",
+     "source": "/suppliers/",
+     "look": "Glass vials and a brass tray on a worn workbench, with a curl of pale vapor.",
+     "title": "The spare part",
+     "text": "A scale needs a replacement weight. A merchant offers a weight or a bottle of restorative oil.",
+     "options": [
+      {
+       "label": "Buy the weight",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The crew spends the supplies."
+      },
+      {
+       "label": "Use the oil",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew rests and recovers."
+      }
+     ]
+    },
+    {
+     "id": "a1-choice-5",
+     "source": "/educationatiao/groups/",
+     "look": "A narrow passage with a tilted glass vessel and scattered packing material.",
+     "title": "Time to decide",
+     "text": "A sealed group room needs a scented decoy. Use a vial from the pack or force the door.",
+     "options": [
+      {
+       "label": "Leave a vial",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "The crew spends the supplies."
+      },
+      {
+       "label": "Force the door",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew gets through, but takes damage."
+      }
+     ]
+    },
+    {
+     "id": "a1-choice-6",
+     "source": "/reading-list/",
+     "look": "A wooden case beside a small brass machine under warm light.",
+     "title": "A brief exchange",
+     "text": "A manual describes a defensive stance. A nearby buyer offers money for the same book.",
+     "options": [
+      {
+       "label": "Learn Brace",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The crew learns the routine."
+      },
+      {
+       "label": "Sell the book",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The crew collects its payment."
+      }
+     ]
+    }
+   ],
+   "name": "Institute for Art and Olfaction",
+   "url": "https://artandolfaction.com/"
+  },
+  {
+   "theme": "A collection that cannot let go",
+   "story": {
+    "intro": "The archive has been sealed from inside. Ox finds fresh scratches on its doors. Wren hears someone tapping from a specimen case.",
+    "chapters": [
+     {
+      "title": "False trails",
+      "text": "Copies of lost scents lead the crew in circles. Kestrel cuts one open and finds a record of where its original came from."
+     },
+     {
+      "title": "What it saves",
+      "text": "Wren frees a living source from a case. The swarm has been preserving scents by capturing what makes them. It is trying to prevent loss, and hurting people in the process."
+     },
+     {
+      "title": "A missing vessel",
+      "text": "The archive cannot keep its copies stable. Ox finds orders to move them to stronger vessels at the next site."
+     }
+    ],
+    "bossIntro": "The Conservator Engine guards its cases and calls replacements. Its records say the sources must stay sealed. Wren points out the latches; Kestrel takes the first one apart.",
+    "outro": "The cases open. The engine releases a final shipment toward the vessel collection. The crew follows, carrying a sample that proves the originals can remain free."
+   },
+   "creatures": [
+    {
+     "id": "a2-vinaigrette-mite",
+     "name": "Vinaigrette Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/calendrier/conference-thematique-cassolettes-vases-pots-pourris-et-vinaigrettes/",
+     "blurb": "Steals the crew\u2019s scent markers.",
+     "look": "Tiny silver boxes on six legs, leaking sharp yellow vapor."
+    },
+    {
+     "id": "a2-orange-pruner",
+     "name": "Orange Pruner",
+     "tier": "easy",
+     "bodyPlan": "plant",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/calendrier/conference-thematique-les-orangers-de-versailles-et-des-trianons/",
+     "blurb": "Rushes anything marked with citrus.",
+     "look": "A low metal orange tree with scissor jaws and glossy green leaves."
+    },
+    {
+     "id": "a2-court-automaton",
+     "name": "Court Automaton",
+     "tier": "easy",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/calendrier/4308/",
+     "blurb": "Marks visitors as improperly scented.",
+     "look": "A slim ivory clockwork figure with a high collar and a blue spray nozzle."
+    },
+    {
+     "id": "a2-synthesis-pioneer",
+     "name": "Synthesis Pioneer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/calendrier/4364/",
+     "blurb": "Copies the crew\u2019s methods using substitute materials.",
+     "look": "A copper figure with a globe of blue glass for a head and a rack of tubes."
+    },
+    {
+     "id": "a2-memory-harvester",
+     "name": "Memory Harvester",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/calendrier/atelier-olfactif-intergenerationnel-la-madeleine-de-proust/",
+     "blurb": "Takes supplies while its familiar scent distracts the crew.",
+     "look": "A wheeled cream-colored tin with a hinged lid and a long brass snout."
+    },
+    {
+     "id": "a2-treasure-custodian",
+     "name": "Treasure Custodian",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/les-tresors-de-losmotheque/",
+     "blurb": "Shields damaged archive machines.",
+     "look": "A squat bronze keeper holding a transparent domed case as a shield."
+    },
+    {
+     "id": "a2-lost-scent-tracker",
+     "name": "Lost Scent Tracker",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/la-collection/",
+     "blurb": "Charges toward unfamiliar traces.",
+     "look": "A low black mechanical hound with a fan-shaped glass nose and six legs."
+    },
+    {
+     "id": "a2-tour-usher",
+     "name": "Tour Usher",
+     "tier": "regular",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/activites/",
+     "blurb": "Interrupts visitors who stray from its route.",
+     "look": "A narrow gray figure with a bell-shaped head and a long brass pointer."
+    },
+    {
+     "id": "a2-inventory-counter",
+     "name": "Inventory Counter",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/en/the-osmotheques-treasures/",
+     "blurb": "Builds duplicates to settle a count it cannot reconcile.",
+     "look": "A tall wooden counter with rotating numbered wheels and an open dispensing hatch."
+    },
+    {
+     "id": "a2-gilding-sentinel",
+     "name": "Gilding Sentinel",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach",
+      "strike+"
+     ],
+     "source": "/calendrier/conference-thematique-1925-la-consecration-de-la-parfumerie-francaise-a-lexposition-des-arts-decoratifs-de-paris-2/",
+     "blurb": "Guards cases and breaks through shields.",
+     "look": "A broad gold-plated figure with a flat roller for one arm and a shield for the other."
+    },
+    {
+     "id": "a2-scent-lecturer",
+     "name": "Scent Lecturer",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "jam",
+      "strike"
+     ],
+     "source": "/activites/",
+     "blurb": "Repairs the archive formation and disrupts intruders.",
+     "look": "A tall wooden podium on wheels with a curved horn and rows of glass bulbs."
+    },
+    {
+     "id": "a2-conservator-engine",
+     "name": "Conservator Engine",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "cover",
+      "sweep+"
+     ],
+     "source": "/en/about/",
+     "blurb": "Calls replacements and guards its cases while sweeping the crew away from their latches.",
+     "look": "A massive dark green cabinet on articulated legs, with glass cases around a rotating brass core."
+    },
+    {
+     "id": "a2-scent-conservator",
+     "name": "Scent Conservator",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/a-propos/",
+     "blurb": "Uses reference samples to help the crew recover.",
+     "look": "A figure in a cream work coat carrying a padded box of small vials."
+    },
+    {
+     "id": "a2-volunteer-patron",
+     "name": "Volunteer Patron",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/mecenat/",
+     "blurb": "Protects rescued specimens and their carriers.",
+     "look": "A sturdy figure in a brown apron holding a round padded case."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-choice-1",
+     "source": "/calendrier/conference-thematique-les-orangers-de-versailles-et-des-trianons/",
+     "look": "Glass vials and a brass tray on a worn workbench, with a curl of pale vapor.",
+     "title": "A choice of materials",
+     "text": "A branch retracts across a gap. The crew can buy a rope or risk crossing before it moves.",
+     "options": [
+      {
+       "label": "Buy rope",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew spends the supplies."
+      },
+      {
+       "label": "Cross the branch",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew gets through, but takes damage."
+      }
+     ]
+    },
+    {
+     "id": "a2-choice-2",
+     "source": "/calendrier/atelier-olfactif-intergenerationnel-la-madeleine-de-proust/",
+     "look": "A narrow passage with a tilted glass vessel and scattered packing material.",
+     "title": "A difficult passage",
+     "text": "Two people recall different routes. One leads to supplies; the other passes a place to rest.",
+     "options": [
+      {
+       "label": "Take the supply route",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew collects its payment."
+      },
+      {
+       "label": "Take the rest route",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew rests and recovers."
+      }
+     ]
+    },
+    {
+     "id": "a2-choice-3",
+     "source": "/les-tresors-de-losmotheque/",
+     "look": "A wooden case beside a small brass machine under warm light.",
+     "title": "A useful find",
+     "text": "A case rolls toward a hot vent. Catch it by hand or buy an insulated hook.",
+     "options": [
+      {
+       "label": "Catch the case",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew gets through, but takes damage."
+      },
+      {
+       "label": "Buy the hook",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The crew spends the supplies."
+      }
+     ]
+    },
+    {
+     "id": "a2-choice-4",
+     "source": "/calendrier/4364/",
+     "look": "Glass vials and a brass tray on a worn workbench, with a curl of pale vapor.",
+     "title": "The spare part",
+     "text": "A synthesis machine can teach a countermeasure or be sold for parts.",
+     "options": [
+      {
+       "label": "Learn Purge",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The crew learns the routine."
+      },
+      {
+       "label": "Sell the parts",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew collects its payment."
+      }
+     ]
+    },
+    {
+     "id": "a2-choice-5",
+     "source": "/mecenat/",
+     "look": "A narrow passage with a tilted glass vessel and scattered packing material.",
+     "title": "Time to decide",
+     "text": "A patron offers repair supplies or payment for a salvaged tool.",
+     "options": [
+      {
+       "label": "Use the supplies",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew rests and recovers."
+      },
+      {
+       "label": "Sell the tool",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The crew collects its payment."
+      }
+     ]
+    },
+    {
+     "id": "a2-choice-6",
+     "source": "/adherer/",
+     "look": "A wooden case beside a small brass machine under warm light.",
+     "title": "A brief exchange",
+     "text": "A warden stalls over the crew\u2019s classification. Pay its fee or squeeze through a sharp service hatch.",
+     "options": [
+      {
+       "label": "Pay the fee",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew spends the supplies."
+      },
+      {
+       "label": "Use the hatch",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes damage."
+      }
+     ]
+    }
+   ],
+   "name": "Osmoth\u00e8que",
+   "url": "https://www.osmotheque.fr/"
+  },
+  {
+   "theme": "A home for things that can leave",
+   "story": {
+    "intro": "The shipment has reached a collection of vessels. Packers are wrapping every scented object they find. Ox spots a person among the parcels.",
+    "chapters": [
+     {
+      "title": "Moving stock",
+      "text": "The packers collect bottles from many periods. Kestrel sees they are building one large traveling container."
+     },
+     {
+      "title": "The wrong home",
+      "text": "The swarm needs a stable home for its copies. Its solution is to seal the originals inside too. Wren tests the archive sample in an empty vessel: the copy holds without its source."
+     },
+     {
+      "title": "Room to open",
+      "text": "The crew finds an open compartment in the moving collection. Ox holds the packers back while Kestrel makes a path to it."
+     }
+    ],
+    "bossIntro": "The Homeless Collection closes its many lids and sends packers after the crew. Its moving core must be reached through the guarded vessels. Wren carries the stable sample toward the opening.",
+    "outro": "Kestrel opens the core. Wren places the sample inside and releases the trapped sources. The swarm accepts the copy and moves on with its lids open. Ox waits until the last person is out."
+   },
+   "creatures": [
+    {
+     "id": "a3-glove-hand",
+     "name": "Glove Hand",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/perfumeria-comercial/",
+     "blurb": "Snatches tools for the packers.",
+     "look": "A floating cream glove with jointed brass fingertips and a cuff of green glass."
+    },
+    {
+     "id": "a3-tablet-scribe",
+     "name": "Tablet Scribe",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/mesopotamia/",
+     "blurb": "Marks scents for collection.",
+     "look": "A clay slab on thin copper legs with a pointed stylus arm."
+    },
+    {
+     "id": "a3-coastal-carrier",
+     "name": "Coastal Carrier",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/fenicios-y-cartago/",
+     "blurb": "Charges along narrow paths.",
+     "look": "A long blue glass vessel with a curling tail and small bronze fins."
+    },
+    {
+     "id": "a3-balance-judge",
+     "name": "Balance Judge",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/grecia/",
+     "blurb": "Shields other packers behind its scales.",
+     "look": "A bronze balance on two jointed legs, with broad round pans."
+    },
+    {
+     "id": "a3-formula-reclaimer",
+     "name": "Formula Reclaimer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/renacimiento/",
+     "blurb": "Uses recovered mixtures to repair other machines.",
+     "look": "A copper mixer with a wide green bowl and three articulated stirring arms."
+    },
+    {
+     "id": "a3-import-vessel",
+     "name": "Import Vessel",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/israel/",
+     "blurb": "Seals itself around stolen ingredients.",
+     "look": "A tall ochre jar with a thick lid, four small wheels and iron bands."
+    },
+    {
+     "id": "a3-coastal-diffuser",
+     "name": "Coastal Diffuser",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/roma/",
+     "blurb": "Calls idle packers along its scent trail.",
+     "look": "A pale blue glass bulb with two sail-shaped wings and a brass nozzle."
+    },
+    {
+     "id": "a3-bottle-multiplier",
+     "name": "Bottle Multiplier",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/coleccion-comercial/",
+     "blurb": "Splits into lookalikes when damaged.",
+     "look": "A square clear glass bottle with an orange core and hinged metal feet."
+    },
+    {
+     "id": "a3-inheritance-engine",
+     "name": "Inheritance Engine",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike+"
+     ],
+     "source": "/islam/",
+     "blurb": "Builds successors from wreckage behind its armored shell.",
+     "look": "A dark iron machine with a funnel top, a rotating drum and a pile of spare limbs."
+    },
+    {
+     "id": "a3-vessel-warden",
+     "name": "Vessel Warden",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "sweep+"
+     ],
+     "source": "/historia-antigua/",
+     "blurb": "Releases a disorienting chorus across the crew.",
+     "look": "A large cream vessel with a narrow neck, two handles and a vibrating brass mouth."
+    },
+    {
+     "id": "a3-relocation-packer",
+     "name": "Relocation Packer",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach",
+      "strike+"
+     ],
+     "source": "/",
+     "blurb": "Protects its cargo and forces a path through shields.",
+     "look": "A bulky tan packing crate on four metal legs with coils of pale rope for arms."
+    },
+    {
+     "id": "a3-homeless-collection",
+     "name": "Homeless Collection",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "breach"
+     ],
+     "source": "/",
+     "blurb": "Sends packers forward, sweeps the crew and breaks shields while its core stays sealed.",
+     "look": "A vast walking stack of glass jars and wooden cases, with jointed brass legs and a glowing amber core."
+    },
+    {
+     "id": "a3-collection-steward",
+     "name": "Collection Steward",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/historia/",
+     "blurb": "Uses reference samples to help the crew recover.",
+     "look": "A small figure in a gray coat carrying a divided wooden case of bottles."
+    },
+    {
+     "id": "a3-foundation-custodian",
+     "name": "Foundation Custodian",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/transparencia-fundaciones/",
+     "blurb": "Protects people carrying rescued vessels.",
+     "look": "A broad figure in a green apron carrying a padded circular shield."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-choice-1",
+     "source": "/mesopotamia/",
+     "look": "Glass vials and a brass tray on a worn workbench, with a curl of pale vapor.",
+     "title": "A choice of materials",
+     "text": "A tablet printer can make a false trail or be sold as salvage.",
+     "options": [
+      {
+       "label": "Make the false trail",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "The crew learns the routine."
+      },
+      {
+       "label": "Sell the printer",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew collects its payment."
+      }
+     ]
+    },
+    {
+     "id": "a3-choice-2",
+     "source": "/grecia/",
+     "look": "A narrow passage with a tilted glass vessel and scattered packing material.",
+     "title": "A difficult passage",
+     "text": "Two judges have jammed a doorway. Buy a counterweight or squeeze between their sharp pans.",
+     "options": [
+      {
+       "label": "Buy a weight",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew spends the supplies."
+      },
+      {
+       "label": "Squeeze through",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew gets through, but takes damage."
+      }
+     ]
+    },
+    {
+     "id": "a3-choice-3",
+     "source": "/perfumeria-comercial/",
+     "look": "A wooden case beside a small brass machine under warm light.",
+     "title": "A useful find",
+     "text": "A glove reaches for a tool. Isolate it with a purchased case or grab the tool quickly.",
+     "options": [
+      {
+       "label": "Buy a case",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The crew spends the supplies."
+      },
+      {
+       "label": "Grab the tool",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes damage."
+      }
+     ]
+    },
+    {
+     "id": "a3-choice-4",
+     "source": "/renacimiento/",
+     "look": "Glass vials and a brass tray on a worn workbench, with a curl of pale vapor.",
+     "title": "The spare part",
+     "text": "A mixer holds a useful restorative and a valuable vial. There is time to take only one.",
+     "options": [
+      {
+       "label": "Use the restorative",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew rests and recovers."
+      },
+      {
+       "label": "Sell the vial",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew collects its payment."
+      }
+     ]
+    },
+    {
+     "id": "a3-choice-5",
+     "source": "/roma/",
+     "look": "A narrow passage with a tilted glass vessel and scattered packing material.",
+     "title": "Time to decide",
+     "text": "A scent relay nears a patrol. Pay for a masking scent or break a hot marker by hand.",
+     "options": [
+      {
+       "label": "Buy a mask",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The crew spends the supplies."
+      },
+      {
+       "label": "Break the marker",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The crew gets through, but takes damage."
+      }
+     ]
+    },
+    {
+     "id": "a3-choice-6",
+     "source": "/transparencia-fundaciones/",
+     "look": "A wooden case beside a small brass machine under warm light.",
+     "title": "A brief exchange",
+     "text": "A custodian offers a shield lesson or payment for escorting fragile vessels.",
+     "options": [
+      {
+       "label": "Learn Cover",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The crew learns the routine."
+      },
+      {
+       "label": "Take payment",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew collects its payment."
+      }
+     ]
+    }
+   ],
+   "name": "Museu del Perfum",
+   "url": "https://museudelperfum.com/en/"
+  }
+ ],
+ "id": "2026-12-27",
+ "seed": 900368144
+}

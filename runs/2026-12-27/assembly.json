@@ -1,0 +1,278 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [
+          [
+            "a1-pipette-mite"
+          ],
+          [
+            "a1-starter-sprayer"
+          ],
+          [
+            "a1-clay-courier"
+          ],
+          [
+            "a1-pipette-mite",
+            "a1-starter-sprayer"
+          ],
+          [
+            "a1-clay-courier",
+            "a1-pipette-mite"
+          ]
+        ],
+        "mid": [
+          [
+            "a1-accord-weaver"
+          ],
+          [
+            "a1-material-tutor",
+            "a1-pipette-mite"
+          ],
+          [
+            "a1-reference-sorter"
+          ],
+          [
+            "a1-rainbow-atomizer",
+            "a1-clay-courier"
+          ],
+          [
+            "a1-floral-mimic",
+            "a1-starter-sprayer"
+          ]
+        ],
+        "late": [
+          [
+            "a1-accord-weaver",
+            "a1-pipette-mite",
+            "a1-clay-courier"
+          ],
+          [
+            "a1-material-tutor",
+            "a1-clay-courier"
+          ],
+          [
+            "a1-reference-sorter",
+            "a1-starter-sprayer"
+          ],
+          [
+            "a1-rainbow-atomizer",
+            "a1-floral-mimic"
+          ],
+          [
+            "a1-accord-weaver",
+            "a1-floral-mimic"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "a1-chypre-refiner",
+          "reward": "a1-collection-keeper"
+        },
+        {
+          "id": "a1-accelerator",
+          "reward": "a1-lab-experimenter"
+        },
+        {
+          "id": "a1-scent-chorus",
+          "reward": "a1-lab-experimenter"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "patch",
+        "jam",
+        "purge",
+        "finish",
+        "brace"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "a2-vinaigrette-mite"
+          ],
+          [
+            "a2-orange-pruner"
+          ],
+          [
+            "a2-court-automaton"
+          ],
+          [
+            "a2-vinaigrette-mite",
+            "a2-court-automaton"
+          ],
+          [
+            "a2-orange-pruner",
+            "a2-vinaigrette-mite"
+          ]
+        ],
+        "mid": [
+          [
+            "a2-synthesis-pioneer"
+          ],
+          [
+            "a2-memory-harvester",
+            "a2-court-automaton"
+          ],
+          [
+            "a2-treasure-custodian"
+          ],
+          [
+            "a2-lost-scent-tracker",
+            "a2-vinaigrette-mite"
+          ],
+          [
+            "a2-tour-usher",
+            "a2-orange-pruner"
+          ]
+        ],
+        "late": [
+          [
+            "a2-treasure-custodian",
+            "a2-vinaigrette-mite",
+            "a2-orange-pruner"
+          ],
+          [
+            "a2-lost-scent-tracker",
+            "a2-court-automaton"
+          ],
+          [
+            "a2-tour-usher",
+            "a2-memory-harvester"
+          ],
+          [
+            "a2-synthesis-pioneer",
+            "a2-orange-pruner"
+          ],
+          [
+            "a2-treasure-custodian",
+            "a2-memory-harvester"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "a2-inventory-counter",
+          "reward": "a2-scent-conservator"
+        },
+        {
+          "id": "a2-gilding-sentinel",
+          "reward": "a2-volunteer-patron"
+        },
+        {
+          "id": "a2-scent-lecturer",
+          "reward": "a2-scent-conservator"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "patch",
+        "jam",
+        "purge",
+        "finish",
+        "cover"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "a3-glove-hand"
+          ],
+          [
+            "a3-tablet-scribe"
+          ],
+          [
+            "a3-coastal-carrier"
+          ],
+          [
+            "a3-glove-hand",
+            "a3-tablet-scribe"
+          ],
+          [
+            "a3-coastal-carrier",
+            "a3-glove-hand"
+          ]
+        ],
+        "mid": [
+          [
+            "a3-balance-judge"
+          ],
+          [
+            "a3-formula-reclaimer"
+          ],
+          [
+            "a3-import-vessel",
+            "a3-tablet-scribe"
+          ],
+          [
+            "a3-coastal-diffuser"
+          ],
+          [
+            "a3-bottle-multiplier"
+          ]
+        ],
+        "late": [
+          [
+            "a3-balance-judge",
+            "a3-glove-hand",
+            "a3-coastal-carrier"
+          ],
+          [
+            "a3-formula-reclaimer",
+            "a3-coastal-carrier"
+          ],
+          [
+            "a3-coastal-diffuser",
+            "a3-glove-hand"
+          ],
+          [
+            "a3-import-vessel",
+            "a3-bottle-multiplier"
+          ],
+          [
+            "a3-balance-judge",
+            "a3-bottle-multiplier"
+          ],
+          [
+            "a3-formula-reclaimer",
+            "a3-glove-hand"
+          ],
+          [
+            "a3-bottle-multiplier",
+            "a3-coastal-carrier"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "a3-inheritance-engine",
+          "reward": "a3-collection-steward"
+        },
+        {
+          "id": "a3-vessel-warden",
+          "reward": "a3-collection-steward"
+        },
+        {
+          "id": "a3-relocation-packer",
+          "reward": "a3-foundation-custodian"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "patch",
+        "jam",
+        "finish",
+        "brace",
+        "triage",
+        "purge"
+      ]
+    }
+  ]
+}

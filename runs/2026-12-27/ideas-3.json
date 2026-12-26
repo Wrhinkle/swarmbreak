@@ -1,0 +1,186 @@
+{
+  "reading": "Barcelona’s Museu del Perfum presents the evolution of perfume vessels across cultures and eras, from ancient history through pre-commercial and commercial collections. Opened in 1963 within a perfumery, it combines material collecting with a historical story of ingredients, trade, aesthetics and formulas. Its vocabulary is bottles, vessels, collections, ungüents and perfume; its history ranges from Mesopotamian written evidence to Renaissance revival and commercial perfumery. The crawl also shows a multilingual museum, a virtual visit, an international network of related institutions, and a notice that its original home is closed pending relocation. The collection pages themselves provide few object details, so their creatures extrapolate from the collection categories rather than claiming particular artifacts.",
+  "enemies": [
+    {
+      "idea": "Tablet Scribes press visitors’ scents into clay, then dispatch trackers to collect matching bodies.",
+      "source": "/mesopotamia/",
+      "why": "A written record becomes a scent-based pursuit system."
+    },
+    {
+      "idea": "Balance Judges extend jointed scales and rearrange the crew until every silhouette satisfies their idea of classical proportion.",
+      "source": "/grecia/",
+      "why": "The crew can upset the scales to turn a rigid aesthetic into a tactical weakness."
+    },
+    {
+      "idea": "Formula Reclaimers mix recovered ancient compositions into aggressive clouds; each cloud inherits the last substance it absorbed.",
+      "source": "/renacimiento/",
+      "why": "Improvised ingredients change the next attack."
+    },
+    {
+      "idea": "Perfumed Glove Hands slip onto unattended tools and make them obedient to the swarm’s seller.",
+      "source": "/perfumeria-comercial/",
+      "why": "A mundane trade good becomes a stealthy possession threat."
+    },
+    {
+      "idea": "Import Vessels ferry stolen ingredients toward a mixing engine, sealing themselves when they smell interference.",
+      "source": "/israel/",
+      "why": "Intercepting a moving supply chain offers choices besides fighting."
+    },
+    {
+      "idea": "Coastal Diffusers carry a scent from one shore marker to the next, recruiting every idle machine in their wake.",
+      "source": "/roma/",
+      "why": "A spreading taste becomes a visible chain reaction to interrupt."
+    },
+    {
+      "idea": "Inheritance Engines strip a disabled machine for parts and assemble a stronger successor from its perfume-making machinery.",
+      "source": "/islam/",
+      "why": "The transfer of an industry becomes a fight that evolves if wreckage is left behind."
+    },
+    {
+      "idea": "Ancient Vessel Wardens trap sound inside their narrow necks, releasing it as a disorienting chorus when disturbed.",
+      "source": "/historia-antigua/",
+      "why": "Fragile-looking containers make noise into a delayed hazard."
+    },
+    {
+      "idea": "Pre-commercial Blenders swap handmade-looking stoppers to recombine their scent attacks mid-fight.",
+      "source": "/coleccion-precomercial/",
+      "why": "Changing the stopper visibly changes the danger."
+    },
+    {
+      "idea": "Commercial Bottle Multipliers stamp identical glass bodies around a single moving scent core; only the core directs the swarm.",
+      "source": "/coleccion-comercial/",
+      "why": "Finding the real target in a crowd rewards observation."
+    },
+    {
+      "idea": "Harmony Shears trim uneven cover and equipment into symmetrical shapes, leaving a beautifully exposed battlefield.",
+      "source": "/grecia/",
+      "why": "Their pursuit of balance reshapes the terrain."
+    },
+    {
+      "idea": "Scent Fossilizers preserve every trace they encounter under hard resin, including a crew’s footprints and escape routes.",
+      "source": "/prehistoria/",
+      "why": "Ancient evidence becomes a trail that can also be planted as a decoy."
+    },
+    {
+      "idea": "Ingredient Brokers offer safe passage for a fragrant component, then send mechanical couriers to repossess the rest.",
+      "source": "/egipto/",
+      "why": "The exchange can be bargained over, ambushed or exploited."
+    },
+    {
+      "idea": "Unknown-Origin Vessels change their scent signature whenever inspected, drawing machines from incompatible eras to their defense.",
+      "source": "/etruria/",
+      "why": "A historical mystery becomes an unpredictable encounter without inventing a solution."
+    },
+    {
+      "idea": "Narrow-Coast Carriers slide in formation between water and obstacles, squeezing intruders into a moving corridor.",
+      "source": "/fenicios-y-cartago/",
+      "why": "Their geography gives the crew a spatial puzzle."
+    },
+    {
+      "idea": "Relocation Packers wrap anything that smells of the collection and carry it toward a new mechanical home, crew included.",
+      "source": "/",
+      "why": "The closure and search for a home become a mobile capture operation."
+    },
+    {
+      "idea": "Chronology Sorters seize mixed-era equipment and place it in separate holding compartments according to their own faulty dating.",
+      "source": "/historia/",
+      "why": "A timeline becomes a separation puzzle."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A small uncorrupted collection steward preserves one sample from each era and can identify which swarm machine produced a scent.",
+      "source": "/historia/",
+      "why": "Knowledge is useful without solving every encounter."
+    },
+    {
+      "idea": "A surviving guide knows the route through the perfumery to the collection and can lead a crew around active packers.",
+      "source": "/contacto/",
+      "why": "The museum’s original welcome becomes practical rescue."
+    },
+    {
+      "idea": "A network of independent fragrance conservators exchanges sealed samples and can recognize a contaminated formula.",
+      "source": "/enlaces-de-interes/",
+      "why": "The international museum network provides help without invoking real individuals."
+    },
+    {
+      "idea": "A foundation custodian shelters rescued vessels and asks crews to help keep the collection accessible.",
+      "source": "/transparencia-fundaciones/",
+      "why": "The stated purpose of supporting and exhibiting the collection gives the resistance a reason to persist."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Evolution: a composite vessel that cycles from ancient container to pre-commercial blender to commercial replicator, retaining one attack from each phase.",
+      "source": "/historia/",
+      "why": "The museum’s whole historical arc becomes an escalating encounter with readable phases."
+    },
+    {
+      "idea": "The Homeless Collection: a walking archive assembled by relocation packers, constantly searching for a permanent home and absorbing anything it mistakes for an exhibit.",
+      "source": "/",
+      "why": "The museum’s search for a new location becomes a sympathetic, dangerous objective: redirect it and save its contents."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A sealed tablet is printing scent descriptions faster than its clay supply arrives; a crew can feed it a false trail or recover a record.",
+      "source": "/mesopotamia/",
+      "why": "The same device can mislead pursuers or reveal their quarry."
+    },
+    {
+      "idea": "Two balance judges have trapped a doorway in a dispute over symmetry. A deliberately uneven weight can break their stalemate.",
+      "source": "/grecia/",
+      "why": "A nonviolent solution uses the enemy’s own rule."
+    },
+    {
+      "idea": "An abandoned glove reaches for the nearest tool; the crew can isolate it or use it to carry a lure to its seller.",
+      "source": "/perfumeria-comercial/",
+      "why": "An ordinary find creates a small risk-reward choice."
+    },
+    {
+      "idea": "A broken formula mixer is reviving an old composition with the wrong ingredients; swapping one vial changes which corridor is safe.",
+      "source": "/renacimiento/",
+      "why": "A compact mixing puzzle makes chemistry spatial."
+    },
+    {
+      "idea": "A train of ingredient vessels is stalled at a crossing, each refusing to move until another goes first.",
+      "source": "/israel/",
+      "why": "The crew can clear the blockage, raid it, or hide among the cargo."
+    },
+    {
+      "idea": "A diffuser’s scent relay is about to reach a sleeping patrol; removing one shore marker breaks the chain.",
+      "source": "/roma/",
+      "why": "A visible countdown rewards quick intervention."
+    },
+    {
+      "idea": "A pre-commercial blender has lost its stopper and is leaking a scent that masks the crew from trackers.",
+      "source": "/coleccion-precomercial/",
+      "why": "Rescue and concealment compete for the same object."
+    },
+    {
+      "idea": "Packers are wrapping an empty display space because its vessel has already been rescued. They will follow a convincing decoy.",
+      "source": "/",
+      "why": "A mistaken inventory creates a chance to redirect the swarm."
+    },
+    {
+      "idea": "An ancient vessel hums with trapped sounds; opening it releases a warning call and the clue to where it was recorded.",
+      "source": "/historia-antigua/",
+      "why": "Information has an audible cost."
+    },
+    {
+      "idea": "A custodian needs a safe route to move three fragile vessels before the next collection sweep.",
+      "source": "/transparencia-fundaciones/",
+      "why": "A small escort makes preserving the collection tangible."
+    },
+    {
+      "idea": "Identical commercial bottles roll downhill, but only one contains the moving scent core that controls them.",
+      "source": "/coleccion-comercial/",
+      "why": "A fleeting observation challenge can prevent a larger encounter."
+    },
+    {
+      "idea": "A successor engine is rebuilding from a fallen machine while an intact part still holds a useful scent sample.",
+      "source": "/islam/",
+      "why": "Salvage must be weighed against letting the next enemy assemble."
+    }
+  ]
+}

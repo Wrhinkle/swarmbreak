@@ -1,0 +1,632 @@
+{
+  "host": "www.osmotheque.fr",
+  "url": "https://www.osmotheque.fr/",
+  "crawledAt": "2026-12-26T22:08:02.220Z",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Page d’accueil - Osmotheque",
+      "section": "home",
+      "excerpt": "Conférence thématique – Les orangers de Versailles et des Trianons Visite guidée – Exposition L’Ame de la Parfumerie Française Conférence thématique – Les parfumeurs et la cour de France Découvrez du ",
+      "headings": [
+        "OSMOTHEQUE LE CONSERVATOIRE INTERNATIONAL DES PARFUMS",
+        "Conférences olfactives thématiques",
+        "Exposition l'Âme de la Parfumerie Française",
+        "Découvrir l'Osmothèque"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/en/",
+        "/calendrier/conference-thematique-les-orangers-de-versailles-et-des-trianons/",
+        "/calendrier/visite-guidee-exposition-lame-de-la-parfumerie-francaise-6/",
+        "/calendrier/4308/",
+        "/sao/remerciements",
+        "/sao/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/a-propos/",
+      "title": "a-propos - Osmotheque",
+      "section": "a-propos",
+      "excerpt": "Les parfums sont certainement les plus fragiles et les plus évanescentes de toutes les créations humaines. Et pourtant ils marquent très durablement les mémoires. Que faire lorsque les parfums ont dis",
+      "headings": [
+        "L'OSMOTHÈQUE, UN LIEU UNIQUE AU MONDE"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/en/about/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/la-collection/",
+      "title": "la-collection - Osmotheque",
+      "section": "la-collection",
+      "excerpt": "COLLECTION 4000 PARFUMS DONT 800 DISPARUS SCROLL",
+      "headings": [
+        "COLLECTION 4000 PARFUMS DONT 800 DISPARUS"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/en/the-collection/",
+        "/les-tresors-de-losmotheque/",
+        "/visites/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/activites/",
+      "title": "visites - Osmotheque",
+      "section": "activites",
+      "excerpt": "Activités SOUS FORME DE CONFÉRENCES OLFACTIVES SCROLL",
+      "headings": [
+        "Activités SOUS FORME DE CONFÉRENCES OLFACTIVES"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/en/visits/",
+        "/calendrier/conference-thematique-les-orangers-de-versailles-et-des-trianons/",
+        "/calendrier/visite-guidee-exposition-lame-de-la-parfumerie-francaise-6/",
+        "/calendrier/4308/",
+        "/calendrier/conference-thematique-cassolettes-vases-pots-pourris-et-vinaigrettes/",
+        "/calendrier/conference-thematique-1925-la-consecration-de-la-parfumerie-francaise-a-lexposition-des-arts-decoratifs-de-paris-2/",
+        "/calendrier/atelier-olfactif-intergenerationnel-la-madeleine-de-proust/",
+        "/calendrier/4364/",
+        "/calendrier/conference-thematique-la-civette/",
+        "/calendrier/experience-dans-le-noir-le-banquet-olfactif/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/contactez-nous/",
+      "title": "Contactez-nous - Osmotheque",
+      "section": "contactez-nous",
+      "excerpt": "NOM EMAIL OBJET Prendre contact MESSAGE ÉCRIVEZ-NOUS",
+      "headings": [
+        "ÉCRIVEZ-NOUS"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/en/contact/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/mecenat/",
+      "title": "Mécénat - Osmotheque",
+      "section": "mecenat",
+      "excerpt": "Les parfums sont un patrimoine collectif intimement inscrit dans l’histoire des savoir-faire d’excellence français. Soutenir l’Osmothèque, c’est participer à la préservation de la mémoire olfactive de",
+      "headings": [
+        "Devenez acteur de la préservation du patrimoine et du rayonnement culturel de la parfumerie",
+        "Vous êtes un particulier",
+        "Vous êtes une entreprise ou une fondation",
+        "Comment nous soutenir ?",
+        "Par du mécénat financier",
+        "Par du mécénat en nature ou en compétence",
+        "En contribuant à l’enrichissement de la collection de parfums",
+        "En participant avec vos équipes à des conférences olfactives"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/en/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/adherer/",
+      "title": "Adhérer - Osmotheque",
+      "section": "adherer",
+      "excerpt": "Les Adhérents de l’Osmothèque sont composés de particuliers passionnés par le parfum et de personnes morales. Tous bénéficient de conditions préférentielles d’accès aux activités de l’Osmothèque et d’",
+      "headings": [
+        "Adhérer à l’Osmothèque",
+        "Vous êtes un particulier",
+        "Comment adhérer à l’Osmothèque ?",
+        "Formules d’adhésion pour les personnes physiques",
+        "Formule spéciale « Jeunes Adhérents »",
+        "Avantages accordés aux membres adhérents",
+        "Vous êtes une personne morale ?",
+        "Formule d’adhésion « Personne Morale »",
+        "Avantages accordés aux personnes morales adhérentes"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/en/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/en/",
+      "title": "CALL FOR APPLICATIONS - Osmotheque",
+      "section": "en",
+      "excerpt": "L’Osmothèque est fermée du 1er avril 2025 au 19 septembre 2025. Le Conservatoire réouvrira ses portes à l’occasion des Journées Européennes du Patrimoine 2025. Nos créneaux de réservation pour les Jou",
+      "headings": [
+        "OSMOTHEQUE THE WORLD'S PERFUME ARCHIVE",
+        "Special focus sessions",
+        "Programmation 2025",
+        "Programmation"
+      ],
+      "links": [
+        "/en/",
+        "/en/about/",
+        "/en/the-collection/",
+        "/en/visits/",
+        "/en/contact/",
+        "/en/blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/",
+        "/activites/",
+        "/sao/remerciements",
+        "/sao/",
+        "/en/legal/"
+      ]
+    },
+    {
+      "path": "/calendrier/conference-thematique-les-orangers-de-versailles-et-des-trianons/",
+      "title": "Conférence thématique – Les orangers de Versailles et des Trianons - Osmotheque",
+      "section": "calendrier",
+      "excerpt": "Conférence thématique – Les orangers de Versailles et des Trianons 5 janvier 2027",
+      "headings": [
+        "Conférence thématique – Les orangers de Versailles et des Trianons 5 janvier 2027"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/calendrier/conference-thematique-les-orangers-de-versailles-et-des-trianons/",
+        "/en/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/calendrier/visite-guidee-exposition-lame-de-la-parfumerie-francaise-6/",
+      "title": "Visite guidée – Exposition L’Ame de la Parfumerie Française - Osmotheque",
+      "section": "calendrier",
+      "excerpt": "Visite guidée – Exposition L’Ame de la Parfumerie Française 6 janvier 2027",
+      "headings": [
+        "Visite guidée – Exposition L’Ame de la Parfumerie Française 6 janvier 2027"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/calendrier/visite-guidee-exposition-lame-de-la-parfumerie-francaise-6/",
+        "/en/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/calendrier/4308/",
+      "title": "Conférence thématique – Les parfumeurs et la cour de France - Osmotheque",
+      "section": "calendrier",
+      "excerpt": "Conférence thématique – Les parfumeurs et la cour de France 9 janvier 2027",
+      "headings": [
+        "Conférence thématique – Les parfumeurs et la cour de France 9 janvier 2027"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/calendrier/4308/",
+        "/en/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/remerciements/",
+      "title": "Remerciements - Osmotheque",
+      "section": "remerciements",
+      "excerpt": "Antoine Picard photographe, ARMIP, Art et Sens, BLH, Calé, Capua 1880, Chanel, Coty, CVL Cosmetics-Valmont, Dior, Eau de Mélisse des Carmes, Equipe Internationale, Esxence, Firmenich, Floral Concept, ",
+      "headings": [
+        "Sociétés mécènes & partenaires",
+        "Votre soutien et votre générosité nous permettent de :",
+        "En tant que mécène, votre adhésion contribue à préserver le patrimoine de la parfumerie et à le faire connaître !"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/remerciements/",
+        "/en/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/mentions/",
+      "title": "mentions - Osmotheque",
+      "section": "mentions",
+      "excerpt": "La présentation et le contenu de ce site constituent une œuvre numérique. Elle est protégée par les lois en vigueur sur la propriété intellectuelle. La reproduction ou représentation, intégrale ou par",
+      "headings": [
+        "LÉGAL",
+        "Propriétaire du site",
+        "Directeur de la publication",
+        "Hébergeur",
+        "Réalisation du site"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/mentions/",
+        "/en/legal/"
+      ]
+    },
+    {
+      "path": "/en/about/",
+      "title": "about - Osmotheque",
+      "section": "en",
+      "excerpt": "More than 4,000 perfumes including 800 that are no longer found",
+      "headings": [
+        "The Osmothèque, the world’s only perfume archive"
+      ],
+      "links": [
+        "/en/",
+        "/en/about/",
+        "/en/the-collection/",
+        "/en/visits/",
+        "/en/contact/",
+        "/en/blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/a-propos/",
+        "/en/legal/"
+      ]
+    },
+    {
+      "path": "/en/the-collection/",
+      "title": "the-collection - Osmotheque",
+      "section": "en",
+      "excerpt": "COLLECTION 4,000 perfumes including 800 that are no longer found SCROLL",
+      "headings": [
+        "COLLECTION 4,000 perfumes including 800 that are no longer found"
+      ],
+      "links": [
+        "/en/",
+        "/en/about/",
+        "/en/the-collection/",
+        "/en/visits/",
+        "/en/contact/",
+        "/en/blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/la-collection/",
+        "/en/the-osmotheques-treasures/",
+        "/en/legal/"
+      ]
+    },
+    {
+      "path": "/les-tresors-de-losmotheque/",
+      "title": "les trésors de l’Osmothèque - Osmotheque",
+      "section": "les-tresors-de-losmotheque",
+      "excerpt": "Riche de 3200 parfums dans sa collection, l’Osmothèque est un écrin pour de nombreux “Trésors” qu’elle conserve avec un soin particulier. Protectrice du patrimoine unique de la parfumerie, l’Osmothèqu",
+      "headings": [
+        "les trésors de l’Osmothèque"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/les-tresors-de-losmotheque/",
+        "/en/the-osmotheques-treasures/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/calendrier/visites-goupe/",
+      "title": "Visites goupe - Osmotheque",
+      "section": "calendrier",
+      "excerpt": "Visites goupe 11 juillet 2016 S'INSCRIRE À LA CONFÉRENCE",
+      "headings": [
+        "Visites goupe 11 juillet 2016"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/calendrier/visites-goupe/",
+        "/en/",
+        "/2016/07/06/programme-juillet-2016/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/en/visits/",
+      "title": "visits - Osmotheque",
+      "section": "en",
+      "excerpt": "Activities Visits in the form of perfume sessions SCROLL",
+      "headings": [
+        "Activities Visits in the form of perfume sessions"
+      ],
+      "links": [
+        "/en/",
+        "/en/about/",
+        "/en/the-collection/",
+        "/en/visits/",
+        "/en/contact/",
+        "/en/blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/activites/",
+        "/en/legal/"
+      ]
+    },
+    {
+      "path": "/calendrier/conference-thematique-cassolettes-vases-pots-pourris-et-vinaigrettes/",
+      "title": "Conférence thématique – Cassolettes, vases pots-pourris et vinaigrettes - Osmotheque",
+      "section": "calendrier",
+      "excerpt": "Conférence thématique – Cassolettes, vases pots-pourris et vinaigrettes 26 janvier 2027",
+      "headings": [
+        "Conférence thématique – Cassolettes, vases pots-pourris et vinaigrettes 26 janvier 2027"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/calendrier/conference-thematique-cassolettes-vases-pots-pourris-et-vinaigrettes/",
+        "/en/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/calendrier/conference-thematique-1925-la-consecration-de-la-parfumerie-francaise-a-lexposition-des-arts-decoratifs-de-paris-2/",
+      "title": "Conférence thématique – 1925 : la consécration de la parfumerie française à l’exposition des arts décoratifs de Paris - Osmotheque",
+      "section": "calendrier",
+      "excerpt": "Conférence thématique – 1925 : la consécration de la parfumerie française à l’exposition des arts décoratifs de Paris 2 février 2027",
+      "headings": [
+        "Conférence thématique – 1925 : la consécration de la parfumerie française à l’exposition des arts décoratifs de Paris 2 février 2027"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/calendrier/conference-thematique-1925-la-consecration-de-la-parfumerie-francaise-a-lexposition-des-arts-decoratifs-de-paris-2/",
+        "/en/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/calendrier/atelier-olfactif-intergenerationnel-la-madeleine-de-proust/",
+      "title": "Atelier olfactif intergénérationnel – La madeleine de Proust - Osmotheque",
+      "section": "calendrier",
+      "excerpt": "Atelier olfactif intergénérationnel – La madeleine de Proust 10 février 2027",
+      "headings": [
+        "Atelier olfactif intergénérationnel – La madeleine de Proust 10 février 2027"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/calendrier/atelier-olfactif-intergenerationnel-la-madeleine-de-proust/",
+        "/en/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/calendrier/4364/",
+      "title": "Conférence thématique – Les pionniers de la synthèse - Osmotheque",
+      "section": "calendrier",
+      "excerpt": "Conférence thématique – Les pionniers de la synthèse 16 février 2027",
+      "headings": [
+        "Conférence thématique – Les pionniers de la synthèse 16 février 2027"
+      ],
+      "links": [
+        "/",
+        "/a-propos/",
+        "/la-collection/",
+        "/activites/",
+        "/contactez-nous/",
+        "/le-blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/calendrier/4364/",
+        "/en/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/en/contact/",
+      "title": "contact - Osmotheque",
+      "section": "en",
+      "excerpt": "NAME EMAIL ABOUT Contact us MESSAGE Write us",
+      "headings": [
+        "Write us"
+      ],
+      "links": [
+        "/en/",
+        "/en/about/",
+        "/en/the-collection/",
+        "/en/visits/",
+        "/en/contact/",
+        "/en/blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/contactez-nous/",
+        "/en/legal/"
+      ]
+    },
+    {
+      "path": "/en/blog/",
+      "title": "blog - Osmotheque",
+      "section": "en",
+      "excerpt": "Become “Corresponding Perfumer” for the Scientific Committee of the Osmothèque: CALL FOR APPLICATIONS As part of the creation of an interdisciplinary Scientific Committee made up of university researc",
+      "headings": [
+        "CALL FOR APPLICATIONS"
+      ],
+      "links": [
+        "/en/",
+        "/en/about/",
+        "/en/the-collection/",
+        "/en/visits/",
+        "/en/contact/",
+        "/en/blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/",
+        "/en/3039/",
+        "/en/bergamot-from-yesterday-until-today/",
+        "/en/agenda/",
+        "/en/blog/page/2/",
+        "/category/non-classe-en/",
+        "/en/2021/09/",
+        "/en/2016/12/",
+        "/en/2016/09/",
+        "/en/2016/07/",
+        "/en/2016/04/",
+        "/en/2016/03/",
+        "/en/2016/01/",
+        "/en/2015/12/",
+        "/en/2015/10/",
+        "/en/2015/08/",
+        "/en/2015/07/",
+        "/en/legal/"
+      ]
+    },
+    {
+      "path": "/en/legal/",
+      "title": "legal - Osmotheque",
+      "section": "en",
+      "excerpt": "The presentation and contents of this website constitute a digital work protected by intellectual property laws currently in effect. Any reproduction or representation, whether whole or partial, of th",
+      "headings": [
+        "LEGAL",
+        "Site owner",
+        "Directeur de la publication",
+        "Web hoster",
+        "Site made by"
+      ],
+      "links": [
+        "/en/",
+        "/en/about/",
+        "/en/the-collection/",
+        "/en/visits/",
+        "/en/contact/",
+        "/en/blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/en/legal/",
+        "/mentions/"
+      ]
+    },
+    {
+      "path": "/en/the-osmotheques-treasures/",
+      "title": "The Osmothèque’s treasures - Osmotheque",
+      "section": "en",
+      "excerpt": "With 3,200 perfumes in its collection, the Osmothèque is a showcase for many treasures that it takes special care in preserving. As protector of the unique heritage of the perfume world, the Osmothèqu",
+      "headings": [
+        "The Osmothèque’s treasures"
+      ],
+      "links": [
+        "/en/",
+        "/en/about/",
+        "/en/the-collection/",
+        "/en/visits/",
+        "/en/contact/",
+        "/en/blog/",
+        "/mecenat/",
+        "/adherer/",
+        "/en/the-osmotheques-treasures/",
+        "/les-tresors-de-losmotheque/",
+        "/en/legal/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "reading": "The Institute for Art and Olfaction is a Los Angeles nonprofit opening perfumery and olfactory art to more people through classes, open labs, exhibitions, archives, gatherings and collaborations. It treats scent as art, science, craft and a social practice, with attention to access, experimentation, diverse histories and mutual support. Its vocabulary moves between materials, accords, blending, noses, aromatic objects and sensory encounters. Its unusual character is the meeting of hands-on perfume education with an international experimental art community, a reference collection and inquiry into whose scent histories are told.",
+  "enemies": [
+    {
+      "idea": "Accord weavers bind unrelated smells into compulsory harmonies; breaking one note makes the whole formation stumble.",
+      "source": "/educationatiao/accord-building-classes/",
+      "why": "A fight becomes a puzzle about disrupting a blend."
+    },
+    {
+      "idea": "Eleven-week material tutors unfold a different aromatic facet each encounter, disguising the same machine as eleven different threats.",
+      "source": "/educationatiao/materials-course/",
+      "why": "Returning foes reward recognizing a smell beneath its changing facets."
+    },
+    {
+      "idea": "Beginner-grade confidence coaches spray a reassuring starter accord before marching newcomers into a dangerous practice exercise.",
+      "source": "/educationatiao/perfume-101/",
+      "why": "The invitation to experiment becomes an ambush with a readable scent cue."
+    },
+    {
+      "idea": "Open-session pipette swarms sample everyone equally, then use the samples to impersonate their scent trails.",
+      "source": "/educationatiao/open-sessions/",
+      "why": "The crew can lay false trails or hunt its own doubles."
+    },
+    {
+      "idea": "Metallic rainbow atomizers paint the air in shimmering scent bands that bend visibility and herd intruders.",
+      "source": "/events/",
+      "why": "A colorful, moving battlefield makes scent visible without reducing it to a monster cloud."
+    },
+    {
+      "idea": "Floral aldehyde mimics blend three successive versions of a white-floral lure, adapting whenever a crew identifies one.",
+      "source": "/events/list/page/2/",
+      "why": "The three-session structure becomes a learning contest."
+    },
+    {
+      "idea": "A chypre refiner strips a wild aromatic landscape down to one rigid, repeatable formula, capturing anything it considers an impurity.",
+      "source": "/events/month/",
+      "why": "Freeing the raw ingredients changes the terrain against it."
+    },
+    {
+      "idea": "The nose-training examiner gives scent-identification quizzes and sends trackers after every wrong answer.",
+      "source": "/events/month/",
+      "why": "A game of smell becomes a tense encounter with clues and consequences."
+    },
+    {
+      "idea": "A predatory reference librarian cross-indexes books, perfumes and aromatic objects, then shelves living visitors by their smell.",
+      "source": "/projects/iaocollections/",
+      "why": "The archive offers both a trap and a way to find a missing person."
+    },
+    {
+      "idea": "Awards jurors award ribbons to the strongest scent and erase subtle smells as unworthy; their judging criteria can be turned against them.",
+      "source": "/awards/",
+      "why": "Players can win by changing what the judges can perceive."
+    },
+    {
+      "idea": "A diluent dispenser waters down every scent trail until friends and foes become indistinguishable.",
+      "source": "/suppliers/",
+      "why": "A practical material creates a stealth problem for both sides."
+    },
+    {
+      "idea": "A lab scale weighs memories as if they were raw materials and tips toward whoever carries the most fragrant one.",
+      "source": "/suppliers/",
+      "why": "Its predictable balancing behavior gives the crew a physical counterplay."
+    },
+    {
+      "idea": "An accelerator sorts experimental scent projects into submission criteria, compressing unruly ideas into obedient identical drones.",
+      "source": "/accelerator/",
+      "why": "An administrative machine can be jammed with a project that fits too many categories."
+    },
+    {
+      "idea": "A symposium chorus speaks only in overlapping presentations and overwhelms listeners until someone interrupts with an unfamiliar smell.",
+      "source": "/olfactory-art-symposium-with-smell-it/",
+      "why": "The crew must turn a sensory channel into a tactical interruption."
+    },
+    {
+      "idea": "An ocean-sonics machine pairs waves of sound with invented scent memories, luring travelers toward an endless mechanical shoreline.",
+      "source": "/exhibitions/scents-sonics-ocean/",
+      "why": "Sound and scent cues can be separated to expose its illusion."
+    },
+    {
+      "idea": "A clay-tablet courier stamps fresh scent trails into brittle tablets and follows the impressions long after the trail has faded.",
+      "source": "/exhibitions/olfactory-peregrinations-cristian-marianciuc/",
+      "why": "Breaking or swapping tablets changes the pursuit."
+    },
+    {
+      "idea": "An encounter engine cycles through twelve international scent compositions, demanding each visitor respond to every one before leaving.",
+      "source": "/exhibitions/twelveencounters/",
+      "why": "Each rotation changes the encounter and creates openings."
+    },
+    {
+      "idea": "The history flattener presses many perfume traditions into one approved narrative, swallowing contradictory scent records.",
+      "source": "/educationatiao/scent-and-society/",
+      "why": "Recovered stories can overload its insistence on a single account."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Open-lab experimenters share improvised blends that scramble swarm tracking, inviting novices to help improve them.",
+      "source": "/educationatiao/open-sessions/",
+      "why": "Players gain a workshop and can contribute discoveries."
+    },
+    {
+      "idea": "Reference librarians hide surviving aromatic objects in a distributed collection, lending clues to those who return samples safely.",
+      "source": "/projects/iaocollections/",
+      "why": "A rescue mission builds a useful shared resource."
+    },
+    {
+      "idea": "A worldwide network of educators passes scent-coded warnings between safe rooms.",
+      "source": "/like-minded-people/",
+      "why": "The crew can reconnect isolated allies across the map."
+    },
+    {
+      "idea": "Newcomer guides teach a simple scent vocabulary that lets strangers compare notes without special training.",
+      "source": "/newcomers/",
+      "why": "An accessible skill becomes a tool for coordination."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Accord: a vast blending machine that absorbs every experiment and forces all aromas into one perfect, unchanging formula. Its exposed ingredient lines can be recombined to make it contradict itself.",
+      "source": "/projects/",
+      "why": "The whole institute’s cross-disciplinary experimentation becomes a battle over variety itself."
+    },
+    {
+      "idea": "The Arbiter of Scent: a moving award tribunal that ranks every smell, recruits the winners and silences the rest; the crew must restore the subtle scents it has excluded.",
+      "source": "/awards/",
+      "why": "The contest becomes a confrontation with a machine that mistakes ranking for culture."
+    },
+    {
+      "idea": "The Closed Collection: a walking library-laboratory that locks knowledge inside scent-proof vaults and manufactures obedient copies from its holdings.",
+      "source": "/projects/iaocollections/",
+      "why": "The central struggle for access gains a tangible, multi-room antagonist."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A beginner and an experienced blender disagree about a warning smell; help them combine their observations before the trackers arrive.",
+      "source": "/educationatiao/open-sessions/",
+      "why": "Different levels of expertise both matter."
+    },
+    {
+      "idea": "A spilled metallic accord leaves an iridescent trail that points in two directions as the light shifts.",
+      "source": "/events/",
+      "why": "A navigation puzzle is embedded in a glittering accident."
+    },
+    {
+      "idea": "A sample has escaped the reference library and is leaving a trail through the shelves; return it before the archive machine catalogs a visitor instead.",
+      "source": "/projects/iaocollections/",
+      "why": "A small retrieval mission introduces the living archive."
+    },
+    {
+      "idea": "A nose-training game continues unattended: identify three mystery strips to unlock a safe route, or follow a wrong scent into a loop.",
+      "source": "/events/month/",
+      "why": "A short sensory puzzle offers a meaningful shortcut."
+    },
+    {
+      "idea": "A scale refuses to balance because its weights have been scented differently; find the swapped weight while a dispenser approaches.",
+      "source": "/suppliers/",
+      "why": "Ordinary lab equipment creates a timed investigation."
+    },
+    {
+      "idea": "Two scent messengers from different regions have each lost half a shared accord; reunite their samples to reveal a meeting place.",
+      "source": "/projects/pan-american-scent-summit/",
+      "why": "Regional exchange becomes a cooperative clue."
+    },
+    {
+      "idea": "A small group session has been sealed at the wrong headcount; the crew can free everyone by tricking the counter with scented decoys.",
+      "source": "/educationatiao/groups/",
+      "why": "The group-size detail becomes a playful obstacle."
+    },
+    {
+      "idea": "A book on perfume history and a technical manual lead to different ways past the same machine; carrying both lets the crew improvise a third.",
+      "source": "/reading-list/",
+      "why": "Culture and technical knowledge become complementary tools."
+    },
+    {
+      "idea": "A wandering juror tries to award a ribbon to a passing crew member’s scent, attracting other judges unless the ribbon is redirected.",
+      "source": "/awards/",
+      "why": "A comic distinction becomes an escalating pursuit."
+    },
+    {
+      "idea": "An unfinished incense accord is drifting through a corridor; add or remove a component to reveal which doorway the draft is coming from.",
+      "source": "/events/month/",
+      "why": "Blending doubles as environmental investigation."
+    },
+    {
+      "idea": "A perfume journal page carries a community’s scent story in a fading trace; copy its ingredients before the archive drone takes it.",
+      "source": "/projects/alabastron/",
+      "why": "Preserving a story requires attention and quick choices."
+    },
+    {
+      "idea": "A scattered experimental summit is trying to convene across isolated rooms; route scent signals so each participant knows when to speak.",
+      "source": "/projects/ess/",
+      "why": "A broken gathering becomes a small coordination challenge."
+    },
+    {
+      "idea": "A talisman emits a calming scent in pulses, creating brief safe intervals through a machine patrol.",
+      "source": "/exhibitions/talisman-by-persephenie/",
+      "why": "Timing and sensory observation open a noncombat route."
+    }
+  ]
+}

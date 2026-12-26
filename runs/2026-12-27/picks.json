@@ -1,0 +1,13 @@
+{
+  "thread": "Follow a scent from the perfumer's collection of aromatic materials into the art of blending, then discover the inventive vessels that hold it. The swarm can become a fragrant accord, a perfume organ, or a porcelain bottle shaped like an animal.",
+  "candidates": [
+    {"name":"Institute for Art and Olfaction","url":"https://artandolfaction.com/","why":"Reference aromatics, experimental scent projects and perfume education offer raw materials and imaginative blends to become."},
+    {"name":"Osmothèque","url":"https://www.osmotheque.fr/","why":"A fragrance archive preserves scents and the stories of their creation, inviting the swarm to become a forgotten perfume or an aromatic ingredient."},
+    {"name":"Museu del Perfum","url":"https://museudelperfum.com/en/","why":"Ancient vessels and commercial perfume bottles trace an unusually varied history of containers and scent."},
+    {"name":"Gardiner Museum","url":"https://www.gardinermuseum.on.ca/","why":"Its scent bottle collection includes porcelain animals, flowers and figures, some with multiple compartments and secret mirrors."},
+    {"name":"Pola Museum of Art","url":"https://www.polamuseum.or.jp/en/","why":"The cosmetic utensils collection includes elaborate perfume bottles, powder boxes and traveling toilet sets."},
+    {"name":"Corning Museum of Glass","url":"https://www.cmog.org/","why":"Glassmaking techniques and collections of delicate vessels give the swarm stoppers, flasks and molten forms to inhabit."},
+    {"name":"New Orleans Museum of Art","url":"https://noma.org/","why":"Its perfume bottle exhibition explores scent containers in glass, porcelain, silver and other materials across centuries."},
+    {"name":"The Metropolitan Museum of Art","url":"https://www.metmuseum.org/","why":"Collections of decorative arts and ancient vessels offer richly shaped containers and ornaments for the swarm to explore."}
+  ]
+}

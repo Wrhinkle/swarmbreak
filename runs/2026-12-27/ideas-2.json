@@ -1,0 +1,186 @@
+{
+  "reading": "The Osmothèque is an international perfume conservatory, preserving fragrances as fragile cultural heritage and carriers of durable memory. Its vocabulary is collections, treasures, vanished perfumes, olfactory conferences, preservation, patronage and craft. It invites members, supporters and visitors into scent sessions rather than treating perfume as a mere product. Its distinctive tension is an archive of something fleeting: thousands of perfumes, including hundreds no longer found, encountered through historical themes from court perfumers to synthesis and intergenerational memory. The crawl also contains different collection counts, suggesting records from different moments rather than a single settled inventory.",
+  "enemies": [
+    {
+      "idea": "Orangery pruners graft metal branches onto anything that smells of citrus, cultivating mobile Versailles groves.",
+      "source": "/calendrier/conference-thematique-les-orangers-de-versailles-et-des-trianons/",
+      "why": "Cutting a branch changes the cover and scent trails across the battlefield."
+    },
+    {
+      "idea": "Court perfumer automata enforce an ever-changing scent etiquette, marking anyone improperly fragrant for pursuit.",
+      "source": "/calendrier/4308/",
+      "why": "Players can spoof an acceptable scent or exploit rival rules."
+    },
+    {
+      "idea": "Cassolette crawlers heat themselves until their fragrant payload flushes intruders from hiding.",
+      "source": "/calendrier/conference-thematique-cassolettes-vases-pots-pourris-et-vinaigrettes/",
+      "why": "They telegraph attacks through warming scent before the burst."
+    },
+    {
+      "idea": "Pot-pourri vessels scatter mechanical petals that assemble into decoy bodies.",
+      "source": "/calendrier/conference-thematique-cassolettes-vases-pots-pourris-et-vinaigrettes/",
+      "why": "The crew must identify the moving vessel among its fragrant copies."
+    },
+    {
+      "idea": "Vinaigrette mites collect sharp smells and release them to erase a crew’s scent markings.",
+      "source": "/calendrier/conference-thematique-cassolettes-vases-pots-pourris-et-vinaigrettes/",
+      "why": "They disrupt navigation without taking away a player’s agency."
+    },
+    {
+      "idea": "Synthesis pioneers build substitute scent molecules from nearby materials, adapting their lures to whatever the crew trusts.",
+      "source": "/calendrier/4364/",
+      "why": "Their imitations improve visibly and can be fed misleading ingredients."
+    },
+    {
+      "idea": "Madeleine memory harvesters offer a comforting aroma, then steal the route associated with the memory it evokes.",
+      "source": "/calendrier/atelier-olfactif-intergenerationnel-la-madeleine-de-proust/",
+      "why": "A tempting shortcut becomes a navigational puzzle shared across generations."
+    },
+    {
+      "idea": "Treasure custodians encase living visitors in protective shells to preserve their unique scent.",
+      "source": "/les-tresors-de-losmotheque/",
+      "why": "The rescue target is also the custodian’s precious cargo, encouraging precision."
+    },
+    {
+      "idea": "Lost-fragrance trackers seek the 800 vanished perfumes and classify any unfamiliar scent as an escaped specimen.",
+      "source": "/la-collection/",
+      "why": "Ordinary supplies can lure them away or draw a dangerous crowd."
+    },
+    {
+      "idea": "Inventory counters alternate between 3,200 and 4,000 specimens, manufacturing duplicates to settle the discrepancy.",
+      "source": "/en/the-osmotheques-treasures/",
+      "why": "Destroying duplicates may only make the count more unstable."
+    },
+    {
+      "idea": "A decorative-arts exhibit sentinel gilds everything it touches, making scent vessels beautiful but impossible to open.",
+      "source": "/calendrier/conference-thematique-1925-la-consecration-de-la-parfumerie-francaise-a-lexposition-des-arts-decoratifs-de-paris-2/",
+      "why": "Its gilding creates both durable cover and locked objectives."
+    },
+    {
+      "idea": "A guided-tour usher herds the crew from one scent station to another, sealing each exit until its lesson is complete.",
+      "source": "/calendrier/visite-guidee-exposition-lame-de-la-parfumerie-francaise-6/",
+      "why": "The prescribed route can be manipulated to redirect the swarm."
+    },
+    {
+      "idea": "Patronage collectors demand a donation of skill, scent or material and seize it if refused.",
+      "source": "/mecenat/",
+      "why": "The crew can bargain with expendable offerings or stage a distraction."
+    },
+    {
+      "idea": "Membership wardens sort intruders into youth, individual and corporate categories, applying a different trap to each.",
+      "source": "/adherer/",
+      "why": "Changing apparent group composition changes the encounter."
+    },
+    {
+      "idea": "Olfactory lecturers release scent cues that make listener drones repeat and amplify their commands.",
+      "source": "/activites/",
+      "why": "Interrupting a cue turns an obedient chorus into confusion."
+    },
+    {
+      "idea": "Scientific committee samplers cross-check every odor against one another and swarm anything they cannot agree on.",
+      "source": "/en/blog/",
+      "why": "Deliberate ambiguity can make them dispute a target."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A surviving scent conservator carries tiny reference samples and can distinguish authentic traces from swarm imitations.",
+      "source": "/a-propos/",
+      "why": "They give the crew a practical way to test tempting clues."
+    },
+    {
+      "idea": "Young members map safe passages by exchanging scent memories with older members.",
+      "source": "/adherer/",
+      "why": "Their different associations reveal routes neither group could find alone."
+    },
+    {
+      "idea": "Volunteer patrons pool materials and specialist skills to repair damaged specimen containers.",
+      "source": "/mecenat/",
+      "why": "Helping them protects a useful resupply point."
+    },
+    {
+      "idea": "A corresponding perfumer compares notes with researchers to expose a synthetic lure.",
+      "source": "/en/blog/",
+      "why": "An ally turns scientific disagreement into an actionable clue."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Conservator Engine preserves every scent by removing its source from the world, keeping a vast moving archive of stolen odors.",
+      "source": "/en/about/",
+      "why": "Freeing specimens changes its arsenal and gradually opens paths through its body."
+    },
+    {
+      "idea": "The Grand Nose conducts an olfactory lecture with the whole swarm, blending court, orangery and lost perfumes into commands.",
+      "source": "/activites/",
+      "why": "Each scent movement has a distinct tell and can be interrupted by returning its reference sample."
+    },
+    {
+      "idea": "The Treasury of Absence builds a body from replicas of vanished perfumes and demands the crew surrender new memories to complete its collection.",
+      "source": "/la-collection/",
+      "why": "Players can turn its obsession with completeness against it by presenting incompatible samples."
+    }
+  ],
+  "events": [
+    {
+      "idea": "An orange-scented branch extends across a gap, then begins pulling its roots back toward the orangery.",
+      "source": "/calendrier/conference-thematique-les-orangers-de-versailles-et-des-trianons/",
+      "why": "A crossing becomes a timed choice between passage and a useful cutting."
+    },
+    {
+      "idea": "Two generations recognize the same madeleine scent differently and disagree about which corridor is safe.",
+      "source": "/calendrier/atelier-olfactif-intergenerationnel-la-madeleine-de-proust/",
+      "why": "Both memories contain clues to different parts of the route."
+    },
+    {
+      "idea": "A sealed treasure vessel rolls toward a heat vent while its custodian insists it must never be handled.",
+      "source": "/les-tresors-de-losmotheque/",
+      "why": "The crew must improvise a careful rescue under pressure."
+    },
+    {
+      "idea": "A tour group of drones pauses at an empty exhibit, waiting for someone to provide the missing scent.",
+      "source": "/calendrier/visite-guidee-exposition-lame-de-la-parfumerie-francaise-6/",
+      "why": "A convincing substitute earns passage but may follow the crew later."
+    },
+    {
+      "idea": "A broken synthesis machine produces a convincing scent of safety from the crew’s own supplies.",
+      "source": "/calendrier/4364/",
+      "why": "Recognizing the missing ingredients exposes the false trail."
+    },
+    {
+      "idea": "A patron offers a rare container in exchange for repairing a tool needed by the archive.",
+      "source": "/mecenat/",
+      "why": "The reward requires a tangible choice of time and resources."
+    },
+    {
+      "idea": "A membership warden cannot decide whether a mixed group is an individual or a collective.",
+      "source": "/adherer/",
+      "why": "The crew can negotiate, split up or exploit its classification delay."
+    },
+    {
+      "idea": "An old group visit loops through the same room, with one additional scent on each circuit.",
+      "source": "/calendrier/visites-goupe/",
+      "why": "Identifying the new note reveals where the loop can be broken."
+    },
+    {
+      "idea": "A cassolette and a pot-pourri vase compete to fill a room with their scents, obscuring a specimen between them.",
+      "source": "/calendrier/conference-thematique-cassolettes-vases-pots-pourris-et-vinaigrettes/",
+      "why": "Redirecting the competing plumes creates a brief clear route."
+    },
+    {
+      "idea": "A decorative-arts sentinel is gilding a specimen case shut while a survivor tries to remove its contents.",
+      "source": "/calendrier/conference-thematique-1925-la-consecration-de-la-parfumerie-francaise-a-lexposition-des-arts-decoratifs-de-paris-2/",
+      "why": "The crew can interrupt the process or find a way through the fresh coating."
+    },
+    {
+      "idea": "Two inventory machines argue over the number of preserved perfumes and keep exchanging the same sample.",
+      "source": "/en/the-collection/",
+      "why": "Returning the sample to its shelf may settle the dispute or expose a missing record."
+    },
+    {
+      "idea": "A scent lecturer broadcasts a lesson to idle drones; one wrong note makes half the audience turn toward the other half.",
+      "source": "/en/visits/",
+      "why": "A careful intervention can open a route without a direct fight."
+    }
+  ]
+}
