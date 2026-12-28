@@ -14,3 +14,12 @@ describe('fight walkthrough', () => {
     expect(orderExplanation).toMatch(/choose a crew member and a routine.*Queue order/i);
   });
 });
+
+it('explains the fight health, shield and visible status indicators', async () => {
+  const { healthExplanation } = await import('./walkthrough');
+  expect(healthExplanation).toMatch(/HP.*down/i);
+  expect(healthExplanation).toMatch(/shield.*damage/i);
+  expect(healthExplanation).toMatch(/readiness.*turn/i);
+  expect(healthExplanation).toMatch(/stunned.*skip/i);
+  expect(healthExplanation).toMatch(/charging/i);
+});
