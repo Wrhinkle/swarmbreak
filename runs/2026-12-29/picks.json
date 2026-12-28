@@ -1,0 +1,45 @@
+{
+  "thread": "Follow glass from the furnace into bottles and vessels, then let light pass through painted windows. The swarm can become a glassblower's tool, a green bottle with an embossed mark, or a jewel-colored creature in a pane.",
+  "candidates": [
+    {
+      "name": "Corning Museum of Glass",
+      "url": "https://info.cmog.org/",
+      "why": "Glassmaking techniques, furnaces and tools lead into a collection of ancient vessels, fantastical sculptures and thousands of other glass objects."
+    },
+    {
+      "name": "Historic Glass Bottle Identification and Information",
+      "url": "https://secure-sha.org/bottle/",
+      "why": "Bottle shapes, colors, seams, stoppers and maker's marks turn everyday containers into a menagerie of curious glass bodies."
+    },
+    {
+      "name": "The Stained Glass Museum",
+      "url": "https://stainedglassmuseum.com/",
+      "why": "Painted panels, fragments, preparatory designs and the tools of leading and glazing offer the swarm figures made of colored light."
+    },
+    {
+      "name": "Vitromusée Romont",
+      "url": "https://vitromusee.ch/en/vitromusee-english/",
+      "why": "Swiss stained glass, reverse glass paintings, decorative objects and demonstrations reveal many ways to shape and paint transparent surfaces."
+    },
+    {
+      "name": "Bergstrom-Mahler Museum of Glass",
+      "url": "https://bmmglass.com/",
+      "why": "Glass paperweights, Victorian baskets, Germanic vessels and contemporary sculpture hold miniature worlds and unexpected shapes."
+    },
+    {
+      "name": "National Cambridge Collectors",
+      "url": "https://cambridgeglass.org/",
+      "why": "A virtual museum of Cambridge glass, historical catalogues, patterns and colors offers an array of etched bowls, figurines and elaborate tableware."
+    },
+    {
+      "name": "Kunstmuseum Den Haag",
+      "url": "https://www.kunstmuseum.nl/en",
+      "why": "European and modern glass collections include engraved goblets, decorated drinking vessels and inventive Dutch studio glass."
+    },
+    {
+      "name": "Getty",
+      "url": "https://www.getty.edu/",
+      "why": "Its open ancient-glass catalogue explores hundreds of vessels, from delicate bottles and cups to richly colored glass and the techniques used to make them."
+    }
+  ]
+}

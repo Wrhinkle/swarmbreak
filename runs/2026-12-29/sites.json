@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "secure-sha.org",
+   "name": "Historic Glass Bottle Identification and Information",
+   "url": "https://secure-sha.org/bottle/",
+   "file": "runs/2026-12-29/sites/secure-sha.org.json"
+  },
+  {
+   "host": "stainedglassmuseum.com",
+   "name": "The Stained Glass Museum",
+   "url": "https://stainedglassmuseum.com/",
+   "file": "runs/2026-12-29/sites/stainedglassmuseum.com.json"
+  },
+  {
+   "host": "bmmglass.com",
+   "name": "Bergstrom-Mahler Museum of Glass",
+   "url": "https://bmmglass.com/",
+   "file": "runs/2026-12-29/sites/bmmglass.com.json"
+  }
+ ]
+}

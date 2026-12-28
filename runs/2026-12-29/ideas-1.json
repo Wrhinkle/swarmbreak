@@ -1,0 +1,216 @@
+{
+  "reading": "The Society for Historical Archaeology is an international scholarly community studying the archaeology of the modern world, especially material remains alongside documentary records. Its crawl combines research publications, conferences, field training and professional support with public interpretation, ethics, preservation, climate heritage and underwater archaeology. It cares about the context and curation of evidence, the communities connected to heritage, and who can participate in the profession. Its vocabulary includes assemblages, site formation, thematic collections, repositories, interpretation, field schools and maritime archaeology. Unusually, an identification guide to historic bottles sits alongside shipwreck research, policy discussions, membership governance and the practical work of sustaining a field community; the mundane object and the large historical argument continually meet.",
+  "enemies": [
+    {
+      "idea": "Context Stripper: a digging machine lifts every find out of its layer and launches it as an unlabeled projectile.",
+      "source": "/",
+      "why": "The crew must defend the relationship between objects and surroundings, not merely save objects."
+    },
+    {
+      "idea": "Bottle Typologist: a glass-jawed crawler sorts anything it catches by base, body and finish, then squeezes it into the nearest bottle shape.",
+      "source": "/bottle/",
+      "why": "Recognizable diagnostic parts become distinct attack stages and escape routes."
+    },
+    {
+      "idea": "False-Date Kiln: a furnace stamps misleading dates onto fresh glass and scatters shards to contaminate a site.",
+      "source": "/bottle/",
+      "why": "Its harmless-looking debris turns later investigation into a puzzle."
+    },
+    {
+      "idea": "Formation Engine: abandoned mechanical hulls deliberately sink into one another, building a walking ship graveyard that grows as it sheds pieces.",
+      "source": "/sha-special-publication-and-author-perspective-2/2022/04/",
+      "why": "Site formation becomes an enemy that can be dismantled only by changing how its layers accumulate."
+    },
+    {
+      "idea": "Deepwater Mapper: a pressure-armored surveyor pins targets with mapping beams, then excavates whatever remains inside the grid.",
+      "source": "/new-thematic-issue-historical-archaeology-mardi-gras-shipwreck-project/2017/09/",
+      "why": "A mapped grid telegraphs danger while the deep-water machine makes terrain matter."
+    },
+    {
+      "idea": "Repository Misrouter: a cabinet-legged machine assigns every rescued object to the wrong repository and carries it away along glowing map routes.",
+      "source": "/resources/archaeological-repository-survey/",
+      "why": "The crew can intercept routes and reunite mixed collections."
+    },
+    {
+      "idea": "Interpretation Leech: it repeats one confident explanation for every find, growing armor each time its story goes unchallenged.",
+      "source": "/category/communications/",
+      "why": "Contradictory evidence is a weapon against certainty."
+    },
+    {
+      "idea": "Evaluation Meter: a measuring automaton scores public archaeology solely by how quickly it can clear people out of a site.",
+      "source": "/evaluate-your-public-archaeology/2018/06/",
+      "why": "The wrong metric makes its patrol predictable and invites a clever intervention."
+    },
+    {
+      "idea": "Climate Ledger: a machine attributes every shifting landscape to a single cause and buries evidence of human choices under neat columns.",
+      "source": "/climate-heritage-initiative/",
+      "why": "Players expose a more complicated story by recovering mismatched records."
+    },
+    {
+      "idea": "Curriculum Freezer: it stacks lessons into ice blocks and insists learning must remain exactly as it was in one cold season.",
+      "source": "/archaeology-of-learning-in-the-little-ice-age/2025/02/",
+      "why": "Breaking and rearranging frozen lessons changes its attacks."
+    },
+    {
+      "idea": "Relevance Auditor: a forum machine demands that every object prove its immediate usefulness or be compressed into scrap.",
+      "source": "/building-arguments-for-contemporary-relevance-at-sha2020/2019/12/",
+      "why": "The crew can argue with artifacts by demonstrating unexpected connections."
+    },
+    {
+      "idea": "Plurality Press: a factory assemblage sorts traces of labor into identical workers and crushes any object that does not fit.",
+      "source": "/new-thematic-issue-of-historical-archaeology-on-labor-and-plurality-in-the-northeast/2018/04/",
+      "why": "Different tools jam different parts of a machine obsessed with sameness."
+    },
+    {
+      "idea": "Capital Converter: a counting machine weighs old objects only as commodities and turns every exchange nearby into a toll.",
+      "source": "/rethinking-the-archaeology-of-capitalism-new-collection-in-historical-archaeology/2019/12/",
+      "why": "Trading unexpected, noncommercial gifts can confuse its accounting."
+    },
+    {
+      "idea": "Membership Molter: a many-tiered machine changes its shell for each classification and tries to assign the crew permanent roles.",
+      "source": "/join-sha/",
+      "why": "Its role labels dictate distinct behaviors that players can swap or exploit."
+    },
+    {
+      "idea": "Quorum Claw: a committee machine refuses to stop excavating until enough of its detachable hands vote to halt.",
+      "source": "/about-us/volunteer/",
+      "why": "Each captured hand changes the count, turning a fight into a moving quorum puzzle."
+    },
+    {
+      "idea": "Amendment Worm: a segmented automaton rearranges constitutional articles to make its own excavation orders appear legitimate.",
+      "source": "/about-us/sha-constitution/",
+      "why": "Players can restore the article sequence to turn its orders against it."
+    },
+    {
+      "idea": "Regional Generalizer: a rolling atlas flattens every local assemblage into the same specimen, ignoring the regional introductions it carries.",
+      "source": "/regional-introductions-historical-archaeology/2017/02/",
+      "why": "Region-specific clues break its one-size-fits-all shield."
+    },
+    {
+      "idea": "Wreck Diver Decoy: a mechanical diver retrieves shiny isolated objects while cutting the survey lines that record where they came from.",
+      "source": "/sha-special-pub-and-author-perspective/2025/04/",
+      "why": "The crew must protect the evidence trail as well as the find."
+    },
+    {
+      "idea": "Job Sorter: a many-legged recruiter shunts every passing machine into an endless field-school assignment, regardless of skill or destination.",
+      "source": "/job-board/",
+      "why": "Changing its geographic and job-type assignments redirects its workforce."
+    },
+    {
+      "idea": "Roundtable Mill: a wheeled table spins faster with every opinion until no one can be heard, sweeping finds off the ground.",
+      "source": "/roundtable-luncheons-2017-sha-annual-conference-fort-worth-texas-january-4-7-2017/2017/01/",
+      "why": "Stopping it requires creating a pause rather than overpowering it."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Context Keepers: small field-recording machines mark where each displaced object was found and guide the crew back to its layer.",
+      "source": "/",
+      "why": "They restore the relationships the swarm destroys."
+    },
+    {
+      "idea": "Repository Couriers: independent cataloging machines carry collections to safe repositories and leave the crew a trail of matching identifiers.",
+      "source": "/resources/archaeological-repository-survey/",
+      "why": "A rescue becomes a route-following and matching challenge."
+    },
+    {
+      "idea": "Bottle Menders: patient glass sorters identify fragments by their bases and finishes, offering clues without pretending a partial bottle is complete.",
+      "source": "/bottle/",
+      "why": "Their partial identifications reward careful observation."
+    },
+    {
+      "idea": "Field Support Circle: a network of caretaking machines shelters the crew and keeps a safe route open while fieldwork continues.",
+      "source": "/the-importance-of-childcare-support-networks-for-archaeologists/2019/09/",
+      "why": "Mutual support becomes a practical refuge in the middle of a dig."
+    },
+    {
+      "idea": "Underwater Advisers: free-swimming survey machines help plan a non-destructive route through submerged wreckage.",
+      "source": "/underwater/",
+      "why": "They turn underwater navigation into collaborative exploration."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Assemblage: a vast excavator made of mismatched ship timbers, bottle glass and filing cabinets builds a single authoritative history from objects it has torn out of context.",
+      "source": "/",
+      "why": "Its armor falls away when the crew reconnects objects, documents and find locations."
+    },
+    {
+      "idea": "The Eternal Society: a committee-machine that tries to preserve the modern world by freezing every collection, interpretation and discussion in its current state.",
+      "source": "/about-us/sha-constitution/",
+      "why": "Its rotating publication, meeting and amendment mechanisms offer several ways to reopen the future."
+    },
+    {
+      "idea": "The Site Formation Engine: an industrial seabed that makes new layers of wreckage faster than anyone can document them, then claims its own deposits are ancient.",
+      "source": "/sha-special-publication-and-author-perspective-2/2022/04/",
+      "why": "The crew must interrupt a whole process rather than simply break a monster."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A bottle mender has three shards and two plausible reconstructions; a patrol is closing in before the crew can find the missing base.",
+      "source": "/bottle/",
+      "why": "A timed choice still leaves room for uncertainty."
+    },
+    {
+      "idea": "A repository courier has swapped two collection labels at a fork; the crew can trace each route before the next pickup.",
+      "source": "/resources/archaeological-repository-survey/",
+      "why": "A small sorting problem has consequences for future discoveries."
+    },
+    {
+      "idea": "A survey grid flickers across an unidentified wooden hull; the crew can preserve the map while dodging a deepwater excavator.",
+      "source": "/new-thematic-issue-historical-archaeology-mardi-gras-shipwreck-project/2017/09/",
+      "why": "Navigation and documentation compete for attention."
+    },
+    {
+      "idea": "An abandoned mechanical boat catches on two older hulls and starts a new layer; choose whether to stabilize it or record the formation as it happens.",
+      "source": "/sha-special-publication-and-author-perspective-2/2022/04/",
+      "why": "A mundane accumulation becomes a live field decision."
+    },
+    {
+      "idea": "An evaluation machine counts only visitors who leave immediately; the crew can change what it measures while a public tour waits.",
+      "source": "/evaluate-your-public-archaeology/2018/06/",
+      "why": "A metric can be repaired through action."
+    },
+    {
+      "idea": "A roundtable has room for one more object on its discussion tray, but adding it may unbalance the spinning table.",
+      "source": "/roundtable-luncheons-2017-sha-annual-conference-fort-worth-texas-january-4-7-2017/2017/01/",
+      "why": "A conversation and a balancing puzzle happen at once."
+    },
+    {
+      "idea": "A field support circle needs someone to carry supplies across a swarm patrol so its sheltered workspace can stay open.",
+      "source": "/the-importance-of-childcare-support-networks-for-archaeologists/2019/09/",
+      "why": "A modest delivery protects the people doing the work."
+    },
+    {
+      "idea": "A job sorter sends a repair drone to the wrong geographic area; reassign it before it digs up a safe path.",
+      "source": "/job-board/",
+      "why": "Its classification system becomes a puzzle with a visible payoff."
+    },
+    {
+      "idea": "An underwater adviser asks the crew to lay a survey line around a fragile wreck before scavenger machines arrive.",
+      "source": "/underwater/",
+      "why": "Preparation creates a useful route for later visits."
+    },
+    {
+      "idea": "A committee of detachable mechanical hands is deadlocked over stopping an excavation; one missing hand is trapped under its own equipment.",
+      "source": "/about-us/volunteer/",
+      "why": "Rescue changes the vote without requiring a fight."
+    },
+    {
+      "idea": "A climate ledger has filed a modern object beneath an older layer; compare its material evidence with a surviving record to correct the sequence.",
+      "source": "/climate-heritage-initiative/",
+      "why": "Evidence from different sources exposes the machine’s mistake."
+    },
+    {
+      "idea": "A conference workshop machine is teaching every tool the same task; a crew member can demonstrate a different use to free its apprentices.",
+      "source": "/workshops-2017-sha-annual-conference-fort-worth-texas-january-4-7-2017/2016/12/",
+      "why": "A hands-on lesson doubles as a small liberation."
+    },
+    {
+      "idea": "Two regional introductions disagree about an unmarked assemblage; collect one local clue before the atlas machine erases both possibilities.",
+      "source": "/regional-introductions-historical-archaeology/2017/02/",
+      "why": "The crew earns a distinction instead of guessing a label."
+    }
+  ]
+}

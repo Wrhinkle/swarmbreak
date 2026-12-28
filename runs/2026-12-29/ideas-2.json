@@ -1,0 +1,216 @@
+{
+  "reading": "The Stained Glass Museum in Ely collects, displays, researches and lends stained glass, from windows and fragments to preparatory cartoons, maquettes and tools. It treats the medium as both historical evidence and a living craft: workshops teach fusing, painting, leading, copper foiling and screen printing, while school sessions explore light, colour, portraiture and storytelling. Conservation, access, community window projects and sharing the collection beyond the museum matter alongside scholarship. Its vocabulary runs from flashed glass, acid-etching and glazing to loans, collections maps and study tours. Distinctively, this independent, largely self-funded museum joins fragile objects, the skills used to make them, their places of origin and the people learning to look through them.",
+  "enemies": [
+    {
+      "idea": "Came Stitcher: A swarm glazier draws lead lines across moving rooms, dividing the floor into panes and trapping anyone who stands at an intersection.",
+      "source": "/leadingandglazing",
+      "why": "Its seams telegraph the next safe route while turning assembly into a territorial attack."
+    },
+    {
+      "idea": "Foil Clasper: Copper-foil machines wrap the edges of loose objects, then solder them into a rolling, mismatched shell around themselves.",
+      "source": "/copperfoiling",
+      "why": "Players can interrupt the joining or lure the claspers toward useful scrap."
+    },
+    {
+      "idea": "Kiln Herd: Fusing drones heat scattered coloured pieces until they sag together, creating slow molten barriers that harden behind the crew.",
+      "source": "/glassfusing",
+      "why": "A chase changes shape as hot obstacles cool into cover."
+    },
+    {
+      "idea": "Stencil Printer: A screen-printing unit lays the same glass pattern over every transparent surface; its repeated shapes become decoys for the swarm.",
+      "source": "/screenprinting",
+      "why": "The identical silhouettes make reading a room a visual puzzle."
+    },
+    {
+      "idea": "Flashed-Glass Peeler: An etching drone strips the outer colour from layered glass and uses the revealed shapes to signal hidden machines.",
+      "source": "/glossary",
+      "why": "Removing colour becomes a tell for an imminent ambush, and the newly exposed layer can be used as a counter-signal."
+    },
+    {
+      "idea": "Cartoon Usurper: A preparatory cartoon crawls ahead of its unfinished glass body, tracing outlines on the ground that the swarm fills with hard panes.",
+      "source": "/collections",
+      "why": "The crew can see the intended construction before it becomes solid."
+    },
+    {
+      "idea": "Maquette Swarm: Little model-makers assemble miniature versions of the room, then force nearby panels to rearrange to match their model.",
+      "source": "/collections",
+      "why": "Breaking or modifying the model changes the terrain instead of merely damaging an enemy."
+    },
+    {
+      "idea": "Borrower in Perpetuity: A loan-enforcement machine crates useful objects as soon as it declares them unsafe, then moves them between guarded storage points.",
+      "source": "/loans",
+      "why": "A recovery mission moves across the map and the crated object stays intact."
+    },
+    {
+      "idea": "Condition Monitor: A security and environmental monitor mistakes footsteps and changing light for threats to a loan, sealing doors and summoning handlers.",
+      "source": "/loans",
+      "why": "The crew can make a quiet, stable route or deliberately trigger a diversion."
+    },
+    {
+      "idea": "Origin Retracer: A map-reading swarm insists every panel must return to its place of origin and drags glass through anything in its path.",
+      "source": "/collectionsmap",
+      "why": "Its predictable destination creates a moving hazard and an opportunity to intercept a valuable panel."
+    },
+    {
+      "idea": "Portrait of Authority: A machine portrait assesses posture and arranges nearby figures into an ever more imposing composition, pinning them in coloured light.",
+      "source": "/learningks2",
+      "why": "The crew can disrupt its picture by stepping out of the pose or changing the light."
+    },
+    {
+      "idea": "Spectrum Examiner: A light-and-colour teaching instrument sorts everything it illuminates by colour and sends matching drones after each group.",
+      "source": "/learningks2",
+      "why": "Changing the light changes who gets pursued."
+    },
+    {
+      "idea": "Roundel Roller: A circular glasswork machine rolls through passages, collecting the colours of tissue-paper windows and projecting them as confusing false exits.",
+      "source": "/crafts",
+      "why": "Its round shape makes it possible to redirect down a slope."
+    },
+    {
+      "idea": "Scratch-Cloak Moth: Mechanical moths wear black scratch-art cloaks; each scrape exposes a bright pattern that attracts more machines.",
+      "source": "/crafts",
+      "why": "Avoiding damage is as interesting as fighting, and exposed patterns can be used as lures."
+    },
+    {
+      "idea": "Gazetteer Surveyor: County-survey drones measure every opening and overwrite the local route with a rigid inventory of windows, blocking unrecorded passages.",
+      "source": "/externallinks",
+      "why": "An improvised new opening defeats a machine obsessed with existing records."
+    },
+    {
+      "idea": "Style-Cycle Collector: A collector changes its glass armour through successive historical styles, borrowing a different movement pattern in each phase.",
+      "source": "/histsg",
+      "why": "Players learn a sequence of visual tells across centuries of design."
+    },
+    {
+      "idea": "Conservation Frame: An overzealous framing machine encloses anything it identifies as fragile, including working equipment, in protective cages.",
+      "source": "/conservation",
+      "why": "Its attempt to protect creates an obstacle that can also shield the crew."
+    },
+    {
+      "idea": "Study Tour Marshal: A tour marshal insists on visiting its selected sites in order and sweeps anyone nearby along its route with folding glass barriers.",
+      "source": "/toursandlectures",
+      "why": "A predictable procession offers both a moving trap and a ride past another patrol."
+    },
+    {
+      "idea": "Wildfolk Masquerade: A swarm of painted-glass animals changes shape whenever coloured light passes over it, borrowing the exhibition’s mood of transformation.",
+      "source": "/Exhibitions",
+      "why": "Altering the light lets the crew choose which form they face."
+    },
+    {
+      "idea": "Collections Fund Accumulator: A hoarding machine gathers fragments for the collection and keeps adding them to an expanding shell, even when the fragments belong elsewhere.",
+      "source": "/collectionsfund",
+      "why": "Its growing armour reveals what it has stolen and offers tempting pieces to rescue."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Careful Carrier: A surviving handling rig helps the crew carry a fragile panel upright through a dangerous room.",
+      "source": "/conservation",
+      "why": "Keeping the object steady creates a cooperative rescue with an ally suited to its work."
+    },
+    {
+      "idea": "The Workshop Relay: Independent craft stations still join individual contributions into a shared window; restored, they build a safe coloured-light signal for distant allies.",
+      "source": "/windowprojects",
+      "why": "A community collaboration becomes a practical network assembled piece by piece."
+    },
+    {
+      "idea": "The Light Teacher: A surviving light-and-colour teaching device shows which coloured panes redirect a beam without alerting the swarm.",
+      "source": "/learningks2",
+      "why": "It teaches the crew a reusable way to solve local light puzzles."
+    },
+    {
+      "idea": "The Loan Box: A resilient travelling learning box brings spare materials to isolated crews and accepts repaired pieces for the next stop.",
+      "source": "/learningloansboxes",
+      "why": "A modest educational object becomes a mobile supply line."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Total Collection: A great assemblage of fragments, tools, cartoons and maquettes tries to complete itself by turning the entire museum into one fixed artwork. Its drawn plans attack first; its finished panes reshape the arena.",
+      "source": "/collections",
+      "why": "It combines the museum’s objects and making process into a fight where destroying the plan prevents the next construction."
+    },
+    {
+      "idea": "The Future Window: A vast swarm-built window projects a single perfect future and tries to freeze every visitor and object into it. The crew can alter its picture by restoring different coloured panels and opening paths through the frame.",
+      "source": "/vision",
+      "why": "The museum’s future-facing mission becomes a battle over whether a collection stays open to change."
+    },
+    {
+      "idea": "The Grand Lender: A many-armed registrar sends its glass limbs out in crates and recalls them to repair itself, treating the whole world as an overdue loan.",
+      "source": "/loans",
+      "why": "Severing its return routes and protecting the borrowed panels turn its own distribution network against it."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A panel is on the move: A transport rig carrying a borrowed panel is stuck between two patrols; escort it or redirect its route without breaking its cargo.",
+      "source": "/loans",
+      "why": "The reward depends on protecting a fragile object during movement."
+    },
+    {
+      "idea": "The wrong origin: Two retrieval machines argue over the origin of a fragment and tug it in opposite directions; the crew can reunite the fragment with a nearby panel to settle the dispute.",
+      "source": "/collectionsmap",
+      "why": "A map of origins becomes an immediate physical dilemma."
+    },
+    {
+      "idea": "Twilight tour: At dusk a surviving tour lamp lights one pane at a time, revealing a safe route that changes as the room darkens.",
+      "source": "/twilighttours",
+      "why": "A familiar tour becomes a timed journey through changing light."
+    },
+    {
+      "idea": "Make a tissue window: A paper window blocks a swarm scanner only while its colours are arranged in the right order; loose pieces nearby let the crew change the pattern.",
+      "source": "/crafts",
+      "why": "Ordinary craft materials become an accessible, hands-on puzzle."
+    },
+    {
+      "idea": "The lost cartoon: A full-size preparatory design has become separated from its matching glass panel; align them to reveal a gap in the swarm’s new wall.",
+      "source": "/collections",
+      "why": "The relationship between design and finished work becomes a spatial clue."
+    },
+    {
+      "idea": "Colour and counting: A dormant teaching machine counts coloured panes incorrectly and repeatedly opens the wrong passage; reorder the panes to give it a correct count.",
+      "source": "/learningeyfs",
+      "why": "The crew repairs a small mistake using the lesson itself."
+    },
+    {
+      "idea": "A future contribution: A half-finished collaborative window has a missing piece. Several available fragments fit, each sending a different signal to a nearby survivor station.",
+      "source": "/windowprojects",
+      "why": "The crew makes a visible choice whose effect follows the piece they contribute."
+    },
+    {
+      "idea": "The exposed layer: A damaged piece of flashed glass has lost part of its surface colour, revealing an older pattern that points toward a concealed workbench.",
+      "source": "/glossary",
+      "why": "The technique of revealing an underlying layer becomes a discovery."
+    },
+    {
+      "idea": "The conservator’s bind: A protective frame is holding a cracked panel together but also jams a door; brace the panel before moving the frame.",
+      "source": "/conservation",
+      "why": "The crew must solve access and preservation together."
+    },
+    {
+      "idea": "A classroom in a box: A learning loans box has arrived at the wrong outpost; carrying it to a nearby workshop equips a surviving teacher to demonstrate a useful craft.",
+      "source": "/learningloansboxes",
+      "why": "A short delivery restores knowledge rather than simply supplying ammunition."
+    },
+    {
+      "idea": "Century mismatch: A machine has arranged glass styles in the wrong historical sequence, causing the doors between its display bays to cycle unpredictably.",
+      "source": "/histsg",
+      "why": "Reordering the sequence turns a chaotic hazard into a navigable route."
+    },
+    {
+      "idea": "The travelling light: A row of community windows is going dark one by one as machines steal their light sources; reconnect enough windows to make a safe illuminated trail.",
+      "source": "/windowwanderland",
+      "why": "Each restored window extends a visible path for the crew."
+    },
+    {
+      "idea": "A screen-print double: A printing station has produced several identical glass patterns, but only one conceals a working latch; backlighting reveals the difference.",
+      "source": "/screenprinting",
+      "why": "A repeated design makes a simple tactile and light-based mystery."
+    },
+    {
+      "idea": "The glass heart: A machine has assembled a heart-shaped installation from unrelated fragments and cannot finish it; returning a borrowed fragment to its original panel opens a route behind the display.",
+      "source": "/exhibitionspast",
+      "why": "Art, industry and collaboration turn into a choice about where a piece belongs."
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "reading": "The Bergstrom-Mahler Museum of Glass in Neenah is a community museum and working glass studio, rooted in a lakeside home and a paperweight collection. It exhibits paperweights, Germanic and contemporary glass, with galleries devoted to techniques and a collection described as the world's largest representative public display of paperweights. It offers free admission, accessible galleries and quiet areas, classes, family activities, scout nights, tours, events, a shop, and creative engagement for people with memory loss and their care partners. Donations, volunteers, memberships and auctions support its work. Its language is warm and invitational: YOUR Museum, extraordinary experiences, spark, kindle, illuminate, create together. What makes it distinctive is the meeting of tiny worlds sealed in paperweights, a living studio of heat and precise glasswork, the former home's rooms, and an insistence that glass is for gathering and making as well as looking.",
+  "enemies": [
+    {
+      "idea": "Millefiori Swarm: cane-flower drones unroll from a paperweight and arrange themselves into an ever-tightening garden maze around intruders.",
+      "source": "/the-galleries/",
+      "why": "The tiny floral patterns become a navigable, changing formation."
+    },
+    {
+      "idea": "Paperweight Press: a rolling dome pins loose tools and doors beneath its enormous weight, then displays them as a still life.",
+      "source": "/collections/",
+      "why": "A familiar desk object becomes a positional puzzle rather than a generic glass monster."
+    },
+    {
+      "idea": "Sulphide Counterfeiter: a mechanical cameo seals a shadowy copy of a crew member inside a clear dome and sends the copy out as bait.",
+      "source": "/the-galleries/",
+      "why": "The embedded portrait becomes a trick to identify and undo."
+    },
+    {
+      "idea": "Quilt Cutter: a swarm of right-angle blades cuts the floor into squares and triangles, then fuses them into a barn-quilt barricade.",
+      "source": "/product/fused-glass-barn-quilt-11-17/",
+      "why": "Its precise geometry gives the crew a pattern they can predict and interrupt."
+    },
+    {
+      "idea": "Bubble Wrangler: kiln drones trap pockets of air in glass, inflating transparent walls that carry sound but block passage.",
+      "source": "/product/bubbles-in-glass-1-14/",
+      "why": "Controlled bubbles turn movement and communication into an inventive obstacle."
+    },
+    {
+      "idea": "Flamework Mantis: a torch-armed machine draws molten glass into fine tendrils, tethering equipment to its workbench.",
+      "source": "/product-category/classes/adult-classes/",
+      "why": "A recognizable studio technique produces threats that can be cooled or severed."
+    },
+    {
+      "idea": "Sgraffito Scraper: a skittering machine scratches away colored glass surfaces to expose false routes underneath.",
+      "source": "/product-category/classes/adult-classes/",
+      "why": "The reveal inherent in the technique becomes a deceptive chase."
+    },
+    {
+      "idea": "Sun-Catcher Net: scout-night drones hang fused glass charms in the light; their beams converge to tag anything moving between them.",
+      "source": "/product-category/classes/scout-classes/",
+      "why": "Moving light makes a cheerful take-home project into a stealth challenge."
+    },
+    {
+      "idea": "Reciprocity Clerk: a membership automaton assigns every visitor a glass category and swaps their permitted routes whenever two categories meet.",
+      "source": "/membership/",
+      "why": "The membership tiers become a changeable social and navigation puzzle."
+    },
+    {
+      "idea": "Matching-Gift Mimic: whenever the crew disables one small drone, its partner manufactures a second copy unless both are interrupted together.",
+      "source": "/donate/",
+      "why": "The dollar-for-dollar match becomes a cooperative timing problem."
+    },
+    {
+      "idea": "Silent Auctioneer: a machine silently bids away tools it can see, marking each with a rising number until it can pull the item into its vault.",
+      "source": "/catching-fire/",
+      "why": "An auction creates escalating pressure and a chance to hide or reclaim gear."
+    },
+    {
+      "idea": "Fused-by-Numbers Assembler: drones harvest differently colored fragments and attempt to fit the crew into an unfinished community mosaic.",
+      "source": "/exhibits/permanent-exhibits/",
+      "why": "A collaborative artwork becomes a puzzle with pieces that resist being placed."
+    },
+    {
+      "idea": "Empire Builder: a polished glass-and-metal crawler builds its next tower on the footprint of the last, flattening whatever stands there.",
+      "source": "/donate/empire-of-ice/",
+      "why": "The layered-civilizations theme becomes an attack with a readable cycle."
+    },
+    {
+      "idea": "Goblet Choir: hollow glass vessels from a past exhibition ring in sequence; a wrong note draws nearby drones to the singer.",
+      "source": "/exhibits/past/",
+      "why": "The goblets make an encounter that can be solved by listening."
+    },
+    {
+      "idea": "Marine Glass Trawler: a school of translucent machine fish sweeps its net across a gallery, collecting anything that glints.",
+      "source": "/exhibits/past/",
+      "why": "A past marine-life exhibition becomes a moving hazard players can distract with reflections."
+    },
+    {
+      "idea": "Woodland Whimsy Pruners: tiny mechanical forest creatures snip routes through a fused-glass thicket and regrow them behind the crew.",
+      "source": "/product-category/classes/art-activity-days/",
+      "why": "A family art theme becomes a playful shifting maze."
+    },
+    {
+      "idea": "Kiln Keeper: a studio machine treats every object as unfinished glass and tries to place it through a heating and cooling cycle.",
+      "source": "/classes/",
+      "why": "Its need to complete a process gives the crew clear windows to intervene."
+    },
+    {
+      "idea": "Gallery Juror: a festival machine ranks every improvised object, confiscating anything it judges insufficiently original for its next exhibition.",
+      "source": "/glass-arts-festival/",
+      "why": "The crew can bluff it with inventive constructions or exploit its judging criteria."
+    },
+    {
+      "idea": "Frosted Forger: a machine under a glittering winter canopy blows glass frost across surfaces and turns warm light into blinding gold flashes.",
+      "source": "/night-at-the-museum/",
+      "why": "The event’s glass, gold and woodland atmosphere becomes a terrain-changing encounter."
+    },
+    {
+      "idea": "Shattered Beauty Collector: a drone patiently gathers broken colored fragments, then flings them into a fused shield that records every hit.",
+      "source": "/product-category/classes/adult-classes/",
+      "why": "Attacks make its protection stronger until the crew changes tactics."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Open Studio Collective: fictional makers shelter at a surviving kiln and teach the crew to fuse recovered glass into lenses and patches.",
+      "source": "/product-category/classes/open-studio/",
+      "why": "Their craft turns salvaged material into practical choices."
+    },
+    {
+      "idea": "Quiet-Area Keepers: volunteers guide visitors through a calm route where the swarm’s sound-seeking machines struggle to track them.",
+      "source": "/visit/hours_location/",
+      "why": "A real visitor accommodation becomes a refuge and a reason to move carefully."
+    },
+    {
+      "idea": "The Free-Admission Wardens: a network of volunteer guides keeps doors open and escorts anyone through the museum without a token.",
+      "source": "/donate/",
+      "why": "The museum’s longstanding free admission becomes a principle the crew can defend."
+    },
+    {
+      "idea": "The Sun-Catcher Makers: a fictional scout group redirects sunlight through handmade fused glass to signal safe passages.",
+      "source": "/product-category/classes/scout-classes/",
+      "why": "A small craft has a clear, nonviolent tactical use."
+    },
+    {
+      "idea": "Community Mosaic Crew: makers of many generations repair a shattered map one colored tile at a time.",
+      "source": "/exhibits/permanent-exhibits/",
+      "why": "Helping them builds both a route and a visible shared accomplishment."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Conservator: a many-domed machine has merged collection, gallery and kiln into a single vast paperweight. It tries to preserve the whole community as a perfectly motionless exhibit; the crew must redirect its heat and free the people and objects it has encased.",
+      "source": "/collections/",
+      "why": "It combines the collection’s signature form with the swarm’s distorted idea of preservation."
+    },
+    {
+      "idea": "The Gathering Furnace: a roaming studio-and-gallery machine interprets the mission to transform lives through glass literally, pulling every separate creation into one immense fused body. Separate its borrowed kiln, lens and mosaic systems to let individual creations remain distinct.",
+      "source": "/mission/",
+      "why": "The whole museum’s making, learning and gathering become a multi-stage conflict over what creativity means."
+    },
+    {
+      "idea": "The Layered Empire: glass towers and metal foundations rebuild over each defeated layer, turning the museum into a growing stack of earlier structures. The crew can expose and disconnect the old foundations before the next tower rises.",
+      "source": "/donate/empire-of-ice/",
+      "why": "The artwork’s layered civilizations provide a legible arena and a satisfying reversal."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A loose bubble trapped in a fused panel magnifies a hidden passage, but moves whenever the panel warms; hold it steady long enough to map the route.",
+      "source": "/product/bubbles-in-glass-1-14/",
+      "why": "A tiny material detail becomes an observational puzzle."
+    },
+    {
+      "idea": "A barn-quilt floor has been assembled with one triangle reversed; correcting it opens a path while the cutting drones circle back.",
+      "source": "/product/fused-glass-barn-quilt-11-17/",
+      "why": "Players can read and repair a geometric pattern under pressure."
+    },
+    {
+      "idea": "A volunteer asks for help quietly escorting a stranded visitor between two quiet areas while a sound-seeking drone patrols.",
+      "source": "/visit/hours_location/",
+      "why": "The situation rewards patience and care without making visitors the threat."
+    },
+    {
+      "idea": "Two matching-gift machines duplicate every piece of scrap deposited between them; the crew can use the loop to build a bridge if they stop it before the pile blocks the exit.",
+      "source": "/donate/",
+      "why": "A helpful resource can quickly become a physical problem."
+    },
+    {
+      "idea": "An unattended open-studio kiln holds a half-fused lens; a maker needs help cooling it before the swarm returns for it.",
+      "source": "/product-category/classes/open-studio/",
+      "why": "A simple rescue creates a useful handmade tool."
+    },
+    {
+      "idea": "A sun catcher throws a moving patch of light onto a wall, revealing safe stepping stones only while someone holds it at the right angle.",
+      "source": "/product-category/classes/scout-classes/",
+      "why": "One player’s positioning helps the others cross."
+    },
+    {
+      "idea": "Glass goblets begin ringing in an answering sequence; repeat the pattern to lure a passing swarm away from a shelter.",
+      "source": "/exhibits/past/",
+      "why": "A musical diversion gives the crew an alternative to fighting."
+    },
+    {
+      "idea": "A mosaic map is missing three pieces; nearby makers each have a different fragment and need help agreeing where they belong.",
+      "source": "/exhibits/permanent-exhibits/",
+      "why": "Conversation and visual assembly turn community art into a small quest."
+    },
+    {
+      "idea": "A silent auction drone has tagged a maker’s tools as lots; the crew can swap the tags onto decoy objects before collection begins.",
+      "source": "/catching-fire/",
+      "why": "A heist uses the auction’s own rules."
+    },
+    {
+      "idea": "A paperweight rolls toward a doorway, carrying a tiny garden of drones within; wedge it gently or guide it into an empty display cradle.",
+      "source": "/collections/",
+      "why": "The crew chooses between containment and redirection."
+    },
+    {
+      "idea": "A winter canopy scatters golden reflections through the gallery, confusing both the crew and a patrol; adjust a hanging glass piece to send the patrol down the wrong corridor.",
+      "source": "/night-at-the-museum/",
+      "why": "Light and placement create a compact environmental trick."
+    },
+    {
+      "idea": "A woodland art table has become a miniature glass forest; its mechanical animals offer a safe shortcut if the crew returns a missing leaf.",
+      "source": "/product-category/classes/art-activity-days/",
+      "why": "A whimsical exchange makes the setting feel inhabited."
+    },
+    {
+      "idea": "A lake-facing room is slowly being packed with rescued paperweights; help the guides move them before a rolling dome reaches the old library.",
+      "source": "/history/",
+      "why": "The building’s origin as a lakeside home grounds a timed preservation job."
+    },
+    {
+      "idea": "A gallery guide is trying to restore an audio description after a drone scrambled its sequence; match the descriptions to the glass forms to reopen an accessible route.",
+      "source": "/donate/",
+      "why": "The crew supports access through an attentive matching task."
+    },
+    {
+      "idea": "A family’s unfinished glass snowman portrait has been divided among wandering studio machines; retrieve the pieces and let the makers finish it.",
+      "source": "/product-category/family-classes/",
+      "why": "A modest creative goal gives the crew people to help and a visible result."
+    }
+  ]
+}

@@ -1,0 +1,1180 @@
+{
+ "title": "The Shape of Keeping",
+ "swarm": {
+  "name": "The Keepers",
+  "blurb": "Glass and metal machines collect fragile things and seal them into a single protected shape."
+ },
+ "arc": "The Keepers pull archaeological finds out of their contexts, making the crew think they are stealing glass for material. At the stained-glass site, their careful repairs reveal a different aim: they are building a protected, fixed window from borrowed pieces, regardless of who needs them. At the glass museum their plan reaches its conclusion in a giant paperweight that would seal people and objects together. The crew disables the collectors\u2019 central dome, leaving makers free to care for glass and keep the doors open.",
+ "acts": [
+  {
+   "theme": "Finds and their places",
+   "story": {
+    "intro": "The swarm is stripping a dig. It leaves the soil and takes the glass. Wren suspects it wants raw material. Ox holds the path while Kestrel pries a bottle free.",
+    "chapters": [
+     {
+      "title": "Empty Layers",
+      "text": "Finds are moving without their records. Wren marks the gaps with thread. The swarm ignores intact equipment and goes for separated pieces."
+     },
+     {
+      "title": "A Single Shape",
+      "text": "The machines sort unlike fragments into the same bottle shape. Kestrel finds a seam in one shell. Inside are pieces from several places."
+     },
+     {
+      "title": "Packed Away",
+      "text": "The diggers carry their loads toward a large moving frame. Ox sees it protecting the fragments even as it tears up the ground. The crew still expects a thief."
+     }
+    ],
+    "bossIntro": "The Grand Assemblage fills its shovel with finds. It braces its shell and sends out hands for more. Kestrel points the crowbar at the joints.",
+    "outro": "The frame breaks. Its hands leave the fragments intact and carry a single glass outline away. Wren follows the outline toward a place where fragments are joined."
+   },
+   "creatures": [
+    {
+     "id": "shard-picker",
+     "name": "Shard Picker",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/bottle/",
+     "blurb": "It pockets loose glass while the crew is busy.",
+     "look": "A squat brass crab with bottle-green glass jaws and a canvas pouch."
+    },
+    {
+     "id": "grid-mite",
+     "name": "Grid Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/underwater/",
+     "blurb": "Its survey flashes interrupt the crew.",
+     "look": "A cluster of tiny gray diving bells with blue lenses and wire legs."
+    },
+    {
+     "id": "layer-grub",
+     "name": "Layer Grub",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/sha-special-publication-and-author-perspective-2/2022/04/",
+     "blurb": "Cutting it loose makes two smaller diggers.",
+     "look": "A segmented ochre drill worm with dark timber plates and a glass tail."
+    },
+    {
+     "id": "context-stripper",
+     "name": "Context Stripper",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "strike",
+      "breach"
+     ],
+     "source": "/",
+     "blurb": "It pulls finds from their layers and fires them without their surroundings.",
+     "look": "A rusted excavator with a bucket jaw, spindly tracks and pale glass fragments in its hopper."
+    },
+    {
+     "id": "bottle-typologist",
+     "name": "Bottle Typologist",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/bottle/",
+     "blurb": "It hides behind a bottle-shaped shell while sorting everything by shape.",
+     "look": "A low crawler inside an olive glass bottle shell, with metal pincers at the neck."
+    },
+    {
+     "id": "misrouter",
+     "name": "Repository Misrouter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/resources/archaeological-repository-survey/",
+     "blurb": "It carries finds away from their companions.",
+     "look": "A narrow oak cabinet on six steel legs, drawers open around scattered pottery."
+    },
+    {
+     "id": "deepwater-mapper",
+     "name": "Deepwater Mapper",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/new-thematic-issue-historical-archaeology-mardi-gras-shipwreck-project/2017/09/",
+     "blurb": "Its survey beam holds the crew still for the diggers.",
+     "look": "A round copper diving helmet on four jointed legs, projecting a pale blue grid."
+    },
+    {
+     "id": "climate-ledger",
+     "name": "Climate Ledger",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/climate-heritage-initiative/",
+     "blurb": "It patches the diggers with fragments from several layers.",
+     "look": "A bronze hinged ledger with articulated arms, pale green glass plates and a spool of thread."
+    },
+    {
+     "id": "quorum-claw",
+     "name": "Quorum Claw",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/about-us/volunteer/",
+     "blurb": "Its detachable hands keep digging until the center is stopped.",
+     "look": "A ring of gray mechanical hands around a brass hub, with spare hands folded underneath."
+    },
+    {
+     "id": "wreck-decoy",
+     "name": "Wreck Decoy",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/sha-special-pub-and-author-perspective/2025/04/",
+     "blurb": "It charges for shiny finds and cuts the lines around them.",
+     "look": "A heavy iron diver with a round window face and a hooked cable trailing behind."
+    },
+    {
+     "id": "formation-engine",
+     "name": "Formation Engine",
+     "tier": "elite",
+     "bodyPlan": "colossus",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike+"
+     ],
+     "source": "/sha-special-publication-and-author-perspective-2/2022/04/",
+     "blurb": "It sheds hulls that keep moving after they fall.",
+     "look": "A walking stack of black ship ribs and corroded anchors with small wheels in each layer."
+    },
+    {
+     "id": "plurality-press",
+     "name": "Plurality Press",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike+"
+     ],
+     "source": "/new-thematic-issue-of-historical-archaeology-on-labor-and-plurality-in-the-northeast/2018/04/",
+     "blurb": "It guards other machines with plates cut from mixed finds.",
+     "look": "A tall riveted press with broad rectangular iron arms and mismatched tools caught in its frame."
+    },
+    {
+     "id": "grand-assemblage",
+     "name": "Grand Assemblage",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "spawn",
+      "strike+"
+     ],
+     "source": "/",
+     "blurb": "It packs separated finds into armor and sends hands to gather more. Break its cover before it fills the site again.",
+     "look": "A towering excavator of dark ship ribs, filing drawers and green bottle glass, with a wide shovel jaw and many small hands."
+    },
+    {
+     "id": "context-keeper",
+     "name": "Context Keeper",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/",
+     "blurb": "It marks where finds came from and covers anyone carrying them.",
+     "look": "A small cream survey robot with a tripod back, a blue lens and a folded measuring line."
+    },
+    {
+     "id": "bottle-mender",
+     "name": "Bottle Mender",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/bottle/",
+     "blurb": "It sorts broken glass and patches damaged gear.",
+     "look": "A small copper workbench on wheels with padded claws, clear shards and a spool of silver wire."
+    }
+   ],
+   "events": [
+    {
+     "id": "shard-choice",
+     "source": "/bottle/",
+     "look": "Three green glass shards on a padded tray beside a missing base.",
+     "title": "Three Shards",
+     "text": "A mender has two plausible reconstructions. A patrol is coming.",
+     "options": [
+      {
+       "label": "Search for the base",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A shard cuts you, but the mender can place the pieces."
+      },
+      {
+       "label": "Sell the spare padding",
+       "effect": {
+        "type": "gold",
+        "amount": 20
+       },
+       "result": "The mender keeps both possibilities open and gives you the padding money."
+      }
+     ]
+    },
+    {
+     "id": "repository-fork",
+     "source": "/resources/archaeological-repository-survey/",
+     "look": "Two small wheeled crates sit at a fork beneath a tangle of colored cords.",
+     "title": "Wrong Fork",
+     "text": "A courier has mixed up two routes. Both crates need moving.",
+     "options": [
+      {
+       "label": "Carry one crate back",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The load bruises you. One collection reaches its store."
+      },
+      {
+       "label": "Take the courier fee",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The courier pays you to clear the road and will retrace both routes later."
+      }
+     ]
+    },
+    {
+     "id": "wreck-grid",
+     "source": "/new-thematic-issue-historical-archaeology-mardi-gras-shipwreck-project/2017/09/",
+     "look": "A blue survey grid falls across the ribs of a dark wooden hull.",
+     "title": "Hold the Grid",
+     "text": "A survey lamp is slipping as an excavator approaches.",
+     "options": [
+      {
+       "label": "Hold the lamp",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The map survives. The excavator catches your arm."
+      },
+      {
+       "label": "Salvage the lamp battery",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "You escape with a useful battery; the grid goes dark."
+      }
+     ]
+    },
+    {
+     "id": "boat-layer",
+     "source": "/sha-special-publication-and-author-perspective-2/2022/04/",
+     "look": "A small iron boat rests at an angle across two older wooden hulls.",
+     "title": "New Layer",
+     "text": "A loose boat is settling onto two older hulls.",
+     "options": [
+      {
+       "label": "Brace the hulls",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "Your supplies hold the boat clear."
+      },
+      {
+       "label": "Record the fall",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "You learn where to brace from watching the boat settle; the hulls take the weight."
+      }
+     ]
+    },
+    {
+     "id": "tour-count",
+     "source": "/evaluate-your-public-archaeology/2018/06/",
+     "look": "A brass counter faces a waiting group of small surveying machines.",
+     "title": "A Better Count",
+     "text": "A counter rewards a guide for sending visitors away.",
+     "options": [
+      {
+       "label": "Replace its gears",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The guide can count time spent looking. Your spare gears are gone."
+      },
+      {
+       "label": "Keep the old gears",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The guide shares a rest kit while it works around the counter."
+      }
+     ]
+    },
+    {
+     "id": "support-delivery",
+     "source": "/the-importance-of-childcare-support-networks-for-archaeologists/2019/09/",
+     "look": "A canvas supply bag lies beside a sheltered work tent and a narrow road.",
+     "title": "Supplies Across",
+     "text": "A support station needs supplies across a patrolled road.",
+     "options": [
+      {
+       "label": "Carry the bag",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The station gets its supplies. A patrol clips you on the way."
+      },
+      {
+       "label": "Buy a safer route",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "A local guide gets the bag through. The guide takes a fee."
+      }
+     ]
+    }
+   ],
+   "name": "Historic Glass Bottle Identification and Information",
+   "url": "https://secure-sha.org/bottle/"
+  },
+  {
+   "theme": "Glass joined and borrowed",
+   "story": {
+    "intro": "The glass outline leads to a place of windows and tools. The swarm is gathering fragments again. Ox expects another theft. Wren notices the machines are repairing what they take.",
+    "chapters": [
+     {
+      "title": "Edges",
+      "text": "Copper and lead hold loose pieces together. The machines guard the joins as carefully as the glass. Kestrel tests a seam and finds it reinforced."
+     },
+     {
+      "title": "Borrowed Pieces",
+      "text": "The swarm is not collecting glass to consume it. It is making a single window and treating every fragment as a loan it must protect. The protection includes locking out the owners."
+     },
+     {
+      "title": "One Design",
+      "text": "A fixed outline appears across the work. New pieces must fit it or be cut down. Wren wants the fragments safe. Ox wants the doors open too."
+     }
+    ],
+    "bossIntro": "The Future Window stands in its frame. Its bright panes summon fragments and sweep the crew toward the center. Kestrel raises the crowbar at a lead joint.",
+    "outro": "The window falls apart without breaking every pane. Its machines carry the idea onward: protect the glass by holding it still. Wren follows them to a museum of tiny worlds."
+   },
+   "creatures": [
+    {
+     "id": "foil-clasper",
+     "name": "Foil Clasper",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/copperfoiling",
+     "blurb": "It wraps itself in a protective copper edge.",
+     "look": "A squat copper beetle with wide foil pincers and a pale blue glass back."
+    },
+    {
+     "id": "scratch-moth",
+     "name": "Scratch Moth",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/crafts",
+     "blurb": "Its scraped wings flash and interrupt the crew.",
+     "look": "A black mechanical moth with bright cyan scratches on broad triangular wings."
+    },
+    {
+     "id": "roundel-roller",
+     "name": "Roundel Roller",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/crafts",
+     "blurb": "It rolls straight at whatever blocks its light.",
+     "look": "A thick amber glass disk on a steel axle with three short legs."
+    },
+    {
+     "id": "came-stitcher",
+     "name": "Came Stitcher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/leadingandglazing",
+     "blurb": "It shields other machines with strips of lead.",
+     "look": "A tall gray spider with a spool body and flat lead strips extending from its legs."
+    },
+    {
+     "id": "kiln-herd",
+     "name": "Kiln Herd",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/glassfusing",
+     "blurb": "Its fused body splits into smaller hot drones.",
+     "look": "A lumpy cluster of orange glass pebbles with black iron feet and glowing seams."
+    },
+    {
+     "id": "stencil-printer",
+     "name": "Stencil Printer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/screenprinting",
+     "blurb": "Its repeated patterns produce more drones. Stop the printer early.",
+     "look": "A wheeled charcoal frame with a mesh screen and pale blue glass shapes stacked beneath it."
+    },
+    {
+     "id": "origin-retracer",
+     "name": "Origin Retracer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/collectionsmap",
+     "blurb": "It drags fragments toward the places it thinks they belong.",
+     "look": "A brass map compass on four legs pulling a clear pane with a hooked chain."
+    },
+    {
+     "id": "condition-monitor",
+     "name": "Condition Monitor",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/loans",
+     "blurb": "It repairs the machines guarding its cargo.",
+     "look": "A cream instrument box on wheels with a round blue lens and two padded repair arms."
+    },
+    {
+     "id": "spectrum-examiner",
+     "name": "Spectrum Examiner",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/learningks2",
+     "blurb": "It stains the crew with unstable colored light.",
+     "look": "A white metal projector with three colored lenses and narrow tripod legs."
+    },
+    {
+     "id": "conservation-frame",
+     "name": "Conservation Frame",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/conservation",
+     "blurb": "It shields nearby machines inside rigid frames.",
+     "look": "A thick black rectangular frame on brass legs, with padded clamps at each corner."
+    },
+    {
+     "id": "cartoon-usurper",
+     "name": "Cartoon Usurper",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike+"
+     ],
+     "source": "/collections",
+     "blurb": "Its drawn plan sends out unfinished glass copies.",
+     "look": "A curling cream design sheet on jointed wire limbs, surrounded by sharp blue glass outlines."
+    },
+    {
+     "id": "style-collector",
+     "name": "Style Collector",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike+"
+     ],
+     "source": "/histsg",
+     "blurb": "It reflects the crew\u2019s tactics through a changing glass shell.",
+     "look": "A tall silver figure wrapped in overlapping amber, blue and clear glass panels."
+    },
+    {
+     "id": "future-window",
+     "name": "Future Window",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "sweep+"
+     ],
+     "source": "/vision",
+     "blurb": "It sends out fragments and interrupts the crew while sweeping them into its fixed design.",
+     "look": "A huge arched window on iron legs, divided into blue, amber and clear panes with a glaring white center."
+    },
+    {
+     "id": "careful-carrier",
+     "name": "Careful Carrier",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/conservation",
+     "blurb": "It holds fragile panels upright and shields their carriers.",
+     "look": "A compact blue handcart with padded arms, broad wheels and a clear glass panel."
+    },
+    {
+     "id": "light-teacher",
+     "name": "Light Teacher",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/learningks2",
+     "blurb": "It guides the crew with colored light and repairs their gear.",
+     "look": "A cream projector on a tripod with a yellow lens and a small repair kit."
+    }
+   ],
+   "events": [
+    {
+     "id": "panel-move",
+     "source": "/loans",
+     "look": "A padded crate holds a blue glass panel between two patrol routes.",
+     "title": "Panel in Transit",
+     "text": "A carrier is stuck between patrols with a borrowed panel.",
+     "options": [
+      {
+       "label": "Escort the carrier",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The panel gets through. A patrol catches your shoulder."
+      },
+      {
+       "label": "Hire a diversion",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The carrier passes while a hired decoy draws the patrols."
+      }
+     ]
+    },
+    {
+     "id": "wrong-origin",
+     "source": "/collectionsmap",
+     "look": "Two brass grabbers pull opposite sides of a green glass fragment.",
+     "title": "Wrong Origin",
+     "text": "Two machines tug a fragment toward different destinations.",
+     "options": [
+      {
+       "label": "Pull it free",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The glass cuts you. The fragment can be matched later."
+      },
+      {
+       "label": "Buy a padded clamp",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The machines release the fragment without breaking it."
+      }
+     ]
+    },
+    {
+     "id": "tissue-window",
+     "source": "/crafts",
+     "look": "A patchwork paper window casts blue and amber squares over a metal scanner.",
+     "title": "Paper Screen",
+     "text": "A scanner watches the corridor. A paper screen could hide a crossing.",
+     "options": [
+      {
+       "label": "Make the screen",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "Your supplies become a screen. The scanner watches the wrong colors."
+      },
+      {
+       "label": "Cross in its blind spot",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "You learn to interrupt its scan, but leave the screen unfinished."
+      }
+     ]
+    },
+    {
+     "id": "lost-cartoon",
+     "source": "/collections",
+     "look": "A cream paper design and an amber glass panel lean against a wall.",
+     "title": "Lost Design",
+     "text": "A full-size design and its glass panel have come apart.",
+     "options": [
+      {
+       "label": "Align the panel",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A sharp edge cuts you. The matching gap is visible."
+      },
+      {
+       "label": "Trade the spare frame",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "A carrier buys the frame and promises to align the panel later."
+      }
+     ]
+    },
+    {
+     "id": "future-contribution",
+     "source": "/windowprojects",
+     "look": "Several glass pieces surround a half-finished window in a wooden frame.",
+     "title": "One More Piece",
+     "text": "A shared window needs a piece. The workshop has limited supplies.",
+     "options": [
+      {
+       "label": "Contribute your supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The makers complete a clear signal through the window."
+      },
+      {
+       "label": "Help sort the pieces",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The makers share their rest supplies. The window needs material."
+      }
+     ]
+    },
+    {
+     "id": "conservators-bind",
+     "source": "/conservation",
+     "look": "A padded black frame holds a cracked blue panel across a doorway.",
+     "title": "Held Fast",
+     "text": "A frame holds a cracked panel together and jams the door.",
+     "options": [
+      {
+       "label": "Brace the glass",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "Your materials secure the panel and free the door."
+      },
+      {
+       "label": "Squeeze around it",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "You pass with a scrape, leaving the panel supported."
+      }
+     ]
+    }
+   ],
+   "name": "The Stained Glass Museum",
+   "url": "https://stainedglassmuseum.com/"
+  },
+  {
+   "theme": "Small worlds and open doors",
+   "story": {
+    "intro": "The swarm reaches a museum and working studio. Its machines pack glass and people into clear domes. Wren sees the destination of the window design. Ox starts clearing an exit.",
+    "chapters": [
+     {
+      "title": "Under Glass",
+      "text": "Paperweights hold tiny gardens still. The swarm copies their domes at room size. Kestrel finds that a dome has seams as well as a lid."
+     },
+     {
+      "title": "The Working Kiln",
+      "text": "The kiln keeps damaged collectors running. Makers are still trying to work around it. Wren helps them cool glass while Ox guards the open door."
+     },
+     {
+      "title": "A Safe Place",
+      "text": "The swarm wants nothing to be lost again. It cannot tell a safe collection from a sealed room. The crew heads for the largest dome before its collectors finish the job."
+     }
+    ],
+    "bossIntro": "The Grand Conservator gathers its collectors around a glowing kiln. It repairs them and sweeps anything nearby toward the dome. Wren points out the kiln. Kestrel finds the rim.",
+    "outro": "The dome opens. The collectors stop, and the makers carry the glass out themselves. The swarm wanted to keep every piece safe by holding it still. Wren leaves the kiln with its makers. Ox holds the door while Kestrel checks the last seam."
+   },
+   "creatures": [
+    {
+     "id": "cane-flower",
+     "name": "Cane Flower",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/the-galleries/",
+     "blurb": "It breaks into smaller flower drones when damaged.",
+     "look": "A cluster of short white glass rods with blue flower centers and tiny metal legs."
+    },
+    {
+     "id": "bubble-wrangler",
+     "name": "Bubble Wrangler",
+     "tier": "easy",
+     "bodyPlan": "blob",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/product/bubbles-in-glass-1-14/",
+     "blurb": "It hides behind an inflated glass bubble.",
+     "look": "A clear round glass bubble with a bronze valve, three little feet and a blue center."
+    },
+    {
+     "id": "sun-catcher",
+     "name": "Sun Catcher",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/product-category/classes/scout-classes/",
+     "blurb": "Its flashing wings interrupt the crew.",
+     "look": "A small brass kite with translucent yellow and teal glass wings."
+    },
+    {
+     "id": "paperweight-press",
+     "name": "Paperweight Press",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/collections/",
+     "blurb": "It rolls over anything it wants to preserve.",
+     "look": "A heavy clear glass dome with a blue flower inside, rolling on a dark iron rim."
+    },
+    {
+     "id": "quilt-cutter",
+     "name": "Quilt Cutter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/product/fused-glass-barn-quilt-11-17/",
+     "blurb": "It covers other machines with hard glass triangles.",
+     "look": "A low steel cutter with four flat arms carrying blue and cream glass triangles."
+    },
+    {
+     "id": "flamework-mantis",
+     "name": "Flamework Mantis",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/product-category/classes/adult-classes/",
+     "blurb": "It tangles the crew in hot glass threads.",
+     "look": "A slender black metal mantis with orange torch tips and loops of clear glass thread."
+    },
+    {
+     "id": "matching-mimic",
+     "name": "Matching Mimic",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/donate/",
+     "blurb": "It makes copies while its partner gathers scraps.",
+     "look": "A pair of small chrome boxes with jointed arms and clear glass blocks in their open trays."
+    },
+    {
+     "id": "goblet-choir",
+     "name": "Goblet Choir",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/exhibits/past/",
+     "blurb": "Its ringing calls repair drones to damaged machines.",
+     "look": "Three clear glass goblets on thin brass legs, each with a small blue clapper."
+    },
+    {
+     "id": "auctioneer",
+     "name": "Silent Auctioneer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/catching-fire/",
+     "blurb": "It takes tools for the growing collection.",
+     "look": "A tall black cabinet on wheels with a silver grabber and a glass-fronted compartment."
+    },
+    {
+     "id": "shard-collector",
+     "name": "Shard Collector",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike+"
+     ],
+     "source": "/product-category/classes/adult-classes/",
+     "blurb": "It fuses broken glass into shields for the furnace crew.",
+     "look": "A broad copper robot carrying a layered shield of turquoise and amber glass shards."
+    },
+    {
+     "id": "kiln-keeper",
+     "name": "Kiln Keeper",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike+"
+     ],
+     "source": "/classes/",
+     "blurb": "It mends several machines at once with softened glass.",
+     "look": "A squat black kiln on heavy legs, its open door glowing orange and two tongs extended."
+    },
+    {
+     "id": "empire-builder",
+     "name": "Empire Builder",
+     "tier": "elite",
+     "bodyPlan": "colossus",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "charge"
+     ],
+     "source": "/donate/empire-of-ice/",
+     "blurb": "It leaves smaller moving towers when its layers come apart.",
+     "look": "A stack of clear glass towers on a steel crawler base, with dark beams between each level."
+    },
+    {
+     "id": "grand-conservator",
+     "name": "Grand Conservator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "spawn",
+      "sweep+"
+     ],
+     "source": "/collections/",
+     "blurb": "It heals its guards and sends out collectors while sweeping the crew into its dome. Stop the repairs before the whole room is sealed.",
+     "look": "A massive clear paperweight on black iron legs, enclosing tiny glass flowers and a glowing orange kiln, with grasping arms around its rim."
+    },
+    {
+     "id": "studio-collective",
+     "name": "Studio Collective",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/product-category/classes/open-studio/",
+     "blurb": "Independent studio machines patch gear and help people leave.",
+     "look": "Two small cream workshop carts with padded tongs, blue aprons and a coil of silver wire."
+    },
+    {
+     "id": "quiet-keeper",
+     "name": "Quiet Keeper",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/visit/hours_location/",
+     "blurb": "It shields visitors along a quiet route.",
+     "look": "A short blue guide robot with a broad padded shield and a soft yellow lamp."
+    }
+   ],
+   "events": [
+    {
+     "id": "bubble-route",
+     "source": "/product/bubbles-in-glass-1-14/",
+     "look": "A clear bubble in a glass panel magnifies a narrow dark passage.",
+     "title": "Moving Bubble",
+     "text": "A warm panel shifts the bubble that reveals a passage.",
+     "options": [
+      {
+       "label": "Hold it steady",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The heat stings your hands. The passage is mapped."
+      },
+      {
+       "label": "Cool it with supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The panel cools and the passage stays visible."
+      }
+     ]
+    },
+    {
+     "id": "quilt-floor",
+     "source": "/product/fused-glass-barn-quilt-11-17/",
+     "look": "A floor of blue and cream glass triangles has one piece turned sideways.",
+     "title": "Turned Triangle",
+     "text": "A reversed triangle blocks a path. Cutters are circling back.",
+     "options": [
+      {
+       "label": "Turn it by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The path opens. A cutter catches you."
+      },
+      {
+       "label": "Sell the spare cutter blade",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "A maker buys it. The triangle stays in place for now."
+      }
+     ]
+    },
+    {
+     "id": "quiet-escort",
+     "source": "/visit/hours_location/",
+     "look": "A softly lit passage connects two sheltered rooms beside a sleeping drone.",
+     "title": "Quiet Crossing",
+     "text": "A guide needs help escorting a stranded visitor past a sound-seeking drone.",
+     "options": [
+      {
+       "label": "Walk them across",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The visitor reaches shelter. The drone clips you."
+      },
+      {
+       "label": "Pay for a decoy",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "A decoy draws the drone while the guide escorts the visitor."
+      }
+     ]
+    },
+    {
+     "id": "studio-lens",
+     "source": "/product-category/classes/open-studio/",
+     "look": "An orange kiln holds a half-fused blue lens on a long metal paddle.",
+     "title": "Cooling Lens",
+     "text": "A maker needs to cool a lens before the swarm returns.",
+     "options": [
+      {
+       "label": "Use your cooling supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The lens survives and the maker keeps it."
+      },
+      {
+       "label": "Learn the timing",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "The maker teaches a repair technique, but must cool the lens alone."
+      }
+     ]
+    },
+    {
+     "id": "mosaic-map",
+     "source": "/exhibits/permanent-exhibits/",
+     "look": "A broken glass map lies on a table beside three differently shaped tiles.",
+     "title": "Missing Pieces",
+     "text": "Makers have three pieces for a damaged map. They need time to fit them.",
+     "options": [
+      {
+       "label": "Stand guard",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The makers finish their map while you take a hit."
+      },
+      {
+       "label": "Share a rest with them",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The makers share their kit, then return to the unfinished map."
+      }
+     ]
+    },
+    {
+     "id": "rolling-garden",
+     "source": "/collections/",
+     "look": "A clear glass dome with tiny blue flowers rolls toward an open doorway.",
+     "title": "Rolling Garden",
+     "text": "A paperweight full of drones rolls toward a doorway.",
+     "options": [
+      {
+       "label": "Wedge it with supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The dome stops without cracking. Your wedge is stuck under it."
+      },
+      {
+       "label": "Guide it by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The dome reaches a cradle. Its edge catches your arm."
+      }
+     ]
+    }
+   ],
+   "name": "Bergstrom-Mahler Museum of Glass",
+   "url": "https://bmmglass.com/"
+  }
+ ],
+ "id": "2026-12-29",
+ "seed": 1864060782
+}
