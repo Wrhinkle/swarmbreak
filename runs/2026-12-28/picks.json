@@ -1,0 +1,45 @@
+{
+  "thread": "Enter a forest by learning the shapes of its trees, wander among the plants and animals of a living woodland, then follow scientists as they study and care for forests. The swarm can become a bristled cone, a hollow veteran tree, or a seed waiting to grow.",
+  "candidates": [
+    {
+      "name": "Hoyt Arboretum",
+      "url": "https://www.hoytarboretum.org/",
+      "why": "Bristlecone pines, redwoods, herbarium specimens and tree-lined trails offer cones, needles and towering forms."
+    },
+    {
+      "name": "Woodland Trust",
+      "url": "https://www.woodlandtrust.org.uk/",
+      "why": "British tree profiles, ancient woods and woodland animals give the swarm bark, leaves, hollows and habitats to inhabit."
+    },
+    {
+      "name": "Forest Research",
+      "url": "https://www.forestresearch.gov.uk/",
+      "why": "Tree species, seed storage, forest inventories and tree health reveal the tools and living material of forest science."
+    },
+    {
+      "name": "The Morton Arboretum",
+      "url": "https://mortonarb.org/",
+      "why": "Tree collections, plant profiles and conservation work offer a wide array of branches, seeds and cultivated landscapes."
+    },
+    {
+      "name": "Forestry and Wildlife, University of Wisconsin Extension",
+      "url": "https://forestry.extension.wisc.edu/",
+      "why": "Tree identification, wildlife habitat and woodland stewardship show forests as communities of trees and animals."
+    },
+    {
+      "name": "Botanic Gardens Conservation International",
+      "url": "https://www.bgci.org/",
+      "why": "Tree conservation, seed banks and garden collections introduce rare trees and the work of keeping them alive."
+    },
+    {
+      "name": "The Gymnosperm Database",
+      "url": "https://www.conifers.org/",
+      "why": "Pines, cycads and other cone-bearing plants offer extraordinary needles, cones and ancient tree forms."
+    },
+    {
+      "name": "UC Agriculture and Natural Resources",
+      "url": "https://www.ucanr.edu/",
+      "why": "Forest research and extension resources explore tree species, forest ecology and the practical care of woodlands."
+    }
+  ]
+}

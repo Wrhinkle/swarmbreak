@@ -1,0 +1,89 @@
+{
+  "scale": 0.6,
+  "rates": [
+    {
+      "policy": "novice",
+      "winRate": 0,
+      "avgFloor": 46.9625,
+      "fightSeconds": 42.26974744344593,
+      "killers": {
+        "a3-national-enumerator": 796,
+        "a3-network-cutter+a3-seed-chiller": 3,
+        "a2-girth-surveyor+a2-starling-decoy+a2-calendar-drone": 1
+      }
+    },
+    {
+      "policy": "typical, random route",
+      "winRate": 0,
+      "avgFloor": 45.38375,
+      "fightSeconds": 41.479995177624176,
+      "killers": {
+        "a2-girth-surveyor+a2-starling-decoy+a2-calendar-drone": 4,
+        "a3-national-enumerator": 701,
+        "a3-fingerprint-hound": 15,
+        "a2-fourfold-warden": 34,
+        "a2-restoration-harvester": 11,
+        "a3-wind-calculator": 21,
+        "a1-shade-collector+a1-root-roller": 1,
+        "a3-fingerprint-hound+a3-sample-probe": 1,
+        "a3-drought-recorder": 2,
+        "a1-shade-collector+a1-discovery-mimic+a1-needle-skitter": 2,
+        "a3-wood-tester": 2,
+        "a3-inventory-walker+a3-sample-probe": 2,
+        "a3-seed-chiller+a3-sample-probe": 4
+      }
+    },
+    {
+      "policy": "typical, no routine edits",
+      "winRate": 0,
+      "avgFloor": 47,
+      "fightSeconds": 43.06301152536046,
+      "killers": {
+        "a3-national-enumerator": 800
+      }
+    },
+    {
+      "policy": "typical",
+      "winRate": 0,
+      "avgFloor": 46.16625,
+      "fightSeconds": 42.79160192555169,
+      "killers": {
+        "a3-national-enumerator": 739,
+        "a2-fourfold-warden": 12,
+        "a2-restoration-harvester": 6,
+        "a3-wind-calculator": 16,
+        "a3-fingerprint-hound": 12,
+        "a3-seed-chiller+a3-sample-probe": 3,
+        "a3-beetle-breeder": 2,
+        "a3-seed-chiller+a3-inventory-walker": 3,
+        "a3-inventory-walker+a3-sample-probe": 2,
+        "a3-leaf-analyst": 1,
+        "a3-inventory-walker": 1,
+        "a2-girth-surveyor+a2-starling-decoy+a2-calendar-drone": 1,
+        "a3-wood-tester": 1,
+        "a3-fingerprint-hound+a3-sample-probe": 1
+      }
+    },
+    {
+      "policy": "expert",
+      "winRate": 0,
+      "avgFloor": 47,
+      "fightSeconds": 42.7484268125855,
+      "killers": {
+        "a3-national-enumerator": 60
+      }
+    }
+  ],
+  "witnesses": [],
+  "problems": [
+    "No winning game found starting from first-floor column 0: the run may be impossible from there",
+    "No winning game found starting from first-floor column 1: the run may be impossible from there",
+    "No winning game found starting from first-floor column 2: the run may be impossible from there",
+    "Typical player clears 0%; the target is 40%-60%",
+    "Expert 0% is too close to typical 0%: playing well doesn't pay enough",
+    "Novice 0% is too close to typical 0%: decisions don't matter enough",
+    "Route choice changes the clear rate by only 0%",
+    "Routine edits change the clear rate by only 0%",
+    "a3-national-enumerator causes 92% of typical losses"
+  ]
+}

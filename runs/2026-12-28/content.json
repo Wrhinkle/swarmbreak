@@ -1,0 +1,1144 @@
+{
+ "title": "A Place for Seeds",
+ "swarm": {
+  "name": "The Keepers",
+  "blurb": "A traveling swarm that sorts, cages and counts trees in pursuit of a forest it can keep safe."
+ },
+ "arc": "The Keepers move from a tree collection to an old woodland and then a seed store. At first the crew thinks they are collecting specimens. In the old wood Wren finds a living nest protected inside a cage: the swarm wants to preserve a woodland. Its rigid model mistakes uniform copies for a healthy forest and would discard varied seeds. Wren, Ox and Kestrel stop the Enumerator and leave the mixed seeds with their human keepers.",
+ "acts": [
+  {
+   "theme": "The collection",
+   "story": {
+    "intro": "The swarm has crossed into a collection of trees. It sorts branches into neat piles and blocks the paths between them. Wren checks a damaged volunteer; Ox holds the path while Kestrel pulls a metal tag from a trunk.",
+    "chapters": [
+     {
+      "title": "Shapes",
+      "text": "The machines match needles and leaves to metal patterns. Kestrel finds that a wrong match makes them hesitate."
+     },
+     {
+      "title": "Pressed",
+      "text": "Flattened branches fill the swarm\u2019s carrying frames. Wren finds living buds among them and keeps them damp."
+     },
+     {
+      "title": "The moving collection",
+      "text": "The machines are packing their sorted specimens for a journey. Ox notices that they leave the roots behind."
+     }
+    ],
+    "bossIntro": "A walking cabinet closes its drawers around a living branch. The Curator raises its shield and calls more collectors. Kestrel takes the first seam.",
+    "outro": "Inside the cabinet is a route to an old wood. Its cargo is not timber but buds and scraps of bark. Wren wraps them for the trip."
+   },
+   "creatures": [
+    {
+     "id": "a1-needle-skitter",
+     "name": "Needle Skitter",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/collections/about-our-collection/",
+     "blurb": "A needle-legged scout charges anything crossing its sorting line.",
+     "look": "A low brass beetle with four long green needle legs and a blunt wooden head."
+    },
+    {
+     "id": "a1-bud-counter",
+     "name": "Bud Counter",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/events/budburst-community-science-volunteer-training/",
+     "blurb": "Its ticking interrupts the crew while it forces buds open.",
+     "look": "A round copper clock on twig legs, with a green bud held in two pincers."
+    },
+    {
+     "id": "a1-pollen-drone",
+     "name": "Pollen Drone",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/learn/youth/scout-programs/",
+     "blurb": "It dusts targets with sticky mechanical pollen.",
+     "look": "A small yellow disk with gauzy wings and a dangling brush."
+    },
+    {
+     "id": "a1-herbarium-press",
+     "name": "Herbarium Press",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/collections/herbarium/",
+     "blurb": "Its hinged plates protect a tray of captured leaves.",
+     "look": "Two rectangular tan plates on jointed steel legs, closing like jaws."
+    },
+    {
+     "id": "a1-grove-graft",
+     "name": "Grove Graft",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/collections/about-our-collection/",
+     "blurb": "It rearranges its limbs to mimic an opponent.",
+     "look": "A forked brown trunk with mismatched green needles and broad leaves for arms."
+    },
+    {
+     "id": "a1-root-roller",
+     "name": "Root Roller",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/visit/trails/redwood-trail/",
+     "blurb": "It rolls a heavy shell down the path.",
+     "look": "A squat dark brown creature inside a ribbed cone shell, with stubby root feet."
+    },
+    {
+     "id": "a1-shade-collector",
+     "name": "Shade Collector",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/visit/trails/accessible-trails/visitor-center-loop/",
+     "blurb": "Its canopy shields damaged collectors.",
+     "look": "A wheeled oak stump holding a wide layered canopy of dark green metal leaves."
+    },
+    {
+     "id": "a1-discovery-mimic",
+     "name": "Discovery Mimic",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/learn/youth/discovery-packs/",
+     "blurb": "It takes supplies and hides them in its pack.",
+     "look": "A canvas satchel with brass feet, two clasp eyes and a long folding arm."
+    },
+    {
+     "id": "a1-branch-weaver",
+     "name": "Branch Weaver",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/collections/conservation-research/",
+     "blurb": "It calls collectors to join its branching frame.",
+     "look": "A tall bronze spider with twig-like joints and a fan of fine wire branches."
+    },
+    {
+     "id": "a1-season-guide",
+     "name": "Season Guide",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "sweep",
+      "strike"
+     ],
+     "source": "/private-tour/",
+     "blurb": "Its rotating seasonal blades interrupt and scatter the crew.",
+     "look": "A wheeled column with green needles, pale petals and orange metal leaves on rotating arms."
+    },
+    {
+     "id": "a1-trail-rebuilder",
+     "name": "Trail Rebuilder",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/visit/trails/",
+     "blurb": "It shields itself behind paving plates and breaks through opposing cover.",
+     "look": "A squat yellow machine with broad stone plates and a long chisel arm."
+    },
+    {
+     "id": "a1-living-curator",
+     "name": "Living Curator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/collections/about-our-collection/",
+     "blurb": "Its shielded cabinet calls collectors to pack the buds the crew found. Break the cabinet before the collection grows.",
+     "look": "A towering wooden cabinet on root legs, with bronze drawers, a cone-shaped crown and a broad hinged door."
+    },
+    {
+     "id": "a1-trail-steward",
+     "name": "Trail Steward",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/support/volunteer/",
+     "blurb": "A volunteer keeps the route clear under fire.",
+     "look": "A figure in a green work coat carrying a round wooden shield and pruning hook."
+    },
+    {
+     "id": "a1-herbarium-keeper",
+     "name": "Herbarium Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/collections/herbarium/",
+     "blurb": "The keeper binds damaged stems and helps Wren tend the crew.",
+     "look": "A figure in a tan apron with a canvas satchel and a bundle of dried leaves."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-event-1",
+     "source": "/visit/trails/accessible-trails/visitor-center-loop/",
+     "look": "A dark green canopy hangs over a wooden bench and an abandoned cart.",
+     "title": "Under the canopy",
+     "text": "A traveler is trapped under a closing metal canopy.",
+     "options": [
+      {
+       "label": "Intervene quickly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes a hit."
+      },
+      {
+       "label": "Use spare supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew gets through after spending supplies."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-2",
+     "source": "/visit/recent-updates/",
+     "look": "A cracked earth path curves around a deep round hollow.",
+     "title": "Unsteady ground",
+     "text": "A fresh hollow cuts across the trail. The ground shifts under each test step.",
+     "options": [
+      {
+       "label": "Rest and work carefully",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The careful work gives the crew time to recover."
+      },
+      {
+       "label": "Salvage the mechanism",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers useful scrap and presses on."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-3",
+     "source": "/learn/youth/discovery-packs/",
+     "look": "A canvas bag lies open among lenses, twigs and small brass pincers.",
+     "title": "Scattered tools",
+     "text": "A mimic has spilled a discovery pack across the path. Its pincers are still moving.",
+     "options": [
+      {
+       "label": "Intervene quickly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes a hit."
+      },
+      {
+       "label": "Use spare supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew gets through after spending supplies."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-4",
+     "source": "/visit/trails/redwood-trail/",
+     "look": "A ribbed brown shell rolls downhill toward a wooden handcart.",
+     "title": "Rolling shell",
+     "text": "A heavy shell rolls toward a stalled volunteer cart.",
+     "options": [
+      {
+       "label": "Rest and work carefully",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The careful work gives the crew time to recover."
+      },
+      {
+       "label": "Salvage the mechanism",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers useful scrap and presses on."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-5",
+     "source": "/collections/herbarium/",
+     "look": "A flat tan specimen sheet rests beside a green branch with one brass leaf.",
+     "title": "The wrong leaf",
+     "text": "A metal graft hides beside a pressed specimen and a living tree.",
+     "options": [
+      {
+       "label": "Intervene quickly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes a hit."
+      },
+      {
+       "label": "Use spare supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew gets through after spending supplies."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-6",
+     "source": "/collections/about-our-collection/",
+     "look": "A narrow brass fence is tangled in green needles and broad leaves.",
+     "title": "Tangled boundary",
+     "text": "Two tree families are caught in the same metal fence.",
+     "options": [
+      {
+       "label": "Rest and work carefully",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The careful work gives the crew time to recover."
+      },
+      {
+       "label": "Salvage the mechanism",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers useful scrap and presses on."
+      }
+     ]
+    }
+   ],
+   "name": "Hoyt Arboretum",
+   "url": "https://www.hoytarboretum.org/"
+  },
+  {
+   "theme": "The living wood",
+   "story": {
+    "intro": "The old wood is full of cages and metal saplings. Ox expects another collection. Wren finds a hollow tree with insects and damp soil left carefully intact.",
+    "chapters": [
+     {
+      "title": "Counted",
+      "text": "The swarm counts metal trunks as trees. Kestrel pulls one up and finds cables joining it to its neighbors."
+     },
+     {
+      "title": "The hollow",
+      "text": "A veteran tree is caged but not harvested. Wren finds the same buds the crew carried, packed around a living nest. The swarm is trying to keep a woodland alive."
+     },
+     {
+      "title": "Too tidy",
+      "text": "Its idea of safety leaves no room for rot, shelter or growth. Ox clears a path through the cages while the swarm moves its buds onward."
+     }
+    ],
+    "bossIntro": "The Warden surrounds a living hollow with shields and calls planters to fill every gap. Kestrel looks for the cable holding the cage shut.",
+    "outro": "The Warden falls and its metal saplings go still. A seed-store route is folded inside its frame. The swarm is looking for a future forest, but it cannot tell a living one from a count."
+   },
+   "creatures": [
+    {
+     "id": "a2-earthstar-trap",
+     "name": "Earthstar Trap",
+     "tier": "easy",
+     "bodyPlan": "plant",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/trees-woods-and-wildlife/fungi-and-lichens",
+     "blurb": "Its opening arms catch feet and interrupt movement.",
+     "look": "A low brown star with pointed hinged arms and a pale round center."
+    },
+    {
+     "id": "a2-calendar-drone",
+     "name": "Calendar Drone",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/visiting-woods/things-to-do/natures-calendar",
+     "blurb": "It forces an early spring on everything it marks.",
+     "look": "A copper sphere with thin wings and a ring of green mechanical buds."
+    },
+    {
+     "id": "a2-starling-decoy",
+     "name": "Starling Decoy",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/blog/winter-wildlife-watching-what-where-when",
+     "blurb": "It steals loose supplies while its flock obscures the path.",
+     "look": "A small dark steel bird with a pointed beak and speckled wings."
+    },
+    {
+     "id": "a2-alder-diver",
+     "name": "Alder Diver",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/trees-woods-and-wildlife/british-trees/a-z-of-british-trees",
+     "blurb": "Its waterlogged shell makes a stubborn barrier.",
+     "look": "A broad brown otter-shaped machine with overlapping bark plates and webbed feet."
+    },
+    {
+     "id": "a2-disease-mite",
+     "name": "Disease Mite",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/trees-woods-and-wildlife/tree-pests-and-diseases",
+     "blurb": "False marks summon more pruning machines.",
+     "look": "A cluster of tiny black six-legged mites around one larger copper mite."
+    },
+    {
+     "id": "a2-deadwood-recycler",
+     "name": "Deadwood Recycler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/trees-woods-and-wildlife/habitats",
+     "blurb": "It shelters other machines beneath a stolen log.",
+     "look": "A low steel crawler carrying a hollow gray log like a roof."
+    },
+    {
+     "id": "a2-girth-surveyor",
+     "name": "Girth Surveyor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/visiting-woods/things-to-do/ancient-tree-inventory",
+     "blurb": "Its measuring loop catches anyone who comes close.",
+     "look": "A tripod with a round brass body and a long coiled metal measuring tape."
+    },
+    {
+     "id": "a2-bluebell-loom",
+     "name": "Bluebell Loom",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/trees-woods-and-wildlife/plants",
+     "blurb": "Its ringing flowers bring reinforcements.",
+     "look": "A wheeled frame trailing small blue bell-shaped metal flowers on green wires."
+    },
+    {
+     "id": "a2-cover-auditor",
+     "name": "Cover Auditor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/state-of-uk-woods-and-trees",
+     "blurb": "It plants decoys and protects its count behind a shield.",
+     "look": "A tall wheeled bronze frame carrying a rack of identical green metal saplings."
+    },
+    {
+     "id": "a2-restoration-harvester",
+     "name": "Restoration Harvester",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "sweep",
+      "strike"
+     ],
+     "source": "/protecting-trees-and-woods/ancient-woodland-restoration",
+     "blurb": "Its broad cutter strips living understory along with debris.",
+     "look": "A heavy green tracked machine with a wide silver cutting bar and twig-filled hopper."
+    },
+    {
+     "id": "a2-carbon-vault",
+     "name": "Carbon Vault",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/climate-change",
+     "blurb": "Its armored shell stores branches and breaks shields in its path.",
+     "look": "A cylindrical charcoal-gray vault on thick wheels with branch ends protruding from its lid."
+    },
+    {
+     "id": "a2-fourfold-warden",
+     "name": "Fourfold Warden",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "spawn",
+      "cover",
+      "sweep+"
+     ],
+     "source": "/about-us/what-we-do/strategy",
+     "blurb": "It protects its planters and sweeps the clearing while it fills the gaps with copies. The living hollow is trapped behind its frame.",
+     "look": "A huge hollow oak-shaped tower with four bronze arms, a cage of curved ribs and a crown of green metal saplings."
+    },
+    {
+     "id": "a2-woodland-warden",
+     "name": "Woodland Warden",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/support-us/act/volunteer-with-us",
+     "blurb": "A volunteer shields travelers along a safe path.",
+     "look": "A figure in a moss-green coat carrying a wooden shield and a walking staff."
+    },
+    {
+     "id": "a2-tree-recorder",
+     "name": "Tree Recorder",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/visiting-woods/things-to-do/ancient-tree-inventory",
+     "blurb": "The recorder knows the hollows and carries supplies for injured travelers.",
+     "look": "A figure in a brown jacket with a rolled measuring tape and a canvas medical pouch."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-event-1",
+     "source": "/visiting-woods/things-to-do/natures-calendar",
+     "look": "Green buds cluster around a brass clock in a frosty clearing.",
+     "title": "False spring",
+     "text": "A drone is forcing buds open in a frost-bound glade.",
+     "options": [
+      {
+       "label": "Intervene quickly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes a hit."
+      },
+      {
+       "label": "Use spare supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew gets through after spending supplies."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-2",
+     "source": "/visiting-woods/things-to-do/ancient-tree-inventory",
+     "look": "A thick hollow trunk stands between two taut bronze tapes.",
+     "title": "Two measurements",
+     "text": "Two machines pull a veteran tree in opposite directions with their tapes.",
+     "options": [
+      {
+       "label": "Rest and work carefully",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The careful work gives the crew time to recover."
+      },
+      {
+       "label": "Salvage the mechanism",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers useful scrap and presses on."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-3",
+     "source": "/trees-woods-and-wildlife/fungi-and-lichens",
+     "look": "A gray log carries a cream fungus and a small copper replica.",
+     "title": "The clicking fungus",
+     "text": "A living fungus grows beside an imitation alarm on a fallen log.",
+     "options": [
+      {
+       "label": "Intervene quickly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes a hit."
+      },
+      {
+       "label": "Use spare supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew gets through after spending supplies."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-4",
+     "source": "/plant-trees/trees-for-landowners-and-farmers/morewoods",
+     "look": "A green planting machine holds a long stake above a narrow path.",
+     "title": "The last stake",
+     "text": "A stalled planter holds its last stake above a footpath.",
+     "options": [
+      {
+       "label": "Rest and work carefully",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The careful work gives the crew time to recover."
+      },
+      {
+       "label": "Salvage the mechanism",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers useful scrap and presses on."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-5",
+     "source": "/state-of-uk-woods-and-trees",
+     "look": "A pile of identical green metal saplings lies beside a wooden crate of seedlings.",
+     "title": "A healthy count",
+     "text": "An auditor counts a heap of metal saplings while real seedlings wait nearby.",
+     "options": [
+      {
+       "label": "Intervene quickly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes a hit."
+      },
+      {
+       "label": "Use spare supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew gets through after spending supplies."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-6",
+     "source": "/trees-woods-and-wildlife/habitats",
+     "look": "A hollow gray log lies beside shallow water and a small steel claw.",
+     "title": "The sheltering log",
+     "text": "A collector is dragging deadwood away from a wet hollow.",
+     "options": [
+      {
+       "label": "Rest and work carefully",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The careful work gives the crew time to recover."
+      },
+      {
+       "label": "Salvage the mechanism",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers useful scrap and presses on."
+      }
+     ]
+    }
+   ],
+   "name": "Woodland Trust",
+   "url": "https://www.woodlandtrust.org.uk/"
+  },
+  {
+   "theme": "The seed store",
+   "story": {
+    "intro": "The trail ends among survey equipment and a chilled seed store. Wren checks the temperature. Ox braces the door while Kestrel follows cables into the survey machines.",
+    "chapters": [
+     {
+      "title": "The measure",
+      "text": "Scanners count trunks and test branches. Their results feed a machine building a map of a future forest."
+     },
+     {
+      "title": "The store",
+      "text": "The swarm chills seeds for the journey, but its model permits only identical trees. Wren finds a mixed tray already marked for disposal."
+     },
+     {
+      "title": "A better sample",
+      "text": "Kestrel opens the disposal chute. Ox holds it while Wren saves the tray. The machine turns toward the crew to correct its count."
+     }
+    ],
+    "bossIntro": "The Enumerator unfolds above the seed store. It shields its seed carriers and sends out more counters. Its sweeping arms are set to clear everything that does not fit the map.",
+    "outro": "The tower stops. Wren returns the mixed seeds to the cold store. Ox leaves the door braced open for the keepers. Kestrel cuts the last cable to the disposal chute. The swarm wanted a forest that would last; the crew leaves the living choice to its caretakers."
+   },
+   "creatures": [
+    {
+     "id": "a3-inventory-walker",
+     "name": "Inventory Walker",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/tools-and-resources/national-forest-inventory/",
+     "blurb": "Its counting arm pins down anyone it cannot classify.",
+     "look": "A narrow brass tripod with a round counting wheel and a blunt stake arm."
+    },
+    {
+     "id": "a3-sample-probe",
+     "name": "Sample Probe",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/services/dna-based-species-identification/",
+     "blurb": "It imitates the movements of whatever it samples.",
+     "look": "A slender gray mechanical hound with a glass sample bulb and a short probe snout."
+    },
+    {
+     "id": "a3-seed-chiller",
+     "name": "Seed Chiller",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/tools-and-resources/seed-storage/",
+     "blurb": "It seals itself around seed trays.",
+     "look": "A squat blue-gray insulated box on six short legs with a frosted circular lid."
+    },
+    {
+     "id": "a3-fingerprint-hound",
+     "name": "Fingerprint Hound",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/services/dna-fingerprinting/",
+     "blurb": "It charges anything it mistakes for a duplicate.",
+     "look": "A low copper hound with wide padded feet and a circular glass nose."
+    },
+    {
+     "id": "a3-network-cutter",
+     "name": "Network Cutter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/services/habitat-network-analysis-service/",
+     "blurb": "It guards other machines at narrow crossings.",
+     "look": "A long-legged steel frame with two curved shears and a broad green shield plate."
+    },
+    {
+     "id": "a3-beetle-breeder",
+     "name": "Beetle Breeder",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/services/pest-management-of-dendroctonus-micans/",
+     "blurb": "It releases clockwork beetles from its hopper.",
+     "look": "A brown barrel on jointed legs with a hinged lid and small bronze beetles emerging."
+    },
+    {
+     "id": "a3-leaf-analyst",
+     "name": "Leaf Analyst",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/services/plant-tree-soil-and-water-testing/",
+     "blurb": "It marks targets for correction with metal pellets.",
+     "look": "A slim silver frame with a leaf-shaped glass lens and a pellet-filled green hopper."
+    },
+    {
+     "id": "a3-canopy-scanner",
+     "name": "Canopy Scanner",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/news/trees-outside-woodland-map-updated-with-new-lidar-coverage-and-enhanced-classification/",
+     "blurb": "Its scanning beam disrupts movement under cover.",
+     "look": "A flat bronze disk with four rotors and a downward-pointing glass cone."
+    },
+    {
+     "id": "a3-wind-calculator",
+     "name": "Wind Calculator",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "sweep",
+      "strike"
+     ],
+     "source": "/news/forestgales-version-3-launched-with-enhanced-capability-to-support-wind-risk-assessment/",
+     "blurb": "It drives a broad gust through the crew.",
+     "look": "A tall steel fan on heavy wheels with a ring of angled blades and two bracing feet."
+    },
+    {
+     "id": "a3-drought-recorder",
+     "name": "Drought Recorder",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/news/new-research-collaboration-explores-drought-adaptation-of-productive-tree-species/",
+     "blurb": "Its reservoir repairs damaged machines. Empty its support before it restores the line.",
+     "look": "A rust-brown rolling drum with a blue water tank and several flexible hoses."
+    },
+    {
+     "id": "a3-wood-tester",
+     "name": "Wood Tester",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach",
+      "strike"
+     ],
+     "source": "/publications/physical-and-mechanical-properties-of-wood-from-species-with-potential-for-wider-planting-in-great-britain/",
+     "blurb": "It braces its press and cracks opposing shields.",
+     "look": "A heavy iron frame with a bent wooden beam held between two massive jaws."
+    },
+    {
+     "id": "a3-national-enumerator",
+     "name": "National Enumerator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "bruiser",
+     "routines": [
+      "spawn",
+      "cover",
+      "sweep+"
+     ],
+     "source": "/tools-and-resources/national-forest-inventory/",
+     "blurb": "Its sweeping arms and protected counters enforce the single-species plan. Stop its carriers before they crowd the seed store.",
+     "look": "A towering wheeled survey frame with a broad spinning scanner, bronze shield panels and a cage of seed trays."
+    },
+    {
+     "id": "a3-seed-keeper",
+     "name": "Seed Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/tools-and-resources/seed-storage/",
+     "blurb": "The keeper tends the cold store and the injured.",
+     "look": "A figure in a blue insulated coat carrying a small silver case and a medical satchel."
+    },
+    {
+     "id": "a3-field-surveyor",
+     "name": "Field Surveyor",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/publications/newly-planted-woodlands-improve-connectivity-for-woodland-fauna-flora-and-fungi/",
+     "blurb": "The surveyor guards the route between living patches.",
+     "look": "A figure in a tan field coat holding a round green shield and a folded tripod."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-event-1",
+     "source": "/tools-and-resources/seed-storage/",
+     "look": "A frosted blue cabinet stands open beside a loose silver panel.",
+     "title": "Warming store",
+     "text": "A missing insulation panel has left the seed store warming.",
+     "options": [
+      {
+       "label": "Intervene quickly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes a hit."
+      },
+      {
+       "label": "Use spare supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew gets through after spending supplies."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-2",
+     "source": "/services/habitat-network-analysis-service/",
+     "look": "A weathered beam bridges a stream between two green thickets.",
+     "title": "The crossing",
+     "text": "A fallen beam joins two habitat patches. Cutters patrol the narrow crossing.",
+     "options": [
+      {
+       "label": "Rest and work carefully",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The careful work gives the crew time to recover."
+      },
+      {
+       "label": "Salvage the mechanism",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers useful scrap and presses on."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-3",
+     "source": "/research/developing-a-woodland-water-code/",
+     "look": "A small bronze gate holds back water against a cracked earthen bank.",
+     "title": "Blocked stream",
+     "text": "A collector has dammed a stream and the bank is starting to crumble.",
+     "options": [
+      {
+       "label": "Intervene quickly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes a hit."
+      },
+      {
+       "label": "Use spare supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew gets through after spending supplies."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-4",
+     "source": "/news/forestgales-version-3-launched-with-enhanced-capability-to-support-wind-risk-assessment/",
+     "look": "A tall fan points at a slender tree and a low wooden shelter.",
+     "title": "Predicted gust",
+     "text": "A wind machine aims at a tree beside a shelter.",
+     "options": [
+      {
+       "label": "Rest and work carefully",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The careful work gives the crew time to recover."
+      },
+      {
+       "label": "Salvage the mechanism",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers useful scrap and presses on."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-5",
+     "source": "/services/dna-fingerprinting/",
+     "look": "A forked green branch rests in a brass clamp beside a glass lens.",
+     "title": "The graft",
+     "text": "An analyst is about to shred a branch it mistakes for a duplicate.",
+     "options": [
+      {
+       "label": "Intervene quickly",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew gets through, but takes a hit."
+      },
+      {
+       "label": "Use spare supplies",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The crew gets through after spending supplies."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-6",
+     "source": "/research/biodiversity-across-forest-types-biox4types/",
+     "look": "A tiny pale creature sits inside a large square steel sampling cage.",
+     "title": "Oversized sample",
+     "text": "A harmless soil creature is trapped in a sampler before its next cycle.",
+     "options": [
+      {
+       "label": "Rest and work carefully",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The careful work gives the crew time to recover."
+      },
+      {
+       "label": "Salvage the mechanism",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew recovers useful scrap and presses on."
+      }
+     ]
+    }
+   ],
+   "name": "Forest Research",
+   "url": "https://www.forestresearch.gov.uk/"
+  }
+ ],
+ "id": "2026-12-28",
+ "seed": 492826054
+}

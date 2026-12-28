@@ -1,0 +1,191 @@
+{
+  "reading": "The Woodland Trust is a UK woodland conservation charity that protects existing woods and trees, restores damaged ancient woodland, creates new native woodland and cares for places people can visit. It treats woodland as habitat, climate protection, cultural heritage and a source of wellbeing, and asks communities, volunteers, schools and landowners to help. Its vocabulary moves between ancient and veteran trees, native species, restoration, tree health, canopy cover, resilience, citizen science and landscape-scale conservation. Its distinctive character is the combination of practical planting and long-term stewardship with detailed species identification, seasonal records, an ancient tree inventory, local campaigning and evidence that woodland quality matters as much as tree counts.",
+  "enemies": [
+    {
+      "idea": "Alder divers harden their waterlogged armour and pull travellers into flooded hollows.",
+      "source": "/trees-woods-and-wildlife/british-trees/a-z-of-british-trees",
+      "why": "The crew can drain a pool to expose a different weakness."
+    },
+    {
+      "idea": "A taxonomist swarm swaps oak and willow silhouettes between bodies, attacking anyone who identifies the wrong one.",
+      "source": "/trees-woods-and-wildlife/british-trees/a-z-of-british-trees",
+      "why": "Recognising the moving traits becomes a combat puzzle."
+    },
+    {
+      "idea": "Biosecurity inspectors tag every living tree as an imported threat, then quarantine whole groves in steel mesh.",
+      "source": "/trees-woods-and-wildlife/tree-pests-and-diseases",
+      "why": "Cutting the right tags frees cover while waking the inspectors."
+    },
+    {
+      "idea": "A disease-monitoring mite marks healthy bark with false symptoms and summons pruning machines.",
+      "source": "/trees-woods-and-wildlife/tree-pests-and-diseases",
+      "why": "The crew can use its own false signals to redirect the cutters."
+    },
+    {
+      "idea": "Clockwork earthstars open like traps, launching spore-like tracking beacons when stepped on.",
+      "source": "/trees-woods-and-wildlife/fungi-and-lichens",
+      "why": "Their distinctive opening telegraphs a hazard that can be baited."
+    },
+    {
+      "idea": "A mechanical bird’s-nest fungus collects loose ammunition in its cups and hurls it back.",
+      "source": "/trees-woods-and-wildlife/fungi-and-lichens",
+      "why": "Players can deliberately feed it scrap instead."
+    },
+    {
+      "idea": "A microhabitat collector shrinks its search radius around a crew until every crack and pocket is classified as its territory.",
+      "source": "/trees-woods-and-wildlife/habitats",
+      "why": "Small spaces become contested terrain."
+    },
+    {
+      "idea": "A deadwood recycler carries a rotting log fortress and replaces useful decaying timber with sterile metal replicas.",
+      "source": "/trees-woods-and-wildlife/habitats",
+      "why": "Breaking its armour creates cover and frees habitat."
+    },
+    {
+      "idea": "Season-clock drones force buds open on their recorded dates, regardless of weather, then attack anything out of schedule.",
+      "source": "/visiting-woods/things-to-do/natures-calendar",
+      "why": "Changing their clock turns the timing of an encounter."
+    },
+    {
+      "idea": "Girth-measuring surveyors loop expanding tapes around trees and trespassers alike, registering the largest as immovable monuments.",
+      "source": "/visiting-woods/things-to-do/ancient-tree-inventory",
+      "why": "A measuring tape is both a restraint and a route to the surveyor."
+    },
+    {
+      "idea": "Cover-counting auditors carpet clearings with identical metal saplings and declare the forest resilient.",
+      "source": "/state-of-uk-woods-and-trees",
+      "why": "Knocking down a few reveals the fragile network behind the impressive count."
+    },
+    {
+      "idea": "Restoration harvesters strip everything that does not match their imagined ancient woodland, including living understory.",
+      "source": "/protecting-trees-and-woods/ancient-woodland-restoration",
+      "why": "The crew must protect vulnerable plants while interrupting the machine’s selection."
+    },
+    {
+      "idea": "A sapling dispenser demands a perfect 500-tree grid and pins anything in the way beneath planting stakes.",
+      "source": "/plant-trees/trees-for-landowners-and-farmers/morewoods",
+      "why": "Breaking its spacing pattern makes its own algorithm hesitate."
+    },
+    {
+      "idea": "A compact-garden pruner folds blackthorn into tight mechanical hedges that move to seal escape routes.",
+      "source": "/blog/small-garden-trees",
+      "why": "Its small footprint makes it dangerous in narrow paths."
+    },
+    {
+      "idea": "A metal starling murmuration mimics animal tracks in snow, arranging false trails toward its roost.",
+      "source": "/blog/winter-wildlife-watching-what-where-when",
+      "why": "The crew can compare tracks to spot a trail that changes direction impossibly."
+    },
+    {
+      "idea": "Carbon-locking machines vacuum up charcoal, wooden tools and fallen branches, packing them into mobile vaults.",
+      "source": "/climate-change",
+      "why": "Recovering equipment means cracking a moving vault."
+    },
+    {
+      "idea": "A preservation-order enforcer immobilises anything it labels a tree, including people holding branches.",
+      "source": "/protecting-trees-and-woods/campaign-with-us/take-action-in-your-community",
+      "why": "A branch can be used as a decoy or become a liability."
+    },
+    {
+      "idea": "A bluebell-carpet loom spreads metallic flowers that ring an alarm in sequence when disturbed.",
+      "source": "/trees-woods-and-wildlife/plants",
+      "why": "A careful crew can cross by listening for gaps in the chime."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A scattered network of volunteer wardens marks safe paths and shares hand-drawn observations outside the swarm’s sensors.",
+      "source": "/support-us/act/volunteer-with-us",
+      "why": "Their local knowledge makes rescue and scouting cooperative."
+    },
+    {
+      "idea": "An independent ancient-tree recorder remembers unregistered veteran trees and guides crews through their hollows.",
+      "source": "/visiting-woods/things-to-do/ancient-tree-inventory",
+      "why": "The trees provide secret routes the inventory hijackers cannot predict."
+    },
+    {
+      "idea": "A patient restoration crew protects surviving woodland plants under a damaged canopy and can reclaim ground once machines are distracted.",
+      "source": "/protecting-trees-and-woods/ancient-woodland-restoration",
+      "why": "Protecting small living patches creates a visible lasting victory."
+    },
+    {
+      "idea": "A school tree-planting group keeps native saplings safe in portable crates and knows where they belong.",
+      "source": "/support-us/act/your-school",
+      "why": "The crew can escort them and choose where new cover takes root."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Fourfold Warden cycles through Protect, Restore, Create and Care: cages the forest, strips it, plants metal copies and patrols the result.",
+      "source": "/about-us/what-we-do/strategy",
+      "why": "Each phase turns a conservation goal into a different tactical problem; freeing living habitat disrupts the cycle."
+    },
+    {
+      "idea": "The Resilience Engine spans disconnected groves with cables and counts every metal trunk as healthy woodland, feeding its armour from the inflated total.",
+      "source": "/state-of-uk-woods-and-trees",
+      "why": "The crew can expose the difference between cover and a functioning habitat by reconnecting living patches."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A frost-bound glade is forced into spring by a calendar drone; rescuing the clock lets the crew choose when to release the buds.",
+      "source": "/visiting-woods/things-to-do/natures-calendar",
+      "why": "A small timing choice changes the route and rewards observation."
+    },
+    {
+      "idea": "A veteran tree has been measured twice by rival surveyors, who are tugging it in opposite directions.",
+      "source": "/visiting-woods/things-to-do/ancient-tree-inventory",
+      "why": "The crew can resolve a dangerous duplicate record without harming the tree."
+    },
+    {
+      "idea": "Snow tracks lead to a sleeping shelter, but one set is laid by a patrolling machine.",
+      "source": "/blog/winter-wildlife-watching-what-where-when",
+      "why": "Reading the tracks gives the crew a chance to avoid a fight."
+    },
+    {
+      "idea": "A tiny garden has been packed with metal copies of all ten suggested trees; a real hazel is hidden underneath.",
+      "source": "/blog/small-garden-trees",
+      "why": "A compact salvage puzzle rewards distinguishing the living plant."
+    },
+    {
+      "idea": "A fallen log supports a living fungus beside an imitation that clicks when touched.",
+      "source": "/trees-woods-and-wildlife/fungi-and-lichens",
+      "why": "The crew can identify and disable the alarm while preserving the log."
+    },
+    {
+      "idea": "A planter has stalled at 499 saplings because a stone blocks its grid; its last stake is poised over a footpath.",
+      "source": "/plant-trees/trees-for-landowners-and-farmers/morewoods",
+      "why": "Moving the stone or rerouting the machine produces different openings."
+    },
+    {
+      "idea": "An auditor declares a meadow healthy woodland after counting a pile of metal saplings.",
+      "source": "/state-of-uk-woods-and-trees",
+      "why": "Rearranging the count can distract it while volunteers retrieve real seedlings."
+    },
+    {
+      "idea": "A local group has posted a preservation notice on a threatened tree, but the swarm has interpreted the notice as a demand to cage it.",
+      "source": "/protecting-trees-and-woods/campaign-with-us/take-action-in-your-community",
+      "why": "The crew must free the tree while keeping the notice visible to allies."
+    },
+    {
+      "idea": "A carbon vault has swallowed a wooden bridge plank and is rolling away, leaving a gap over a stream.",
+      "source": "/climate-change",
+      "why": "A chase and an improvised crossing compete for the crew’s attention."
+    },
+    {
+      "idea": "A collector is removing deadwood from a wet hollow, exposing tiny sheltering wildlife.",
+      "source": "/trees-woods-and-wildlife/habitats",
+      "why": "The crew can divert the collector and rebuild the shelter from nearby wood."
+    },
+    {
+      "idea": "Leafless branches reveal an old route marker, but a patrol is following the same newly visible trail.",
+      "source": "/blog/best-winter-woodland-walks",
+      "why": "The season reveals both a shortcut and a threat."
+    },
+    {
+      "idea": "A crate of school saplings is stranded between two planting machines that disagree over where it belongs.",
+      "source": "/support-us/act/your-school",
+      "why": "The crew can settle the dispute by carrying the saplings to suitable open ground."
+    }
+  ]
+}

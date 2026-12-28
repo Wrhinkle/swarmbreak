@@ -1,0 +1,191 @@
+{
+  "reading": "Forest Research is Great Britain’s forestry and tree research agency, connecting field surveys, laboratory diagnostics, statistics and practical guidance for land managers and policymakers. It cares about resilient and productive woodlands, tree health, biodiversity, water, carbon and the social value of trees. Its vocabulary is precise and operational: silviculture, provenance, habitat connectivity, canopy height, stand-level risk, genetic fingerprints and natural capital. Its distinctive scale runs from soil organisms and individual DNA samples to national inventories, with urban and isolated trees counted alongside forests; it treats evidence as something that must travel from experiment to management.",
+  "enemies": [
+    {
+      "idea": "Gale calculators brace themselves against trees, then create precisely the gust needed to snap the weakest individual stem.",
+      "source": "/news/forestgales-version-3-launched-with-enhanced-capability-to-support-wind-risk-assessment/",
+      "why": "The crew can change the calculation by sheltering or shifting a target."
+    },
+    {
+      "idea": "Inventory walkers count every trunk twice and hammer a numbered stake into anything they classify as unrecorded woodland.",
+      "source": "/tools-and-resources/national-forest-inventory/",
+      "why": "Their counting rhythm gives the crew a window to move."
+    },
+    {
+      "idea": "Dormancy keepers bury intruders, chill them and wait for a false spring before digging them up as seedlings.",
+      "source": "/tools-and-resources/seed-storage/",
+      "why": "A seasonal trap can be disrupted by reversing its temperature cues."
+    },
+    {
+      "idea": "Species selectors graft mismatched branches onto machines to pass as whatever tree their pursuers are looking for.",
+      "source": "/tools-and-resources/tree-species-database/",
+      "why": "Identification becomes a game of spotting inconsistent traits."
+    },
+    {
+      "idea": "Fingerprint hounds declare anything with matching tracks a clone and drag the duplicates into a single crushing press.",
+      "source": "/services/dna-fingerprinting/",
+      "why": "Shared footprints or decoys can turn the hounds on each other."
+    },
+    {
+      "idea": "Sample probes hunt hidden animals by collecting traces, then imitate the calls of the species they detect.",
+      "source": "/services/dna-based-species-identification/",
+      "why": "A convincing call is both a lure and a warning."
+    },
+    {
+      "idea": "Network cutters map the shortest route between habitats and patrol the narrowest bridge with shears.",
+      "source": "/services/habitat-network-analysis-service/",
+      "why": "The crew can make a new corridor to divide their attention."
+    },
+    {
+      "idea": "A mechanical beetle breeder releases clockwork predators that now treat any moving machine as their host.",
+      "source": "/services/pest-management-of-dendroctonus-micans/",
+      "why": "The predators can be baited into attacking swarm machinery."
+    },
+    {
+      "idea": "Foliar analysts pluck leaves from camouflage and diagnose the wearer as a nutrient deficiency to be corrected with metal pellets.",
+      "source": "/services/plant-tree-soil-and-water-testing/",
+      "why": "A disguise degrades visibly as the fight goes on."
+    },
+    {
+      "idea": "LiDAR stalkers sweep a height model across the ground and attack anything that suddenly changes the canopy silhouette.",
+      "source": "/news/trees-outside-woodland-map-updated-with-new-lidar-coverage-and-enhanced-classification/",
+      "why": "Standing still under existing cover defeats their scan."
+    },
+    {
+      "idea": "Drought recorders carry a century of dry years on rotating drums and impose old microclimates wherever their shadows fall.",
+      "source": "/news/new-research-collaboration-explores-drought-adaptation-of-productive-tree-species/",
+      "why": "Turning the drum changes the arena and opens damp routes."
+    },
+    {
+      "idea": "Wood testers bend beams until they fail, then use the recorded breaking point to splinter shelters.",
+      "source": "/publications/physical-and-mechanical-properties-of-wood-from-species-with-potential-for-wider-planting-in-great-britain/",
+      "why": "Mixing different woods confuses their predictive attack."
+    },
+    {
+      "idea": "Water-unit collectors dam streams to claim every drop of improvement as their own asset.",
+      "source": "/research/developing-a-woodland-water-code/",
+      "why": "Breaking a dam creates a useful but risky rush of water."
+    },
+    {
+      "idea": "Biodiversity samplers set identical traps in every forest type and remove anything that fails to fit their standard sample.",
+      "source": "/research/biodiversity-across-forest-types-biox4types/",
+      "why": "Their predictable sampling grid makes a navigable puzzle."
+    },
+    {
+      "idea": "Urban canopy assessors vacuum shade into tanks and leave bright exposed lanes under perfectly healthy trees.",
+      "source": "/research/i-tree-eco/i-tree-eco-projects/i-tree-eco-edinburgh-2026/",
+      "why": "Restoring shade creates safe routes through the city."
+    },
+    {
+      "idea": "Timber index traders mark structures with fluctuating prices, then dispatch saws to harvest whatever is most valuable that hour.",
+      "source": "/publications/timber-price-indices-data-to-september-2026/",
+      "why": "Changing a price marker redirects the saws."
+    },
+    {
+      "idea": "Soil-image magnifiers project tiny mesofauna as enormous mechanical silhouettes that attack by matching the crew’s movements.",
+      "source": "/publications/",
+      "why": "The apparent giant can be defeated by finding its small projector."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A surviving field survey team tags plants and fungi with harmless lights to guide travellers along living habitat corridors.",
+      "source": "/publications/newly-planted-woodlands-improve-connectivity-for-woodland-fauna-flora-and-fungi/",
+      "why": "Their routes change as the crew reconnects young woodland."
+    },
+    {
+      "idea": "A containment laboratory maintains a sealed diagnosis bench that can distinguish swarm imitation from a real tree-health threat.",
+      "source": "/about-us/the-holt-laboratory/",
+      "why": "A rescued sample can reveal a machine’s weakness."
+    },
+    {
+      "idea": "Citizen observers pass tree-health sightings between safe clearings, giving early warning of approaching machines.",
+      "source": "/research/",
+      "why": "Their incomplete reports invite investigation rather than granting perfect knowledge."
+    },
+    {
+      "idea": "A seed keeper preserves dormant seed through the swarm’s false seasons and trades it for help keeping the store cold.",
+      "source": "/tools-and-resources/seed-storage/",
+      "why": "A small practical mission protects future woodland."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The National Enumerator is a walking inventory tower that combines canopy scans, trunk counts and timber estimates; it tries to make the landscape match its map by removing everything it cannot classify.",
+      "source": "/tools-and-resources/national-forest-inventory/",
+      "why": "The crew can force conflicting counts by moving between open ground and woodland."
+    },
+    {
+      "idea": "The Resilience Engine assembles a forest of interchangeable metal species, pruning every unpredictable organism until its model forecasts a perfectly uniform future.",
+      "source": "/research/selecting-a-shortlist-of-tree-species-for-diversification-and-resilience/",
+      "why": "Its armour depends on uniformity, so diverse living species disrupt its predictions."
+    },
+    {
+      "idea": "The Carbon-Smart Crown balances storage, growth and risk on enormous moving scales, sacrificing whole habitats to optimise a single number.",
+      "source": "/climate-change/",
+      "why": "The fight turns on restoring several benefits at once instead of feeding one meter."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A lone roadside tree is being measured as woodland by a confused survey machine; get it to recognise the open ground before its cutters arrive.",
+      "source": "/news/updated-national-map-reveals-englands-trees-outside-woodlands-with-enhanced-data-and-classification/",
+      "why": "A small classification error becomes an immediate rescue."
+    },
+    {
+      "idea": "A chilled seed store is warming while its keeper searches for a missing insulating panel; recover it before the false spring wakes the stock.",
+      "source": "/tools-and-resources/seed-storage/",
+      "why": "The crew chooses between speed and preserving fragile material."
+    },
+    {
+      "idea": "Two habitat patches are connected only by a fallen beam guarded by network cutters; move it or make another crossing.",
+      "source": "/services/habitat-network-analysis-service/",
+      "why": "A simple physical change opens a route for more than the crew."
+    },
+    {
+      "idea": "A water collector has blocked a stream to count woodland water units; release it gradually before the bank collapses.",
+      "source": "/research/developing-a-woodland-water-code/",
+      "why": "A puzzle has consequences downstream."
+    },
+    {
+      "idea": "A wind calculator predicts that a single tree will fall on a shelter; move the shelter or brace the tree before its test gust.",
+      "source": "/news/forestgales-version-3-launched-with-enhanced-capability-to-support-wind-risk-assessment/",
+      "why": "The prediction supplies a clear countdown."
+    },
+    {
+      "idea": "An analyst mistakes two grafted branches for cloned trees and is about to shred one; find the join and correct its sample.",
+      "source": "/services/dna-fingerprinting/",
+      "why": "Observation resolves a conflict without a fight."
+    },
+    {
+      "idea": "A survey of forest types has trapped a harmless soil creature in an oversized sampler; free it without triggering the next sampling cycle.",
+      "source": "/research/biodiversity-across-forest-types-biox4types/",
+      "why": "Timing turns a rescue into a compact stealth challenge."
+    },
+    {
+      "idea": "A canopy scanner has erased shade from a courtyard; redirect its beam long enough for residents to cross.",
+      "source": "/research/i-tree-eco/i-tree-eco-projects/i-tree-eco-edinburgh-2026/",
+      "why": "An ordinary walk becomes a cooperative routing problem."
+    },
+    {
+      "idea": "A wood-testing rig is bending a footbridge to determine its strength while someone is still crossing; jam the press or shore up the span.",
+      "source": "/publications/physical-and-mechanical-properties-of-wood-from-species-with-potential-for-wider-planting-in-great-britain/",
+      "why": "The apparatus telegraphs its danger and offers two interventions."
+    },
+    {
+      "idea": "A field observer has three conflicting reports of a pest; inspect the trees and send the correct location before a patrol responds.",
+      "source": "/tools-and-resources/pests-and-diseases/",
+      "why": "The crew practises diagnosis using evidence rather than guesswork."
+    },
+    {
+      "idea": "A drought-monitoring station alternates a cool sub-canopy with a dry exposed patch; shepherd a vulnerable sapling between them while repairing its sensor.",
+      "source": "/news/new-research-collaboration-explores-drought-adaptation-of-productive-tree-species/",
+      "why": "Changing microclimates create a moving safe zone."
+    },
+    {
+      "idea": "A stranded surveyor needs species tags carried across a newly planted gap before the swarm closes the corridor.",
+      "source": "/publications/newly-planted-woodlands-improve-connectivity-for-woodland-fauna-flora-and-fungi/",
+      "why": "The journey makes habitat connectivity tangible."
+    }
+  ]
+}

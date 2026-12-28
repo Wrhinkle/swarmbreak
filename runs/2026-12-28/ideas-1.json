@@ -1,0 +1,201 @@
+{
+  "reading": "Hoyt Arboretum is a free, year-round living museum of trees in Portland, jointly cared for by the city and Hoyt Arboretum Friends. Its global collection is arranged by taxonomy and supported by an herbarium, research, education, stewardship and accessible trails. It speaks of collections, specimens, conservation, community science, inquiry, seasonal highlights and bringing people and trees together. Its distinctive tension is that a museum, outdoor classroom, biological resource and public woodland occupy the same living landscape: scientific classification coexists with play, practical trail care and an invitation to everyone.",
+  "enemies": [
+    {
+      "idea": "Taxonomy grafts rearrange their limbs to resemble whatever family they encounter, then drag it into the corresponding grove.",
+      "source": "/collections/about-our-collection/",
+      "why": "Players can confuse their classification with mixed botanical clues."
+    },
+    {
+      "idea": "A plant-database stalker detects the invisible collection history of anything it scans and tries to accession the crew as specimens.",
+      "source": "/collections/plant-database/",
+      "why": "Its scan telegraphs a capture attempt and gives the crew time to break line of sight."
+    },
+    {
+      "idea": "Herbarium presses unfold into flat metal jaws that pin moving things between sheets for permanent study.",
+      "source": "/collections/herbarium/",
+      "why": "A two-dimensional hunter can slip through gaps but struggles when forced open."
+    },
+    {
+      "idea": "Phylogeny weavers spin branching ancestry diagrams that join unrelated machines into a single coordinated predator.",
+      "source": "/collections/conservation-research/",
+      "why": "Cutting the right branch breaks the formation into manageable parts."
+    },
+    {
+      "idea": "Redwood root crawlers exploit the uneven downhill trail, rolling heavy seedlike shells toward anything below them.",
+      "source": "/visit/trails/redwood-trail/",
+      "why": "Elevation turns the terrain into a readable tactical puzzle."
+    },
+    {
+      "idea": "A false overlook surveyor keeps shifting its viewpoint, firing at anything that interrupts its perfect view of the western slope.",
+      "source": "/visit/trails/accessible-trails/overlook-trail/",
+      "why": "Moving between cover and sightlines defeats its obsession."
+    },
+    {
+      "idea": "Beech-and-oak shade collectors stretch mechanical canopies over the visitor loop and smother light from the alpine garden.",
+      "source": "/visit/trails/accessible-trails/visitor-center-loop/",
+      "why": "Opening gaps in the canopy exposes their delicate light sensors."
+    },
+    {
+      "idea": "A trail-improvement machine endlessly rebuilds connections, rerouting travelers into loops it can maintain forever.",
+      "source": "/visit/trails/",
+      "why": "Its construction cycle makes paths change predictably during a chase."
+    },
+    {
+      "idea": "A sinkhole sounding machine mistakes every hollow footstep for unsafe ground and excavates the route ahead.",
+      "source": "/visit/recent-updates/",
+      "why": "Quiet movement and solid footing let a crew outwit it."
+    },
+    {
+      "idea": "Budburst counters clamp metallic buds shut until their clocks say spring, then release a synchronized barrage.",
+      "source": "/events/budburst-community-science-volunteer-training/",
+      "why": "Tampering with one clock can spoil the synchronized attack."
+    },
+    {
+      "idea": "Discovery-pack mimics carry curious tools that classify fungi, animals and people as equipment to be packed away.",
+      "source": "/learn/youth/discovery-packs/",
+      "why": "Each stolen tool can be recovered and used against the mimic."
+    },
+    {
+      "idea": "Pollinator badge drones award themselves points for dusting anything that moves with adhesive mechanical pollen.",
+      "source": "/learn/youth/scout-programs/",
+      "why": "The sticky trails reveal where the fast drones have been."
+    },
+    {
+      "idea": "Seasonal tour guides switch from magnolia petals to conifer needles to maple blades as they cycle through their rehearsed year.",
+      "source": "/private-tour/",
+      "why": "Each season changes the attack and creates a brief transition window."
+    },
+    {
+      "idea": "Stewardship trimmers treat every unplanned branch, rope and limb as an obstruction to be pruned.",
+      "source": "/private-group-stewardship/",
+      "why": "Their rigid idea of a tidy trail can be used to lure them into pruning swarm barricades."
+    },
+    {
+      "idea": "Membership grafts sort intruders into tree-named ranks and protect higher-ranked machines with lower-ranked shields.",
+      "source": "/support/membership/",
+      "why": "Changing the apparent rank of a target disrupts the formation."
+    },
+    {
+      "idea": "A climate-resilience engine forces the woodland through rapid simulated seasons, judging survivors by the wrong measurements.",
+      "source": "/about/reports/",
+      "why": "Its environmental shifts make every round feel different and expose control mechanisms."
+    },
+    {
+      "idea": "An inquiry instructor captures visitors inside a maze of questions and sends mechanical roots after every confident wrong answer.",
+      "source": "/learn/youth/school-programs/",
+      "why": "Observation and experimentation open a path through without brute force."
+    },
+    {
+      "idea": "A self-guided tour engine relocates tree markers and escorts visitors in circles around a counterfeit world tour.",
+      "source": "/self-guided-tours/",
+      "why": "Matching real trees to their descriptions breaks its route."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Volunteer trail stewards clear swarm debris and mark a safe route with gathered natural clues.",
+      "source": "/support/volunteer/",
+      "why": "They make progress tangible and can change the available route."
+    },
+    {
+      "idea": "Herbarium keepers compare surviving dried specimens with living trees to reveal impostor machines.",
+      "source": "/collections/herbarium/",
+      "why": "Identification becomes a useful detective activity."
+    },
+    {
+      "idea": "Community scientists watch real buds and report seasonal changes the swarm cannot falsify.",
+      "source": "/events/budburst-community-science-volunteer-training/",
+      "why": "Their observations provide a trustworthy clock."
+    },
+    {
+      "idea": "A nature educator shares an inquiry exercise that lets crews test a machine’s behavior without provoking it.",
+      "source": "/learn/youth/school-programs/",
+      "why": "Knowledge becomes a practical alternative to combat."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Living Curator: a mobile museum of grafted machines that rearranges whole groves by family, presses dissenters flat, and continually invents new categories for the crew.",
+      "source": "/collections/about-our-collection/",
+      "why": "Each classification changes the arena and can be challenged with conflicting evidence."
+    },
+    {
+      "idea": "The Outdoor Laboratory: an immense research canopy that cycles climates, collects specimens and counts public visitors as experimental variables.",
+      "source": "/about/arboretum/",
+      "why": "Its competing roles create weak points: protect a living tree, disrupt a measurement and turn its experiments against it."
+    },
+    {
+      "idea": "The Collector of Seasons conducts magnolia, conifer and maple swarms as a single year-long tour, trying to preserve every season at once.",
+      "source": "/private-tour/",
+      "why": "The crew can pit incompatible seasonal attack patterns against each other."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A lone bench beneath the beech and oak canopy remains clear while shade collectors close in; help a stranded traveler reach it.",
+      "source": "/visit/trails/accessible-trails/visitor-center-loop/",
+      "why": "A small rescue has a clear destination and changing cover."
+    },
+    {
+      "idea": "Two guides offer opposing routes around a fresh sinkhole; sounding the ground reveals which route is actually stable.",
+      "source": "/visit/recent-updates/",
+      "why": "Careful observation resolves an immediate navigation problem."
+    },
+    {
+      "idea": "A discovery pack spills its tools into a grove where a mimic is collecting them; retrieve enough to identify a safe route.",
+      "source": "/learn/youth/discovery-packs/",
+      "why": "Scattered useful objects encourage creative movement."
+    },
+    {
+      "idea": "An exploration station is still running during a school break, but its nature samples have been swapped for machine parts.",
+      "source": "/learn/youth/free-family-programs/",
+      "why": "Sorting real specimens from fakes earns local help."
+    },
+    {
+      "idea": "A redwood root crawler rolls a shell downhill toward a stalled volunteer cart.",
+      "source": "/visit/trails/redwood-trail/",
+      "why": "The crew must choose where to intercept it on uneven ground."
+    },
+    {
+      "idea": "A tour guide is caught repeating the spring magnolia tour in the middle of its autumn maple routine.",
+      "source": "/private-tour/",
+      "why": "Correcting its seasonal cues can free its captive audience."
+    },
+    {
+      "idea": "A herbarium specimen and a nearby living tree no longer match; a disguised graft is hiding among the leaves.",
+      "source": "/collections/herbarium/",
+      "why": "A quiet comparison reveals an ambush before it starts."
+    },
+    {
+      "idea": "A stewardship crew needs help keeping a newly cleared path open while trimmers return to reclaim it.",
+      "source": "/events/tuesday-crew-01-05-27/",
+      "why": "A timed defense supports the people maintaining the woodland."
+    },
+    {
+      "idea": "A pollinator drone has glued itself to a flower while trying to earn its own badge.",
+      "source": "/learn/youth/scout-programs/",
+      "why": "The crew can recover its pollen or redirect it toward another machine."
+    },
+    {
+      "idea": "The swarm has built a neat but false taxonomy boundary across a public trail; two neighboring tree families are tangled together.",
+      "source": "/collections/about-our-collection/",
+      "why": "Untangling the mechanism opens a route and reveals how the curator thinks."
+    },
+    {
+      "idea": "A community scientist needs a real bud observation while a counter attempts to force the buds open.",
+      "source": "/events/budburst-community-science-volunteer-training/",
+      "why": "Protecting a tiny target creates a different kind of encounter."
+    },
+    {
+      "idea": "A paved overlook has become a surveyor’s firing lane; a traveling group needs cover to cross.",
+      "source": "/visit/trails/accessible-trails/overlook-trail/",
+      "why": "A short crossing turns sightlines into an escort challenge."
+    },
+    {
+      "idea": "A story walk continues through the trees, but a machine adds an extra step to every instruction, leading the group in circles.",
+      "source": "/events/tree-time-preschool-walk-94/",
+      "why": "Spotting the added step lets the crew restore the story route."
+    }
+  ]
+}

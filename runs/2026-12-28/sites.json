@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.hoytarboretum.org",
+   "name": "Hoyt Arboretum",
+   "url": "https://www.hoytarboretum.org/",
+   "file": "runs/2026-12-28/sites/www.hoytarboretum.org.json"
+  },
+  {
+   "host": "www.woodlandtrust.org.uk",
+   "name": "Woodland Trust",
+   "url": "https://www.woodlandtrust.org.uk/",
+   "file": "runs/2026-12-28/sites/www.woodlandtrust.org.uk.json"
+  },
+  {
+   "host": "www.forestresearch.gov.uk",
+   "name": "Forest Research",
+   "url": "https://www.forestresearch.gov.uk/",
+   "file": "runs/2026-12-28/sites/www.forestresearch.gov.uk.json"
+  }
+ ]
+}
