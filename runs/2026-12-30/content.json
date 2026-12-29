@@ -1,0 +1,1133 @@
+{
+ "title": "The Shape of a Story",
+ "swarm": {
+  "name": "The Lasting Swarm",
+  "blurb": "A travelling swarm of machines that copies shoes and the stories attached to them. It keeps trying to make those stories fit together."
+ },
+ "arc": "The swarm moves from a shoemaking workshop to a local collection and then a broader footwear collection, gathering patterns for a single last. At first the crew think it wants to build one enormous shoe. In the middle act they discover it is trying to preserve every story by making conflicting accounts agree. At the final collection its universal mould would erase the differences it sought to save. Wren, Ox and Kestrel break the mould, keep the patterns separate and leave the original objects in their caretakers\u2019 hands.",
+ "acts": [
+  {
+   "theme": "A workshop making one impossible shoe",
+   "story": {
+    "intro": "The swarm has reached the workshop. Machines are stitching shoes to the floor. Wren checks the trapped visitors while Ox holds the doorway.",
+    "chapters": [
+     {
+      "title": "Floors 1\u20135: Loose thread",
+      "text": "The machines collect scraps and patterns. Kestrel pulls a seam apart. The pieces all point toward the same shoe form."
+     },
+     {
+      "title": "Floors 6\u201310: The line",
+      "text": "Factory belts carry parts and old village plans together. Ox keeps the route open. Wren notices the machines repair each other before they repair the shoes."
+     },
+     {
+      "title": "Floors 11\u201315: One last",
+      "text": "The swarm is building a single last big enough for the whole village. Kestrel finds a gap between the map panels and the moving line."
+     }
+    ],
+    "bossIntro": "The Village Last pulls the belts tight and covers its workers with panels. Ox raises his shield. Kestrel heads for the exposed seams.",
+    "outro": "The line stops. Inside the last is a shipping pattern addressed to the next collection. The swarm takes a copy and moves on; Wren brings the original."
+   },
+   "creatures": [
+    {
+     "id": "sole-stitcher",
+     "name": "Sole Stitcher",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/object_highlight/crispin-sewing-machine/",
+     "blurb": "Its needle catches boots and holds them in place.",
+     "look": "Black iron sewing head on four thin legs, with a brass needle and a spool of cream thread."
+    },
+    {
+     "id": "scrap-shepherd",
+     "name": "Scrap Shepherd",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/object_highlight/brown-petersburgh/",
+     "blurb": "It wraps itself in wool scraps before it lunges.",
+     "look": "Low steel sheep shape beneath a thick, uneven coat of ivory wool scraps."
+    },
+    {
+     "id": "trek-tracker",
+     "name": "Trek Tracker",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/object_highlight/the-jamaica-trek/",
+     "blurb": "It follows the tacky trail it leaves behind.",
+     "look": "Tan crepe sole on four jointed legs, with a dark seam down its back."
+    },
+    {
+     "id": "verse-engine",
+     "name": "Verse Engine",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/object_highlight/latin-verse-machine/",
+     "blurb": "It sends out small machines in a steady rhythm. Stop it before the floor fills.",
+     "look": "Boxy oak machine with brass rollers, a paper drum and a hinged hatch."
+    },
+    {
+     "id": "album-binder",
+     "name": "Album Binder",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/object_highlight/village-album/",
+     "blurb": "It sends paper scouts along routes it has recorded.",
+     "look": "Stack of brown albums on narrow metal wheels, with folded paper wings emerging between pages."
+    },
+    {
+     "id": "plan-crawler",
+     "name": "Plan Crawler",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/collection/in-the-archive/making-street/",
+     "blurb": "It moves barriers into place to protect nearby machines.",
+     "look": "Flat slate-blue map table on six brass legs, carrying hinged wooden panels."
+    },
+    {
+     "id": "first-fitter",
+     "name": "First Fitter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/collection/in-the-archive/footwear/",
+     "blurb": "It clamps awkward trial shoes onto anything that moves.",
+     "look": "Cream measuring frame on wheels with two oversized brown wooden shoe forms for claws."
+    },
+    {
+     "id": "moulding-press",
+     "name": "Moulding Press",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/about-us/history-of-clarks-shoes/",
+     "blurb": "Its rubber decoys peel away when the press is damaged.",
+     "look": "Green iron press with a wide rubber stamp and black elastic strips hanging from its jaws."
+    },
+    {
+     "id": "sea-dragon-excavator",
+     "name": "Sea Dragon Excavator",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "finish"
+     ],
+     "source": "/collection/in-the-archive/1268/",
+     "blurb": "It follows vibrations through the packing material and charges.",
+     "look": "Long bone-white fossil skeleton with a narrow snout, paddle limbs and a steel spine."
+    },
+    {
+     "id": "strongroom-keeper",
+     "name": "Strong-room Keeper",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/event/behind-the-scenes-archive-tour-20-jan-2027/",
+     "blurb": "It repairs damaged machines under a cold protective hood.",
+     "look": "Tall gray cabinet on wheels, with a frosted glass dome and articulated brass arms."
+    },
+    {
+     "id": "steam-drive",
+     "name": "Steam Drive",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep"
+     ],
+     "source": "/news/anthony-the-steam-engine-a-heritage-open-days-tour/",
+     "blurb": "Its turning belt powers a stream of scouts.",
+     "look": "Black flywheel on a squat brass boiler, trailing a looped leather belt and small gears."
+    },
+    {
+     "id": "village-last",
+     "name": "The Village Last",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike+"
+     ],
+     "source": "/collections/permanent-exhibition/",
+     "blurb": "It shields its line and pounds anything it cannot fit into its village-sized shoe.",
+     "look": "Huge wooden shoe form on a frame of iron factory girders, with moving belts and hinged map panels."
+    },
+    {
+     "id": "tool-cooperative",
+     "name": "Tool Cooperative",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/collection/in-the-archive/making-shoes/",
+     "blurb": "Guided by Wren, these tools mend damaged gear.",
+     "look": "A small wooden toolbox on brass legs, with a curved awl and spool of thread for arms."
+    },
+    {
+     "id": "orchard-warden",
+     "name": "Orchard Warden",
+     "tier": "ally",
+     "bodyPlan": "plant",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/visit/garden/",
+     "blurb": "It shields the crew while they pass the trees.",
+     "look": "A squat wooden garden cart with leafy branches, a round wicker shield and two iron wheels."
+    }
+   ],
+   "events": [
+    {
+     "id": "orchard-song",
+     "source": "/event/wassail-2027/",
+     "look": "Apple branches over a lantern-lit orchard path, with a brass harvester in the distance.",
+     "title": "Orchard Song",
+     "text": "The song draws harvesters. A warden offers food if you hold the path, or a technique if you divert them.",
+     "options": [
+      {
+       "label": "Hold the path",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The warden shares the food after the last harvester passes."
+      },
+      {
+       "label": "Lead them away",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox learns to brace against the harvester\u2019s weight."
+      }
+     ]
+    },
+    {
+     "id": "fossil-sort",
+     "source": "/event/fantastic-fossils-february-half-term-fun/",
+     "look": "A pale fossil and a plaster replica lie in separate shallow trays.",
+     "title": "Two Trays",
+     "text": "An excavator is coming for a tray of fossils. The guide offers supplies for careful sorting or coins for a quick evacuation.",
+     "options": [
+      {
+       "label": "Sort carefully",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "Wren picks up a careful repair technique from the guide."
+      },
+      {
+       "label": "Move the trays",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The guide pays for the quick help."
+      }
+     ]
+    },
+    {
+     "id": "scrapbook-route",
+     "source": "/event/making-with-me-the-festive-scrapbook/",
+     "look": "A folded paper map with a blue ribbon missing from one edge.",
+     "title": "Missing Ribbon",
+     "text": "A scrapbook map needs its ribbon. The nest is dangerous; a nearby trader will buy the remaining scraps.",
+     "options": [
+      {
+       "label": "Fetch the ribbon",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew recover the ribbon, with a few scrapes."
+      },
+      {
+       "label": "Sell the scraps",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The trader pays for the spare paper; the map stays incomplete."
+      }
+     ]
+    },
+    {
+     "id": "cafe-run",
+     "source": "/visit/cafe/",
+     "look": "A covered basket and a steaming pot sit on a wooden cart.",
+     "title": "Cafe Run",
+     "text": "A cafe helper has one basket. It can feed the crew now or be sold to fund the refuge.",
+     "options": [
+      {
+       "label": "Share the food",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Everyone eats before moving on."
+      },
+      {
+       "label": "Sell the basket",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The refuge gets a little more money for supplies."
+      }
+     ]
+    },
+    {
+     "id": "moving-plan",
+     "source": "/collection/in-the-archive/making-street/",
+     "look": "Wooden partitions stand over a large village plan on the floor.",
+     "title": "Moving Plan",
+     "text": "Partitions block a community building. Pushing them costs effort; buying the guide\u2019s pry tool leaves less money.",
+     "options": [
+      {
+       "label": "Push the partitions",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The exit opens, but the crew strain their shoulders."
+      },
+      {
+       "label": "Buy the pry tool",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The guide lends the tool and the exit opens cleanly."
+      }
+     ]
+    },
+    {
+     "id": "strongroom-door",
+     "source": "/news/autumn-museum-and-archive-tours/",
+     "look": "A heavy gray door with a brass wheel and a narrow frosted window.",
+     "title": "Strong-room Door",
+     "text": "A guide is trapped behind the door. Wren can force it or pay for the correct release key.",
+     "options": [
+      {
+       "label": "Force the wheel",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The guide gets out; the wheel catches the crew\u2019s hands."
+      },
+      {
+       "label": "Buy the key",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The key opens the door without disturbing the room."
+      }
+     ]
+    }
+   ],
+   "name": "Shoemakers Museum",
+   "url": "https://shoemakersmuseum.org.uk/"
+  },
+  {
+   "theme": "A collection forced into one account",
+   "story": {
+    "intro": "The pattern leads to a collection of shoes and other objects. The swarm is fitting labels and replicas into an exact order. Ox assumes it wants a larger factory.",
+    "chapters": [
+     {
+      "title": "Floors 1\u20135: Labels",
+      "text": "The machines sort objects and send copies down the galleries. Wren finds that the labels describe people as well as shoes. Some accounts disagree."
+     },
+     {
+      "title": "Floors 6\u201310: The turn",
+      "text": "The shipping pattern is a request for examples, not a production order. The swarm is trying to preserve every story by making them agree. Kestrel points out that this removes the parts that make them true."
+     },
+     {
+      "title": "Floors 11\u201315: One account",
+      "text": "The sorting machines feed a huge last with matching accounts. Ox holds back the replicas while Wren saves the conflicting records. The last has a route to a wider collection."
+     }
+    ],
+    "bossIntro": "The Grand Last opens its drawers and sends out replicas. Its measuring arms sweep for anyone who will not fit. Kestrel goes for the drawer joints.",
+    "outro": "The drawers come loose. The crew find the swarm\u2019s destination among the saved records. It is looking for a final shape that can hold every story."
+   },
+   "creatures": [
+    {
+     "id": "last-maker",
+     "name": "Last Maker",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/nmag/galleries/",
+     "blurb": "It clamps a rigid last around a moving foot.",
+     "look": "Small gray measuring frame with two wooden jaws and four brass feet."
+    },
+    {
+     "id": "specimen-sorter",
+     "name": "Specimen Sorter",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/collection/collections-home/geology/",
+     "blurb": "Its stamped impressions break loose and crawl.",
+     "look": "Square sandstone-colored box with a fossil-shaped stamp and short metal legs."
+    },
+    {
+     "id": "hillfort-beetle",
+     "name": "Hillfort Beetle",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/collection/collections-home/archaeology/",
+     "blurb": "It builds a ring of debris around itself.",
+     "look": "Round bronze beetle carrying concentric gray stone rings on its shell."
+    },
+    {
+     "id": "day-night-tailor",
+     "name": "Day-and-night Tailor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/collection/collections-home/clothing-textile/",
+     "blurb": "It tangles the crew in strips of cloth.",
+     "look": "Tall needle-limbed mannequin wearing half cream linen and half dark blue fabric."
+    },
+    {
+     "id": "token-assessor",
+     "name": "Token Assessor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/collection/collections-home/coins-medals/",
+     "blurb": "It takes coins while demanding the correct token.",
+     "look": "Brass desk on wheels with a circular coin slot and two thin gripping arms."
+    },
+    {
+     "id": "stratigrapher",
+     "name": "Stratigrapher",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/2026/03/06/new-library-case-displays-explore-northamptonshires-geological-story/",
+     "blurb": "It raises layers of stone to shield its neighbours.",
+     "look": "A squat drill with stacked bands of ochre, gray and cream stone across its back."
+    },
+    {
+     "id": "decorative-servitor",
+     "name": "Decorative Servitor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/collection/collections-home/decorative-art/",
+     "blurb": "It repairs nearby machines with delicate metal scrolls.",
+     "look": "Ivory cabinet with curling brass arms, tiny wheels and a hinged tool drawer."
+    },
+    {
+     "id": "paint-skimmer",
+     "name": "Paint Skimmer",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/collection/collections-home/fine-art/",
+     "blurb": "It spreads slick bands of pigment across the floor.",
+     "look": "Flat glossy puddle of blue and yellow pigment with a narrow gilt frame for a body."
+    },
+    {
+     "id": "oldest-exposure",
+     "name": "Oldest Exposure",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "sweep"
+     ],
+     "source": "/2026/09/18/do-you-have-the-oldest-photo-of-northamptonshire/",
+     "blurb": "Its long exposure catches the whole crew if they stay together.",
+     "look": "Large wooden bellows camera on three jointed legs, with a round glass lens."
+    },
+    {
+     "id": "chronology-warden",
+     "name": "Chronology Warden",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike+"
+     ],
+     "source": "/nmag/galleries/",
+     "blurb": "It sends out replicas from its ordered display.",
+     "look": "Tall wheeled display case with three rotating shelves and brass mechanical hands."
+    },
+    {
+     "id": "loan-courier",
+     "name": "Loan Courier",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "breach"
+     ],
+     "source": "/collections/loans/",
+     "blurb": "It shields a travelling crate and breaks through opposing cover.",
+     "look": "Large blue-gray crate on six sturdy wheels, strapped to an iron ram."
+    },
+    {
+     "id": "grand-last",
+     "name": "The Grand Last",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+"
+     ],
+     "source": "/collections/",
+     "blurb": "It sends out replicas and sweeps the room to force every story into one labelled shape.",
+     "look": "Towering brass shoe form wrapped in numbered wooden drawers and long measuring arms; no visible lettering."
+    },
+    {
+     "id": "craft-circle",
+     "name": "Craft Circle",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/whats-on-post/events/craft-and-chatter/",
+     "blurb": "A travelling repair frame shares thread and fixes torn gear.",
+     "look": "Round wicker sewing basket on four legs, with spools and two small silver scissors."
+    },
+    {
+     "id": "handling-guide",
+     "name": "Handling Guide",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/schools/visiting-us/",
+     "blurb": "It carries replicas to distract sorters and cover the crew.",
+     "look": "Blue wooden case with brass corners, open to show small replica shoes and hinged arms."
+    }
+   ],
+   "events": [
+    {
+     "id": "crossed-crates",
+     "source": "/collections/loans/",
+     "look": "Two wooden shipping crates with different colored straps and packing sheets beside them.",
+     "title": "Crossed Crates",
+     "text": "Two couriers have swapped crates. You can inspect the contents or pay for a second cart to reunite them.",
+     "options": [
+      {
+       "label": "Inspect the crates",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel learns where to prise a stubborn lid. The couriers take the correct crates."
+      },
+      {
+       "label": "Hire the cart",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The extra cart brings both crates back to their couriers."
+      }
+     ]
+    },
+    {
+     "id": "home-map",
+     "source": "/2026/06/09/what-does-home-mean-to-you/",
+     "look": "A patchwork map of houses, a canal and fields on a low table.",
+     "title": "A Map of Home",
+     "text": "The classifier has cut up a community map. The makers offer a meal for reassembly or coins for carrying the pieces to safety.",
+     "options": [
+      {
+       "label": "Reassemble the map",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The makers share their meal beside the repaired map."
+      },
+      {
+       "label": "Carry the pieces",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The makers pay for the delivery and arrange the pieces themselves."
+      }
+     ]
+    },
+    {
+     "id": "toy-parade",
+     "source": "/schools/hire-a-museum-box/",
+     "look": "A wooden box with small wheeled toys emerging from its lid.",
+     "title": "Toy Parade",
+     "text": "A toy parade is heading for a patrol. Wind it back or sell a spare winding key to a collector.",
+     "options": [
+      {
+       "label": "Wind it back",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "The crew learn to interrupt a mechanism in mid-cycle."
+      },
+      {
+       "label": "Sell the spare key",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The collector pays; the guide catches the toys farther down the corridor."
+      }
+     ]
+    },
+    {
+     "id": "packing-rescue",
+     "source": "/vacancy/museum-collections-packing-volunteer/",
+     "look": "A mound of pale packing wrap around a small wooden case.",
+     "title": "Packing Rescue",
+     "text": "A volunteer is trapped in packing wrap. Cut a quick route or buy their spare cutting tool.",
+     "options": [
+      {
+       "label": "Cut through by hand",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The volunteer gets free; sharp packing clips scratch the crew."
+      },
+      {
+       "label": "Buy the cutting tool",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The tool cuts a clear route and stays with the volunteer."
+      }
+     ]
+    },
+    {
+     "id": "hillfort-gap",
+     "source": "/collection/collections-home/archaeology/",
+     "look": "A chalk ring with a gap, surrounded by small brass digging machines.",
+     "title": "Closing Ring",
+     "text": "Diggers are raising a ring around the crew. Dash through the gap or pay a guide to distract the machines.",
+     "options": [
+      {
+       "label": "Dash through",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew escape with bruises as the wall rises."
+      },
+      {
+       "label": "Pay the guide",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The guide draws the diggers aside and opens a safe path."
+      }
+     ]
+    },
+    {
+     "id": "textile-spools",
+     "source": "/collection/collections-home/clothing-textile/",
+     "look": "Cream and dark blue thread spools on a tilted wooden rack.",
+     "title": "Thread for the Circle",
+     "text": "A craft circle needs thread for a cover. The crew can swap the spools or buy a fresh set.",
+     "options": [
+      {
+       "label": "Swap the spools",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The circle teaches Ox a way to cover an injured companion."
+      },
+      {
+       "label": "Buy fresh thread",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The circle finishes the cover with the new thread."
+      }
+     ]
+    }
+   ],
+   "name": "Northampton Museums and Art Gallery",
+   "url": "https://www.northamptonmuseums.com/"
+  },
+  {
+   "theme": "Many patterns, held separately",
+   "story": {
+    "intro": "The swarm has reached a wider collection. It is copying soles, laces and decoration into a single growing form. Wren asks the conservators which objects need help; they direct the work.",
+    "chapters": [
+     {
+      "title": "Floors 1\u20135: Copies",
+      "text": "The swarm makes replicas from many kinds of shoes. Some guard it; others carry off patterns. Ox holds a path open for the people moving objects to safety."
+     },
+     {
+      "title": "Floors 6\u201310: Different shapes",
+      "text": "The crew compare the copied patterns. Each has a different use and history. Kestrel finds the joins where the swarm forces them together; Wren keeps the original records apart."
+     },
+     {
+      "title": "Floors 11\u201315: Let them stand",
+      "text": "The Universal Last is making one mould from all the patterns. The crew can free the copies without claiming the objects they came from. Ox clears a way to the last."
+     }
+    ],
+    "bossIntro": "The Universal Last releases its replicas and swings its rollers across the room. Kestrel pries at the mould joints while Ox shields Wren from the sweep.",
+    "outro": "The last opens and its moulds fall apart. The swarm wanted to keep every story safe by giving them one shape. The crew leave the separate patterns with the people caring for them. Wren patches a torn strap. Ox holds the door."
+   },
+   "creatures": [
+    {
+     "id": "bead-mites",
+     "name": "Bead Mites",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/exhibitions/beads/",
+     "blurb": "They knot loose beads into nets around the crew.",
+     "look": "A cluster of tiny brass mites carrying round turquoise and white beads on fine wire."
+    },
+    {
+     "id": "fort-sole",
+     "name": "Fort Sole",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/exhibitions/vindolanda/",
+     "blurb": "It plants its studded sole to form a barrier.",
+     "look": "Brown leather sole on jointed bronze legs, with rows of blunt iron studs underneath."
+    },
+    {
+     "id": "cone-strider",
+     "name": "Cone Strider",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/1980s/",
+     "blurb": "It tips forward into a straight charge.",
+     "look": "Tall silver shoe form balanced on a bright orange cone heel and two thin jointed legs."
+    },
+    {
+     "id": "labour-auditor",
+     "name": "Labour Auditor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/brilliant-press-release/",
+     "blurb": "It counts stitches and tangles the crew in its measuring cord.",
+     "look": "Small brass clockwork frame with a circular counter, thin cord and a rotating needle."
+    },
+    {
+     "id": "burrower",
+     "name": "Preservation Burrower",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/vindolanda-press-release/",
+     "blurb": "It packs allies in protective mud.",
+     "look": "Low dark brown mechanical mole with broad shovel claws and a shell of cracked clay."
+    },
+    {
+     "id": "rotation-fitter",
+     "name": "Rotation Fitter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/perugia-new-items-on-view/",
+     "blurb": "It copies an opponent while swapping between shoe-shaped tools.",
+     "look": "Steel turntable on three legs holding mismatched abstract shoe forms in blue, cream and brass."
+    },
+    {
+     "id": "art-juror",
+     "name": "Art Juror",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/art-wear/",
+     "blurb": "It frames the floor and catches whoever steps inside.",
+     "look": "Square golden frame on small wheels with four hinged arms and a blue glass lens."
+    },
+    {
+     "id": "offsite-case",
+     "name": "Offsite Case",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/learn/offsite/",
+     "blurb": "Its folding case keeps releasing scouts until it is stopped.",
+     "look": "Long blue travelling case with brass hinges, four legs and a hatch full of small metal shapes."
+    },
+    {
+     "id": "bead-counter",
+     "name": "Bead Counter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/exhibitions/beads/",
+     "blurb": "It gathers loose beads to repair its neighbours.",
+     "look": "Tall brass loom with a round blue bead reservoir and many delicate wire arms."
+    },
+    {
+     "id": "tread-detective",
+     "name": "Tread Detective",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "breach"
+     ],
+     "source": "/exhibit-a/",
+     "blurb": "It sends scouts after copied tracks and breaks through shields.",
+     "look": "A black wheeled scanner with a wide sole-shaped plate, glass lens and folding scout rack."
+    },
+    {
+     "id": "conservator-machine",
+     "name": "Conservator Machine",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "sweep"
+     ],
+     "source": "/conservation/",
+     "blurb": "It shields damaged machines and sweeps intruders away from its padded cradles.",
+     "look": "Broad gray cabinet with padded cream cradles, four long jointed arms and a steel base."
+    },
+    {
+     "id": "universal-last",
+     "name": "The Universal Last",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "breach"
+     ],
+     "source": "/allaboutshoes/",
+     "blurb": "It shields its single pattern behind replicas, sweeps the room and breaks opposing shields. The crew must stop its output before they can free the patterns.",
+     "look": "Enormous ivory shoe form inside a brass cage, with studded rollers, blue cord nets and multiple rotating moulds."
+    },
+    {
+     "id": "conservation-frame",
+     "name": "Conservation Frame",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "strike"
+     ],
+     "source": "/conservation/",
+     "blurb": "A conservator guides it to stabilize damaged gear.",
+     "look": "Compact gray trolley with padded cream arms, a tool tray and a round work lamp."
+    },
+    {
+     "id": "route-guide",
+     "name": "Route Guide",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/stepahead/",
+     "blurb": "It holds open a path for the crew and other visitors.",
+     "look": "Low blue wheeled guide frame with a broad folding panel and a brass lamp."
+    }
+   ],
+   "events": [
+    {
+     "id": "tour-count",
+     "source": "/group-tour/",
+     "look": "A small group sheltering behind a blue folding screen as a wheeled counter approaches.",
+     "title": "The Twelfth",
+     "text": "Eleven visitors are hiding from a counting machine. Draw it away or buy a guide\u2019s spare screen to hide the group.",
+     "options": [
+      {
+       "label": "Draw it away",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The group escapes while the machine clips the crew."
+      },
+      {
+       "label": "Buy the screen",
+       "effect": {
+        "type": "gold",
+        "amount": -30
+       },
+       "result": "The guide sets up the screen and leads the group past."
+      }
+     ]
+    },
+    {
+     "id": "safe-cradle",
+     "source": "/conservation/",
+     "look": "A padded cradle beside three small replica shoes on a worktable.",
+     "title": "One Safe Cradle",
+     "text": "A conservator has one cradle and three replicas. Help stabilize them or carry the packed cradle to safety.",
+     "options": [
+      {
+       "label": "Stabilize the replicas",
+       "effect": {
+        "type": "routine",
+        "id": "patch+"
+       },
+       "result": "Wren learns an earlier repair from the conservator."
+      },
+      {
+       "label": "Carry the cradle",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The conservator pays for the careful lift and handles the other replicas."
+      }
+     ]
+    },
+    {
+     "id": "false-treads",
+     "source": "/exhibit-a/",
+     "look": "Two clay footprints with different worn edges beside a small lens.",
+     "title": "False Treads",
+     "text": "Two prints look alike but have different wear. Compare them now or sell the spare lens to fund the search.",
+     "options": [
+      {
+       "label": "Compare the prints",
+       "effect": {
+        "type": "routine",
+        "id": "finish"
+       },
+       "result": "Kestrel learns to spot the weak edge of a worn tread."
+      },
+      {
+       "label": "Sell the spare lens",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The guide buys the lens and continues the comparison."
+      }
+     ]
+    },
+    {
+     "id": "bead-net",
+     "source": "/exhibitions/beads/",
+     "look": "A net of blue and white beads stretched across a doorway.",
+     "title": "Bead Net",
+     "text": "Mites have made a net across the door. Unthread it carefully or buy a fresh pattern to lure them aside.",
+     "options": [
+      {
+       "label": "Unthread the net",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The door opens; wire catches the crew\u2019s fingers."
+      },
+      {
+       "label": "Buy a pattern",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "The mites follow the new pattern away from the door."
+      }
+     ]
+    },
+    {
+     "id": "travelling-case",
+     "source": "/learn/offsite/",
+     "look": "A half-open blue case with folding panels and small brass scouts around it.",
+     "title": "Travelling Case",
+     "text": "Scouts are forcing an outreach case open. Hold them off or pay a courier to move it to safety.",
+     "options": [
+      {
+       "label": "Hold them off",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The case closes after a rough struggle."
+      },
+      {
+       "label": "Hire the courier",
+       "effect": {
+        "type": "gold",
+        "amount": -35
+       },
+       "result": "The courier moves the case through a side passage."
+      }
+     ]
+    },
+    {
+     "id": "return-escort",
+     "source": "/repatriations/",
+     "look": "A secure wooden case on a cart beside a broad open gallery doorway.",
+     "title": "The Return",
+     "text": "A return team needs a clear route for a secured case. They keep custody and choose its destination. Hold the door or fund another cart.",
+     "options": [
+      {
+       "label": "Hold the door",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox learns a better way to shield the team as they pass."
+      },
+      {
+       "label": "Fund a cart",
+       "effect": {
+        "type": "gold",
+        "amount": -40
+       },
+       "result": "The team moves the case on the extra cart."
+      }
+     ]
+    }
+   ],
+   "name": "Bata Shoe Museum",
+   "url": "https://batashoemuseum.ca/"
+  }
+ ],
+ "id": "2026-12-30",
+ "seed": 227642421
+}

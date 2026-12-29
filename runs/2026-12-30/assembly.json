@@ -1,0 +1,298 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [
+          [
+            "sole-stitcher"
+          ],
+          [
+            "scrap-shepherd"
+          ],
+          [
+            "trek-tracker"
+          ],
+          [
+            "sole-stitcher",
+            "scrap-shepherd"
+          ],
+          [
+            "trek-tracker",
+            "sole-stitcher"
+          ]
+        ],
+        "mid": [
+          [
+            "verse-engine"
+          ],
+          [
+            "album-binder",
+            "trek-tracker"
+          ],
+          [
+            "plan-crawler",
+            "sole-stitcher"
+          ],
+          [
+            "first-fitter",
+            "scrap-shepherd"
+          ],
+          [
+            "moulding-press",
+            "trek-tracker"
+          ]
+        ],
+        "late": [
+          [
+            "plan-crawler",
+            "verse-engine"
+          ],
+          [
+            "first-fitter",
+            "trek-tracker"
+          ],
+          [
+            "album-binder",
+            "scrap-shepherd"
+          ],
+          [
+            "moulding-press",
+            "sole-stitcher"
+          ],
+          [
+            "plan-crawler",
+            "trek-tracker",
+            "sole-stitcher"
+          ],
+          [
+            "verse-engine",
+            "scrap-shepherd"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "sea-dragon-excavator",
+          "reward": "orchard-warden"
+        },
+        {
+          "id": "strongroom-keeper",
+          "reward": "tool-cooperative"
+        },
+        {
+          "id": "steam-drive",
+          "reward": "orchard-warden"
+        },
+        {
+          "id": "strongroom-keeper",
+          "reward": "tool-cooperative"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "finish",
+        "patch+",
+        "cover",
+        "purge",
+        "jam"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "last-maker"
+          ],
+          [
+            "specimen-sorter"
+          ],
+          [
+            "hillfort-beetle"
+          ],
+          [
+            "last-maker",
+            "hillfort-beetle"
+          ],
+          [
+            "specimen-sorter",
+            "last-maker"
+          ]
+        ],
+        "mid": [
+          [
+            "day-night-tailor"
+          ],
+          [
+            "token-assessor",
+            "hillfort-beetle"
+          ],
+          [
+            "stratigrapher",
+            "last-maker"
+          ],
+          [
+            "decorative-servitor",
+            "specimen-sorter"
+          ],
+          [
+            "paint-skimmer",
+            "hillfort-beetle"
+          ]
+        ],
+        "late": [
+          [
+            "stratigrapher",
+            "token-assessor"
+          ],
+          [
+            "decorative-servitor",
+            "specimen-sorter"
+          ],
+          [
+            "day-night-tailor",
+            "last-maker"
+          ],
+          [
+            "paint-skimmer",
+            "hillfort-beetle"
+          ],
+          [
+            "stratigrapher",
+            "specimen-sorter",
+            "last-maker"
+          ],
+          [
+            "decorative-servitor",
+            "token-assessor"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "oldest-exposure",
+          "reward": "handling-guide"
+        },
+        {
+          "id": "chronology-warden",
+          "reward": "craft-circle"
+        },
+        {
+          "id": "loan-courier",
+          "reward": "handling-guide"
+        },
+        {
+          "id": "loan-courier",
+          "reward": "handling-guide"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "finish",
+        "patch+",
+        "cover",
+        "purge",
+        "jam"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "bead-mites"
+          ],
+          [
+            "fort-sole"
+          ],
+          [
+            "cone-strider"
+          ],
+          [
+            "bead-mites",
+            "fort-sole"
+          ],
+          [
+            "cone-strider",
+            "bead-mites"
+          ]
+        ],
+        "mid": [
+          [
+            "labour-auditor"
+          ],
+          [
+            "burrower",
+            "cone-strider"
+          ],
+          [
+            "rotation-fitter",
+            "fort-sole"
+          ],
+          [
+            "art-juror",
+            "cone-strider"
+          ],
+          [
+            "offsite-case",
+            "bead-mites"
+          ]
+        ],
+        "late": [
+          [
+            "burrower",
+            "offsite-case"
+          ],
+          [
+            "rotation-fitter",
+            "cone-strider"
+          ],
+          [
+            "labour-auditor",
+            "fort-sole"
+          ],
+          [
+            "art-juror",
+            "cone-strider"
+          ],
+          [
+            "burrower",
+            "cone-strider",
+            "bead-mites"
+          ],
+          [
+            "offsite-case",
+            "fort-sole"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "bead-counter",
+          "reward": "conservation-frame"
+        },
+        {
+          "id": "tread-detective",
+          "reward": "route-guide"
+        },
+        {
+          "id": "conservator-machine",
+          "reward": "route-guide"
+        },
+        {
+          "id": "bead-counter",
+          "reward": "conservation-frame"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "finish",
+        "patch+",
+        "brace",
+        "purge",
+        "jam"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "shoemakersmuseum.org.uk",
+   "name": "Shoemakers Museum",
+   "url": "https://shoemakersmuseum.org.uk/",
+   "file": "runs/2026-12-30/sites/shoemakersmuseum.org.uk.json"
+  },
+  {
+   "host": "www.northamptonmuseums.com",
+   "name": "Northampton Museums and Art Gallery",
+   "url": "https://www.northamptonmuseums.com/",
+   "file": "runs/2026-12-30/sites/www.northamptonmuseums.com.json"
+  },
+  {
+   "host": "batashoemuseum.ca",
+   "name": "Bata Shoe Museum",
+   "url": "https://batashoemuseum.ca/",
+   "file": "runs/2026-12-30/sites/batashoemuseum.ca.json"
+  }
+ ]
+}

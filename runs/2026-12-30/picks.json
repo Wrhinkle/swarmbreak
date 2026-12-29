@@ -1,0 +1,50 @@
+{
+  "thread": "Follow a shoe from the lasts and tools of a shoemaker’s workshop into collections of footwear from different places and times, then onward to imaginative new designs. The swarm can become a stitching machine, a wooden clog, a towering platform, or a shoe-shaped work of art.",
+  "candidates": [
+    {
+      "name": "Shoemakers Museum",
+      "url": "https://shoemakersmuseum.org.uk/",
+      "why": "Workbenches, shoemaking hand tools, lasts, factory machinery and generations of boots and sandals give the swarm a workshop full of moving parts."
+    },
+    {
+      "name": "Northampton Museums and Art Gallery",
+      "url": "https://www.northamptonmuseums.com/",
+      "why": "Shoes, buckles, laces, foot-measuring devices and the mystery of shoes concealed in buildings turn the finished object into a world of peculiar forms."
+    },
+    {
+      "name": "Bata Shoe Museum",
+      "url": "https://batashoemuseum.ca/",
+      "why": "Ancient sandals, beaded footwear, work clogs, towering chopines and shoe-shaped objects carry the journey across cultures and into the imagination."
+    },
+    {
+      "name": "Shoe Museum, São João da Madeira",
+      "url": "https://www.museu-do-calcado.pt/en/home",
+      "why": "Exhibitions explore industrial and handmade footwear, including experimental shoes made from surprising materials and designs that challenge a shoe’s familiar shape."
+    },
+    {
+      "name": "Museum of Footwear and Industry, Inca",
+      "url": "https://museu.incaciutat.com/en/",
+      "why": "Leather-working machinery, rubber-testing devices, miniature machines and shoe-inspired art make a lively island workshop."
+    },
+    {
+      "name": "Footwear Museum, Elda",
+      "url": "https://www.museocalzado.com/en/",
+      "why": "Historic Spanish footwear, shoemaking machinery and industrial designs show shoes and the machines that made them."
+    },
+    {
+      "name": "German Leather Museum",
+      "url": "https://www.ledermuseum.de/",
+      "why": "Historical footwear, leather objects and exhibitions on shoe design offer sandals, boots and decorated surfaces to transform."
+    },
+    {
+      "name": "Footwear Research Network",
+      "url": "https://footwearresearchnetwork.org/",
+      "why": "Research stories, footwear archives and explorations of shoes in performance open up unusual materials, forms and meanings."
+    },
+    {
+      "name": "Fashion History Timeline",
+      "url": "https://fashionhistory.fitnyc.edu/",
+      "why": "A university fashion history resource lets the swarm encounter footwear and accessories alongside changing silhouettes and materials across eras."
+    }
+  ]
+}

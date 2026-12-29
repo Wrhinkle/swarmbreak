@@ -1,0 +1,236 @@
+{
+  "reading": "Northampton Museums and Art Gallery connects a town and county to art, history and science through the town-centre museum and the 15th-century manor at Abington Park. Its distinctive centre of gravity is Northampton’s shoe heritage, set alongside archaeology, geology, clothing, decorative and fine art, local stories and archives. It treats collecting as a public relationship: people donate objects, ask research questions, lend family photographs, volunteer, make art and describe what home means. Schools can handle objects at the museum, receive visits or borrow themed boxes; changing exhibitions, talks, crafts and wellbeing sessions make the buildings active social spaces. Its vocabulary is practical and welcoming: collections, objects, galleries, research visits, loans, handling, makers, exhibitions and community. The juxtaposition of an internationally significant shoe collection, deep local geological time, a manor house in a park and hands-on learning gives this place its particular character.",
+  "enemies": [
+    {
+      "idea": "Last-makers: swarm cobblers measure a crew member’s footfall, then build a rigid metal last around their next step, pinning them until a companion disrupts the measuring rhythm.",
+      "source": "/nmag/galleries/",
+      "why": "Shoemaking becomes a readable trap that turns movement into its own snare."
+    },
+    {
+      "idea": "Chronology wardens drag captured objects through successive historical eras; each circuit changes their tools from stone to metal and back, so the crew can interrupt the procession at a useful moment.",
+      "source": "/nmag/galleries/",
+      "why": "The history gallery’s chronological journey becomes a moving tactical clock."
+    },
+    {
+      "idea": "The Oldest Exposure stalks light sources with a folding camera rig, taking longer exposures to erase anything that moves from the scene. Hold still to hide from its blur, or lure it into photographing another machine.",
+      "source": "/2026/09/18/do-you-have-the-oldest-photo-of-northamptonshire/",
+      "why": "The search for an early photograph becomes a tense contest over movement and light."
+    },
+    {
+      "idea": "A specimen sorter counts fossils by stamping impressions into fresh surfaces, mistaking living machines and equipment for geological finds; each cast spawns a brittle copy.",
+      "source": "/collection/collections-home/geology/",
+      "why": "A collection of nearly 39,000 fossils becomes an escalating copying problem."
+    },
+    {
+      "idea": "Stratigraphers drill the floor into neatly stacked slices of local rock and raise them as barricades, putting the oldest layers on top and trapping routes beneath.",
+      "source": "/2026/03/06/new-library-case-displays-explore-northamptonshires-geological-story/",
+      "why": "The link between stone, landscape and industry becomes terrain that changes during a fight."
+    },
+    {
+      "idea": "Hillfort beetles assemble concentric ramparts from loose debris around anything they classify as a monument, then roll the rings inward to isolate it.",
+      "source": "/collection/collections-home/archaeology/",
+      "why": "A local Iron Age hillfort becomes a siege in miniature, with rings to breach."
+    },
+    {
+      "idea": "Day-and-night tailors stitch garments onto their targets: daywear makes them conspicuous to patrols, while nightwear dampens their sight; cutting one seam swaps the effect.",
+      "source": "/collection/collections-home/clothing-textile/",
+      "why": "The collection’s range of dress creates a mischievous two-mode handicap."
+    },
+    {
+      "idea": "Token assessors demand a different historical currency for every passage; if offered the wrong token, they mint a pursuing metal duplicate of it.",
+      "source": "/collection/collections-home/coins-medals/",
+      "why": "Coins and tokens become a puzzle with an immediate, physical consequence."
+    },
+    {
+      "idea": "A decorative-art servitor insists every functional object must also be perfectly ornate, grafting fragile scrollwork onto weapons and doors until they jam.",
+      "source": "/collection/collections-home/decorative-art/",
+      "why": "The collection’s marriage of beauty and function is pushed until the two collide."
+    },
+    {
+      "idea": "Oil-and-watercolour skimmers flatten themselves into painted surfaces, then pull a strip of colour out across the floor that changes traction according to its medium.",
+      "source": "/collection/collections-home/fine-art/",
+      "why": "Different artistic media give the same enemy distinct tells and hazards."
+    },
+    {
+      "idea": "The Loan Recallers surround a useful object with travelling packing arms and carry it off to a distant gallery; break their formation before they catalogue the crew as a loan too.",
+      "source": "/collections/loans/",
+      "why": "The real movement of collections becomes a mobile rescue and interception encounter."
+    },
+    {
+      "idea": "Donation assessors lure the crew with useful discarded equipment, then declare anything touching the offer part of the collection and clamp it in a preservation cradle.",
+      "source": "/collections/donate-an-object/",
+      "why": "A generous exchange becomes a baited choice with a clear way to recover."
+    },
+    {
+      "idea": "Reproduction lenses make licensed-looking copies of whatever they see, but each copy lacks one useful property: a duplicate key has no teeth, a duplicate lamp gives no light.",
+      "source": "/collections/purchase-an-image/",
+      "why": "Image reproduction becomes a puzzle about appearances and function."
+    },
+    {
+      "idea": "Museum-box couriers unfold a wooden-toy assortment into tiny clockwork barricade builders; shutting the box stops reinforcements, but only after its toys are coaxed back.",
+      "source": "/schools/hire-a-museum-box/",
+      "why": "The portable teaching collection creates a compact, playful objective."
+    },
+    {
+      "idea": "Handling-collection hands invite a visitor to inspect an object, then pass them along a relay of grasping arms as though they were the object being studied.",
+      "source": "/schools/visiting-us/",
+      "why": "Hands-on learning flips into a frantic relay the crew can interrupt."
+    },
+    {
+      "idea": "Sound-bath resonators sweep a room with deep tones that synchronize nearby swarm units; strike them out of rhythm to make the machines collide.",
+      "source": "/whats-on-post/events/immersive-sound-bath-september-december-2026/",
+      "why": "A sound-based encounter rewards listening and turns coordination into a weakness."
+    },
+    {
+      "idea": "Manor-room custodians keep shifting furniture into the arrangement for a different period, sealing one route and opening another whenever their clock chimes.",
+      "source": "/apm/",
+      "why": "Abington’s period rooms make an encounter about reading and using a changing floor plan."
+    },
+    {
+      "idea": "Packing drones swaddle targets in layers of protective material, moving gently but relentlessly; heat loosens the outer wrap while sharp tools risk the object inside.",
+      "source": "/vacancy/museum-collections-packing-volunteer/",
+      "why": "Careful collections packing becomes a rescue that needs more than brute force."
+    },
+    {
+      "idea": "Photographic surveyors circle an object taking views from every side; once their circuit is complete they project a decoy that draws the rest of the swarm.",
+      "source": "/vacancy/museum-collections-photography-volunteer/",
+      "why": "Object documentation creates a visible countdown the crew can interrupt."
+    },
+    {
+      "idea": "Open-exhibition jurors gather fragments of the surroundings into competitive compositions and hurl away any piece that spoils their balance.",
+      "source": "/whats-on-post/exhibitions/northampton-town-and-county-art-society-109th-open-annual-exhibition/",
+      "why": "An annual open exhibition becomes an improvised art contest with flying debris."
+    },
+    {
+      "idea": "Linocut rollers print repeated canal-side silhouettes on the ground; each printed channel becomes a slick lane along which small swarm craft can race.",
+      "source": "/2025/12/04/selling-gallery-featured-artist-charlotte-ashman/",
+      "why": "Canal-inspired printmaking gives the swarm a visible, removable transport network."
+    },
+    {
+      "idea": "Home classifiers build tiny competing versions of a terrace, manor and canal boat around the crew, each claiming that only its shape counts as home.",
+      "source": "/2026/06/09/what-does-home-mean-to-you/",
+      "why": "The inclusive question of home becomes an absurd argument fought through changing cover."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Craft and Chatter circle shares scraps, repairs equipment and quietly passes observations between crews; bring a material or a story and they can improvise a countermeasure.",
+      "source": "/whats-on-post/events/craft-and-chatter/",
+      "why": "Community craft becomes a social repair network with a reason to return."
+    },
+    {
+      "idea": "A volunteer collections-care crew knows how to pack vulnerable objects and can lead an escort through the swarm without damaging what is being rescued.",
+      "source": "/volunteer/",
+      "why": "The museum’s volunteer work supplies practical, grounded allies."
+    },
+    {
+      "idea": "A museum educator carries a handling kit of safe replicas that can distract sorting machines and teach the crew which real objects need protection.",
+      "source": "/schools/visiting-us/",
+      "why": "Hands-on teaching provides both a useful tool and a natural way to learn the setting."
+    },
+    {
+      "idea": "An archive researcher preserves conflicting accounts instead of forcing a single answer; they can identify which swarm labels are false and reveal an overlooked route through the collection.",
+      "source": "/collections/make-a-research-visit-or-enquire-about-an-archive/",
+      "why": "Research and documentation become a defence against the swarm’s false certainty."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Last, a vast swarm cobbler and curator, tries to fit every person, object and story to one perfect Northampton shoe. Its measuring arms, collecting clamps and moving chronological belt must be disabled by presenting objects that refuse its categories.",
+      "source": "/collections/",
+      "why": "The museum’s shoe heritage and breadth of collections combine into a boss about the danger of one-size-fits-all classification."
+    },
+    {
+      "idea": "The Two-House Conservator joins the town gallery and the park manor with a procession of loan crates. It alternates between rigid period-room formations and rapidly changing exhibitions, trying to preserve the whole county by locking it away.",
+      "source": "/nmag/",
+      "why": "The two venues and their living collections become a multi-phase struggle between preservation and access."
+    },
+    {
+      "idea": "The Accession Engine incorporates fossils, paintings, shoes and community objects into a growing display, demanding a complete account of everything before it will stop collecting. Return its misclassified objects to their proper contexts to expose its core.",
+      "source": "/collections/",
+      "why": "The institution’s range and research mission become one escalating, reversible puzzle."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A wooden-toy box is ticking in a classroom. The crew can wind a toy parade back into the box before it marches into a swarm patrol.",
+      "source": "/schools/hire-a-museum-box/",
+      "why": "A small, nonviolent timing challenge springs from the portable collection."
+    },
+    {
+      "idea": "An unfinished community map of home has been cut into terrace, village and canal-boat pieces by a classifier. Reassemble it in any arrangement the contributors accept to open a safe meeting place.",
+      "source": "/2026/06/09/what-does-home-mean-to-you/",
+      "why": "Multiple valid solutions express the page’s inclusive question."
+    },
+    {
+      "idea": "Two loan couriers have exchanged crates and are about to ship them in opposite directions. Match the contents to their packing notes before both depart.",
+      "source": "/collections/loans/",
+      "why": "A travelling collection creates a quick observation puzzle."
+    },
+    {
+      "idea": "A packing volunteer is trapped behind a mountain of protective wrap with a fragile object. Clear a careful route while a packing drone keeps adding layers.",
+      "source": "/vacancy/museum-collections-packing-volunteer/",
+      "why": "A rescue asks for care under pressure."
+    },
+    {
+      "idea": "A sound bath keeps setting a patrol marching in unison. Interrupt the drone’s resonator on an offbeat to send the patrol past a hidden group.",
+      "source": "/whats-on-post/events/immersive-sound-bath-september-december-2026/",
+      "why": "Listening can solve the encounter without a fight."
+    },
+    {
+      "idea": "A chalk outline of an Iron Age hillfort appears around the crew; small diggers are turning the outline into walls. Step out through a gap or redirect the diggers before the circle closes.",
+      "source": "/collection/collections-home/archaeology/",
+      "why": "A recognizable archaeological feature becomes a short spatial challenge."
+    },
+    {
+      "idea": "A fossil sorter has stamped a crew tool into soft clay and is guarding the impression. Retrieve the tool while offering a harmless stone impression as a decoy.",
+      "source": "/collection/collections-home/geology/",
+      "why": "A specimen-cataloguing mistake invites a clever substitution."
+    },
+    {
+      "idea": "A photographic survey rig is about to finish a circuit around a rescued object. Block one view to prevent its projection from drawing a patrol.",
+      "source": "/vacancy/museum-collections-photography-volunteer/",
+      "why": "A clear countdown gives a passing crew a chance to intervene."
+    },
+    {
+      "idea": "In the manor, furniture slides into a new period arrangement at each chime. Cross the room by predicting where the next clear aisle will appear.",
+      "source": "/apm/",
+      "why": "The setting itself becomes a gentle moving maze."
+    },
+    {
+      "idea": "A craft circle needs thread to mend a protective cover, but a textile machine keeps sorting the spools into day and night colours. Swap its labels to free the thread.",
+      "source": "/collection/collections-home/clothing-textile/",
+      "why": "A tiny act of sabotage supports the human repair network."
+    },
+    {
+      "idea": "A token assessor blocks a storeroom, demanding a coin no one has. Find a matching impression in a tray of tokens and press a temporary substitute from scrap.",
+      "source": "/collection/collections-home/coins-medals/",
+      "why": "Numismatics becomes a tactile matching problem."
+    },
+    {
+      "idea": "The open exhibition’s jury machine is rearranging artworks into an unstable tower. The crew can balance the pieces or stop the mechanism before the tower collapses.",
+      "source": "/whats-on-post/exhibitions/northampton-town-and-county-art-society-109th-open-annual-exhibition/",
+      "why": "The crew gets a playful building challenge with a clear consequence."
+    },
+    {
+      "idea": "A school educator asks the crew to carry a handling collection past a machine that grabs anything identified as historic. Hide the objects among clearly marked replicas and draw the machine away.",
+      "source": "/schools/visiting-you/",
+      "why": "Outreach becomes a stealthy delivery mission."
+    },
+    {
+      "idea": "A reproduction lens has filled a room with convincing but useless copies of a lamp. Find the original by following the only beam that casts shadows.",
+      "source": "/collections/purchase-an-image/",
+      "why": "The difference between an image and an object becomes an immediately legible puzzle."
+    },
+    {
+      "idea": "A stone-cutting drone is rearranging rock samples to explain the county’s landscape, accidentally blocking a passage. Place the samples back in sequence to make it lower the barrier.",
+      "source": "/2026/03/06/new-library-case-displays-explore-northamptonshires-geological-story/",
+      "why": "The geological story becomes an environmental sorting challenge."
+    },
+    {
+      "idea": "A printmaking roller is laying down a canal-shaped ink track toward a safe room. Break the pattern with a clean strip of floor before the swarm craft arrive.",
+      "source": "/2025/12/04/selling-gallery-featured-artist-charlotte-ashman/",
+      "why": "A quiet intervention prevents a later chase."
+    }
+  ]
+}

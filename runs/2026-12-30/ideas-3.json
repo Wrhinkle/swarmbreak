@@ -1,0 +1,241 @@
+{
+  "reading": "The Bata Shoe Museum in Toronto collects, conserves, exhibits and teaches through footwear: shoes are evidence of human history, craftsmanship, identity, social status, technology and everyday life. Its outlook ranges across centuries and cultures, from Roman archaeological finds and Arctic footwear to beading, cowboy boots, sneaker art and speculative designs. It values close attention to materials and makers, learning through handling and workshops, access to education, and reciprocal relationships with Indigenous communities. Its vocabulary is tactile and curatorial: soles, boots, beads, artifacts, collections, conservation, design, exhibitions, workshops and stepping into history. What makes it distinctive is the way one ordinary object opens onto so many different stories, and the way its public programs invite people to make, match, examine and discuss rather than just look.",
+  "enemies": [
+    {
+      "idea": "Bead-counter mites strip decorative beads from swarm replicas and assemble them into glittering nets; each bead they count makes the net harder to cut.",
+      "source": "/exhibitions/beads/",
+      "why": "A small ornament becomes a visible, interruptible buildup instead of a generic projectile."
+    },
+    {
+      "idea": "Labour auditors clock every stitch of a beaded replica and steal a second of movement for each stitch they record. Breaking their tally restores the stored time.",
+      "source": "/brilliant-press-release/",
+      "why": "The exhibition’s attention to time and labour becomes a rescueable resource."
+    },
+    {
+      "idea": "Fort-sole patrols march in lockstep, leaving studded impressions that become a temporary wall wherever their feet land.",
+      "source": "/exhibitions/vindolanda/",
+      "why": "Footwear from a Roman fort makes the patrol reshape the battlefield as it marches."
+    },
+    {
+      "idea": "Preservation burrowers pack replicas of old shoes in airless mud, then try to bury the crew alive to keep them equally well preserved.",
+      "source": "/vindolanda-press-release/",
+      "why": "Remarkable archaeological preservation becomes an unnerving but reversible trap."
+    },
+    {
+      "idea": "The Rotation Fitter swaps between 22 experimental shoe-shaped tools; interrupt a swap and it drops the next tool for the crew.",
+      "source": "/perugia-new-items-on-view/",
+      "why": "The exhibition rotation provides a readable rhythm and changing equipment."
+    },
+    {
+      "idea": "Legend wranglers rope the crew with rival stories of the cowboy boot, forcing them to follow conflicting trails until the knots are untied.",
+      "source": "/rough-and-ready/",
+      "why": "A history full of legend becomes a navigation puzzle rather than a cowboy caricature."
+    },
+    {
+      "idea": "Art jurors frame a patch of floor as a sneaker artwork; anything inside the frame is immobilized until someone changes its composition.",
+      "source": "/art-wear/",
+      "why": "The question of what counts as art becomes an arena players can rearrange."
+    },
+    {
+      "idea": "The Tread Detective copies the crew’s footprints and plants them at its own break-ins, then sends tracking drones after the owners of the prints.",
+      "source": "/exhibit-a/",
+      "why": "Footwear forensics turns into a chase where leaving evidence creates complications."
+    },
+    {
+      "idea": "Cone-heel striders hammer bright cones into the ground and use the resulting platforms to gain height; topple a cone to bring one down.",
+      "source": "/1980s/",
+      "why": "A precise silhouette supplies both their movement and a clear weakness."
+    },
+    {
+      "idea": "Flower-pattern pollinators stamp mechanical blossoms onto footwear; each matching pair of blossoms attracts a swarm of hovering scouts.",
+      "source": "/in-bloom/",
+      "why": "Floral ornament becomes a spreading signal players can disrupt by mismatching prints."
+    },
+    {
+      "idea": "Auto-lacers lash loose cords around ankles and cinch tighter when their target runs; standing still lets an ally unthread them.",
+      "source": "/future-now/",
+      "why": "A convenient technology becomes a cooperative movement problem."
+    },
+    {
+      "idea": "Desire collectors lure people with an irresistible replica shoe and steal whatever tool is put down to pick it up.",
+      "source": "/obsessed/",
+      "why": "The temptation to collect gives the crew a choice rather than an unavoidable attack."
+    },
+    {
+      "idea": "Making-do cobblers assemble dangerous machines out of discarded scraps; scattering their stockpile changes what they can build.",
+      "source": "/want/",
+      "why": "Resourcefulness becomes a dynamic enemy workshop without making hardship the joke."
+    },
+    {
+      "idea": "The Matching Game mispairer swaps replica soles between machines, giving each one an unexpected movement pattern until the correct pairs are reunited.",
+      "source": "/teacher-resources/",
+      "why": "A teaching exercise turns identifying pairs into tactical play."
+    },
+    {
+      "idea": "Hands-off sentries freeze any hand reaching for a collection object, but cannot recognize a tool used to move the object from a distance.",
+      "source": "/teacher-resources/",
+      "why": "The distinction between hands-on learning and protected objects creates a physical puzzle."
+    },
+    {
+      "idea": "The tour-counting usher rounds up anyone nearby until it has a group of twelve, then marches the whole group through a dangerous workshop.",
+      "source": "/group-tour/",
+      "why": "The group-booking threshold becomes a rescue countdown."
+    },
+    {
+      "idea": "The Offsite Case unfolds into a travelling display that keeps delivering swarm scouts beyond the museum until its folding joints are jammed.",
+      "source": "/learn/offsite/",
+      "why": "A program that brings the collection to audiences becomes a roaming deployment machine."
+    },
+    {
+      "idea": "The Conservator locks moving machines and people in padded cradles to prevent all deterioration; freeing someone requires loosening the supports in order.",
+      "source": "/conservation/",
+      "why": "Care becomes overprotection, with a careful rescue instead of indiscriminate destruction."
+    },
+    {
+      "idea": "The status polisher buffs replica shoes until their reflected glare blinds anyone facing them; scuffing the finish exposes its lenses.",
+      "source": "/1980s/",
+      "why": "The exhibition’s link between footwear and status becomes an enemy with a legible vulnerability."
+    },
+    {
+      "idea": "Doll-scale outfitters fit miniature replica shoes onto anything they can catch, trying to force every machine into the same narrow pose.",
+      "source": "/dolls/",
+      "why": "Cultural expectations become a comic struggle over movement and conformity."
+    },
+    {
+      "idea": "The Materials Mill takes apart replica footwear to sort leather, thread and fasteners, and starts sorting the crew’s equipment by the same logic.",
+      "source": "/allaboutshoes/",
+      "why": "The study of manufacture turns every carried tool into a potential puzzle piece."
+    },
+    {
+      "idea": "The Gilding Grader plates worthless scrap in bright metal and tries to trade it for the crew’s useful supplies; its gilded decoys draw other machines.",
+      "source": "/thegoldstandard/",
+      "why": "Glitter and perceived value create a choice between useful gear and tempting bait."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A conservation team shelters damaged objects and teaches the crew to stabilize a jammed mechanism without tearing the historical material around it.",
+      "source": "/conservation/",
+      "why": "Their care offers a non-destructive solution and a reason to slow down."
+    },
+    {
+      "idea": "Step Ahead guides open routes around the swarm’s access barriers and bring stranded learners into safe workshops.",
+      "source": "/stepahead/",
+      "why": "The real program’s purpose of removing financial barriers becomes active resistance."
+    },
+    {
+      "idea": "A classroom kit of replica shoes helps the crew compare treads and spot forged tracks; its matching game reveals which print belongs to which machine.",
+      "source": "/teacher-resources/",
+      "why": "Education gives players a practical investigative tool."
+    },
+    {
+      "idea": "Community representatives and museum staff coordinate the safe return of belongings, and can identify which objects the crew should protect and where to bring them.",
+      "source": "/repatriations/",
+      "why": "Reciprocal relationships provide a respectful objective beyond collecting trophies."
+    },
+    {
+      "idea": "An offsite teaching crew carries portable replicas and demonstrations to people cut off from the museum, mapping safe passages as they go.",
+      "source": "/learn/offsite/",
+      "why": "The outreach program becomes a mobile network of help."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Universal Last is a vast shoe-forming machine that tries to squeeze every era, material and wearer into one perfect shape. It changes between archaeological treads, experimental laces and decorative bead nets; freeing its captured patterns weakens it.",
+      "source": "/allaboutshoes/",
+      "why": "It embodies the swarm misunderstanding the museum’s diversity and gives each phase a distinct action."
+    },
+    {
+      "idea": "The Grand Collector keeps expanding a mechanical collection, classifying people by their footwear and locking them into an endless chronological display. The crew can turn its own conservation cradles into escape routes.",
+      "source": "/about-us/timeline/",
+      "why": "The mission to illuminate history through shoes becomes a fight over whether a collection serves people or possesses them."
+    },
+    {
+      "idea": "The Exhibition Engine rotates whole galleries like interchangeable soles, splicing Roman fort patrols, cowboy-boot legends and sneaker-art frames into unstable combinations. Stop the rotation by returning each borrowed mechanism to its own station.",
+      "source": "/exhibitions/",
+      "why": "The museum’s range becomes a changing arena and a site-specific finale."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A group of eleven is hiding from a tour-counting usher. A lost twelfth machine is approaching; the crew can lead it away or help the group slip past while the usher recounts.",
+      "source": "/group-tour/",
+      "why": "A booking rule creates a small, tense counting problem."
+    },
+    {
+      "idea": "A conservator has three damaged replica shoes and one safe cradle, while preservation machines are closing in. Help stabilize them and decide which to carry first.",
+      "source": "/conservation/",
+      "why": "A protection task has a concrete tradeoff and leaves the conservator in charge."
+    },
+    {
+      "idea": "A trail of apparently incriminating footprints leads to a locked workshop, but two prints have different wear patterns. Compare them before the tread detective arrives.",
+      "source": "/exhibit-a/",
+      "why": "The crew can use observation to avoid a false accusation."
+    },
+    {
+      "idea": "Bead-counter mites are harvesting loose workshop supplies into a net across a doorway. Unthread the right strand or distract them with a fresh pattern to open a path.",
+      "source": "/exhibitions/beads/",
+      "why": "A craft material becomes a small environmental puzzle."
+    },
+    {
+      "idea": "A little boot replica is marching between activity stations on a summer drop-in circuit, carrying a key that a family needs to retrieve.",
+      "source": "/event/summer-at-the-bsm-2026/",
+      "why": "A child-friendly activity becomes a gentle moving-target challenge."
+    },
+    {
+      "idea": "A pair of auto-lacing replicas has tied two rival scouts together. Freeing them separately creates two threats; tying their laces to a railing buys time.",
+      "source": "/future-now/",
+      "why": "A single technology offers several playful solutions."
+    },
+    {
+      "idea": "A travelling teaching case is stuck half open in a corridor, projecting a lesson while swarm scouts try to force it wider. Hold them off long enough to close it.",
+      "source": "/learn/offsite/",
+      "why": "Outreach equipment makes a portable defense encounter."
+    },
+    {
+      "idea": "Two replica cowboy boots point toward different exits, each promising the true legendary route. A nearby guide can explain the conflicting stories if given time.",
+      "source": "/rough-and-ready/",
+      "why": "The mix of history and legend rewards listening over guessing."
+    },
+    {
+      "idea": "An artwork-making machine frames the crew’s supply bag as a sneaker sculpture. Rearrange the surrounding objects to persuade its sensor the composition is complete.",
+      "source": "/art-wear/",
+      "why": "A debate about art becomes a playful arrangement puzzle."
+    },
+    {
+      "idea": "A classroom matching set has been scattered among mismatched swarm treads. Reunite the pairs to recover a map hidden beneath them.",
+      "source": "/teacher-resources/",
+      "why": "A small learning game provides a tangible exploration reward."
+    },
+    {
+      "idea": "A support team has opened an accessible route through a locked gallery, but an automatic barrier keeps closing. Hold the mechanism while a group passes.",
+      "source": "/stepahead/",
+      "why": "Access becomes something the crew can help make real."
+    },
+    {
+      "idea": "A rotating display is about to replace one set of replica designs with another, trapping a repair kit on the turntable. Time a quick retrieval between rotations.",
+      "source": "/perugia-new-items-on-view/",
+      "why": "A real exhibition rotation supplies a simple clock and a clear reward."
+    },
+    {
+      "idea": "A winter-break bead activity continues under emergency lighting; participants need a handful of loose supplies returned before the mites roll them away.",
+      "source": "/event/winter-break-at-the-bsm-2026/",
+      "why": "The crew can protect a small moment of ordinary community life."
+    },
+    {
+      "idea": "A replica Roman sole is embedded in a clod of mud that a preservation burrower is dragging away. Loosen the mud carefully and follow the trail back to its nest.",
+      "source": "/exhibitions/vindolanda/",
+      "why": "Archaeology becomes a clue leading to an optional encounter."
+    },
+    {
+      "idea": "A high-status sneaker decoy sparkles on a pedestal while a useful repair tool lies underneath. Lift the decoy without triggering its glare sensor.",
+      "source": "/1980s/",
+      "why": "Consumer desire becomes a compact heist with a practical prize."
+    },
+    {
+      "idea": "A return team asks the crew to escort a secured case through a gallery full of collectors; the team chooses its destination and keeps custody throughout.",
+      "source": "/repatriations/",
+      "why": "The objective is helping people return a belonging, not acquiring it."
+    }
+  ]
+}

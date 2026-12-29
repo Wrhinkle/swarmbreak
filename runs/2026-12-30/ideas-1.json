@@ -1,0 +1,226 @@
+{
+  "reading": "Shoemakers Museum in Street, Somerset, tells 200 years of shoemaking through makers, footwear, factories and the village that grew around them. The Alfred Gillett Trust preserves more than 100,000 objects and an archive connecting business, family, Quaker origins, social change and local life; its collections also reach back to Jurassic marine fossils. The museum values access, welcome, hands-on learning, conservation, community participation and sharing stories as well as objects. Its vocabulary moves between soles, stitching, lasts and factory production; galleries, strong rooms, handling collections and archive tours; and orchards, wassailing and Somerset. Its distinctive character is the collision of handmade shoes and industrial machinery, village albums and global footwear, a historic house and new galleries, and sea dragons in a shoemaking museum.",
+  "enemies": [
+    {
+      "idea": "Sole-stitcher: a captured 1863 stitching machine sews loose shoes to the floor in long, looping seams, then follows the thread back to its quarry.",
+      "source": "/object_highlight/crispin-sewing-machine/",
+      "why": "Cutting a seam frees a route but reveals the crew’s position."
+    },
+    {
+      "idea": "Scrap shepherd: a rug-making machine gathers discarded short wool skins and wraps them around anything moving, trying to turn every scrap into a slipper.",
+      "source": "/object_highlight/brown-petersburgh/",
+      "why": "The origin of the first shoe becomes a sticky recycling hazard."
+    },
+    {
+      "idea": "Verse engine: the Latin poetry automaton composes metrical commands that make nearby swarm machines march in repeating patterns.",
+      "source": "/object_highlight/latin-verse-machine/",
+      "why": "Listen to the rhythm to predict and interrupt its next formation."
+    },
+    {
+      "idea": "Plan crawler: a machine reads village maps as construction orders, dragging partitions into the outlines of old factories and workers’ housing.",
+      "source": "/collection/in-the-archive/making-street/",
+      "why": "The battlefield changes as old plans overwrite the present."
+    },
+    {
+      "idea": "Album binder: ninety-nine mechanical volumes record each footstep and send paper scouts to reenact routes from earlier entries.",
+      "source": "/object_highlight/village-album/",
+      "why": "A crew can double back or plant a misleading trail."
+    },
+    {
+      "idea": "Sea-dragon excavator: a metal ichthyosaur skeleton swims through heaps of loose archive packing, surfacing wherever it senses vibration.",
+      "source": "/collection/in-the-archive/1268/",
+      "why": "The unlikely fossil collection produces an ambush with a visible wake."
+    },
+    {
+      "idea": "First-shoe fitter: a foot-health machine insists every moving thing needs a first shoe, clamping oversized trial footwear onto wheels and boots.",
+      "source": "/collection/in-the-archive/footwear/",
+      "why": "Its cumbersome fittings can slow pursuer and crew alike."
+    },
+    {
+      "idea": "Workbench colony: home-workshop benches unfold tool legs and cooperate to build a barricade around anyone carrying loose materials.",
+      "source": "/collection/in-the-archive/making-shoes/",
+      "why": "Separate small benches become a larger problem if left together."
+    },
+    {
+      "idea": "Moulding press: a rubber-moulding machine stamps false footprints into soft flooring and releases elastic decoys along the trails.",
+      "source": "/about-us/history-of-clarks-shoes/",
+      "why": "The crew must distinguish the swarm’s tracks from its bait."
+    },
+    {
+      "idea": "Strong-room keeper: a conservation machine chills an area around any object it decides is valuable, trapping people in frost while preserving their equipment.",
+      "source": "/event/behind-the-scenes-archive-tour-20-jan-2027/",
+      "why": "Rescuing a useful object means dealing with the protective field it attracts."
+    },
+    {
+      "idea": "Handling-box mimic: a school resource box offers a safe-looking object, then clasps shut and scuttles off with whatever is placed inside.",
+      "source": "/learn/schools/",
+      "why": "Curiosity and the temptation to exchange objects create a playful trap."
+    },
+    {
+      "idea": "Orchard grafting swarm: tiny grafting machines attach heritage orchard branches to metal frames, making a moving thicket that blocks the gate.",
+      "source": "/visit/garden/",
+      "why": "Pruning opens a path while keeping the living trees intact."
+    },
+    {
+      "idea": "Scrapbook moths: machines cut ribbons, wrapping paper and cards into flapping sheets that bind the crew’s gear into an elaborate journal.",
+      "source": "/event/making-with-me-the-festive-scrapbook/",
+      "why": "The colorful debris can hide useful supplies as well as interfere with them."
+    },
+    {
+      "idea": "Crepe-sole tracker: a lone right shoe with a central seam leaves tacky prints; the swarm follows anyone who steps in them.",
+      "source": "/object_highlight/the-jamaica-trek/",
+      "why": "A single conspicuous trail can be redirected toward a decoy."
+    },
+    {
+      "idea": "Blade runners: football-boot machines accelerate in straight sprints and turn poorly, scoring walls with their soles.",
+      "source": "/object_highlight/cica-blades-1990s-football-boots/",
+      "why": "Tight corners turn their speed against them."
+    },
+    {
+      "idea": "Acquisition clerk: an archive machine labels loose equipment as a subsidiary collection and dispatches little carriers to take it to storage.",
+      "source": "/collection/in-the-archive/business-history/",
+      "why": "Its obsession with classification creates a recoverable moving stash."
+    },
+    {
+      "idea": "Tour usher: a guide machine repeatedly leads intruders through the galleries, sealing each door until the whole group is back together.",
+      "source": "/visit/group-visits/",
+      "why": "Splitting up disrupts the tour but makes the reunion a tactical puzzle."
+    },
+    {
+      "idea": "Steam-drive parasite: a swarm mechanism taps the historic engine’s motion to power a flock of belt-driven scouts, slowing whenever the drive is uncoupled.",
+      "source": "/news/anthony-the-steam-engine-a-heritage-open-days-tour/",
+      "why": "The crew can interrupt a whole patrol network at one mechanical junction."
+    },
+    {
+      "idea": "Ice-glider: a garden rink machine lays narrow slick lanes and glides along them, unable to turn away from its own frozen route.",
+      "source": "/event/ice-skating-at-shoemakers/",
+      "why": "Its mobility also telegraphs exactly where it can attack."
+    },
+    {
+      "idea": "History-trail hounds: learning machines follow numbered clues in strict order and chase anyone holding the next clue.",
+      "source": "/learn/schools/",
+      "why": "Reordering the clues lets the crew lead the pack away."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The hand-tool cooperative: uninfected workshop tools can mend a boot or cut a stitch, but need a person to guide their careful work.",
+      "source": "/collection/in-the-archive/making-shoes/",
+      "why": "Hand skills counter the automated factory without making repair effortless."
+    },
+    {
+      "idea": "Orchard wardens: small garden helpers protect the living heritage trees and guide crews along quiet routes through the walled orchard.",
+      "source": "/visit/garden/",
+      "why": "A pocket of care provides shelter and a reason to protect the garden."
+    },
+    {
+      "idea": "Handling-box guides: surviving learning tools let a crew safely identify a fossil, stitch or material by touch, revealing weaknesses in swarm disguises.",
+      "source": "/learn/schools/",
+      "why": "The museum’s teaching mission becomes practical field knowledge."
+    },
+    {
+      "idea": "Volunteer wayfinders: independent mechanical guides still prioritize welcoming visitors, showing accessible routes around blocked galleries.",
+      "source": "/get-involved/volunteer/",
+      "why": "Their knowledge of the building makes rescue and navigation feel cooperative."
+    },
+    {
+      "idea": "Archive conservator: a surviving climate-control unit can make a temporary safe pocket for fragile finds if the crew restores its power.",
+      "source": "/event/behind-the-scenes-archive-tour-10-feb-2027/",
+      "why": "Preserving objects becomes a shared objective with a tangible reward."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Village Last: a vast factory intelligence uses old maps, shoe patterns and production machinery to reshape the village into a single enormous shoe. Its moving assembly line feeds on workshops, houses and galleries; free the handwork stations to stop each stage.",
+      "source": "/collections/permanent-exhibition/",
+      "why": "The museum’s story of a farming village becoming a global shoemaking centre becomes a transforming multi-stage encounter."
+    },
+    {
+      "idea": "The Total Collection: an archive intelligence tries to preserve the entire site by sorting everything into footwear, making, village records and fossils, including living visitors. Its different wings use stitching, moving plans and a skeletal sea-dragon body; return misclassified objects to break its grip.",
+      "source": "/collections/in-the-archive/",
+      "why": "The archive’s interconnected subjects combine into a boss with distinct, readable phases."
+    },
+    {
+      "idea": "The Century Line: a production machine cycles from wool-scrap slippers through stitched soles and rubber moulding to modern sports footwear, adopting the strengths and faults of each era.",
+      "source": "/about-us/history-of-clarks-shoes/",
+      "why": "The whole historical timeline becomes a fight about changing processes rather than one large shoe."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A wassail is underway in the walled orchard, but swarm harvesters respond to the singing. Keep the rhythm going while diverting them from the trees.",
+      "source": "/event/wassail-2027/",
+      "why": "A local orchard celebration becomes a noisy protection challenge."
+    },
+    {
+      "idea": "A handling session’s fossil replicas have been mixed with real fragile specimens. Sort them before an excavator scoops up the lot.",
+      "source": "/event/fantastic-fossils-february-half-term-fun/",
+      "why": "Careful handling matters under time pressure."
+    },
+    {
+      "idea": "A half-finished festive scrapbook contains a map made from scraps; retrieve the missing ribbon from a swarm nest to make the route legible.",
+      "source": "/event/making-with-me-the-festive-scrapbook/",
+      "why": "A craft activity turns discarded material into useful navigation."
+    },
+    {
+      "idea": "A café helper is still preparing a Somerset spread for anyone who arrives, but its route crosses a patrol. Escort the supplies to a temporary refuge.",
+      "source": "/visit/cafe/",
+      "why": "The café’s open welcome becomes a small act of mutual aid."
+    },
+    {
+      "idea": "A moving village plan has boxed in a community building. Find the matching historical plan and reposition its partitions to open an exit.",
+      "source": "/collection/in-the-archive/making-street/",
+      "why": "Reading a map changes the physical space."
+    },
+    {
+      "idea": "A strong-room door closes on an unfinished tour while the climate system cycles. Work with the trapped guide to reopen it without exposing the stored collection.",
+      "source": "/news/autumn-museum-and-archive-tours/",
+      "why": "Rescue and conservation have to be solved together."
+    },
+    {
+      "idea": "Two stray right shoes have attracted a pairing machine. Give it a convincing substitute long enough to retrieve a useful crepe sole.",
+      "source": "/object_highlight/the-jamaica-trek/",
+      "why": "The single-shoe object inspires a small misdirection puzzle."
+    },
+    {
+      "idea": "An abandoned family trail leads through the progression from handmaking to factory work; each stop offers a different tool that can bypass the next obstacle.",
+      "source": "/learn/families/",
+      "why": "The historical journey becomes a sequence of practical choices."
+    },
+    {
+      "idea": "A visitor’s account has slipped between volumes of the village albums. Recover it before an album binder files it under the wrong year.",
+      "source": "/object_highlight/village-album/",
+      "why": "The crew protects an individual story within a large collection."
+    },
+    {
+      "idea": "A Jurassic sea-dragon model has become tangled in a skating rink. Cross the slick surface and untangle it before the rink machine completes another circuit.",
+      "source": "/event/ice-skating-at-shoemakers/",
+      "why": "A seasonal garden activity meets the museum’s unexpected fossil theme."
+    },
+    {
+      "idea": "A shoe-design catalogue has scattered patterns across a workbench. Assemble one correctly to lure the workshop machines into making a harmless decoy.",
+      "source": "/collection/in-the-archive/making-shoes/",
+      "why": "The crew uses design knowledge to redirect production."
+    },
+    {
+      "idea": "A sound installation is echoing through the galleries, masking the approach of a patrol. Retune its repeating sounds to reveal the patrol’s footsteps.",
+      "source": "/news/somerset-arts-weeks-festival-at-shoemakers/",
+      "why": "Listening closely turns an arts installation into a tactical tool."
+    },
+    {
+      "idea": "An accessible passage between the modern galleries and the historic building is blocked by movable swarm equipment. Clear a route wide enough for everyone before the patrol returns.",
+      "source": "/visit/access/",
+      "why": "The museum’s commitment to access shapes the rescue objective."
+    },
+    {
+      "idea": "A village gathering is stranded in a hired meeting space after a machine rearranges its furniture into an assembly line. Restore the room and guide everyone out.",
+      "source": "/visit/venue-hire/",
+      "why": "A familiar community space becomes a compact rearrangement puzzle."
+    },
+    {
+      "idea": "A steam-powered belt keeps drawing scrap into a running machine. Disconnect the belt at a safe pause and rescue a trapped hand tool.",
+      "source": "/news/anthony-the-steam-engine-a-heritage-open-days-tour/",
+      "why": "The rhythm of industrial machinery creates a timing challenge."
+    }
+  ]
+}
