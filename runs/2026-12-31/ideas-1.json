@@ -1,0 +1,231 @@
+{
+  "reading": "Kinetica Museum is a not-for-profit arts organisation devoted to kinetic, electronic and new-media contemporary art. It curates touring exhibitions in varied environments instead of maintaining a permanent museum space, and supports artists through membership, patronage and partnerships. Its language returns to motion, interaction, light, sound, perception, life forms, gravity and the meeting of art with technology. The crawl combines exhibition images and essay titles with artist profiles, member programmes and news: a constellation of experiments rather than a single collection in a fixed building. Repetition can become complex movement, a machine can be both choreography and mechanism, and a work can make an invisible force perceptible. The crawl often supplies only a title or a truncated excerpt, so some ideas deliberately develop those fragments rather than claiming details of the underlying works.",
+  "enemies": [
+    {
+      "idea": "Touring Rig: a swarm of packing frames arrives in a room, folds its walls into a new exhibition, and carries anyone inside away to the next venue.",
+      "source": "/kinetica/about-us/",
+      "why": "The museum without a fixed home becomes a moving maze whose exits change during the fight."
+    },
+    {
+      "idea": "Solar Misreader: a satellite-fed light engine mistakes nearby body heat for solar activity and sweeps the room with flares whenever someone approaches.",
+      "source": "/news/latest-info/kinetica-recommends-helio-state-by-jason-bruges-studio/",
+      "why": "Players can cool decoys or use its search pattern to draw the beam away."
+    },
+    {
+      "idea": "Serpentine Repeater: identical hinged pieces copy their neighbours until a harmless loop grows into a corridor-filling mechanical snake.",
+      "source": "/exhibition-images/world-of-illusion-dublin-ireland-2025-exhibition/",
+      "why": "Removing one repeating unit changes the whole movement and opens a temporary gap."
+    },
+    {
+      "idea": "Gravity Kneader: a fluid machine makes patches of floor alternate between sticky friction and frictionless slides, rolling visitors into tight sculptures.",
+      "source": "/members/adrian-pritchard/",
+      "why": "Its visible shift between flow and grip lets the crew time a rescue."
+    },
+    {
+      "idea": "Reciprocity Tiles: simple movable shapes mirror every shove with an equal movement elsewhere, folding around whoever attacks them alone.",
+      "source": "/members/antal-kelle/",
+      "why": "Coordinated pushes turn their compulsion to reciprocate into a puzzle."
+    },
+    {
+      "idea": "Growth Knot: a simulated sculptural form builds additional folds around tools and barricades, using each obstruction as a seed for more complexity.",
+      "source": "/members/andy-lomas/",
+      "why": "It rewards changing the shape of the space instead of simply hacking at it."
+    },
+    {
+      "idea": "Marionette Meter: a coin-operated contraption steals the rhythm of footsteps and pulls strings attached to loose objects in the same beat.",
+      "source": "/members/aaron-kramer/",
+      "why": "A crew can disrupt the puppet show by breaking cadence or making a competing rhythm."
+    },
+    {
+      "idea": "Choreographer of Wire: a delicate wire-and-steel mechanism rehearses a dance with heavy blocks, sweeping anyone on the floor into its next step.",
+      "source": "/artist-profiles/arthur-ganson/",
+      "why": "The attack is beautiful and legible: watch one cycle to find the safe beat."
+    },
+    {
+      "idea": "Magnetic Painter: a light-and-magnetism machine drags metal equipment through bands of moving colour, leaving a glowing trail that guides other swarm units.",
+      "source": "/members/andrew-ryder/",
+      "why": "Metal becomes both a liability and a way to lure the painter into a trap."
+    },
+    {
+      "idea": "Sound-Play Collector: an interactive sound machine turns every call for help into a looping lure, then sends small hunters toward the loudest echo.",
+      "source": "/artist-profiles/andy-huntington/",
+      "why": "Silence, misleading echoes and deliberate sound become tactical choices."
+    },
+    {
+      "idea": "Plane Folder: a geometric machine folds a flat plane into a cage around its target, then unfolds it to slide under doors.",
+      "source": "/artist-profiles/attila-csorgo/",
+      "why": "The crew must read an alternating flat and enclosed shape to escape."
+    },
+    {
+      "idea": "Primordial Mixer: a glowing sphere pelts the floor with artificial meteorite pellets and combines the debris into little mobile life-form simulacra.",
+      "source": "/artist-profiles/alex-posada/",
+      "why": "Stop the ingredients from meeting and the minions never assemble."
+    },
+    {
+      "idea": "Dream Engine: a lucid-dream machine offers a perfect imagined escape while its waking machinery rearranges the room around the sleeper.",
+      "source": "/news/latest-info/dream-machines-by-lionel-stockard/",
+      "why": "A companion can pull the dreamer out, but must first identify which appealing exit is imaginary."
+    },
+    {
+      "idea": "Transparency Stalker: layers of coloured translucent material conceal a moving mechanism; each layer removed reveals the machine but changes the colour cues.",
+      "source": "/news/latest-info/bardula-in-paris/",
+      "why": "Peeling away cover changes what the crew can see and how they navigate."
+    },
+    {
+      "idea": "Perspective Thief: the swarm builds a vanishing point that draws distant-looking objects abruptly close and sends nearby footholds apparently far away.",
+      "source": "/exhibitions/exhibition-images/",
+      "why": "A thrown marker reveals the actual route through an illusion of depth."
+    },
+    {
+      "idea": "Flux Juggler: a machine refuses a stable shape, passing its working parts between shifting frames so that the opening from one moment is closed the next.",
+      "source": "/exhibition-essays/roger-vilder-in-flux-a-state-of-being/",
+      "why": "The crew can predict its sequence and intercept a part in transit."
+    },
+    {
+      "idea": "Celestial Clockwork: a small orbiting array treats every loose object as a moon and drags it into an increasingly crowded circuit.",
+      "source": "/exhibition-essays/dianne-harris-ghost-in-the-machine-celestial-mechanics/",
+      "why": "Its rotating debris is both a hazard and a moving shield."
+    },
+    {
+      "idea": "Multiview Examiner: a faceted machine tries to inspect every side of a visitor simultaneously, surrounding them with swivelling mirrors and closing the gaps.",
+      "source": "/members/andras-mengyan/",
+      "why": "The crew can exploit the examiner’s blind spot by blocking one view at the right moment."
+    },
+    {
+      "idea": "Medium Hopper: a stray pattern jumps from drawing to photograph to moving sculpture, using each medium to create a different kind of obstacle.",
+      "source": "/members/aphra-shemza/",
+      "why": "Tracking the same motif across materials makes a chase into a visual investigation."
+    },
+    {
+      "idea": "Membership Siphon: an infected Oxygen machine offers artists a platform, then drains the motion from their tools to power the swarm.",
+      "source": "/membership/artist/",
+      "why": "Freeing a captured tool immediately changes the balance of the encounter."
+    },
+    {
+      "idea": "Loan Collector: an infected patronage mechanism marks objects as borrowed artworks and tries to retrieve them after a mechanical countdown.",
+      "source": "/membership/patron/",
+      "why": "The crew can swap, hide or return an object to change what the collector pursues."
+    },
+    {
+      "idea": "Soundwave Press: a row of resonators compresses a spoken warning into a solid travelling ridge that pushes people and objects down the hall.",
+      "source": "/exhibition-essays/david-toop-sound-waves/",
+      "why": "The group can send a carefully timed counter-sound through the same machinery."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The Oxygen Relay: a surviving artist-support network passes spare parts and techniques between isolated makers, asking the crew to carry a working mechanism to the next safe workshop.",
+      "source": "/membership/artist/",
+      "why": "Helping one workshop gives the crew a new practical tool and connects scattered resistance."
+    },
+    {
+      "idea": "The Mobile Curator: an uninfected touring frame folds into a handcart and relocates fragile creations when the swarm discovers a refuge.",
+      "source": "/kinetica/about-us/",
+      "why": "A refuge that can move fits the museum and creates a rolling escort challenge."
+    },
+    {
+      "idea": "The Gentle Counterweight: a gravity experiment still balances rather than captures; it can hold a slipping door open if the crew finds the right load.",
+      "source": "/members/adrian-pritchard/",
+      "why": "An ally that needs careful balancing makes rescue a shared physical task."
+    },
+    {
+      "idea": "The Listening Instrument: an interactive sound device can distinguish a deliberate rhythm from the swarm’s repeated loops and signal safe passages in taps.",
+      "source": "/artist-profiles/andy-huntington/",
+      "why": "The crew gains a nonverbal guide while learning a usable sound code."
+    },
+    {
+      "idea": "The Shape Exchange: a set of reciprocal moving forms accepts a nudge from one person and sends it across a room to release someone trapped on the far side.",
+      "source": "/members/antal-kelle/",
+      "why": "Its helpful reciprocity turns separation into cooperative play."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Perpetual Exhibition: a vast touring assembly incorporates entire rooms into a changing show; light, sound and gravity each become a moving limb, and its core is exposed only when the exhibitions change over.",
+      "source": "/kinetica/about-us/",
+      "why": "The site’s nomadic museum becomes a multi-stage encounter with a readable moment of vulnerability."
+    },
+    {
+      "idea": "The Universal Demonstrator: a swarm intelligence combines sound waves, celestial mechanics, life forms and perception into one compulsory demonstration, converting spectators into components of its next experiment.",
+      "source": "/exhibitions/exhibition-essays/",
+      "why": "Each conceptual department gives the crew a different puzzle, and breaking their coordination weakens the whole."
+    },
+    {
+      "idea": "The Grand Repeater: a monumental structure made of simple identical pieces adapts to any force used against it, growing more intricate as it incorporates the crew’s tools.",
+      "source": "/exhibition-images/world-of-illusion-dublin-ireland-2025-exhibition/",
+      "why": "The fight turns on removing and rearranging repeat units rather than feeding it bigger attacks."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A solar display is flashing at the wrong time; a trapped crew member has accidentally warmed its sensor. Cool or shade the sensor before the next flare.",
+      "source": "/news/latest-info/kinetica-recommends-helio-state-by-jason-bruges-studio/",
+      "why": "A small cause creates an immediate, solvable hazard."
+    },
+    {
+      "idea": "A line of repeating hinged forms is trying to cross a doorway. Remove one segment and the whole procession briefly loses its shape, leaving a route through.",
+      "source": "/exhibition-images/world-of-illusion-dublin-ireland-2025-exhibition/",
+      "why": "A large spectacle yields to one well-chosen intervention."
+    },
+    {
+      "idea": "A cart of delicate works is being packed by an infected touring rig while its owner is still inside the room. Help them extract the works before the walls fold.",
+      "source": "/kinetica/about-us/",
+      "why": "The crew chooses what to save under a visible moving deadline."
+    },
+    {
+      "idea": "A floor switches between sticky and slick as a gravity experiment cycles. A stranded maker offers a counterweight if someone can reach the central pivot.",
+      "source": "/members/adrian-pritchard/",
+      "why": "Watching the cycle lets different crew members take complementary roles."
+    },
+    {
+      "idea": "A coin-operated marionette insists on finishing its routine before releasing a borrowed key. Match its clattering rhythm to speed up the act.",
+      "source": "/members/aaron-kramer/",
+      "why": "A confrontation can become an improvised duet."
+    },
+    {
+      "idea": "Two separated makers push matching geometric shapes; every movement of one shifts the other. They need a third hand to align the pieces and open a passage.",
+      "source": "/members/antal-kelle/",
+      "why": "Reciprocity becomes a compact cooperative puzzle."
+    },
+    {
+      "idea": "An unattended growth simulation is producing beautiful folds around a useful valve. The crew can redirect its growth with a shaped barrier and reach the valve.",
+      "source": "/members/andy-lomas/",
+      "why": "The objective is to guide a process rather than destroy an artwork."
+    },
+    {
+      "idea": "A machine offers an exhausted traveller a lucid dream of the destination. Their companion needs help waking them before the room changes shape.",
+      "source": "/news/latest-info/dream-machines-by-lionel-stockard/",
+      "why": "A tempting shortcut becomes a brief rescue with an emotional choice."
+    },
+    {
+      "idea": "A set of translucent coloured panels hides the route through a workshop. Moving one reveals a door but changes the colours used to identify safe stepping stones.",
+      "source": "/news/latest-info/bardula-in-paris/",
+      "why": "The crew must share observations as visibility changes."
+    },
+    {
+      "idea": "An infected loan collector is reclaiming a useful lamp on a countdown. It will accept another object of equal size as a temporary stand-in.",
+      "source": "/membership/patron/",
+      "why": "The crew can improvise a swap or surrender the light to avoid a fight."
+    },
+    {
+      "idea": "An experimental sound device repeats the last noise it heard. A patrol follows the echo, so the crew can record a decoy rhythm or retrieve the device quietly.",
+      "source": "/artist-profiles/andy-huntington/",
+      "why": "A found object becomes either a threat or a tool."
+    },
+    {
+      "idea": "An almost-flat geometric mechanism is slowly folding itself around a toolbox. Unfold it in the right order to recover the tools without trapping a hand.",
+      "source": "/artist-profiles/attila-csorgo/",
+      "why": "A small shape-changing object creates a tactile timing challenge."
+    },
+    {
+      "idea": "An Oxygen relay station has power but no working moving parts. Bring it a mechanism from the surrounding exhibit to reconnect two isolated workshops.",
+      "source": "/membership/artist/",
+      "why": "A salvage errand has a visible payoff for the resistance."
+    },
+    {
+      "idea": "An orbiting mechanical model has captured a needed bolt in its ring of debris. The crew can wait for its circuit, slow the orbit, or risk reaching through.",
+      "source": "/exhibition-essays/dianne-harris-ghost-in-the-machine-celestial-mechanics/",
+      "why": "Several approaches expose different costs in a small encounter."
+    }
+  ]
+}

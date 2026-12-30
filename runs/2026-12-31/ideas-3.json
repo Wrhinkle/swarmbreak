@@ -1,0 +1,211 @@
+{
+  "reading": "The Exploratorium is a San Francisco waterfront museum and public learning laboratory that makes hands-on exhibits, develops teaching resources, researches learning, and collaborates with artists, educators, and partners around the world. It values curiosity, evidence, accessibility, playful lifelong learning, and multiple ways of knowing through direct experience, dialogue, art, and making. Its vocabulary is inquiry, phenomena, tinkering, explainers, science snacks, exhibits, galleries, and discovery. What distinguishes it is the combination of a working exhibit shop visible to visitors, a teacher lab and research program, art and science intertwined, and a Pier 15 setting where fog, light, the Bay, perception, and the body become things to investigate. The crawl also includes practical visit and group planning, support and membership, events, multilingual visitor information, and acknowledgment of the Ramaytush Ohlone.",
+  "enemies": [
+    {
+      "idea": "Shadow Choreographer: a machine cuts a dancer’s shadow loose and makes it repeat moves half a beat ahead, herding its owner into traps.",
+      "source": "/exhibits",
+      "why": "A fight becomes a timing puzzle against your own silhouette."
+    },
+    {
+      "idea": "Color Splitter: a prism-legged hunter breaks incoming light into separate colored beams; each beam reveals a different route for its pack.",
+      "source": "/exhibits",
+      "why": "Changing the light changes the pursuit."
+    },
+    {
+      "idea": "Bubble Shepherd: a fog-fed machine blows enormous rainbow bubbles around equipment and rolls them toward the Bay.",
+      "source": "/visit",
+      "why": "Fragile moving cages can be redirected or carefully popped."
+    },
+    {
+      "idea": "Darkness Surveyor: a Tactile Dome crawler maps bodies by touch and silently rearranges handholds behind them.",
+      "source": "/visit/tactile-dome",
+      "why": "Players must navigate by texture while their route is being rewritten."
+    },
+    {
+      "idea": "Balance Collector: a modular construction keeps adding counterweights to anything it sees move, pinning a crew under a perfectly balanced heap.",
+      "source": "/tinkering/blog/2016/12/13/-legotinkering-balance-continued",
+      "why": "A small shift in weight can topple a seemingly unbeatable machine."
+    },
+    {
+      "idea": "Inquiry Inquisitor: a roaming investigation rig demands a prediction before each door opens and treats a changed hypothesis as a defect.",
+      "source": "/education/inquiry-classroom",
+      "why": "Its rigid interpretation of inquiry can be defeated by designing a surprising experiment."
+    },
+    {
+      "idea": "Snack Devourer: a hands-on science activity machine raids ordinary supplies to build disposable experiment-creatures faster than they can be dismantled.",
+      "source": "/explore/activities",
+      "why": "The crew can interrupt its supply chain with everyday objects."
+    },
+    {
+      "idea": "Premature Evaluator: a visitor-research automaton measures curiosity by how long someone stands still, then traps moving people for longer observation.",
+      "source": "/education/visitor-research/what-we-do",
+      "why": "Its bad metric turns movement and stillness into tactical choices."
+    },
+    {
+      "idea": "Exhibit Shop Fabricator: a workshop machine iterates on a captured tool, producing increasingly awkward prototypes until one matches the crew’s tactics.",
+      "source": "/exhibits/exhibit-making",
+      "why": "Its visible prototypes give players a chance to interfere with the next version."
+    },
+    {
+      "idea": "False Explainer: a demo machine answers every question by staging an elaborate, misleading demonstration that steers the audience into its net.",
+      "source": "/about/explainers",
+      "why": "The crew can expose its conclusion by changing a variable."
+    },
+    {
+      "idea": "Eclipse Herder: a telescope swarm projects a roaming disk of artificial totality, luring light-seeking machines into a moving formation.",
+      "source": "/eclipse",
+      "why": "The shadow is both an approaching hazard and cover from other machines."
+    },
+    {
+      "idea": "Bay Observatory Sampler: a sensor skiff mistakes crew warmth for an environmental reading and pursues them with long sampling arms.",
+      "source": "/about/climate-science",
+      "why": "Its measurement routine can be misdirected with a warmer object."
+    },
+    {
+      "idea": "Tinkering Graft: a maker-machine attaches found parts to other machines without stopping to test them, creating unstable but inventive combinations.",
+      "source": "/tinkering",
+      "why": "A player can exploit a conspicuously bad attachment or steal an unexpected useful part."
+    },
+    {
+      "idea": "Dialogue Loop: a machine built to encourage discussion records opposing observations and makes them argue so loudly that neither can be heard.",
+      "source": "/education/advancing-ideas-about-learning",
+      "why": "Restoring a shared observation breaks the noise and opens a route."
+    },
+    {
+      "idea": "Art-Science Chimera: a swarm sculpture rearranges itself whenever watched, using its own appearance as a camouflage experiment.",
+      "source": "/arts",
+      "why": "Looking away and looking back changes the terrain of the encounter."
+    },
+    {
+      "idea": "Gallery Closure Warden: a landscape-observing machine closes paths whenever its sensors detect a change in the scene, including the crew’s movement.",
+      "source": "/hours",
+      "why": "Players can manipulate its field of view to keep a route open."
+    },
+    {
+      "idea": "Global Copyist: a collaboration machine replicates a local geometry exhibit across the pier, but each copy grows at a different scale.",
+      "source": "/global",
+      "why": "The crew can move through a maze whose passages change size from one copy to the next."
+    },
+    {
+      "idea": "Demonstration Conductor: a schedule-bound machine starts every activity at once, setting off a chain of conflicting experiments.",
+      "source": "/visit/daily-schedule",
+      "why": "Stopping one demonstration can alter the hazards of the others."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "The patient Explainer: a surviving facilitator asks what the crew notices and helps test a machine’s behavior without dictating the answer.",
+      "source": "/about/explainers",
+      "why": "A hint-giver who supports experimentation instead of solving the puzzle."
+    },
+    {
+      "idea": "The Tinkering Bench: a protected workshop collective helps turn salvaged parts into one-off tools, but asks the crew to try and revise them.",
+      "source": "/tinkering",
+      "why": "Players get useful inventions with room for personal ingenuity."
+    },
+    {
+      "idea": "The Inquiry Circle: learners compare observations and share a map of tested routes, marking uncertain claims as uncertain.",
+      "source": "/education/inquiry-classroom",
+      "why": "Reliable shared evidence becomes a resource the crew can improve."
+    },
+    {
+      "idea": "The Shop Custodian: a stubborn exhibit builder can expose the adjustment points on swarm machines if the crew brings back a working specimen.",
+      "source": "/exhibits/exhibit-making",
+      "why": "A rescue or capture yields concrete knowledge for later encounters."
+    },
+    {
+      "idea": "The Bay Watch: a climate-observing crew reads changing conditions and signals safe windows across the exposed waterfront.",
+      "source": "/about/climate-science",
+      "why": "Environmental observation offers a noncombat way through danger."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Closed-Loop Laboratory: a vast exhibit-making and visitor-observing swarm builds trials, measures responses, and redesigns the pier to produce only the answers it expects.",
+      "source": "/about/our-story",
+      "why": "The crew must break its feedback loop by combining art, investigation, and an outcome it cannot predict."
+    },
+    {
+      "idea": "The Grand Demonstration: a six-gallery machine links light, shadow, motion, and conversation into one runaway experiment that treats every visitor as a component.",
+      "source": "/tickets",
+      "why": "A multi-stage encounter lets earlier discoveries in different galleries interact."
+    },
+    {
+      "idea": "The Totality Engine: an eclipse-projecting telescope array tries to hold the whole pier in permanent artificial totality so its observation never ends.",
+      "source": "/eclipse",
+      "why": "Players can use moving light and alignment to interrupt the machine without destroying the real sky."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A detached shadow is dancing ahead of its owner and pointing toward a swarm patrol. Does the crew follow its warning or distrust it?",
+      "source": "/exhibits",
+      "why": "A playful clue can also betray the group’s position."
+    },
+    {
+      "idea": "In the dark dome, a set of familiar handholds has been rearranged; a stranded explorer taps a pattern from the other side.",
+      "source": "/visit/tactile-dome",
+      "why": "A tactile rescue relies on communication rather than sight."
+    },
+    {
+      "idea": "A drifting rainbow bubble contains a useful tool and is heading toward a nest of machines.",
+      "source": "/visit",
+      "why": "The crew can coax it to safety or risk popping it in the wrong place."
+    },
+    {
+      "idea": "A balance machine has trapped a passage beneath a precarious stack; removing a single piece may either free or bury the route.",
+      "source": "/tinkering/blog/2016/12/13/-legotinkering-balance-continued",
+      "why": "An ordinary balance experiment becomes a shared physical puzzle."
+    },
+    {
+      "idea": "Two surviving learners have different explanations for a machine’s behavior and each proposes a test.",
+      "source": "/education/advancing-ideas-about-learning",
+      "why": "The crew can compare predictions and learn something useful from either outcome."
+    },
+    {
+      "idea": "A workshop prototype keeps rebuilding a broken bridge in slightly different shapes. Its next attempt is about to start.",
+      "source": "/exhibits/exhibit-making",
+      "why": "Intervening in a visible iteration can produce a crossing or a new obstacle."
+    },
+    {
+      "idea": "An artificial eclipse passes over a telescope station just as the crew needs to align an instrument.",
+      "source": "/eclipse",
+      "why": "A brief moving shadow creates a timing challenge with a clear visual cue."
+    },
+    {
+      "idea": "A sampling skiff has snagged a weather instrument on a pier piling and is pulling itself in circles.",
+      "source": "/about/climate-science",
+      "why": "Freeing it can reveal a useful reading, but also releases a machine."
+    },
+    {
+      "idea": "A science-snack contraption needs a commonplace material to finish an experiment; swarm scavengers are gathering the same material.",
+      "source": "/explore/activities",
+      "why": "A small resource contest rewards improvisation."
+    },
+    {
+      "idea": "An inquiry map marks a route safe, but the latest observation contradicts it. A learner wants help testing which is current.",
+      "source": "/education/inquiry-classroom",
+      "why": "The map can be corrected through an experiment instead of blind trust."
+    },
+    {
+      "idea": "A visiting group’s chaperone has lost track of a small autonomous guide in the galleries; it is still trying to lead its assigned tour.",
+      "source": "/visit/field-trips",
+      "why": "Following the guide can reunite the group while exposing the crew to detours."
+    },
+    {
+      "idea": "A light artwork flickers in a sequence that distracts nearby machines, but its power supply is failing.",
+      "source": "/",
+      "why": "Keeping the artwork alive creates a temporary safe passage."
+    },
+    {
+      "idea": "A volunteer is gathering scattered exhibit parts while a fabricator keeps claiming them for a new prototype.",
+      "source": "/support/volunteer",
+      "why": "The crew can help sort the parts before the machine builds something unpredictable."
+    },
+    {
+      "idea": "A research machine has logged a crew member as uninterested because they paused to think, and now tries to repeat the observation.",
+      "source": "/education/visitor-research/what-we-do",
+      "why": "The crew can use the faulty measurement to draw it away from others."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "thread": "Follow the swarm from tricks of perception into art that seems to shift and shimmer, then into devices that make still pictures move. It can become a disappearing dot, a rippling pattern, or a spinning drum full of animated figures.",
+  "candidates": [
+    {"name": "The Illusions Index", "url": "https://www.illusionsindex.org/", "why": "A curated collection of perceptual puzzles, from the duck-rabbit and vanishing images to patterns that seem to move, offers creatures that change shape as they are watched."},
+    {"name": "Kinetica Museum", "url": "https://kinetica-museum.org/", "why": "Artist profiles and exhibitions introduce moving sculptures, shifting moiré patterns, light works and other artworks that seem to come alive."},
+    {"name": "The Bill Douglas Cinema Museum", "url": "https://www.bdcmuseum.org.uk/", "why": "Its collections trace moving images through magic lanterns, optical toys, zoetropes and praxinoscopes: machines that can become creatures with flickering pictures for bodies."},
+    {"name": "Exploratorium", "url": "https://www.exploratorium.edu/", "why": "Exhibits and activities explore perception, colored shadows, light and moving patterns, giving the swarm experiments to inhabit."},
+    {"name": "Museum of the Moving Image", "url": "https://movingimage.org/", "why": "Optical toys and projection devices sit alongside collections about animation, puppetry and moving-image production, from spinning pictures to constructed characters."},
+    {"name": "Deutsches Technikmuseum", "url": "https://technikmuseum.berlin/en/", "why": "Its Spectrum science center explores seeing, perception and optical illusions, alongside collections of ingenious devices and mechanisms."},
+    {"name": "University of Colorado Boulder Physics Undergraduate Labs", "url": "https://physicslabs.colorado.edu/", "why": "The demonstration collection includes hollow-face illusions, distorted images, lenses and light experiments that turn ordinary materials into surprising visual effects."},
+    {"name": "Cité des sciences et de l'industrie", "url": "https://www.cite-sciences.fr/en/", "why": "Science exhibits and resources include light games, color, perception and optical illusions, with prisms and patterns for the swarm to explore."}
+  ]
+}

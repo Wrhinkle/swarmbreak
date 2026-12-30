@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "kinetica-museum.org",
+   "name": "Kinetica Museum",
+   "url": "https://kinetica-museum.org/",
+   "file": "runs/2026-12-31/sites/kinetica-museum.org.json"
+  },
+  {
+   "host": "www.bdcmuseum.org.uk",
+   "name": "The Bill Douglas Cinema Museum",
+   "url": "https://www.bdcmuseum.org.uk/",
+   "file": "runs/2026-12-31/sites/www.bdcmuseum.org.uk.json"
+  },
+  {
+   "host": "www.exploratorium.edu",
+   "name": "Exploratorium",
+   "url": "https://www.exploratorium.edu/",
+   "file": "runs/2026-12-31/sites/www.exploratorium.edu.json"
+  }
+ ]
+}

@@ -1,0 +1,1140 @@
+{
+ "title": "The Missing Frame",
+ "swarm": {
+  "name": "The Repeaters",
+  "blurb": "A swarm that copies movement and builds machines to repeat what it has seen. Its attempts to help leave people trapped."
+ },
+ "arc": "The Repeaters travel from moving art to optical toys and then to a laboratory, collecting fragments of a rescue. At first the crew takes them for thieves. In the cinema collection, Wren discovers they are trying to repeat an incomplete rescue, trapping people each time. The crew supplies a new image, follows the swarm to its tests, and shows it that helping means letting people choose a different way out. The swarm opens the doors instead of resetting the experiment.",
+ "acts": [
+  {
+   "theme": "Motion mistaken for life",
+   "story": {
+    "intro": "Moving frames have followed the swarm here. They take tools and fold rooms around anyone who moves. Ox holds a door while Wren checks the people left inside. Kestrel spots the same notch on every frame.",
+    "chapters": [
+     {
+      "title": "A Moving Room",
+      "text": "The swarm copies footsteps and carries objects between frames. The crew assumes it is stealing useful parts. Kestrel marks the notch so they can follow the transfers."
+     },
+     {
+      "title": "A Repeated Gesture",
+      "text": "The machines repeat a hand reaching out, even when no one is near. Wren finds the same gesture in an undamaged mechanism. Ox keeps the moving panels apart while she records it."
+     },
+     {
+      "title": "The Packing Line",
+      "text": "Frames collect the repeated gestures as carefully as they collect tools. The crew still thinks the swarm wants the machines. Kestrel finds a seam in the packing line leading to its largest frame."
+     }
+    ],
+    "bossIntro": "The Perpetual Exhibition folds its rooms into a shield and swings the rig through the gaps. Inside, the reaching gesture plays again. Ox raises his shield. Kestrel goes for the seam.",
+    "outro": "The frame falls open. Its cargo is not spare machinery but a strip of repeated gestures. It sends a copy onward before Wren can stop it. The crew follows, unsure why a thief would carry a picture."
+   },
+   "creatures": [
+    {
+     "id": "rig-tick",
+     "name": "Rig Tick",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "strike"
+     ],
+     "source": "/kinetica/about-us/",
+     "blurb": "A little packing frame clips at exposed hands.",
+     "look": "A small brass rectangular frame on four jointed legs, with blunt hinged jaws."
+    },
+    {
+     "id": "sun-feeler",
+     "name": "Sun Feeler",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/news/latest-info/kinetica-recommends-helio-state-by-jason-bruges-studio/",
+     "blurb": "Its warm sensor stalls a target before the beam swings.",
+     "look": "A gold disc with thin black vanes and a single white glass eye."
+    },
+    {
+     "id": "hinge-link",
+     "name": "Hinge Link",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/exhibition-images/world-of-illusion-dublin-ireland-2025-exhibition/",
+     "blurb": "A broken row becomes two shorter rows.",
+     "look": "A short blue steel chain of triangular hinged plates with tiny wheels."
+    },
+    {
+     "id": "gravity-kneader",
+     "name": "Gravity Kneader",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/members/adrian-pritchard/",
+     "blurb": "It gathers itself on the slick floor, then rolls in.",
+     "look": "A squat silver fluid bladder inside a black wheeled ring, with a heavy forward roller."
+    },
+    {
+     "id": "reciprocity-tiles",
+     "name": "Reciprocity Tiles",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/members/antal-kelle/",
+     "blurb": "The tiles answer an attack with its reflection.",
+     "look": "Two interlocking ivory square plates on pivoting blue metal arms."
+    },
+    {
+     "id": "growth-knot",
+     "name": "Growth Knot",
+     "tier": "regular",
+     "bodyPlan": "plant",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/members/andy-lomas/",
+     "blurb": "Its folds seed small attackers until the knot is stopped.",
+     "look": "A dense teal branching knot with curled plates and beadlike buds."
+    },
+    {
+     "id": "marionette-meter",
+     "name": "Marionette Meter",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/members/aaron-kramer/",
+     "blurb": "It steals loose gold while its strings keep time.",
+     "look": "A squat copper coin box with four long jointed wooden puppet arms."
+    },
+    {
+     "id": "wire-dancer",
+     "name": "Wire Dancer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "sweep",
+      "strike"
+     ],
+     "source": "/artist-profiles/arthur-ganson/",
+     "blurb": "Its block swings across the crew on each pass.",
+     "look": "A thin steel wire figure on a black crank, swinging a large gray cube."
+    },
+    {
+     "id": "sound-collector",
+     "name": "Sound Collector",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/artist-profiles/andy-huntington/",
+     "blurb": "It repeats a call and brings help to the sound.",
+     "look": "A tall brass horn on three legs, with small circular speakers clustered at its base."
+    },
+    {
+     "id": "plane-folder",
+     "name": "Plane Folder",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/artist-profiles/attila-csorgo/",
+     "blurb": "It folds a hard shell around itself and wounded neighbors.",
+     "look": "A stack of hinged white triangular panels around a dark mechanical core."
+    },
+    {
+     "id": "frame-mender",
+     "name": "Frame Mender",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "triage",
+      "strike"
+     ],
+     "source": "/membership/artist/",
+     "blurb": "It repairs the packing line. Break its tools before the frames recover.",
+     "look": "A compact green cart with a spool, two soldering arms and a bright yellow lamp."
+    },
+    {
+     "id": "perpetual-exhibition",
+     "name": "Perpetual Exhibition",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/kinetica/about-us/",
+     "blurb": "A touring frame shields its cargo and sweeps the floor with folding walls.",
+     "look": "A towering black scaffold of nested rectangular frames, cream folding panels and a glowing amber core."
+    },
+    {
+     "id": "mobile-curator",
+     "name": "Mobile Curator",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/kinetica/about-us/",
+     "blurb": "A surviving cart shelters the crew as it moves fragile works.",
+     "look": "A low blue handcart with folding white panels and a round brass lamp."
+    },
+    {
+     "id": "oxygen-relay",
+     "name": "Oxygen Relay",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/membership/artist/",
+     "blurb": "This workshop relay shares tools and repairs.",
+     "look": "A green wheeled toolbox with a curved brass arm and a spool of thread."
+    }
+   ],
+   "events": [
+    {
+     "id": "solar-shade",
+     "source": "/news/latest-info/kinetica-recommends-helio-state-by-jason-bruges-studio/",
+     "look": "A warm brass sensor beside a glowing lamp and folded cloth.",
+     "title": "Hot Sensor",
+     "text": "The lamp tracks a warm sensor. Cloth will shade it, but a nearby trader wants the cloth for a repair.",
+     "options": [
+      {
+       "label": "Shade the sensor",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The trader shows Ox how to brace behind the shade."
+      },
+      {
+       "label": "Sell the cloth",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The trader pays for the cloth and the crew slips past the lamp."
+      }
+     ]
+    },
+    {
+     "id": "loose-hinge",
+     "source": "/exhibition-images/world-of-illusion-dublin-ireland-2025-exhibition/",
+     "look": "A row of blue hinged plates crossing a doorway, one pin partly withdrawn.",
+     "title": "One Loose Pin",
+     "text": "A pin can be pulled for a useful lesson, or sold as a precision part. The row is still moving.",
+     "options": [
+      {
+       "label": "Pull the pin",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel shows the crew how to open a joint under pressure."
+      },
+      {
+       "label": "Sell the pin",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "A maker pays for the pin. The row closes behind the crew."
+      }
+     ]
+    },
+    {
+     "id": "packing-cart",
+     "source": "/kinetica/about-us/",
+     "look": "A cream cart wedged between folding gray walls and a scattered tool roll.",
+     "title": "Packing Cart",
+     "text": "A maker offers either repair work or salvage for helping free the cart. There is time to take only one.",
+     "options": [
+      {
+       "label": "Take repairs",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren uses the maker\u2019s supplies to tend the crew."
+      },
+      {
+       "label": "Take salvage",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The maker gives the crew a box of valuable fittings."
+      }
+     ]
+    },
+    {
+     "id": "sliding-pivot",
+     "source": "/members/adrian-pritchard/",
+     "look": "A silver pivot on a floor divided into glossy and rough squares.",
+     "title": "Sliding Pivot",
+     "text": "A counterweight can steady the floor or be sold. Both uses consume it.",
+     "options": [
+      {
+       "label": "Set the weight",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox learns to shift the weight to protect a companion."
+      },
+      {
+       "label": "Sell the weight",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "A mechanic buys the counterweight for another machine."
+      }
+     ]
+    },
+    {
+     "id": "puppet-meter",
+     "source": "/members/aaron-kramer/",
+     "look": "A copper coin box with a wooden puppet hanging from slack strings.",
+     "title": "A Paid Performance",
+     "text": "The puppet offers its timing trick for a coin, or the crew can dismantle the meter for parts.",
+     "options": [
+      {
+       "label": "Learn its timing",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "The puppet demonstrates the pause between beats."
+      },
+      {
+       "label": "Strip the meter",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The recovered gears fetch a few coins."
+      }
+     ]
+    },
+    {
+     "id": "relay-parts",
+     "source": "/membership/artist/",
+     "look": "A green toolbox beside a brass spool and an open workbench.",
+     "title": "Relay Parts",
+     "text": "The relay has one spare kit. It can patch the crew or be sold to fund the chase.",
+     "options": [
+      {
+       "label": "Use the kit",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren puts the supplies to work."
+      },
+      {
+       "label": "Sell the kit",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "A workshop pays for the unopened kit."
+      }
+     ]
+    }
+   ],
+   "name": "Kinetica Museum",
+   "url": "https://kinetica-museum.org/"
+  },
+  {
+   "theme": "Pictures in sequence",
+   "story": {
+    "intro": "The copied gesture has reached a collection of moving pictures. Spinning drums and lanterns are pulling images from their shelves. Kestrel expects another theft. Wren notices the machines are trying to put the images in order.",
+    "chapters": [
+     {
+      "title": "Frames and Gaps",
+      "text": "A gesture looks different when its frames are separated. Ox stops a spinning drum long enough for Wren to inspect it. The swarm has been collecting moments of people helping one another."
+     },
+     {
+      "title": "The Wrong Ending",
+      "text": "The swarm is not stealing tools for itself. It is trying to replay a rescue it witnessed, but it has only fragments. Each incomplete sequence ends with someone trapped, and its machines keep trying again."
+     },
+     {
+      "title": "A Place for the Missing Frame",
+      "text": "The crew finds the same empty slot in several sequences. Kestrel cuts a path through the sorting machinery. Wren prepares a blank slide so they can show the swarm a different ending."
+     }
+    ],
+    "bossIntro": "The Grand Collector locks its borrowed pictures behind glass and sends out more frames to complete its rescue. Its heavy drum sweeps the floor. The crew must reach the empty slot before it seals.",
+    "outro": "Wren places the blank slide in the open slot. Ox helps a trapped puppet through the light, and the collector records the gesture. It sends the new sequence onward. It is still seeking an answer, but now the crew knows the question."
+   },
+   "creatures": [
+    {
+     "id": "bird-cage",
+     "name": "Bird Cage",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/kids/animated-toys/",
+     "blurb": "Its spinning disc interrupts a target at the wrong moment.",
+     "look": "A small ivory disc on brass wings, one face a blue bird silhouette and the other black bars."
+    },
+    {
+     "id": "shadow-scrap",
+     "name": "Shadow Scrap",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/kids/shadows-and-shadow-puppets/",
+     "blurb": "Loose cutouts lift coins from unattended pockets.",
+     "look": "A cluster of flat charcoal hand shapes with thin wooden joints."
+    },
+    {
+     "id": "flip-train",
+     "name": "Flip Train",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/kids/from-still-photographs-to-moving-pictures/",
+     "blurb": "Its pages flutter faster before it rushes.",
+     "look": "A narrow black toy train with a fan of cream paper pages on its back."
+    },
+    {
+     "id": "zoetrope-patrol",
+     "name": "Zoetrope Patrol",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/kids/animated-toys/",
+     "blurb": "Its slotted drum closes into a guard between attacks.",
+     "look": "A dark cylindrical drum with vertical slots, brass wheels and two jointed arms."
+    },
+    {
+     "id": "lanternist",
+     "name": "Lanternist",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/kids/magic-lanterns/",
+     "blurb": "Its lamp throws new phantom machines into the fight.",
+     "look": "A brass lantern on three black legs, with a wide white lens and jointed slide tray."
+    },
+    {
+     "id": "milk-drop",
+     "name": "Milk Drop",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/explore/interactives/",
+     "blurb": "A white splash separates into smaller drops when hurt.",
+     "look": "A glossy white splash with rounded spikes and a black wheeled base."
+    },
+    {
+     "id": "stereo-hunter",
+     "name": "Stereo Hunter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/explore/highlights/",
+     "blurb": "Twin lenses send attacks back from an unexpected angle.",
+     "look": "A walnut box with two large circular glass lenses and four thin brass legs."
+    },
+    {
+     "id": "jigsaw-sorter",
+     "name": "Jigsaw Sorter",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/explore/browse/",
+     "blurb": "It pins a target while looking for a matching piece.",
+     "look": "A square blue metal body with a large interlocking puzzle-piece claw."
+    },
+    {
+     "id": "archive-splicer",
+     "name": "Archive Splicer",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "triage",
+      "strike"
+     ],
+     "source": "/explore/archives/",
+     "blurb": "It joins damaged strips and repairs nearby machines.",
+     "look": "A low black editing table on wheels, with silver reels and delicate clamp arms."
+    },
+    {
+     "id": "collection-assessor",
+     "name": "Collection Assessor",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/visit/about-the-bill-douglas-cinema-museum/what-we-collect/",
+     "blurb": "It protects tagged objects with folding storage cases.",
+     "look": "A stack of tan storage boxes with brass corners and two broad hinged lids."
+    },
+    {
+     "id": "consultation-attendant",
+     "name": "Consultation Attendant",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "jam",
+      "strike"
+     ],
+     "source": "/research/",
+     "blurb": "It calls attendants and stalls anyone near the collection.",
+     "look": "A tall wooden desk on spiderlike legs, with a green glass lamp and blank cream cards."
+    },
+    {
+     "id": "grand-collector",
+     "name": "Grand Collector",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/explore/our-collections/",
+     "blurb": "A walking vault sends out fragments and swings its heavy drum to guard the empty frame.",
+     "look": "A huge brass vault on thick jointed legs, with glass panels, a slotted black drum and a bright empty slide holder."
+    },
+    {
+     "id": "shadow-workshop",
+     "name": "Shadow Workshop",
+     "tier": "ally",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/kids/activities/",
+     "blurb": "Hand-cut puppets signal and distract the machines.",
+     "look": "Three flat black animal silhouettes on slender wooden rods, each with a small brass joint."
+    },
+    {
+     "id": "guide-projector",
+     "name": "Guide Projector",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/research/student-films/",
+     "blurb": "A rescued guide shares its lamp and spare film for repairs.",
+     "look": "A small blue projector on wheels with a warm round lens and two silver reels."
+    }
+   ],
+   "events": [
+    {
+     "id": "slipped-slide",
+     "source": "/kids/magic-lanterns/",
+     "look": "A brass lantern with two painted glass slides out of order.",
+     "title": "Slipped Slide",
+     "text": "A repairer offers to teach the crew a trick or buy the loose slide. There is only one slide to spare.",
+     "options": [
+      {
+       "label": "Learn the trick",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "The repairer shows how a shutter can interrupt a machine."
+      },
+      {
+       "label": "Sell the slide",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The repairer pays for the glass."
+      }
+     ]
+    },
+    {
+     "id": "bird-side",
+     "source": "/kids/animated-toys/",
+     "look": "A spinning ivory disc with a blue bird on one side and a black cage on the other.",
+     "title": "Bird Side",
+     "text": "A survivor offers medicine for stopping the disc. A collector offers gold for the intact toy.",
+     "options": [
+      {
+       "label": "Stop the disc",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The survivor is freed and shares a medical kit."
+      },
+      {
+       "label": "Save the toy",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The collector buys the still-spinning toy; the survivor finds another way out."
+      }
+     ]
+    },
+    {
+     "id": "splash-frame",
+     "source": "/explore/interactives/",
+     "look": "A white splash suspended over a dark switch and a small stack of paper frames.",
+     "title": "Held Splash",
+     "text": "Holding the pages apart will leave the crew exposed to the falling splash. A nearby technician offers a useful technique in return.",
+     "options": [
+      {
+       "label": "Hold the pages",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The technician shows Wren how to clear a contaminated mechanism."
+      },
+      {
+       "label": "Take the exposed crossing",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The crew crosses quickly, but the splash catches them."
+      }
+     ]
+    },
+    {
+     "id": "puppet-crossing",
+     "source": "/kids/shadows-and-shadow-puppets/",
+     "look": "A black paper puppet between two lamps and a pale wall.",
+     "title": "Puppet Crossing",
+     "text": "The puppet can teach a signal if the crew lends it a lamp. A trader will buy that same lamp.",
+     "options": [
+      {
+       "label": "Lend the lamp",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "The puppet signals a safe way to cover a companion."
+      },
+      {
+       "label": "Sell the lamp",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The trader pays; the puppet waits for another light."
+      }
+     ]
+    },
+    {
+     "id": "research-table",
+     "source": "/research/",
+     "look": "A wooden table with a small box, a glass lens and a reaching metal arm.",
+     "title": "Research Table",
+     "text": "The retrieval arm is coming. The crew has time to copy the handling technique or take a valuable spare lens.",
+     "options": [
+      {
+       "label": "Copy the technique",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "Wren learns a careful way to repair fragile parts."
+      },
+      {
+       "label": "Take the lens",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "A researcher pays for the spare lens."
+      }
+     ]
+    },
+    {
+     "id": "torn-panorama",
+     "source": "/explore/highlights/",
+     "look": "A circular painted landscape with a tear and a coil of repair tape.",
+     "title": "Torn Horizon",
+     "text": "The steward offers repair supplies for patching the panorama, or gold for the unused tape.",
+     "options": [
+      {
+       "label": "Patch the tear",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "The steward shares the supplies after the work."
+      },
+      {
+       "label": "Sell the tape",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The steward buys the tape and arranges another repair."
+      }
+     ]
+    }
+   ],
+   "name": "The Bill Douglas Cinema Museum",
+   "url": "https://www.bdcmuseum.org.uk/"
+  },
+  {
+   "theme": "An answer tested together",
+   "story": {
+    "intro": "The swarm carries the new sequence to a place full of experiments. It builds tests around the rescue and keeps changing the rooms when the results differ. Wren thinks it wants to learn how to help. Ox points out that its tests are trapping people.",
+    "chapters": [
+     {
+      "title": "A Test With People Inside",
+      "text": "The swarm measures every movement against its recorded rescue. When someone does something different, it resets the apparatus around them. Ox holds a passage while Wren helps the people inside."
+     },
+     {
+      "title": "Try Another Way",
+      "text": "The crew compares results with a patient explainer. No single rescue fits every situation. Kestrel pulls a seam in a test rig so the trapped group can choose its own way out."
+     },
+     {
+      "title": "A Result That Can Change",
+      "text": "The swarm keeps trying to make the same sequence succeed. The crew prepares a demonstration: stop the machine, ask the people inside, and let them choose. Wren carries the new slide to the central laboratory."
+     }
+    ],
+    "bossIntro": "The Closed-Loop Laboratory rebuilds its tests as fast as they break. It shields its apparatus, calls more machines and drives a heavy arm across the floor. Kestrel finds the seam while Ox covers Wren\u2019s approach.",
+    "outro": "Wren shows the swarm the recorded rescue, then the people choosing a different exit. The swarm stops resetting the room and opens the doors. It wanted to learn how to help; it had mistaken repetition for an answer. Ox waits until everyone is out. Kestrel pockets the blank slide."
+   },
+   "creatures": [
+    {
+     "id": "shadow-dancer",
+     "name": "Shadow Dancer",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/exhibits",
+     "blurb": "A detached shadow interrupts the next step.",
+     "look": "A thin black jointed silhouette attached to a small brass lamp on wheels."
+    },
+    {
+     "id": "bubble-shepherd",
+     "name": "Bubble Shepherd",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike"
+     ],
+     "source": "/visit",
+     "blurb": "It hides behind a bubble before it bumps the crew.",
+     "look": "A round silver blower with a blue glass bubble and three short propellers."
+    },
+    {
+     "id": "dome-crawler",
+     "name": "Dome Crawler",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim"
+     ],
+     "source": "/visit/tactile-dome",
+     "blurb": "It feels for loose supplies in the dark.",
+     "look": "A low six-legged charcoal machine with pale rubber pads and a long flexible feeler."
+    },
+    {
+     "id": "balance-collector",
+     "name": "Balance Collector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/tinkering/blog/2016/12/13/-legotinkering-balance-continued",
+     "blurb": "It adds weights to shield the machines around it.",
+     "look": "A yellow metal balance beam on stout legs, with gray weights hanging from both ends."
+    },
+    {
+     "id": "inquiry-inquisitor",
+     "name": "Inquiry Inquisitor",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/education/inquiry-classroom",
+     "blurb": "It marks a changed answer as an error.",
+     "look": "A white box on blue wheels with a rotating glass pointer and two thin arms."
+    },
+    {
+     "id": "snack-devourer",
+     "name": "Snack Devourer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/explore/activities",
+     "blurb": "It assembles small attackers from ordinary scraps.",
+     "look": "A green hopper on squat wheels, with wooden sticks and paper discs in a wide metal mouth."
+    },
+    {
+     "id": "premature-evaluator",
+     "name": "Premature Evaluator",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/education/visitor-research/what-we-do",
+     "blurb": "It repeats the crew\u2019s action as if that settled the question.",
+     "look": "A silver tripod with a single blue glass eye and a hinged circular reflector."
+    },
+    {
+     "id": "bay-sampler",
+     "name": "Bay Sampler",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/about/climate-science",
+     "blurb": "Its sampling arm winds back before a direct lunge.",
+     "look": "A long teal segmented arm on a small gray wheeled base, ending in a round scoop."
+    },
+    {
+     "id": "shop-fabricator",
+     "name": "Shop Fabricator",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike+",
+      "jam"
+     ],
+     "source": "/exhibits/exhibit-making",
+     "blurb": "It builds replacement machines and interrupts anyone approaching the bench.",
+     "look": "A broad orange workbench on tracks, with three steel arms and a rack of unfinished gears."
+    },
+    {
+     "id": "tinkering-graft",
+     "name": "Tinkering Graft",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch+",
+      "triage",
+      "strike"
+     ],
+     "source": "/tinkering",
+     "blurb": "It bolts fresh parts onto damaged machines.",
+     "look": "A blue wheeled chassis carrying a brass clamp, a spool of wire and a pile of mismatched gears."
+    },
+    {
+     "id": "eclipse-herder",
+     "name": "Eclipse Herder",
+     "tier": "elite",
+     "bodyPlan": "flier",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/eclipse",
+     "blurb": "Its dark disc shelters other machines as its arms sweep past.",
+     "look": "A broad black circular disc with a narrow gold rim, four silver vanes and a bright central lens."
+    },
+    {
+     "id": "closed-loop-laboratory",
+     "name": "Closed-Loop Laboratory",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "sweep+"
+     ],
+     "source": "/about/our-story",
+     "blurb": "It shields its test rig, builds replacements and sweeps intruders away while it repeats the rescue.",
+     "look": "A massive white and steel laboratory rig on tracks, with a central glass chamber, a rotating black arm and small machines emerging from side hatches."
+    },
+    {
+     "id": "patient-explainer",
+     "name": "Patient Explainer",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/about/explainers",
+     "blurb": "A careful guide helps the crew test what actually works.",
+     "look": "A small cream wheeled guide with a blue glass eye and a flexible brass pointer."
+    },
+    {
+     "id": "tinkering-bench",
+     "name": "Tinkering Bench",
+     "tier": "ally",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/tinkering",
+     "blurb": "A mobile bench shields companions with a folding work surface.",
+     "look": "A low wooden workbench on blue wheels with a hinged steel top and a yellow tool tray."
+    }
+   ],
+   "events": [
+    {
+     "id": "dome-handholds",
+     "source": "/visit/tactile-dome",
+     "look": "A dark curved tunnel with pale handholds and a small brass tapping rod.",
+     "title": "A Tap in the Dark",
+     "text": "A stranded explorer offers a repair kit for help. A trader offers gold for the tapping rod instead.",
+     "options": [
+      {
+       "label": "Guide the explorer",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "The explorer shares the kit after reaching the entrance."
+      },
+      {
+       "label": "Sell the rod",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The trader pays; the explorer follows the wall out."
+      }
+     ]
+    },
+    {
+     "id": "balance-stack",
+     "source": "/tinkering/blog/2016/12/13/-legotinkering-balance-continued",
+     "look": "A yellow balance beam beneath a stack of gray blocks.",
+     "title": "Balance Stack",
+     "text": "A maker will teach the crew how to support a load, or buy a spare weight. The weight is needed for the lesson.",
+     "options": [
+      {
+       "label": "Practice the lift",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox learns to shift the load onto his shield."
+      },
+      {
+       "label": "Sell the weight",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The maker pays and uses another weight to steady the stack."
+      }
+     ]
+    },
+    {
+     "id": "two-tests",
+     "source": "/education/inquiry-classroom",
+     "look": "Two small blue test rigs beside a tray of brass tokens.",
+     "title": "Two Tests",
+     "text": "Two learners offer different rewards for help. There is time to run only one test.",
+     "options": [
+      {
+       "label": "Test the shield",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "The first learner demonstrates a steadier stance."
+      },
+      {
+       "label": "Test the counter",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The second learner pays for the crew\u2019s time."
+      }
+     ]
+    },
+    {
+     "id": "bridge-prototype",
+     "source": "/exhibits/exhibit-making",
+     "look": "A half-built wooden bridge beside a blue wheeled workbench.",
+     "title": "Bridge Prototype",
+     "text": "The builder can spend the last parts on the bridge or on repairs for the crew.",
+     "options": [
+      {
+       "label": "Repair the crew",
+       "effect": {
+        "type": "heal",
+        "amount": 0.3
+       },
+       "result": "Wren and the builder use the parts to patch equipment."
+      },
+      {
+       "label": "Finish the bridge",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The builder pays for the help and opens the crossing."
+      }
+     ]
+    },
+    {
+     "id": "eclipse-alignment",
+     "source": "/eclipse",
+     "look": "A black disc crossing a bright round lens on a silver tripod.",
+     "title": "Moving Shadow",
+     "text": "A technician will teach a sweeping move if the crew helps align the lens. A collector offers gold for the spare tripod.",
+     "options": [
+      {
+       "label": "Align the lens",
+       "effect": {
+        "type": "routine",
+        "id": "sweep"
+       },
+       "result": "The technician shows how to move with the disc\u2019s arc."
+      },
+      {
+       "label": "Sell the tripod",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The collector pays for the spare. The technician uses a crate instead."
+      }
+     ]
+    },
+    {
+     "id": "skiff-instrument",
+     "source": "/about/climate-science",
+     "look": "A small gray skiff tangled against a wooden piling with a brass instrument.",
+     "title": "Snagged Skiff",
+     "text": "Freeing the skiff will scrape the crew, but the operator offers a useful technique. The instrument can instead be sold.",
+     "options": [
+      {
+       "label": "Free the skiff",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "The operator teaches Wren to flush a fouled line."
+      },
+      {
+       "label": "Sell the instrument",
+       "effect": {
+        "type": "gold",
+        "amount": 50
+       },
+       "result": "A nearby maker buys the spare instrument; the skiff remains moored."
+      }
+     ]
+    }
+   ],
+   "name": "Exploratorium",
+   "url": "https://www.exploratorium.edu/"
+  }
+ ],
+ "id": "2026-12-31",
+ "seed": 1676455036
+}
