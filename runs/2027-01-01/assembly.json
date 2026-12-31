@@ -1,0 +1,311 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [
+          [
+            "thread-picker"
+          ],
+          [
+            "biscuit-scout"
+          ],
+          [
+            "brass-moth"
+          ],
+          [
+            "thread-picker",
+            "biscuit-scout"
+          ],
+          [
+            "brass-moth",
+            "thread-picker"
+          ]
+        ],
+        "mid": [
+          [
+            "rein-mender",
+            "biscuit-scout"
+          ],
+          [
+            "tailkeeper",
+            "thread-picker"
+          ],
+          [
+            "wool-knot",
+            "biscuit-scout"
+          ],
+          [
+            "rubber-mouth",
+            "thread-picker"
+          ],
+          [
+            "jug-hunt"
+          ],
+          [
+            "saddle-reclaimer",
+            "biscuit-scout"
+          ]
+        ],
+        "late": [
+          [
+            "tailkeeper",
+            "brass-moth"
+          ],
+          [
+            "rein-mender",
+            "biscuit-scout",
+            "thread-picker"
+          ],
+          [
+            "jug-hunt",
+            "wool-knot"
+          ],
+          [
+            "saddle-reclaimer",
+            "rubber-mouth"
+          ],
+          [
+            "tailkeeper",
+            "biscuit-scout",
+            "thread-picker"
+          ],
+          [
+            "rein-mender",
+            "brass-moth"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "pearl-procession",
+          "reward": "mended-rein"
+        },
+        {
+          "id": "section-collar",
+          "reward": "gentle-mouth"
+        },
+        {
+          "id": "roadmaker",
+          "reward": "gentle-mouth"
+        },
+        {
+          "id": "pearl-procession",
+          "reward": "mended-rein"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "jam",
+        "purge",
+        "patch+",
+        "finish",
+        "brace"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "skeleton-gig"
+          ],
+          [
+            "mini-cab"
+          ],
+          [
+            "drafting-leech"
+          ],
+          [
+            "skeleton-gig",
+            "mini-cab"
+          ],
+          [
+            "drafting-leech",
+            "skeleton-gig"
+          ]
+        ],
+        "mid": [
+          [
+            "repair-wagon",
+            "skeleton-gig"
+          ],
+          [
+            "phaeton-guard",
+            "mini-cab"
+          ],
+          [
+            "mail-coach",
+            "drafting-leech"
+          ],
+          [
+            "horn-outrider"
+          ],
+          [
+            "sedan-reflection",
+            "skeleton-gig"
+          ],
+          [
+            "cabriolet-dandy",
+            "mini-cab"
+          ]
+        ],
+        "late": [
+          [
+            "repair-wagon",
+            "mail-coach"
+          ],
+          [
+            "phaeton-guard",
+            "horn-outrider"
+          ],
+          [
+            "cabriolet-dandy",
+            "drafting-leech"
+          ],
+          [
+            "sedan-reflection",
+            "mini-cab",
+            "skeleton-gig"
+          ],
+          [
+            "phaeton-guard",
+            "mail-coach"
+          ],
+          [
+            "horn-outrider",
+            "drafting-leech"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "landau-deflector",
+          "reward": "horn-keeper"
+        },
+        {
+          "id": "coachhouse-pair",
+          "reward": "drawing-keeper"
+        },
+        {
+          "id": "departure-master",
+          "reward": "drawing-keeper"
+        },
+        {
+          "id": "landau-deflector",
+          "reward": "horn-keeper"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "jam",
+        "purge",
+        "triage",
+        "finish",
+        "cover"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "census-hopper"
+          ],
+          [
+            "booted-sweeper"
+          ],
+          [
+            "shearing-scuttler"
+          ],
+          [
+            "booted-sweeper",
+            "shearing-scuttler"
+          ],
+          [
+            "census-hopper",
+            "shearing-scuttler"
+          ]
+        ],
+        "mid": [
+          [
+            "fiber-mill",
+            "shearing-scuttler"
+          ],
+          [
+            "quarantine-gate",
+            "booted-sweeper"
+          ],
+          [
+            "corriente-outrider",
+            "shearing-scuttler"
+          ],
+          [
+            "gene-banker"
+          ],
+          [
+            "pedigree-burrower",
+            "booted-sweeper"
+          ],
+          [
+            "comparison-harvester",
+            "shearing-scuttler"
+          ]
+        ],
+        "late": [
+          [
+            "fiber-mill",
+            "corriente-outrider"
+          ],
+          [
+            "quarantine-gate",
+            "gene-banker"
+          ],
+          [
+            "comparison-harvester",
+            "booted-sweeper"
+          ],
+          [
+            "pedigree-burrower",
+            "census-hopper"
+          ],
+          [
+            "quarantine-gate",
+            "corriente-outrider"
+          ],
+          [
+            "fiber-mill",
+            "shearing-scuttler",
+            "booted-sweeper"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "priority-bailiff",
+          "reward": "refuge-keeper"
+        },
+        {
+          "id": "incubator-brood",
+          "reward": "fiber-signal"
+        },
+        {
+          "id": "template-warden",
+          "reward": "fiber-signal"
+        },
+        {
+          "id": "priority-bailiff",
+          "reward": "refuge-keeper"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "jam",
+        "purge",
+        "patch+",
+        "triage",
+        "finish"
+      ]
+    }
+  ]
+}

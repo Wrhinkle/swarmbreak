@@ -1,0 +1,216 @@
+{
+  "reading": "The Livestock Conservancy is a nonprofit membership organization working to protect endangered livestock and poultry breeds from extinction. It treats rare breeds as living genetic biodiversity and as useful, adaptable parts of food and fiber systems. Its vocabulary joins conservation categories, census, pedigree registration, genetic analysis and gene banking with shepherds, breeders, fiber artists, classrooms, wool and working farms. Its distinctive approach is practical and social: Discover, Secure, Sustain; connect breed clubs and breeders; and create demand and knowledge so breeds can continue to be raised. The crawl ranges from species definitions and individual breed traits to shearing, biosecurity, tasting, microgrants and a fiber network, giving conservation the texture of daily work rather than a static collection.",
+  "enemies": [
+    {
+      "idea": "Priority Bailiff: stamps anything uncommon CRITICAL, then corrals it as an emergency acquisition. Its stamp shifts to THREATENED when the herd grows.",
+      "source": "/heritage-breeds/conservation-priority-list/",
+      "why": "Crews can manipulate its categories by gathering decoys or splitting up."
+    },
+    {
+      "idea": "Pedigree Burrower: a registry machine follows lineage threads underground and locks gates wherever a family tree has a missing branch.",
+      "source": "/heritage-breeds/breed-registration/",
+      "why": "The crew must reroute tangled ancestry lines while it hunts their loose ends."
+    },
+    {
+      "idea": "Comparison Harvester: unfolds breed charts into moving fences, sorting intruders by traits until only one approved shape remains.",
+      "source": "/heritage-breeds/breed-charts-2/",
+      "why": "Switching equipment and positions confuses its sorting logic."
+    },
+    {
+      "idea": "Gene Banker: freezes samples of everything it meets, then deploys incomplete copies to retrieve the originals.",
+      "source": "/resources/conservation-genetics/",
+      "why": "A stolen sample creates a recognizable rival with an exploitable missing trait."
+    },
+    {
+      "idea": "Census Hopper: counts a rabbit twice whenever it disappears behind cover, spawning a paper-thin duplicate to reconcile the total.",
+      "source": "/about-us/projects/",
+      "why": "Hiding makes the enemy population seem to multiply; exposing the counter breaks the loop."
+    },
+    {
+      "idea": "Booted Bantam Sweepers: feather-footed machines glide without scratching the soil, laying nearly invisible wire snares, but their joints seize in the cold.",
+      "source": "/booted-bantam-chicken/",
+      "why": "Their quiet approach and cold weakness make terrain matter."
+    },
+    {
+      "idea": "Corriente Outrider: a lean metal longhorn crosses hot, marginal ground with astonishing agility and drives travelers toward waterless terrain.",
+      "source": "/corriente-cattle/",
+      "why": "It turns the terrain it tolerates into a hazard for the crew."
+    },
+    {
+      "idea": "Modern Game Pacer: a long-legged flock machine charges up while forced to exercise, then sweeps the field with fast kicks; cold slows its joints.",
+      "source": "/modern-game-chicken/",
+      "why": "Interrupting its exercise changes the rhythm of the fight."
+    },
+    {
+      "idea": "Fleece Mill: rollers take loose wool in one end and spin out binding yarn that stitches nearby objects into a barricade.",
+      "source": "/2026/07/28/fiber-mills-knit-together-breeders-and-artists/",
+      "why": "Feed the wrong material into the rollers to change what its yarn can bind."
+    },
+    {
+      "idea": "Shearing Scuttler: mistakes every protective layer for overgrown fleece and clips armor into coils for its nest.",
+      "source": "/resources/how-to-shear-a-sheep-and-why/",
+      "why": "The crew can bait its clippers with expendable fabric and recover stripped gear."
+    },
+    {
+      "idea": "Quarantine Gatekeeper: a biosecurity automaton declares every route contaminated and builds clean zones inside smaller clean zones.",
+      "source": "/resources/biosecurity/",
+      "why": "A spatial puzzle develops as safe crossings become traps."
+    },
+    {
+      "idea": "Cattle Product Examiner: takes samples of supplies and classifies the crew by flavor, summoning a different hunting pack for each verdict.",
+      "source": "/heritage-cattle-definition/",
+      "why": "Swapping samples sends pursuers after the wrong scent."
+    },
+    {
+      "idea": "Stock Evaluator: measures stance and movement with jointed calipers, penalizing anything that fails its model by physically adjusting it.",
+      "source": "/resources/getting-started/",
+      "why": "Unpredictable poses jam its measurement arms."
+    },
+    {
+      "idea": "Incubator Brood: classroom hatching machines warm metal eggs until tiny decoys emerge, each chirping for the nearest source of heat.",
+      "source": "/heritage-chicken-definition/classroom-heritage-chicken-hatching-project/",
+      "why": "Heat sources can lure the brood away without damaging the eggs."
+    },
+    {
+      "idea": "Lean Farm Auditor: cuts every apparent surplus from a working farm, including spare tools, shade and escape routes.",
+      "source": "/lean-farming/",
+      "why": "The crew can demonstrate why a supposed spare is essential before it is compacted."
+    },
+    {
+      "idea": "Heritage Definition Warden: treats a historical definition as a physical mold and tries to press diverse living forms into one approved silhouette.",
+      "source": "/heritage-breeds/",
+      "why": "Its rigid template can be jammed with objects that do not fit any slot."
+    },
+    {
+      "idea": "Turkey Timeline Strutter: drags a chain of dated cages behind it, trapping anything it touches in a repeating sequence of earlier and later steps.",
+      "source": "/heritage-turkey-definition/",
+      "why": "Breaking the chain lets players rearrange the encounter in time."
+    },
+    {
+      "idea": "Microgrant Sieve: showers a field with tiny seed grants, then snatches them back whenever more projects appear than it can fund.",
+      "source": "/resources/micro-grant-program/",
+      "why": "Competing little machines force a choice of which fragile project to protect."
+    },
+    {
+      "idea": "Animal Terms Mimic: hears a livestock term and transforms into its own literal interpretation, often dangerously wrong.",
+      "source": "/resources/animal-terms/",
+      "why": "Careful wording and decoy calls let the crew choose its next form."
+    },
+    {
+      "idea": "Directory Drover: follows a trail between rare-breed stock and products, collecting everything along the route into a rolling steel herd.",
+      "source": "/heritage-breeds/breeders-directory/",
+      "why": "Changing the apparent destination can lead its herd into a safe corral."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Fiber circle: shepherds and fiber artists weave distinct rare-breed wool into signal cords the swarm cannot easily imitate.",
+      "source": "/get-involved/shave-em-to-save-em/",
+      "why": "A tactile communication network gives a crew allies and a practical route through interference."
+    },
+    {
+      "idea": "The Discover, Secure, Sustain crew: scouts locate survivors, wardens shelter them, and growers keep the refuge supplied.",
+      "source": "/about-us/conservation-successes/",
+      "why": "Each stage offers a different kind of help and a different mission."
+    },
+    {
+      "idea": "Breed club keepers compare local histories and share breeding-stock leads across scattered refuges.",
+      "source": "/heritage-breeds/breed-clubs-and-associations-2/",
+      "why": "Their distributed knowledge can restore a route erased from any one record."
+    },
+    {
+      "idea": "Classroom hatch guardians keep eggs warm in a hand-cranked incubator and know how to distract the machine brood.",
+      "source": "/heritage-chicken-definition/classroom-heritage-chicken-hatching-project/",
+      "why": "Protecting their small refuge can earn a clever, nonviolent diversion."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Last Conservator: a vast ark-machine applies Discover, Secure, Sustain as capture, seal and endlessly maintain; its three chambers hold a living refuge hostage.",
+      "source": "/about-us/conservation-successes/",
+      "why": "The crew must reclaim each stage of conservation and turn the ark into a refuge again."
+    },
+    {
+      "idea": "The Monoculture Engine: a many-species steel herd feeds every captured trait into one standardized template, discarding the variation it was built to protect.",
+      "source": "/resources/conservation-genetics/",
+      "why": "Returning distinct traits to its separated mechanisms makes each phase behave differently."
+    },
+    {
+      "idea": "The Grand Registrar: a moving assembly of pedigree gates, census counters and priority stamps that refuses to let any uncounted creature leave.",
+      "source": "/about-us/projects/",
+      "why": "A finale about restoring a tangled network, with several ways to free its captives."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A census machine keeps recounting the same rabbit as it darts between two shelters. The crew can guide it through once or distract the counter.",
+      "source": "/about-us/projects/",
+      "why": "A small moving puzzle introduces the swarm’s obsession with numbers."
+    },
+    {
+      "idea": "A fiber artist needs a bundle of rare wool delivered across a mill floor while the rollers keep turning it into an ever longer tether.",
+      "source": "/2026/07/28/fiber-mills-knit-together-breeders-and-artists/",
+      "why": "The tether is both an obstacle and a potential lifeline."
+    },
+    {
+      "idea": "A booted bantam machine has left a nearly invisible snare trail through a warm shed; the only clear path runs past a cold storage room.",
+      "source": "/booted-bantam-chicken/",
+      "why": "Players can discover a safe route by observing tracks and temperature."
+    },
+    {
+      "idea": "Two registries disagree over a branch of a flock’s pedigree, and their gate machines will not let the flock pass until someone reconnects the records.",
+      "source": "/heritage-breeds/breed-registration/",
+      "why": "A rescue becomes a physical family-tree puzzle."
+    },
+    {
+      "idea": "A quarantine machine protects a water trough so zealously that the animals cannot reach it. Its clean and dirty paths can be rearranged.",
+      "source": "/resources/biosecurity/",
+      "why": "A well-intended defense becomes a practical challenge with a humane outcome."
+    },
+    {
+      "idea": "A classroom incubator is losing heat while metal hatchlings swarm toward any lantern brought close.",
+      "source": "/heritage-chicken-definition/classroom-heritage-chicken-hatching-project/",
+      "why": "The crew must separate warmth for the eggs from a decoy heat source."
+    },
+    {
+      "idea": "A wandering Corriente-shaped scout has claimed the only shade; a second patch of shade can lure it away from a stranded traveler.",
+      "source": "/corriente-cattle/",
+      "why": "Its adaptation to hot terrain creates a problem solved by reshaping the environment."
+    },
+    {
+      "idea": "A shearing machine has wrapped a gate in coils of freshly clipped wool and is returning for another pass.",
+      "source": "/resources/how-to-shear-a-sheep-and-why/",
+      "why": "Unwinding the obstruction quietly competes with the patrol clock."
+    },
+    {
+      "idea": "A comparison machine sorts mixed supplies into separate pens by an absurd trait; an urgently needed kit is scattered among them.",
+      "source": "/heritage-breeds/breed-charts-2/",
+      "why": "The crew can infer its rule and rearrange the kit to pass through."
+    },
+    {
+      "idea": "A microgrant dispenser offers enough parts to repair one of two small refuge projects, until the crew finds a way to share the parts.",
+      "source": "/resources/micro-grant-program/",
+      "why": "A modest resource choice can invite cooperation and ingenuity."
+    },
+    {
+      "idea": "A breed club relay has lost one link between two refuges; surviving keepers have partial route descriptions that fit together.",
+      "source": "/heritage-breeds/breed-clubs-and-associations-2/",
+      "why": "Conversation and navigation reconnect the conservation network."
+    },
+    {
+      "idea": "A cattle product examiner has labeled the communal seed stores as its favorite flavor and is following a sample trail to the granary.",
+      "source": "/heritage-cattle-definition/",
+      "why": "Swapping the sample or laying a false trail can save the stores."
+    },
+    {
+      "idea": "A lean-farming auditor is about to remove the spare hand pump from a refuge during a dry spell.",
+      "source": "/lean-farming/",
+      "why": "The crew can show the pump is needed or move it before the audit finishes."
+    },
+    {
+      "idea": "A heritage turkey timeline machine has scattered cages out of sequence, trapping a flock in a loop around the same yard.",
+      "source": "/heritage-turkey-definition/",
+      "why": "Reordering the cages opens the route without a fight."
+    }
+  ]
+}

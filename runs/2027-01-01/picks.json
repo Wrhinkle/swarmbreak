@@ -1,0 +1,45 @@
+{
+  "thread": "Meet horses in their many shapes and breeds, then explore the saddles and harness that join them to people. Finish with the carriages and carts they pulled, from everyday wagons to elaborate coaches.",
+  "candidates": [
+    {
+      "name": "Breeds of Livestock, Oklahoma State University",
+      "url": "https://breeds.okstate.edu/",
+      "why": "Horse and pony breed profiles introduce sturdy draft horses, small ponies, distinctive coats and the places that shaped them."
+    },
+    {
+      "name": "Museum of the Horse",
+      "url": "https://www.museumofthehorse.org/",
+      "why": "A virtual collection of saddles, bits, stirrups, horse brasses and stable equipment offers a whole menagerie of articulated objects."
+    },
+    {
+      "name": "Carriages of Britain",
+      "url": "https://www.thecarriagefoundation.org.uk/",
+      "why": "Explore individual carriages, coachbuilders, historic photographs and museum collections, including cabriolets and travelling chariots."
+    },
+    {
+      "name": "The Livestock Conservancy",
+      "url": "https://livestockconservancy.org/",
+      "why": "Heritage breed profiles include rare horses and ponies with different histories, colors, builds and traditional jobs."
+    },
+    {
+      "name": "Shelburne Museum",
+      "url": "https://shelburnemuseum.org/",
+      "why": "Its collections include horse-drawn sleighs, stagecoaches and commercial wagons, along with the other objects of everyday life around them."
+    },
+    {
+      "name": "The Henry Ford",
+      "url": "https://www.thehenryford.org/",
+      "why": "The online horse-drawn vehicle collection brings together landaus, streetcars, coaches and work vehicles, each with its own shape and purpose."
+    },
+    {
+      "name": "Maidstone Museum",
+      "url": "https://museum.maidstone.gov.uk/",
+      "why": "Its carriage museum holds state coaches, sedan chairs, sleighs and practical vehicles, with harnesses and tools alongside them."
+    },
+    {
+      "name": "American Morgan Horse Association",
+      "url": "https://www.morganhorse.com/",
+      "why": "The breed association and its museum preserve Morgan horse history, artwork, photographs and stories of horses used for riding and driving."
+    }
+  ]
+}

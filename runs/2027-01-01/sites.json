@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.museumofthehorse.org",
+   "name": "Museum of the Horse",
+   "url": "https://www.museumofthehorse.org/",
+   "file": "runs/2027-01-01/sites/www.museumofthehorse.org.json"
+  },
+  {
+   "host": "www.thecarriagefoundation.org.uk",
+   "name": "Carriages of Britain",
+   "url": "https://www.thecarriagefoundation.org.uk/",
+   "file": "runs/2027-01-01/sites/www.thecarriagefoundation.org.uk.json"
+  },
+  {
+   "host": "livestockconservancy.org",
+   "name": "The Livestock Conservancy",
+   "url": "https://livestockconservancy.org/",
+   "file": "runs/2027-01-01/sites/livestockconservancy.org.json"
+  }
+ ]
+}

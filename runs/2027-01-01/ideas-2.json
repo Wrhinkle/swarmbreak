@@ -1,0 +1,216 @@
+{
+  "reading": "The Carriage Foundation brings experts and enthusiasts together around horse-drawn vehicles through study days, tours, a journal and its Carriages of Britain project. It cares about identifying, documenting and connecting vehicles and their makers, depictions and museum homes. Its vocabulary is unusually precise: phaeton, landau, brougham, gig, chariot, drag, pair, team, coachbuilder and harness. This is a distributed record, not just a stable of surviving vehicles: designs, oil paintings and historic photographs sit alongside carriages and sedan chairs, with makers sometimes unknown. Mail routes, coaching inns, bakery carts and country estates show the vehicles at work as well as on display. The crawl supplies brief, sometimes truncated catalogue descriptions, so details beyond them remain imaginative inventions.",
+  "enemies": [
+    {
+      "idea": "The Drafting Leech unfolds a coachbuilder's Town Chariot design into cutting lines that slice a moving crew's path into the shape of an unfinished vehicle.",
+      "source": "/collection/carriage-design",
+      "why": "The crew can break the drawn outline before it closes, or trick it into assembling a harmless dead end."
+    },
+    {
+      "idea": "A Skeleton Gig scavenger strips useful parts from passing machines to give its bare frame an ever-changing body, leaving the stolen parts visibly exposed.",
+      "source": "/collection/carriages",
+      "why": "Every stolen component changes the fight and gives the crew a target to reclaim."
+    },
+    {
+      "idea": "A green-and-black Round Backed Gig rolls backwards around its quarry, building a tightening circle of wheel tracks that its swarm can follow.",
+      "source": "/maker/unknown",
+      "why": "Its conspicuous track telegraphs the trap and can be interrupted."
+    },
+    {
+      "idea": "A cabriolet dandy-machine judges every movement for style, then copies the most flamboyant manoeuvre as a faster attack.",
+      "source": "/item/cabriolet",
+      "why": "Showy tricks become risky; deliberate awkwardness can throw it off."
+    },
+    {
+      "idea": "The snow-route mail coach never slows, its four mechanical leaders throwing drifts behind them to bury anyone trying to overtake.",
+      "source": "/item/ipswich-london-mail-coach",
+      "why": "The moving pursuit turns its own snow into cover and obstacles."
+    },
+    {
+      "idea": "A halted winter mail coach extrudes a false safe inn from frozen panels, then locks its harness around anyone who shelters beside it.",
+      "source": "/item/halted-mail-coach",
+      "why": "The invitation to take cover becomes a rescue puzzle with a visible harness to sever."
+    },
+    {
+      "idea": "The departure-master coach keeps announcing a Brighton-to-London departure and sweeps up every loose object as compulsory luggage.",
+      "source": "/item/brighton-london-coach-royal-albion-hotel",
+      "why": "Crews can bait its luggage grab or retrieve tools from its overloaded roof."
+    },
+    {
+      "idea": "The industrial-road stagecoach drags a little rolling factory behind it, stamping replacement wheels while moving and sending them ahead as scouts.",
+      "source": "/item/london-brighton-coach-road",
+      "why": "The vulnerable factory gives a moving battle a clear secondary objective."
+    },
+    {
+      "idea": "An arch-roof sedan chair stalks on long mechanical carrying poles; its polished black shell mirrors a crew member and makes the reflection step out as a decoy.",
+      "source": "/collection/sedan-chairs",
+      "why": "Poles offer reach but make it clumsy in a tight space, while reflections create momentary confusion."
+    },
+    {
+      "idea": "The Canoe Landau glides sideways across the floor on its curved body, its concave back panel catching incoming objects and flinging them out at new angles.",
+      "source": "/museum/belton-house",
+      "why": "Its strange body turns the environment into a bank-shot puzzle."
+    },
+    {
+      "idea": "A raised-dashboard pony phaeton shields a swarm of small machines behind its unusually high front, then parts the dashboard to release them.",
+      "source": "/maker/cheverton",
+      "why": "The crew can use the short opening between shield and release."
+    },
+    {
+      "idea": "The vis-a-vis coach carries two opposing mechanical seats that swap places whenever watched, pinching anyone caught between their swinging frames.",
+      "source": "/maker/barker-and-co",
+      "why": "The changing positions make a readable timing challenge out of face-to-face seating."
+    },
+    {
+      "idea": "A coach-horn outrider sounds a tune at a village inn; each phrase calls another swarm wheel to roll in from a different direction.",
+      "source": "/items",
+      "why": "Interrupting or imitating a phrase lets the crew alter where reinforcements arrive."
+    },
+    {
+      "idea": "A pair of painted coachhouse carriages peel themselves out of their canvas in alternating layers, leaving one solid while the other remains a flat silhouette.",
+      "source": "/maker/norton",
+      "why": "The fight alternates between a physical obstacle and a thin shape that can slip through gaps."
+    },
+    {
+      "idea": "A miniature hansom cab darts under larger vehicles and clamps their wheels together with tiny harness fittings.",
+      "source": "/collection/historic-photograph",
+      "why": "Its small size changes the terrain of the encounter and makes freeing a trapped vehicle urgent."
+    },
+    {
+      "idea": "The stag-sign mail coach sends an antlered metal sign ahead to lure travellers toward its inn, where its sorting arms seize everything they carry as undelivered post.",
+      "source": "/item/post-office-mail-coach",
+      "why": "The sign can be followed back to the coach or redirected to draw it away."
+    },
+    {
+      "idea": "A team of four grey mechanical horses hauls a barouche in coordinated arcs; disabling one changes the turning radius of the whole formation.",
+      "source": "/museum/burton-constable-hall",
+      "why": "The team behaves as a coupled machine rather than four unrelated targets."
+    },
+    {
+      "idea": "An age appraiser examines the features of a travelling chariot, then tries to 'restore' newer equipment by replacing its working parts with older-looking replicas.",
+      "source": "/item/travelling-chariot-anglesey",
+      "why": "The crew can exploit its obsession with visible features by presenting misleading repairs."
+    },
+    {
+      "idea": "The Baker's Cart collector gathers every loaf-shaped object into its cart and rolls out hard mechanical dough balls to obstruct pursuit.",
+      "source": "/items",
+      "why": "A mundane delivery becomes a chase with rolling obstacles and recoverable supplies."
+    },
+    {
+      "idea": "A lost-maker impostor assembles mismatched features from the many vehicles attributed to Unknown, changing its silhouette whenever it escapes sight.",
+      "source": "/maker/unknown",
+      "why": "Recognising its recurring green-and-black wheel gives the crew a fair way to track the disguise."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A surviving study-day circle compares carriage fittings and teaches crews which swarm machines can be separated at the harness.",
+      "source": "/carriage-foundation",
+      "why": "Their specialist knowledge becomes practical help without turning the experts into fighters."
+    },
+    {
+      "idea": "A coach-horn keeper at the village inn plays the old call in reverse, giving a crew a brief warning before the swarm's outriders arrive.",
+      "source": "/items",
+      "why": "Sound offers a shared early-warning signal and a way to coordinate an escape."
+    },
+    {
+      "idea": "A keeper of the carriage-design drawings marks safe structural joints on scraps of paper so crews can disassemble captured machines without wrecking useful parts.",
+      "source": "/collection/carriage-design",
+      "why": "The same design knowledge the swarm weaponises can enable careful repair."
+    },
+    {
+      "idea": "A pair of stable greys, protected by a surviving groom, pulls a rescue cart through passages too narrow for a swarm coach.",
+      "source": "/museum/anthony",
+      "why": "A living team gives the crew a gentle evacuation option worth protecting."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Coachbuilder is a rolling workshop that combines a drawn landau, a photographed hansom and an oil-painted mail coach into one changing machine; cutting its drafting, assembly and harness stations stops each phase.",
+      "source": "/collections",
+      "why": "The fight turns the site's different kinds of evidence into distinct, interconnected mechanics."
+    },
+    {
+      "idea": "The Master of Routes drives a many-bodied coach between a departure scene, a snowy mail road and a coachhouse, trying to force every journey to repeat forever; freeing each route's trapped conveyance removes one of its powers.",
+      "source": "/",
+      "why": "The whole collection's journeys become a multi-location rescue rather than a single oversized vehicle."
+    },
+    {
+      "idea": "The Unknown Maker claims every unattributed carriage as its own, fastening a gig, a chariot and a miniature cab into a patchwork factory; exposing their mismatched joints makes it shed stolen forms.",
+      "source": "/maker/unknown",
+      "why": "Uncertain authorship becomes a boss whose identity can literally be taken apart."
+    }
+  ],
+  "events": [
+    {
+      "idea": "At a thatched inn a halted mail coach is quietly freezing the doorway shut; a crew can free the people sheltering inside before the harness wakes.",
+      "source": "/item/halted-mail-coach",
+      "why": "A still tableau becomes a rescue with a clear ticking hazard."
+    },
+    {
+      "idea": "Two stagecoaches insist on departing in opposite directions at the same moment, blocking the road until someone uncouples their interlocked wheels.",
+      "source": "/museum/brighton-and-hove-museums",
+      "why": "A small traffic jam can be solved with timing or tools."
+    },
+    {
+      "idea": "A coachbuilder's drawing is unfolding over a doorway into the outline of a Postillion Landau; hold down its corners to pass before the frame assembles.",
+      "source": "/collection/carriage-design",
+      "why": "A diagram gives the crew an immediate physical obstacle."
+    },
+    {
+      "idea": "A coach-horn tune echoes from a village inn, but one note is missing; find the loose horn segment before the next phrase summons a patrol.",
+      "source": "/items",
+      "why": "Listening and a quick search can avert a fight."
+    },
+    {
+      "idea": "A miniature coach and four has escaped its full-sized captors and is towing a key through a drain; guide it with a clear route instead of grabbing it.",
+      "source": "/collection/historic-photograph",
+      "why": "The crew must work at an unfamiliar scale."
+    },
+    {
+      "idea": "A polished sedan chair reflects an empty corridor although a swarm patrol is approaching behind the crew; turning it reveals the danger.",
+      "source": "/collection/sedan-chairs",
+      "why": "An ornate object becomes a useful but initially puzzling lookout."
+    },
+    {
+      "idea": "A Canoe Landau rocks in a workshop, collecting loose bolts in its concave back panel; steady it to recover the parts without spilling them into a drain.",
+      "source": "/museum/belton-house",
+      "why": "The unusual body shape creates a tactile salvage problem."
+    },
+    {
+      "idea": "A pair of painted coaches is half-emerged from a coachhouse wall and blocking the exit; illuminate one at a time to coax both back into the scene.",
+      "source": "/maker/norton",
+      "why": "A quiet spatial puzzle uses the boundary between painting and machinery."
+    },
+    {
+      "idea": "A swarm phaeton has raised its dashboard to shelter a clutch of broken repair drones from falling debris; the crew can prop it up and recover a useful part nearby.",
+      "source": "/maker/cheverton",
+      "why": "The hostile machinery creates a moment of ambiguity and a choice under pressure."
+    },
+    {
+      "idea": "A bakery cart is stuck on a ridge of its own rolling dough decoys, with a supply crate trapped underneath; chock the wheels before unloading it.",
+      "source": "/items",
+      "why": "A small piece of practical teamwork rewards attention to the wheels."
+    },
+    {
+      "idea": "A snowbound mail coach keeps trying to leave with one mechanical leader detached; reconnect the spare traces to pull it clear or wait for its route to pass.",
+      "source": "/maker/de-prades-alfred-f",
+      "why": "An interrupted team creates a choice between repair and stealth."
+    },
+    {
+      "idea": "In a stable block, a four-horse machine team pulls in different directions; untangle the traces to open a route without waking the parked drag.",
+      "source": "/museum/burton-constable-hall",
+      "why": "The harness is a manipulable obstacle with a noisy failure state."
+    },
+    {
+      "idea": "A traveling chariot's fittings are being sorted by age by a confused swarm appraiser; swap two loose fittings to distract it while the crew slips through.",
+      "source": "/item/travelling-chariot-anglesey",
+      "why": "The catalogue's attention to dating becomes a low-stakes deception."
+    },
+    {
+      "idea": "A frightened mechanical dog waits beside two roan harness machines outside a coachhouse; follow it to the loose coupling that will release the blocked door.",
+      "source": "/maker/clifton-thomson",
+      "why": "A detail in a painting becomes a wordless guide."
+    }
+  ]
+}

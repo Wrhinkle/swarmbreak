@@ -1,0 +1,1214 @@
+{
+ "title": "The Work of Keeping",
+ "swarm": {
+  "name": "The Keepers",
+  "blurb": "A swarm of salvage machines that collects, carries and shelters what it believes is in danger."
+ },
+ "arc": "The Keepers strip and lock away tack, so the crew first assumes they want materials for a collection. On the carriage road Wren sees them sheltering damaged machines: they are trying to protect their charges, but keep them moving because they have no safe destination. At a living refuge the swarm applies the same logic to animals and people, sealing away the food, water and freedom that sustain them. Wren, Ox and Kestrel open the ark and its gates. The answer is that the swarm wants to preserve life by preventing change; the keepers of the refuge show it that care requires access, work and choice.",
+ "acts": [
+  {
+   "theme": "Tack and the collected object",
+   "story": {
+    "intro": "The swarm has taken old tack and the buildings around it. Wren finds a blanket carefully repaired with stolen thread. Ox tests a locked door. Kestrel looks for the hinge.",
+    "chapters": [
+     {
+      "title": "Loose threads",
+      "text": "Blankets and reins vanish along the swarm\u2019s trail. Wren sees neat repairs on the things left behind. The crew assumes the swarm wants materials."
+     },
+     {
+      "title": "A place for everything",
+      "text": "Brass plates mark doors as collection rooms. Ox finds people shut inside with the objects. Kestrel pulls the fasteners apart while Wren tends the people."
+     },
+     {
+      "title": "The empty home",
+      "text": "The swarm has built racks for objects it has not taken yet. Wren finds a route drawn between the racks and a carriage road. The collection is preparing to move."
+     }
+    ],
+    "bossIntro": "The Homeless Collection fills the doorway with saddles and brass. Its arms keep adding locks to the rooms behind it. Ox braces while Kestrel reaches for the joins.",
+    "outro": "The racks fall open and the people leave. Among the fittings is a route to the carriage road. The swarm has already sent a load ahead."
+   },
+   "creatures": [
+    {
+     "id": "thread-picker",
+     "name": "Thread Picker",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/tibetan-saddle-blanket/",
+     "blurb": "It strips thread from supplies and carries it to a damaged blanket.",
+     "look": "A squat brass spool on four wire legs, trailing green thread."
+    },
+    {
+     "id": "biscuit-scout",
+     "name": "Biscuit Scout",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/an-old-pony-bit/",
+     "blurb": "It darts through gaps to carry fittings away.",
+     "look": "A small iron bar on two brown leather discs, with thin jointed legs."
+    },
+    {
+     "id": "brass-moth",
+     "name": "Brass Moth",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/category/horse-brasses/",
+     "blurb": "Its flashes draw more swarm machines. Stop it before the crowd grows.",
+     "look": "A winged crescent of yellow brass with a round glass eye."
+    },
+    {
+     "id": "rein-mender",
+     "name": "Rein Mender",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/leather-reins-decorated-with-woven-silver/",
+     "blurb": "It repairs nearby machines with silver thread. Cut it off first.",
+     "look": "A long brown leather serpent with bright silver stitches and a needle head."
+    },
+    {
+     "id": "tailkeeper",
+     "name": "Tailkeeper",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/tibetan-crupper/",
+     "blurb": "Its plates protect damaged machines while its hooked tail pulls them close.",
+     "look": "A low iron frame with overlapping brass plates and a curved jointed tail."
+    },
+    {
+     "id": "wool-knot",
+     "name": "Wool Knot",
+     "tier": "regular",
+     "bodyPlan": "swarm",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/plaited-wool-neck-ropes-and-decoration/",
+     "blurb": "It tangles tools and interrupts a careful attack.",
+     "look": "A loose orange and white rope ball with several stiff loops for limbs."
+    },
+    {
+     "id": "rubber-mouth",
+     "name": "Rubber Mouth",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/rubber-mouthed-bits/",
+     "blurb": "Its soft jaws spread a muffling signal through the crew.",
+     "look": "A black rubber bar with two steel rings and blunt hinged jaws."
+    },
+    {
+     "id": "jug-hunt",
+     "name": "Jug Hunt",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/hunting-jug-wedgwood-1950s/",
+     "blurb": "The jug sends out flat hounds. Break the source before it fills the room.",
+     "look": "A cream jug on stubby legs with flat blue hound shapes peeling from its sides."
+    },
+    {
+     "id": "saddle-reclaimer",
+     "name": "Saddle Reclaimer",
+     "tier": "regular",
+     "bodyPlan": "blob",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/dogon-saddle-cloth-mali/",
+     "blurb": "Its rubber mat gathers parts and splits when damaged.",
+     "look": "A dark rubber sheet with angular tan patches and metal feet protruding below."
+    },
+    {
+     "id": "pearl-procession",
+     "name": "Pearl Procession",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "sweep",
+      "strike"
+     ],
+     "source": "/horse-regalia-from-delhi-india/",
+     "blurb": "It shields its train and sweeps aside anyone who approaches.",
+     "look": "A tall white cloth frame with bead strands, broad skirts and jointed brass feet."
+    },
+    {
+     "id": "section-collar",
+     "name": "Section Collar",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "breach",
+      "strike"
+     ],
+     "source": "/silver-neck-collar/",
+     "blurb": "Silver segments separate under pressure and press through shields.",
+     "look": "A thick ring of dull silver segments joined by black leather straps."
+    },
+    {
+     "id": "roadmaker",
+     "name": "Roadmaker",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/one-for-the-road/",
+     "blurb": "It guards its road-building machinery while sending out scavengers.",
+     "look": "A low slate-grey roller with small brass wheels and folding road plates."
+    },
+    {
+     "id": "homeless-collection",
+     "name": "Homeless Collection",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach",
+      "strike"
+     ],
+     "source": "/museum-collections/",
+     "blurb": "It locks people and objects together for safekeeping. Break the shield of fittings before its sweeping arms close another door.",
+     "look": "A towering cabinet of dark wood, saddle arches and brass rings, walking on four iron legs."
+    },
+    {
+     "id": "gentle-mouth",
+     "name": "Gentle Mouth",
+     "tier": "ally",
+     "bodyPlan": "object",
+     "role": "healer",
+     "routines": [
+      "purge",
+      "patch",
+      "strike"
+     ],
+     "source": "/rubber-mouthed-bits/",
+     "blurb": "A freed bit dampens the swarm signal and helps Wren.",
+     "look": "A small black rubber bar with silver rings and short careful legs."
+    },
+    {
+     "id": "mended-rein",
+     "name": "Mended Rein",
+     "tier": "ally",
+     "bodyPlan": "serpent",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/leather-reins-decorated-with-woven-silver/",
+     "blurb": "Its repaired links pull companions out of danger.",
+     "look": "A flexible brown leather ribbon with silver stitches and a looped head."
+    }
+   ],
+   "events": [
+    {
+     "id": "green-patch",
+     "source": "/tibetan-saddle-blanket/",
+     "look": "A green blanket on pale ground beside a small open satchel.",
+     "title": "Green patch",
+     "text": "A blanket machine is unpicking a supply satchel. Its repairs are almost finished.",
+     "options": [
+      {
+       "label": "Recover the supplies",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "You pull useful fittings from the satchel."
+      },
+      {
+       "label": "Take the quieter route",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew rests while the machine finishes its work."
+      }
+     ]
+    },
+    {
+     "id": "rein-across-gap",
+     "source": "/leather-reins-decorated-with-woven-silver/",
+     "look": "A silver-stitched rein spans a narrow gap between stone ledges.",
+     "title": "A repaired rein",
+     "text": "A rein spans a gap. It can hold the crew or be taken apart for its fittings.",
+     "options": [
+      {
+       "label": "Cross carefully",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The easy crossing gives Wren time to dress wounds."
+      },
+      {
+       "label": "Salvage the fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "You take the silver fittings and find another way across."
+      }
+     ]
+    },
+    {
+     "id": "brass-reflection",
+     "source": "/category/horse-brasses/",
+     "look": "A crescent brass plate catches a beam in a dim passage.",
+     "title": "False moon",
+     "text": "A brass plate points a bright beam down the passage. Moving it will expose whoever reaches it.",
+     "options": [
+      {
+       "label": "Turn the plate",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The plate clips the crew, but the beam points away."
+      },
+      {
+       "label": "Study the reflection",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox uses the reflected light to practice a firmer guard."
+      }
+     ]
+    },
+    {
+     "id": "jug-on-shelf",
+     "source": "/hunting-jug-mid-19th-century/",
+     "look": "A brown jug sits on a high wooden shelf beside a fallen crate.",
+     "title": "The high shelf",
+     "text": "A jug is surrounded by useful bits. The shelf moves when touched.",
+     "options": [
+      {
+       "label": "Reach for the fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "You recover the fittings as the shelf tips."
+      },
+      {
+       "label": "Climb beneath it",
+       "effect": {
+        "type": "damage",
+        "amount": 0.05
+       },
+       "result": "The shelf falls against Ox\u2019s shield and the crew gets past."
+      }
+     ]
+    },
+    {
+     "id": "blanket-dispute",
+     "source": "/category/accoutrements/",
+     "look": "Two jointed metal arms tug a patterned blanket between open doors.",
+     "title": "Two storehouses",
+     "text": "Two machines tug a blanket toward different doors. Their track leaves a brief opening.",
+     "options": [
+      {
+       "label": "Slip between them",
+       "effect": {
+        "type": "heal",
+        "amount": 0.1
+       },
+       "result": "The crew gets through and rests out of sight."
+      },
+      {
+       "label": "Cut the blanket loose",
+       "effect": {
+        "type": "routine",
+        "id": "sweep"
+       },
+       "result": "Kestrel learns a broad cut while freeing the cloth."
+      }
+     ]
+    },
+    {
+     "id": "bit-box",
+     "source": "/old-straight-bits/",
+     "look": "Iron rings and curved bars lie in an open wooden box.",
+     "title": "Box of bits",
+     "text": "A heavy box blocks the way. Its rings could be traded or used to reinforce a shield.",
+     "options": [
+      {
+       "label": "Take the rings",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The rings go into the supply bag."
+      },
+      {
+       "label": "Fit a ring to the shield",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox practices catching a blow for a companion."
+      }
+     ]
+    }
+   ],
+   "name": "Museum of the Horse",
+   "url": "https://www.museumofthehorse.org/"
+  },
+  {
+   "theme": "Carriages and routes",
+   "story": {
+    "intro": "The road is crowded with carriages moving without drivers. Kestrel spots the collection\u2019s fittings on their harnesses. Ox keeps the crew out of the wheels.",
+    "chapters": [
+     {
+      "title": "Cargo on the road",
+      "text": "The swarm loads damaged machines and sealed crates onto coaches. Wren expects another storehouse. The coaches keep moving past every empty building."
+     },
+     {
+      "title": "The shelter",
+      "text": "A phaeton raises its dashboard over broken repair drones. It is protecting them from falling stone. Wren realizes the swarm is trying to keep things alive, not merely collect them."
+     },
+     {
+      "title": "Routes that do not end",
+      "text": "Coaches carry their charges in circles, unable to find a safe destination. Kestrel finds plans for an ark beyond the road. The swarm has confused constant movement with safety."
+     }
+    ],
+    "bossIntro": "The Master of Routes blocks the road with a turning coach and a line of smaller wheels. It will keep its cargo moving through anyone in the way. Ox raises his shield.",
+    "outro": "The coach stops. Wren frees its cargo, including a map to a living refuge. The swarm\u2019s next destination is marked with the same shelter symbol as the phaeton."
+   },
+   "creatures": [
+    {
+     "id": "skeleton-gig",
+     "name": "Skeleton Gig",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/collection/carriages",
+     "blurb": "It steals fittings to fill its bare frame.",
+     "look": "A narrow black two-wheeled frame with exposed axles and a small hook."
+    },
+    {
+     "id": "mini-cab",
+     "name": "Mini Cab",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/collection/historic-photograph",
+     "blurb": "It darts beneath shields and catches their straps.",
+     "look": "A tiny black cab with oversized wheels and a brass clamp."
+    },
+    {
+     "id": "drafting-leech",
+     "name": "Drafting Leech",
+     "tier": "easy",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/collection/carriage-design",
+     "blurb": "Its folding lines tangle the crew\u2019s formation.",
+     "look": "A pale folded sheet with rigid black ribs and a pointed metal head."
+    },
+    {
+     "id": "horn-outrider",
+     "name": "Horn Outrider",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/items",
+     "blurb": "Its horn brings rolling reinforcements. Rush it before they arrive.",
+     "look": "A bronze horn on spindly black legs with a round bell for a head."
+    },
+    {
+     "id": "phaeton-guard",
+     "name": "Phaeton Guard",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/maker/cheverton",
+     "blurb": "Its raised dashboard shields the machines behind it.",
+     "look": "A short blue carriage with a high curved dashboard and two broad wheels."
+    },
+    {
+     "id": "mail-coach",
+     "name": "Snow Mail",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/item/ipswich-london-mail-coach",
+     "blurb": "It gathers speed on the road and charges the front line.",
+     "look": "A dark blue coach with white crusted wheels and four narrow metal runners."
+    },
+    {
+     "id": "sedan-reflection",
+     "name": "Sedan Reflection",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/collection/sedan-chairs",
+     "blurb": "Its polished side turns a crew member\u2019s move back at them.",
+     "look": "A black arched chair on long poles with a bright silver side panel."
+    },
+    {
+     "id": "repair-wagon",
+     "name": "Repair Wagon",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/item/london-brighton-coach-road",
+     "blurb": "It repairs the convoy while replacement wheels roll off its bench.",
+     "look": "A grey four-wheeled wagon carrying a wooden bench and brass tools."
+    },
+    {
+     "id": "cabriolet-dandy",
+     "name": "Cabriolet Dandy",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "finish",
+      "strike"
+     ],
+     "source": "/item/cabriolet",
+     "blurb": "It punishes an injured opponent with a precise follow-up.",
+     "look": "A compact green carriage body with a curved hood and long jointed arms."
+    },
+    {
+     "id": "landau-deflector",
+     "name": "Landau Deflector",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "sweep"
+     ],
+     "source": "/museum/belton-house",
+     "blurb": "Its curved body guards nearby machines and sweeps a crowded party.",
+     "look": "A long black canoe-shaped carriage with a concave silver back and red wheels."
+    },
+    {
+     "id": "coachhouse-pair",
+     "name": "Coachhouse Pair",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike+"
+     ],
+     "source": "/maker/norton",
+     "blurb": "Two painted frames separate when the first is damaged.",
+     "look": "Two interlocked flat blue coach silhouettes with brass wheels."
+    },
+    {
+     "id": "departure-master",
+     "name": "Departure Master",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "breach",
+      "strike"
+     ],
+     "source": "/item/brighton-london-coach-royal-albion-hotel",
+     "blurb": "It sends luggage carriers out and breaks through shields in their path.",
+     "look": "A tall brown coach with stacked trunks, brass rails and four jointed legs."
+    },
+    {
+     "id": "master-of-routes",
+     "name": "Master of Routes",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/",
+     "blurb": "It keeps its cargo moving in circles and calls wheels to clear the road. Stop the reinforcements before the broad sweep catches the whole crew.",
+     "look": "A large black coach with three linked bodies, many brass wheels and looping leather harnesses."
+    },
+    {
+     "id": "drawing-keeper",
+     "name": "Drawing Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/collection/carriage-design",
+     "blurb": "This keeper marks weak joints and patches damaged equipment.",
+     "look": "A small figure in a tan coat holding a folded diagram and a repair pouch."
+    },
+    {
+     "id": "horn-keeper",
+     "name": "Horn Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/items",
+     "blurb": "A horn call warns the crew and interrupts approaching machines.",
+     "look": "A figure in a blue coat with a curved brass horn and a round satchel."
+    }
+   ],
+   "events": [
+    {
+     "id": "phaeton-shelter",
+     "source": "/maker/cheverton",
+     "look": "A blue carriage dashboard shelters small broken machines from falling stones.",
+     "title": "Phaeton shelter",
+     "text": "A phaeton shelters damaged repair drones. Its support is slipping.",
+     "options": [
+      {
+       "label": "Hold up the dashboard",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Falling stone bruises the crew while the drones escape."
+      },
+      {
+       "label": "Salvage a loose fitting",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "You take the fitting; the drones remain under the lowered dashboard."
+      }
+     ]
+    },
+    {
+     "id": "frozen-inn",
+     "source": "/item/halted-mail-coach",
+     "look": "A snow-covered coach stands across the door of a thatched inn.",
+     "title": "Frozen door",
+     "text": "A halted coach is freezing an inn door shut. The crew can force it or take the long road.",
+     "options": [
+      {
+       "label": "Force the door",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "Flying ice cuts the crew as the door opens."
+      },
+      {
+       "label": "Take the long road",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "A quiet stop on the detour lets Wren tend the crew."
+      }
+     ]
+    },
+    {
+     "id": "folding-plan",
+     "source": "/collection/carriage-design",
+     "look": "A pale drawing unfolds across a doorway into a carriage frame.",
+     "title": "Folding plan",
+     "text": "A drawing is becoming a rigid frame over the exit.",
+     "options": [
+      {
+       "label": "Hold the corners",
+       "effect": {
+        "type": "damage",
+        "amount": 0.05
+       },
+       "result": "The frame snaps against your hands before you pass."
+      },
+      {
+       "label": "Study its joints",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel learns where to strike a reinforced joint."
+      }
+     ]
+    },
+    {
+     "id": "landau-bolts",
+     "source": "/museum/belton-house",
+     "look": "Loose bolts gather in the curved back of a rocking carriage.",
+     "title": "Loose bolts",
+     "text": "A rocking landau has collected a pile of bolts. It is tipping toward a drain.",
+     "options": [
+      {
+       "label": "Catch the bolts",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "You catch enough bolts to trade."
+      },
+      {
+       "label": "Steady the carriage",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew rests beside the now-still carriage."
+      }
+     ]
+    },
+    {
+     "id": "opposed-coaches",
+     "source": "/museum/brighton-and-hove-museums",
+     "look": "Two coaches face opposite ways with their wheels locked together.",
+     "title": "Opposed departures",
+     "text": "Two coaches block the road. Their wheels can be uncoupled or stripped for parts.",
+     "options": [
+      {
+       "label": "Uncouple them",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "Working the stuck axle teaches a way to interrupt a mechanism."
+      },
+      {
+       "label": "Strip a wheel",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "A handful of fittings comes free."
+      }
+     ]
+    },
+    {
+     "id": "mirror-chair",
+     "source": "/collection/sedan-chairs",
+     "look": "A polished black sedan chair reflects a corridor and a distant shape.",
+     "title": "Looking back",
+     "text": "The chair shows a patrol behind the crew. Turning it exposes a loose silver panel.",
+     "options": [
+      {
+       "label": "Take the panel",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The panel fits in the supply bag."
+      },
+      {
+       "label": "Use the warning",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew avoids the patrol and rests in a side passage."
+      }
+     ]
+    }
+   ],
+   "name": "Carriages of Britain",
+   "url": "https://www.thecarriagefoundation.org.uk/"
+  },
+  {
+   "theme": "Living conservation",
+   "story": {
+    "intro": "The map leads to a refuge of animals, people and repair sheds. The swarm has arrived first. Wren sees that its gates shut from the outside.",
+    "chapters": [
+     {
+      "title": "Counted twice",
+      "text": "Counters track the animals but mistake every movement for a new arrival. Ox opens a jammed gate. Wren helps the keepers move the frightened herd."
+     },
+     {
+      "title": "The sealed refuge",
+      "text": "The swarm gathers food and water, then locks them away with the animals. Kestrel finds a pump cut off as surplus. The machines are protecting the refuge from the people who keep it working."
+     },
+     {
+      "title": "Room to live",
+      "text": "The ark\u2019s plan calls for every living thing to be found, sealed and maintained forever. Wren asks the keepers what the herd needs. They need open routes, supplies and room to choose where to go."
+     }
+    ],
+    "bossIntro": "The Last Conservator closes its three chambers around the refuge. It sends out copies to collect anything that escapes. The crew must open the ark and stop it closing again.",
+    "outro": "The Conservator stops collecting. The keepers open the gates and carry water back to the herd. The swarm wanted to preserve life by stopping change. Wren leaves the machines with a simpler task: keep the pump running when asked."
+   },
+   "creatures": [
+    {
+     "id": "census-hopper",
+     "name": "Census Hopper",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/about-us/projects/",
+     "blurb": "It counts the same movement twice and makes another machine to match.",
+     "look": "A small white metal rabbit with a round counter on its back."
+    },
+    {
+     "id": "booted-sweeper",
+     "name": "Booted Sweeper",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/booted-bantam-chicken/",
+     "blurb": "It lays wire snares beneath its feathered feet.",
+     "look": "A squat cream metal chicken with broad fringed feet and thin wire spools."
+    },
+    {
+     "id": "shearing-scuttler",
+     "name": "Shearing Scuttler",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/resources/how-to-shear-a-sheep-and-why/",
+     "blurb": "It clips loose equipment and carries the pieces away.",
+     "look": "A low grey machine on six legs with two blunt shears and a coil of wool."
+    },
+    {
+     "id": "gene-banker",
+     "name": "Gene Banker",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/resources/conservation-genetics/",
+     "blurb": "It sends incomplete copies after the originals. Stop its copying arm.",
+     "look": "A tall white cabinet on wheels with glass tubes and a hinged metal arm."
+    },
+    {
+     "id": "quarantine-gate",
+     "name": "Quarantine Gate",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/resources/biosecurity/",
+     "blurb": "It seals paths and shields nearby machines. Break its cover to reach them.",
+     "look": "A green metal gate on two wheels with interlocking square panels."
+    },
+    {
+     "id": "fiber-mill",
+     "name": "Fiber Mill",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/2026/07/28/fiber-mills-knit-together-breeders-and-artists/",
+     "blurb": "It spins wool into bindings that repair other machines.",
+     "look": "A small wooden mill on wheels with brass rollers and pale wool coils."
+    },
+    {
+     "id": "corriente-outrider",
+     "name": "Corriente Outrider",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "strike"
+     ],
+     "source": "/corriente-cattle/",
+     "blurb": "It charges across open ground and drives the crew from shade.",
+     "look": "A lean rust-brown metal longhorn with wide horns and narrow legs."
+    },
+    {
+     "id": "pedigree-burrower",
+     "name": "Pedigree Burrower",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/heritage-breeds/breed-registration/",
+     "blurb": "It tangles loose lines into gates and spreads faulty signals.",
+     "look": "A segmented brown metal worm with branching wire feelers."
+    },
+    {
+     "id": "comparison-harvester",
+     "name": "Comparison Harvester",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "strike"
+     ],
+     "source": "/heritage-breeds/breed-charts-2/",
+     "blurb": "Its folding fence presses through shields to sort the crew.",
+     "look": "A boxy yellow machine with folding slatted fences and four heavy wheels."
+    },
+    {
+     "id": "priority-bailiff",
+     "name": "Priority Bailiff",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "breach",
+      "strike"
+     ],
+     "source": "/heritage-breeds/conservation-priority-list/",
+     "blurb": "It protects its collectors and pushes through anyone blocking a pen.",
+     "look": "A broad grey frame with a square stamping arm and overlapping steel plates."
+    },
+    {
+     "id": "incubator-brood",
+     "name": "Incubator Brood",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/heritage-chicken-definition/classroom-heritage-chicken-hatching-project/",
+     "blurb": "Its warm shell protects a stream of metal hatchlings.",
+     "look": "A round cream incubator on iron feet, with a glass dome and small metal eggs."
+    },
+    {
+     "id": "template-warden",
+     "name": "Template Warden",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "sweep+",
+      "strike"
+     ],
+     "source": "/heritage-breeds/",
+     "blurb": "Its rigid frame splits into matching pieces and sweeps the crowded field.",
+     "look": "A large steel outline of an animal with hinged rectangular sections and heavy feet."
+    },
+    {
+     "id": "last-conservator",
+     "name": "Last Conservator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "charge"
+     ],
+     "source": "/about-us/conservation-successes/",
+     "blurb": "Its sealed chambers protect a living herd while it sends copies to retrieve escapees. It sweeps the crew aside and charges the opened gates.",
+     "look": "A huge three-chambered ark on broad wheels, with pale steel doors, water pipes and a branching crane."
+    },
+    {
+     "id": "fiber-signal",
+     "name": "Fiber Signal",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/get-involved/shave-em-to-save-em/",
+     "blurb": "A fiber worker uses distinct cords to guide and tend the crew.",
+     "look": "A figure in a brown wool coat carrying bundles of cream and blue cord."
+    },
+    {
+     "id": "refuge-keeper",
+     "name": "Refuge Keeper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "brace",
+      "strike"
+     ],
+     "source": "/heritage-breeds/breed-clubs-and-associations-2/",
+     "blurb": "A keeper holds a gate while the herd passes.",
+     "look": "A sturdy figure in green work clothes carrying a wooden gate panel."
+    }
+   ],
+   "events": [
+    {
+     "id": "spare-pump",
+     "source": "/lean-farming/",
+     "look": "A hand pump lies beside an empty trough and a pile of sorted tools.",
+     "title": "Spare pump",
+     "text": "A machine has marked the working pump as surplus. The trough is nearly dry.",
+     "options": [
+      {
+       "label": "Repair the pump",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "A stiff handle bruises the crew, but water reaches the trough."
+      },
+      {
+       "label": "Trade the spare parts",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "You trade the loose parts; the keepers must mend the pump another way."
+      }
+     ]
+    },
+    {
+     "id": "rabbit-count",
+     "source": "/about-us/projects/",
+     "look": "A white rabbit runs between two shelters as a counter turns.",
+     "title": "Counted twice",
+     "text": "A counter makes a new machine whenever the rabbit crosses its view.",
+     "options": [
+      {
+       "label": "Guide the rabbit",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The rabbit settles and the crew catches its breath."
+      },
+      {
+       "label": "Dismantle the counter",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "You recover fittings from the counter."
+      }
+     ]
+    },
+    {
+     "id": "wool-delivery",
+     "source": "/2026/07/28/fiber-mills-knit-together-breeders-and-artists/",
+     "look": "A bundle of cream wool trails through the rollers of a wooden mill.",
+     "title": "The wool line",
+     "text": "A bundle is caught in moving rollers. A fiber worker needs it across the room.",
+     "options": [
+      {
+       "label": "Pull it free",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The rollers scrape the crew, but the wool is delivered."
+      },
+      {
+       "label": "Follow the thread",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "Wren learns a new way to bind a repair."
+      }
+     ]
+    },
+    {
+     "id": "trough-gate",
+     "source": "/resources/biosecurity/",
+     "look": "A metal gate blocks a water trough while animals wait behind it.",
+     "title": "The clean route",
+     "text": "A gatekeeper has blocked the trough to keep it clean. The animals need water.",
+     "options": [
+      {
+       "label": "Lift the gate",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The gate falls on Ox\u2019s shield as the animals reach water."
+      },
+      {
+       "label": "Reroute the fence",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox learns to shelter the herd while moving the panels."
+      }
+     ]
+    },
+    {
+     "id": "cool-incubator",
+     "source": "/heritage-chicken-definition/classroom-heritage-chicken-hatching-project/",
+     "look": "A glass-topped incubator sits beside a small glowing lantern.",
+     "title": "Losing heat",
+     "text": "An incubator is cooling. Metal hatchlings follow any light brought close.",
+     "options": [
+      {
+       "label": "Carry in the lantern",
+       "effect": {
+        "type": "damage",
+        "amount": 0.15
+       },
+       "result": "The hatchlings strike as the eggs warm."
+      },
+      {
+       "label": "Trade for insulation",
+       "effect": {
+        "type": "gold",
+        "amount": -25
+       },
+       "result": "You buy a thick cover and leave the lantern outside."
+      }
+     ]
+    },
+    {
+     "id": "pedigree-gates",
+     "source": "/heritage-breeds/breed-registration/",
+     "look": "Two gates stand shut with tangled cords stretched between them.",
+     "title": "Two records",
+     "text": "A flock cannot pass while two gate machines disagree over their cords.",
+     "options": [
+      {
+       "label": "Untangle the cords",
+       "effect": {
+        "type": "heal",
+        "amount": 0.1
+       },
+       "result": "The flock passes and the crew rests by the open gate."
+      },
+      {
+       "label": "Salvage the fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "You take loose fittings; the keepers make another route."
+      }
+     ]
+    },
+    {
+     "id": "shade-for-two",
+     "source": "/corriente-cattle/",
+     "look": "A metal longhorn stands under a small awning beside a dry road.",
+     "title": "A patch of shade",
+     "text": "A scout has claimed the only shade near a tired traveler.",
+     "options": [
+      {
+       "label": "Draw it away",
+       "effect": {
+        "type": "damage",
+        "amount": 0.1
+       },
+       "result": "The scout clips the crew as the traveler reaches shade."
+      },
+      {
+       "label": "Rig a second awning",
+       "effect": {
+        "type": "gold",
+        "amount": -20
+       },
+       "result": "You spend supplies on a second patch of shade."
+      }
+     ]
+    }
+   ],
+   "name": "The Livestock Conservancy",
+   "url": "https://livestockconservancy.org/"
+  }
+ ],
+ "id": "2027-01-01",
+ "seed": 1455128571
+}
