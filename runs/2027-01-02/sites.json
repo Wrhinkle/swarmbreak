@@ -1,0 +1,22 @@
+{
+ "sites": [
+  {
+   "host": "www.mountain-heritage.org",
+   "name": "Mountain Heritage Trust",
+   "url": "https://www.mountain-heritage.org/",
+   "file": "runs/2027-01-02/sites/www.mountain-heritage.org.json"
+  },
+  {
+   "host": "skimuseum.org",
+   "name": "New England Ski Museum",
+   "url": "https://skimuseum.org/",
+   "file": "runs/2027-01-02/sites/skimuseum.org.json"
+  },
+  {
+   "host": "australiannationalsurfingmuseum.com.au",
+   "name": "Australian National Surfing Museum",
+   "url": "https://australiannationalsurfingmuseum.com.au/",
+   "file": "runs/2027-01-02/sites/australiannationalsurfingmuseum.com.au.json"
+  }
+ ]
+}

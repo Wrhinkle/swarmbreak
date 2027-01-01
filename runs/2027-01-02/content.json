@@ -1,0 +1,1136 @@
+{
+ "title": "A Route Through Everything",
+ "swarm": {
+  "name": "The Route Gatherers",
+  "blurb": "A swarm of machines that copies tools and the movements they make, joining them into a single route."
+ },
+ "arc": "The Route Gatherers travel from mountain to snow to coast, copying climbing gear, ski equipment and surfboards. At first the crew thinks the swarm wants to seal every route. In the ski archive they discover that it is recording movements and joining them into one journey. At the coast the Grand Shaper tries to build a board that will carry the swarm through the final wave, cutting away every variation that does not fit. Wren, Ox and Kestrel stop the machine and return the surviving boards and accounts to their keepers.",
+ "acts": [
+  {
+   "theme": "Climbing the archive",
+   "story": {
+    "intro": "The swarm has reached the mountain archive. Ice axes walk out of their cases. Wren checks the rope. Ox takes the heavy end; Kestrel looks for a seam in the nearest locked door.",
+    "chapters": [
+     {
+      "title": "The wrong ascent",
+      "text": "Route descriptions overlap on the rock. The swarm seals each route after copying it. Kestrel thinks it wants to stop anyone reaching the summit."
+     },
+     {
+      "title": "Tools in cases",
+      "text": "Climbing gear vanishes into moving cabinets. Ox finds fresh scratches inside an empty case. Wren notices the scratches run in the direction of travel."
+     },
+     {
+      "title": "A path recorded",
+      "text": "The swarm tests an ice-axe arm against the rock, then records the pull. It is collecting how things move as well as the tools. The crew still cannot tell why."
+     }
+    ],
+    "bossIntro": "The Grand Accession blocks the climb. Its ice axe bites into the floor while couriers bring it another route. Ox sets his shield; Kestrel aims for the cabinet joints.",
+    "outro": "The cabinet falls open. Its records point downhill to a snowbound collection. Wren finds a strip of wood among the papers, polished smooth where a ski would slide."
+   },
+   "creatures": [
+    {
+     "id": "a1-route-runner",
+     "name": "Route Runner",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/collections/guidebook-library/",
+     "blurb": "Shuffles route cards and interrupts climbers at the wrong hold.",
+     "look": "A squat brass crawler with folded cream pages for legs and a blue glass eye."
+    },
+    {
+     "id": "a1-mitten-mite",
+     "name": "Mitten Mite",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/news-blog/3/",
+     "blurb": "Stitches damaged machines back together. Cut the thread before it finishes.",
+     "look": "A knot of grey wool mites with steel needle legs and loose green thread."
+    },
+    {
+     "id": "a1-ticklist-tick",
+     "name": "Ticklist Tick",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/news-blog/3/",
+     "blurb": "Rushes ahead to close the next hold.",
+     "look": "A small slate beetle with six pointed legs and a flat ivory stamping plate."
+    },
+    {
+     "id": "a1-journal-courier",
+     "name": "Journal Courier",
+     "tier": "regular",
+     "bodyPlan": "flier",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/collections/journals-and-magazines/",
+     "blurb": "Carries a false route report and calls more machines to defend it.",
+     "look": "A folded ochre paper bird with brass hinges and a round leather satchel."
+    },
+    {
+     "id": "a1-gear-wall-centipede",
+     "name": "Gear Wall Centipede",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/blog/launch-of-pillar-200-at-the-beacon/",
+     "blurb": "Unhooks old tools to shield its neighbours.",
+     "look": "A long iron centipede with mismatched ice picks for legs and a brown rope spine."
+    },
+    {
+     "id": "a1-hammock-snare",
+     "name": "Hammock Snare",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/images/entry329c-alex-macintyre-hammock-and-rohan-salopettes/",
+     "blurb": "Swings a bedroll tight around whoever stops to rest.",
+     "look": "A khaki canvas sling suspended between two black jointed poles with claw feet."
+    },
+    {
+     "id": "a1-loan-recall-unit",
+     "name": "Loan Recall Unit",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/blog/mountain-heritage-trust-loans-items-to-forty-fells-at-rheged/",
+     "blurb": "Claims loose gear for its travelling case.",
+     "look": "A boxy bronze trolley with a hinged lid, four claw wheels and a dangling paper tag."
+    },
+    {
+     "id": "a1-fieldwork-sampler",
+     "name": "Fieldwork Sampler",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "strike"
+     ],
+     "source": "/collections/learning-resources/",
+     "blurb": "Drills through cover while collecting rock.",
+     "look": "A green tripod drill with a blunt silver bit and a clear cylinder of stone chips."
+    },
+    {
+     "id": "a1-three-generation-bookworm",
+     "name": "Three-Generation Bookworm",
+     "tier": "elite",
+     "bodyPlan": "serpent",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/collections/chorley-hopkinson-library-at-allan-bank/",
+     "blurb": "Its layered bindings split apart when damaged.",
+     "look": "A thick worm of stacked brown book covers with cream paper folds and brass mandibles."
+    },
+    {
+     "id": "a1-camera-obscurer",
+     "name": "Camera Obscurer",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "cover",
+      "strike"
+     ],
+     "source": "/blog/mountain-heritage-trust-loans-items-to-forty-fells-at-rheged/",
+     "blurb": "Raises opaque plates to protect itself and injured machines.",
+     "look": "A black box camera on jointed legs, with a broad blue lens and hinged grey plates."
+    },
+    {
+     "id": "a1-pillar-of-years",
+     "name": "Pillar of Years",
+     "tier": "elite",
+     "bodyPlan": "colossus",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "breach"
+     ],
+     "source": "/exhibitions/pillar-200-200-years-of-climbing-in-england-and-wales/",
+     "blurb": "A tower of gear drives a heavy pick through shields.",
+     "look": "A tall tower of iron axes, wood shafts and coiled rope, balanced on two crampon feet."
+    },
+    {
+     "id": "a1-grand-accession",
+     "name": "Grand Accession",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "shielder",
+     "routines": [
+      "brace",
+      "strike",
+      "spawn"
+     ],
+     "source": "/collections/",
+     "blurb": "The catalogue engine locks routes in cases and calls couriers to guard them. Its ice-axe arm forces the crew to open a path.",
+     "look": "A huge cabinet on crampon feet, with glass drawers, a hooked ice-axe arm and a tangle of brass filing rails."
+    },
+    {
+     "id": "a1-volunteer-belayer",
+     "name": "Volunteer Belayer",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/partners/mountain-rescue-england-and-wales/",
+     "blurb": "Holds a line for anyone crossing the gap.",
+     "look": "A climber in a mustard jacket and grey helmet with a coiled rope and iron belay plate."
+    },
+    {
+     "id": "a1-guidebook-conservator",
+     "name": "Guidebook Conservator",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/collections/guidebook-library/",
+     "blurb": "Compares editions and keeps the crew moving.",
+     "look": "A conservator in a blue work apron carrying a small repair kit and two worn books."
+    }
+   ],
+   "events": [
+    {
+     "id": "a1-event-1",
+     "source": "/collections/guidebook-library/",
+     "look": "Two open cream guidebooks beside a grey rock face with blue rope.",
+     "title": "Two editions",
+     "text": "Two guidebooks disagree about the next hold. One route has a cache; the other passes a sheltered ledge.",
+     "options": [
+      {
+       "label": "Take the cache",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew pockets the supplies."
+      },
+      {
+       "label": "Rest on the ledge",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren dresses the crew\u2019s scrapes."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-2",
+     "source": "/blog/launch-of-pillar-200-at-the-beacon/",
+     "look": "A wall of iron climbing tools and a loop of tan rope.",
+     "title": "Moving wall",
+     "text": "A wall of climbing gear shifts around a rope. There is salvage on one side and a protected crossing on the other.",
+     "options": [
+      {
+       "label": "Collect loose gear",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The crew gathers useful scrap."
+      },
+      {
+       "label": "Take the protected crossing",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox shows the crew how to brace against the moving wall."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-3",
+     "source": "/partners/mountain-rescue-england-and-wales/",
+     "look": "A steel anchor in rock with a coiled rope and orange gloves.",
+     "title": "Jammed anchor",
+     "text": "A belayer offers a repair lesson or supplies for helping free a jammed anchor. There is time for one.",
+     "options": [
+      {
+       "label": "Learn the repair",
+       "effect": {
+        "type": "routine",
+        "id": "patch"
+       },
+       "result": "Wren learns a quick repair."
+      },
+      {
+       "label": "Take supplies",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The belayer shares spare supplies."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-4",
+     "source": "/collections/journals-and-magazines/",
+     "look": "A leather satchel spilling cream journals onto a stone floor.",
+     "title": "False report",
+     "text": "A courier dropped a bundle of journals. The crew can sell the spare paper or rest while the misleading report is corrected.",
+     "options": [
+      {
+       "label": "Salvage the paper",
+       "effect": {
+        "type": "gold",
+        "amount": 25
+       },
+       "result": "The spare paper finds a buyer."
+      },
+      {
+       "label": "Take a break",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew rests while the report is corrected."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-5",
+     "source": "/collections/learning-resources/",
+     "look": "A green field kit, a small drill and a white tin on a rocky ledge.",
+     "title": "Changing slopes",
+     "text": "A field kit holds a useful drill and a sealed first-aid tin. The sampler will return before both can be carried away.",
+     "options": [
+      {
+       "label": "Take the drill lesson",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel learns where to drive through a shield."
+      },
+      {
+       "label": "Take the first-aid tin",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren uses the tin on the crew."
+      }
+     ]
+    },
+    {
+     "id": "a1-event-6",
+     "source": "/images/entry329c-alex-macintyre-hammock-and-rohan-salopettes/",
+     "look": "A khaki hammock over a dark gap beside a small supply bundle.",
+     "title": "Tightening hammock",
+     "text": "A hammock hangs across a gap. A safe ledge holds supplies, while the hammock offers a place to rest before its anchor tightens.",
+     "options": [
+      {
+       "label": "Collect the supplies",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The crew retrieves the bundle."
+      },
+      {
+       "label": "Rest briefly",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew gets clear before the anchor closes."
+      }
+     ]
+    }
+   ],
+   "name": "Mountain Heritage Trust",
+   "url": "https://www.mountain-heritage.org/"
+  },
+  {
+   "theme": "The recorded descent",
+   "story": {
+    "intro": "The crew follows the swarm down to the snow. Wooden skis skim between lift towers. Wren stitches a torn strap while Ox checks the slope for a safe descent.",
+    "chapters": [
+     {
+      "title": "Tracks in the snow",
+      "text": "Bindings seize boots and old trail maps cover the ground. The swarm takes tracks as carefully as it takes equipment. Kestrel follows the marks downhill."
+     },
+     {
+      "title": "The turn",
+      "text": "A recorded voice describes a turn. A machine repeats it on wooden runners, then gathers the marks it leaves. The swarm is not trying to trap travellers for their own sake. It is collecting ways to move."
+     },
+     {
+      "title": "One continuous journey",
+      "text": "The stolen climbing pull and ski turn are joined on a reel. Wren hears a gap after the descent. Ox finds salt on the next empty case. The swarm is headed for the coast."
+     }
+    ],
+    "bossIntro": "The Grand Conservator rolls forward on ski runners. It sends guards ahead while its case records the crew\u2019s steps. Kestrel finds a seam between the case and the cable drum.",
+    "outro": "The crew stops the archive, but its reel has already gone seaward. It ends with a rough drawing of a board and a line rising from a wave. The swarm is looking for the last movement."
+   },
+   "creatures": [
+    {
+     "id": "a2-binding-snatcher",
+     "name": "Binding Snatcher",
+     "tier": "easy",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/collections/",
+     "blurb": "Clamps a boot at an awkward angle.",
+     "look": "Two dark wooden ski bindings on short steel legs, joined by a taut leather strap."
+    },
+    {
+     "id": "a2-scrapbook-moth",
+     "name": "Scrapbook Moth",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "mirror",
+     "routines": [
+      "echo"
+     ],
+     "source": "/collections/",
+     "blurb": "Copies a move beneath a patchwork of ski photographs.",
+     "look": "A pale paper moth with angular brown photo scraps for wings and thin brass antennae."
+    },
+    {
+     "id": "a2-first-track-hound",
+     "name": "First-Track Hound",
+     "tier": "easy",
+     "bodyPlan": "beast",
+     "role": "charger",
+     "routines": [
+      "charge"
+     ],
+     "source": "/franconia-branch-permanent-exhibits/",
+     "blurb": "Charges across the crew\u2019s trail and erases it.",
+     "look": "A low white mechanical hound with narrow ski runners and a brush tail."
+    },
+    {
+     "id": "a2-tramwright",
+     "name": "Tramwright",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/satellite-exhibits/",
+     "blurb": "Builds small cable machines. Break its production line early.",
+     "look": "A spindly orange crane with a cable spool body, hooked arms and four black wheels."
+    },
+    {
+     "id": "a2-trail-surveyor",
+     "name": "Trail Surveyor",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/satellite-exhibits/",
+     "blurb": "Unfolds old maps as cover for damaged machines.",
+     "look": "A green map case with hinged cream panels and thin jointed legs."
+    },
+    {
+     "id": "a2-story-collector",
+     "name": "Story Collector",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/ski-stories/",
+     "blurb": "Twists recorded voices into distracting false directions.",
+     "look": "A blue reel recorder on a wheeled wooden stand, with a brass horn and two grasping arms."
+    },
+    {
+     "id": "a2-grant-crab",
+     "name": "Grant Crab",
+     "tier": "regular",
+     "bodyPlan": "beast",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/cal-conniff-grants/",
+     "blurb": "Takes tools that fail its impossible inspection.",
+     "look": "A copper crab with a square case shell, six narrow legs and a measuring claw."
+    },
+    {
+     "id": "a2-lift-tinkerer",
+     "name": "Lift Tinkerer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/speaker-series/",
+     "blurb": "Repairs lift machinery and wounded swarm units.",
+     "look": "A small charcoal machine with a dangling chair seat, yellow cable reel and repair pincers."
+    },
+    {
+     "id": "a2-golden-age-multiplier",
+     "name": "Golden Age Multiplier",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike"
+     ],
+     "source": "/franconia-branch-current-exhibits/",
+     "blurb": "Builds miniature lifts faster than the crew can pass.",
+     "look": "A wooden model mountain on tracks, covered with tiny silver lift towers and black cables."
+    },
+    {
+     "id": "a2-fall-line-compass",
+     "name": "Fall-Line Compass",
+     "tier": "elite",
+     "bodyPlan": "object",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "jam"
+     ],
+     "source": "/franconia-branch-permanent-exhibits/",
+     "blurb": "Turns its broad needle downhill and sends the crew sliding.",
+     "look": "A heavy brass compass on a circular sled, with a long blue needle and toothed rim."
+    },
+    {
+     "id": "a2-garage-reclaimer",
+     "name": "Garage Reclaimer",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/our-history/",
+     "blurb": "Breaks into smaller salvage carts when its frame gives way.",
+     "look": "A bulky grey tool cart with spare ski runners, hinged drawers and four uneven wheels."
+    },
+    {
+     "id": "a2-grand-conservator",
+     "name": "Grand Conservator",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "brace",
+      "strike+"
+     ],
+     "source": "/our-mission/",
+     "blurb": "Its wooden ski runners carry a rolling archive. It summons guards and shields itself while it gathers traces of movement.",
+     "look": "A rolling tower of wooden skis and blue storage cases, with binding claws and a brass cable drum."
+    },
+    {
+     "id": "a2-oral-history-recorder",
+     "name": "Oral-History Recorder",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/collections/",
+     "blurb": "Keeps real voices distinct from the swarm\u2019s imitations.",
+     "look": "A bundled figure in a green parka carrying a compact tape recorder and a medical pouch."
+    },
+    {
+     "id": "a2-fireside-librarian",
+     "name": "Fireside Librarian",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/libraries/",
+     "blurb": "Shelters travellers and finds workable routes in old books.",
+     "look": "A librarian in a thick tan sweater carrying a broad book and a round metal tray."
+    }
+   ],
+   "events": [
+    {
+     "id": "a2-event-1",
+     "source": "/satellite-exhibits/",
+     "look": "A faded trail map on a snowy post beside a small wooden shelter.",
+     "title": "Old map",
+     "text": "An obsolete trail map points to a supply cache. A nearby shelter offers a safer pause.",
+     "options": [
+      {
+       "label": "Find the cache",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The old route still leads to supplies."
+      },
+      {
+       "label": "Use the shelter",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew warms up."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-2",
+     "source": "/golden-ski-award/",
+     "look": "A brass cup and a round shield buried in skis on white snow.",
+     "title": "Buried trophy",
+     "text": "A runaway gear pile contains a trophy and a usable shield. Only one can be pulled free before it slides away.",
+     "options": [
+      {
+       "label": "Save the trophy",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The trophy is exchanged for supplies."
+      },
+      {
+       "label": "Study the shield",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox demonstrates how to cover a wounded ally."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-3",
+     "source": "/collections/",
+     "look": "Long wooden skis beside a white medical tin and a box of brass fittings.",
+     "title": "Oversized skis",
+     "text": "A volunteer offers either a first-aid kit or spare fittings for carrying skis past the bindings.",
+     "options": [
+      {
+       "label": "Take the kit",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren treats the crew."
+      },
+      {
+       "label": "Take the fittings",
+       "effect": {
+        "type": "gold",
+        "amount": 30
+       },
+       "result": "The fittings are traded for supplies."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-4",
+     "source": "/libraries/",
+     "look": "A small stone fireplace, a book and a tape recorder on a stool.",
+     "title": "Fireside story",
+     "text": "A voice outside repeats a story from inside the library. The librarian offers a rest or a lesson in clearing false signals.",
+     "options": [
+      {
+       "label": "Rest by the fire",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "The crew gets warm."
+      },
+      {
+       "label": "Study the recording",
+       "effect": {
+        "type": "routine",
+        "id": "purge"
+       },
+       "result": "Wren learns to clear a corrupted signal."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-5",
+     "source": "/ski-sign-trail-auction/",
+     "look": "Two wooden trail signs crossed in snow beside a distant hut.",
+     "title": "Swapped signs",
+     "text": "Two signs mark routes claimed by machines. One leads to salvage; the other offers a quiet route to a warm hut.",
+     "options": [
+      {
+       "label": "Follow the salvage route",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The crew retrieves a box of fittings."
+      },
+      {
+       "label": "Follow the hut route",
+       "effect": {
+        "type": "heal",
+        "amount": 0.15
+       },
+       "result": "The crew rests inside the hut."
+      }
+     ]
+    },
+    {
+     "id": "a2-event-6",
+     "source": "/speaker-series/",
+     "look": "An empty blue lift chair carrying a tied paper bundle and a grey tool roll.",
+     "title": "Circling chair",
+     "text": "A lift chair carries a bundle of records and a tool roll. There is time to catch one before it passes.",
+     "options": [
+      {
+       "label": "Catch the tools",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The tools are traded for supplies."
+      },
+      {
+       "label": "Catch the records",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "Kestrel learns the rhythm of a lift mechanism and how to interrupt it."
+      }
+     ]
+    }
+   ],
+   "name": "New England Ski Museum",
+   "url": "https://skimuseum.org/"
+  },
+  {
+   "theme": "Shaping the wave",
+   "story": {
+    "intro": "At the coast, board-shaped machines skim the museum floor. The crew follows the reel into a shaping bay. Wren checks her supplies; Ox holds the door for the shaper.",
+    "chapters": [
+     {
+      "title": "Shapes on the move",
+      "text": "Hollow boards scatter and fins turn together. The swarm compares each shape against the reel. Kestrel sees it discard any board that cannot carry the whole sequence."
+     },
+     {
+      "title": "The missing account",
+      "text": "Researchers show the crew different accounts of the same coast. The swarm keeps only the movements it can fit on one board. Wren recognises the cost: every useful variation is being cut away."
+     },
+     {
+      "title": "A borrowed ride",
+      "text": "The reel links a climb, a descent and a wave. The swarm wants to make one uninterrupted journey for itself, using people\u2019s records as instructions. It has mistaken one perfect route for the only possible route."
+     }
+    ],
+    "bossIntro": "The Grand Shaper fits the reel into a board core. Its drones carry fresh blanks to the blade. Ox braces for the sweep while Kestrel goes for the frame.",
+    "outro": "The core breaks and the reel falls loose. The swarm loses its single route. The shaper keeps the surviving boards; the researchers keep the separate accounts. Wren patches the crew, and Ox asks whether the walk back has fewer hills."
+   },
+   "creatures": [
+    {
+     "id": "a3-toothpick-shoal",
+     "name": "Toothpick Shoal",
+     "tier": "easy",
+     "bodyPlan": "swarm",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike"
+     ],
+     "source": "/board-room/",
+     "blurb": "Hollow board drones scatter into smaller groups when hit.",
+     "look": "A shoal of narrow cream plywood boards with hollow dark seams and small metal fins."
+    },
+    {
+     "id": "a3-legrope-retriever",
+     "name": "Legrope Retriever",
+     "tier": "easy",
+     "bodyPlan": "construct",
+     "role": "thief",
+     "routines": [
+      "skim",
+      "strike"
+     ],
+     "source": "/secret-surf-history-who-invented-the-legrope/",
+     "blurb": "Snags supplies on its tether.",
+     "look": "A slim turquoise board on wheels with a black coiled tether and a hooked nose."
+    },
+    {
+     "id": "a3-false-wave-scout",
+     "name": "False-Wave Scout",
+     "tier": "easy",
+     "bodyPlan": "flier",
+     "role": "debuffer",
+     "routines": [
+      "jam",
+      "strike"
+     ],
+     "source": "/secret-surf-history-final-wave/",
+     "blurb": "Uses a repeating wave sound to interrupt the crew.",
+     "look": "A grey flying speaker with two curved blue vanes and a circular black grille."
+    },
+    {
+     "id": "a3-bell-clapper-marshal",
+     "name": "Bell-Clapper Marshal",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "strike"
+     ],
+     "source": "/the-art-of-surfing/",
+     "blurb": "Rings for reinforcements. Silence it before the room fills.",
+     "look": "A brass bell on four jointed legs with a heavy dark clapper and tiny wheels."
+    },
+    {
+     "id": "a3-shaping-planer",
+     "name": "Shaping Planer",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "bruiser",
+     "routines": [
+      "breach",
+      "strike"
+     ],
+     "source": "/live-surfboard-shaping/",
+     "blurb": "Planes away shields in straight, predictable passes.",
+     "look": "A broad silver workshop planer with teal rollers, a flat blade and four wooden arms."
+    },
+    {
+     "id": "a3-wetsuit-constrictor",
+     "name": "Wetsuit Constrictor",
+     "tier": "regular",
+     "bodyPlan": "serpent",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/surf-culture/",
+     "blurb": "Wraps damaged machines in protective rubber.",
+     "look": "A looping black rubber suit with long empty sleeves, yellow seams and brass clasps."
+    },
+    {
+     "id": "a3-film-break",
+     "name": "Film Break",
+     "tier": "regular",
+     "bodyPlan": "object",
+     "role": "debuffer",
+     "routines": [
+      "corrupt",
+      "strike"
+     ],
+     "source": "/theatre/",
+     "blurb": "Projects a false breaking wave across the fight.",
+     "look": "A squat black film projector on crab legs with a wide blue glass lens and twin reels."
+    },
+    {
+     "id": "a3-replica-duellist",
+     "name": "Replica Duellist",
+     "tier": "regular",
+     "bodyPlan": "construct",
+     "role": "mirror",
+     "routines": [
+      "echo",
+      "strike"
+     ],
+     "source": "/australian-surfing-hall-of-fame/",
+     "blurb": "Copies the crew\u2019s moves from behind a polished board.",
+     "look": "A cream surfboard with a glossy blue stripe, two metal arms and a single black fin."
+    },
+    {
+     "id": "a3-thruster-triplet",
+     "name": "Thruster Triplet",
+     "tier": "elite",
+     "bodyPlan": "swarm",
+     "role": "charger",
+     "routines": [
+      "charge",
+      "sweep"
+     ],
+     "source": "/turning-points-the-board-that-changed-the-surfing-world/",
+     "blurb": "Three fins rush together and sweep clustered opponents.",
+     "look": "Three sharp white fins with dark blue bases, circling a small steel hub."
+    },
+    {
+     "id": "a3-history-narrower",
+     "name": "History Narrower",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "healer",
+     "routines": [
+      "triage",
+      "strike"
+     ],
+     "source": "/secret-surfing-history-isabel-letham/",
+     "blurb": "Repairs its allies while removing evidence that contradicts its chosen account.",
+     "look": "A tall grey filing frame with pale photo fragments, brass pincers and a single amber lens."
+    },
+    {
+     "id": "a3-turning-point-moulter",
+     "name": "Turning-Point Moulter",
+     "tier": "elite",
+     "bodyPlan": "construct",
+     "role": "splitter",
+     "routines": [
+      "divide",
+      "strike+"
+     ],
+     "source": "/turning-points-from-the-frying-pan-into-the-fire/",
+     "blurb": "Sheds a board-shaped shell and leaves it moving.",
+     "look": "A layered turquoise and tan board with a split shell, jointed silver legs and a pointed tail."
+    },
+    {
+     "id": "a3-grand-shaper",
+     "name": "Grand Shaper",
+     "tier": "boss",
+     "bodyPlan": "colossus",
+     "role": "summoner",
+     "routines": [
+      "spawn",
+      "sweep+",
+      "strike+"
+     ],
+     "source": "/board-room/",
+     "blurb": "The final machine builds a single board to carry the stolen movement. It calls fresh drones and sweeps the crew with its shaping arm.",
+     "look": "A vast workshop frame of timber and pale fibreglass, with a broad planer arm, blue rollers and a half-shaped board core."
+    },
+    {
+     "id": "a3-independent-shaper",
+     "name": "Independent Shaper",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "shielder",
+     "routines": [
+      "cover",
+      "strike"
+     ],
+     "source": "/live-surfboard-shaping/",
+     "blurb": "Uses workshop scraps to protect the crew.",
+     "look": "A craftsperson in a tan apron carrying a curved wooden blank and a small plane."
+    },
+    {
+     "id": "a3-history-researcher",
+     "name": "History Researcher",
+     "tier": "ally",
+     "bodyPlan": "humanoid",
+     "role": "healer",
+     "routines": [
+      "patch",
+      "strike"
+     ],
+     "source": "/secret-surfing-history-isabel-letham/",
+     "blurb": "Keeps separate accounts safe and tends to injured travellers.",
+     "look": "A researcher in a teal jacket carrying a canvas satchel, a repair kit and loose photo sleeves."
+    }
+   ],
+   "events": [
+    {
+     "id": "a3-event-1",
+     "source": "/board-room/",
+     "look": "A long cream hollow board with an open seam and a small canvas pouch.",
+     "title": "Hollow board",
+     "text": "A hollow board whistles across a passage. Inside are a supply pouch and a set of bracing ribs. The crew can pull out one before the board shifts.",
+     "options": [
+      {
+       "label": "Take the pouch",
+       "effect": {
+        "type": "gold",
+        "amount": 45
+       },
+       "result": "The pouch contains useful supplies."
+      },
+      {
+       "label": "Study the ribs",
+       "effect": {
+        "type": "routine",
+        "id": "brace"
+       },
+       "result": "Ox learns a new way to brace."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-2",
+     "source": "/live-surfboard-shaping/",
+     "look": "A pale board blank on wooden stands beside a silver hand plane.",
+     "title": "Shaping bay",
+     "text": "A shaper offers a quick repair or a lesson in cutting through a thick board. The planer is returning soon.",
+     "options": [
+      {
+       "label": "Get patched up",
+       "effect": {
+        "type": "heal",
+        "amount": 0.3
+       },
+       "result": "The shaper shares a well-stocked repair kit."
+      },
+      {
+       "label": "Learn the cut",
+       "effect": {
+        "type": "routine",
+        "id": "breach"
+       },
+       "result": "Kestrel learns to find the weak line."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-3",
+     "source": "/secret-surf-history-who-invented-the-legrope/",
+     "look": "A black coiled tether stretched over a gap toward a tan bundle.",
+     "title": "Snagged bundle",
+     "text": "A legrope holds a supply bundle on one side of a gap. A sheltered hollow lies on the other.",
+     "options": [
+      {
+       "label": "Retrieve the bundle",
+       "effect": {
+        "type": "gold",
+        "amount": 50
+       },
+       "result": "The crew pulls the bundle across."
+      },
+      {
+       "label": "Rest in the hollow",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren tends the crew in shelter."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-4",
+     "source": "/theatre/",
+     "look": "A black projector casting a blue wave onto a blank wall, with a white tin nearby.",
+     "title": "Quiet beat",
+     "text": "A film loops while drones patrol. Its projection booth has a repair tin and a diagram of the timing mechanism. There is time for one.",
+     "options": [
+      {
+       "label": "Take the tin",
+       "effect": {
+        "type": "heal",
+        "amount": 0.25
+       },
+       "result": "Wren uses the supplies."
+      },
+      {
+       "label": "Study the timing",
+       "effect": {
+        "type": "routine",
+        "id": "jam"
+       },
+       "result": "Kestrel learns to interrupt the mechanism."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-5",
+     "source": "/education-group-tours/",
+     "look": "A blue door held open by a wedge beside a tan supply bag.",
+     "title": "Open exit",
+     "text": "A guide offers a supply bag or a chance to learn how to move a group through a narrow exit.",
+     "options": [
+      {
+       "label": "Take the supplies",
+       "effect": {
+        "type": "gold",
+        "amount": 35
+       },
+       "result": "The guide hands over the bag."
+      },
+      {
+       "label": "Learn the formation",
+       "effect": {
+        "type": "routine",
+        "id": "cover"
+       },
+       "result": "Ox practises protecting someone on the way through."
+      }
+     ]
+    },
+    {
+     "id": "a3-event-6",
+     "source": "/secret-surf-history-australias-first-womens-champion/",
+     "look": "A table with scattered photo fragments, a canvas pouch and a small lamp.",
+     "title": "Loose fragments",
+     "text": "Researchers have spare materials and a sheltered table. The crew can take supplies or sit down for treatment.",
+     "options": [
+      {
+       "label": "Take the supplies",
+       "effect": {
+        "type": "gold",
+        "amount": 40
+       },
+       "result": "The researchers share their spare materials."
+      },
+      {
+       "label": "Use the table",
+       "effect": {
+        "type": "heal",
+        "amount": 0.2
+       },
+       "result": "Wren treats the crew under the lamp."
+      }
+     ]
+    }
+   ],
+   "name": "Australian National Surfing Museum",
+   "url": "https://australiannationalsurfingmuseum.com.au/"
+  }
+ ],
+ "id": "2027-01-02",
+ "seed": 255303563
+}

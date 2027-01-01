@@ -1,0 +1,45 @@
+{
+  "thread": "Climb into the mountains, slide down snowy slopes, then travel to the coast to ride a wave. The swarm can become an ice axe, a wooden ski, or a surfboard shaped to skim the water.",
+  "candidates": [
+    {
+      "name": "Mountain Heritage Trust",
+      "url": "https://www.mountain-heritage.org/",
+      "why": "Climbing collections and exhibitions offer ice axes, crampons, ropes, expedition clothing and stories of routes up real mountains."
+    },
+    {
+      "name": "New England Ski Museum",
+      "url": "https://skimuseum.org/",
+      "why": "Ski history timelines, collections and exhibits trace wooden skis, bindings, lifts and the changing ways people move over snow."
+    },
+    {
+      "name": "Australian National Surfing Museum",
+      "url": "https://australiannationalsurfingmuseum.com.au/",
+      "why": "The board room follows surfcraft from solid timber slabs and hollow plywood toothpicks to balsa and fiberglass boards, alongside trophies and surf culture."
+    },
+    {
+      "name": "Vermont Ski and Snowboard Museum",
+      "url": "https://www.vtssm.org/",
+      "why": "Exhibits, lost ski areas and collections of skis, boots, bindings and snowboards offer another route down the mountain."
+    },
+    {
+      "name": "American Mountaineering Museum",
+      "url": "https://www.mountaineeringmuseum.org/",
+      "why": "Mountaineering exhibits and stories introduce the equipment, clothing and mountain culture of climbing expeditions."
+    },
+    {
+      "name": "Swiss Ski Museum",
+      "url": "https://www.swissskimuseum.com/",
+      "why": "A digital archive explores Swiss ski makers, equipment, resorts and lifts, with old designs and mechanisms for the swarm to inhabit."
+    },
+    {
+      "name": "Surfing Heritage and Culture Center",
+      "url": "https://shacc.org/",
+      "why": "Its surfing archive follows board shapes and materials through time, alongside photographs, films and other artifacts of wave riding."
+    },
+    {
+      "name": "Santa Barbara Maritime Museum",
+      "url": "https://sbmm.org/",
+      "why": "A surfing history exhibit examines vintage longboards, shortboards, board construction and local surf culture; other exhibits explore the surrounding coast."
+    }
+  ]
+}

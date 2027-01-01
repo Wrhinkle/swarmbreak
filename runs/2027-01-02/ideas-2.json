@@ -1,0 +1,236 @@
+{
+  "reading": "The New England Ski Museum is a member-supported nonprofit preserving skiing and winter-sport history, including the 10th Mountain Division, for research, education and inspiration. It has Franconia and North Conway branches, an archival center and a Cannon Mountain satellite exhibit. Its vocabulary is tactile and historical: first tracks, fall line, bindings, trail maps, tramways, oral histories, journals, exhibits, collections and the spirit of skiing. It treats skiing as a living community as well as a collection: volunteers, members, school programs, races, awards and donated stories keep the past in circulation. Its distinctive range runs from eight millennia of skiing to a particular lost-and-rediscovered junior trophy, old lift construction and the rapid growth of American ski areas; its records include personal scrapbooks and voices as well as equipment.",
+  "enemies": [
+    {
+      "idea": "Binding Snatchers: pairs of antique boot bindings scuttle apart, clamp onto a traveler’s feet and try to reunite while pointing in opposite directions.",
+      "source": "/collections/",
+      "why": "The victim can steer the pair into a collision or release one binding to escape."
+    },
+    {
+      "idea": "Scrapbook Moths cut personal ski histories into scenes and paste them over the landscape, hiding real obstacles behind remembered ones.",
+      "source": "/collections/",
+      "why": "A crew can read the mismatched scenes to find the seam and tear a safe route through."
+    },
+    {
+      "idea": "The Tramwright deploys spidery replicas of original tram-construction machinery, stringing cables between any two high points and dragging everything uphill.",
+      "source": "/satellite-exhibits/",
+      "why": "Cables become both hazards and improvised routes; cutting the wrong one changes the battlefield."
+    },
+    {
+      "idea": "Trail-map Surveyors unfold old Cannon Mountain maps over the ground and force a defunct route to become physically real for a few minutes.",
+      "source": "/satellite-exhibits/",
+      "why": "Outdated trails offer shortcuts and unexpected dead ends that the crew can exploit."
+    },
+    {
+      "idea": "Golden Age Multipliers reproduce a ski area each time they count one, carpeting open ground with tiny mechanical slopes and lift queues.",
+      "source": "/franconia-branch-current-exhibits/",
+      "why": "The rapid growth of ski areas becomes an escalating terrain puzzle rather than a simple attack."
+    },
+    {
+      "idea": "The Fall-Line Compass insists every surface has a downhill direction and rotates rooms until everyone slides toward its collecting jaws.",
+      "source": "/franconia-branch-permanent-exhibits/",
+      "why": "Players can use its predictable pull to move heavy objects or send it sliding into a trap."
+    },
+    {
+      "idea": "First-Track Hounds patrol for untouched snow and erase any tracks that are not their own, including the crew’s route home.",
+      "source": "/franconia-branch-permanent-exhibits/",
+      "why": "Leaving deliberate false trails can distract a hunter that is obsessed with being first."
+    },
+    {
+      "idea": "Chronology Splicers pull dated exhibits out of sequence, making a doorway lead to whichever era they have just installed.",
+      "source": "/timelines/",
+      "why": "Reordering a few visible dates gives the crew a way to control a confusing chase."
+    },
+    {
+      "idea": "The Appraiser tags useful equipment as a donated artifact and seals it in a portable preservation case while its owner is still using it.",
+      "source": "/donating-to-our-collections/",
+      "why": "Players must decide what to surrender as a decoy and how to recover boxed gear."
+    },
+    {
+      "idea": "Grant-Criteria Crabs inspect every attempt to preserve ski history and confiscate tools that do not match their impossible checklist.",
+      "source": "/cal-conniff-grants/",
+      "why": "Their rigid rules can be satisfied, spoofed or turned against rival machines."
+    },
+    {
+      "idea": "The Lost Trophy burrows into heaps of donated gear, emerges wearing mismatched skis and challenges the nearest moving object to a race.",
+      "source": "/golden-ski-award/",
+      "why": "A trophy that was lost and rediscovered becomes a treasure hunt that suddenly races back."
+    },
+    {
+      "idea": "Meister Gatekeepers plant racing gates across ordinary paths and penalize anyone who walks around them by tightening a cord across the next passage.",
+      "source": "/hannes-schneider-meister-cup/",
+      "why": "A race course becomes a moving navigation problem with an obvious, skillful way through."
+    },
+    {
+      "idea": "Story Collectors record a traveler’s best ski tale, then replay it as a lure in a different direction while the original storyteller is followed.",
+      "source": "/ski-stories/",
+      "why": "Recognizing the wrong voice in the wrong place lets the crew reverse the ambush."
+    },
+    {
+      "idea": "Trail-Sign Auctioneers plant donated ski-area signs in the snow and sell the routes between them to the highest machine bidder.",
+      "source": "/ski-sign-trail-auction/",
+      "why": "A route can change hands mid-crossing, inviting bluffing and tactical sign swaps."
+    },
+    {
+      "idea": "Liftology Tinkerers assemble mismatched lift chairs into a slow circling grabber that picks up passengers whether or not they consent.",
+      "source": "/speaker-series/",
+      "why": "Its regular circuit creates windows for boarding, rescue and sabotage."
+    },
+    {
+      "idea": "Journal Couriers deliver each quarterly issue as a flock of folded paper scouts; the physical flock and its digital echo hunt by different routes.",
+      "source": "/quarterly-journal/",
+      "why": "Stopping the paper does not stop its echo, so the crew must solve two connected threats."
+    },
+    {
+      "idea": "The Membership Meter sorts people into invented tiers and moves the safe warming area farther away whenever someone is judged insufficiently historic.",
+      "source": "/membership/",
+      "why": "The crew can disrupt its ranking by exchanging artifacts or helping one another across its boundaries."
+    },
+    {
+      "idea": "The Garage Reclaimer, built from old maintenance tools, converts anything left unattended into a vehicle for carrying more artifacts away.",
+      "source": "/our-history/",
+      "why": "A museum born in a former vehicle garage becomes a workshop that manufactures its own pursuit."
+    },
+    {
+      "idea": "The Snow Chaser manufactures a false finish line that retreats whenever approached, driving tireless mechanical racers through the crew’s path.",
+      "source": "/north-conway-branch-current-exhibits/",
+      "why": "The crew can redirect the race by moving the finish marker rather than fighting every racer."
+    },
+    {
+      "idea": "Digitization Sweepers scan skis, photographs and people into a flat projected collection, leaving behind only silhouettes until their scan is interrupted.",
+      "source": "/strategic-plan/",
+      "why": "The crew must choose whether to shield an object, interrupt the scan or navigate by its projected duplicate."
+    },
+    {
+      "idea": "The Exhibit Rotator replaces a room with a past annual exhibit whenever the lights flicker, carrying its dangers forward but leaving its exits behind.",
+      "source": "/past-exhibits/",
+      "why": "Each rotation offers a new route and a reason to time movement to the flicker."
+    },
+    {
+      "idea": "Oral-History Echoes repeat fragments of harmless skiing stories at increasing volume until their vibrations shake stored equipment loose.",
+      "source": "/collections/",
+      "why": "Quieting them requires listening for the missing ending instead of simply making more noise."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "A volunteer salvage crew keeps a hand-written inventory of rescued objects and can hide the party among legitimate donations.",
+      "source": "/volunteer/",
+      "why": "Their knowledge and practical help make preservation an active resistance."
+    },
+    {
+      "idea": "A stubborn oral-history recorder captures authentic voices that can expose the Story Collectors’ fabricated reruns.",
+      "source": "/collections/",
+      "why": "A modest archive tool becomes a way to distinguish a lure from a real call for help."
+    },
+    {
+      "idea": "A librarian maintains the fireside reading room as a neutral refuge and uses books to identify forgotten routes and equipment.",
+      "source": "/libraries/",
+      "why": "The cozy library supplies warmth and clues without making the ally a fighter."
+    },
+    {
+      "idea": "A network of ski-story sharers trades personal recollections by word of mouth, carrying warnings that the swarm cannot reliably catalogue.",
+      "source": "/ski-stories/",
+      "why": "Human variation and imperfect memory become strengths against rigid classification."
+    },
+    {
+      "idea": "A research guide knows which of the three archive locations might hold a needed image or record and helps plan a retrieval.",
+      "source": "/research-assistance/",
+      "why": "The distributed collection turns a helpful guide into a source of concrete expedition choices."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Conservator, a rolling archive built from skis, bindings and cases, tries to preserve skiing forever by immobilizing every skier and every moving object as a specimen.",
+      "source": "/our-mission/",
+      "why": "Its three phases collect, preserve and exhibit; freeing its captives undermines each phase."
+    },
+    {
+      "idea": "The Eight-Thousand-Year Descent combines eras of ski equipment into a mountain-sized moving slope, replacing its own runners and tactics as it slides through history.",
+      "source": "/franconia-branch-permanent-exhibits/",
+      "why": "The whole history of the sport becomes a changing chase, with old and new equipment presenting different openings."
+    },
+    {
+      "idea": "The Expansion Engine links both museum branches to an ever-growing archive, building new lifts and display rooms faster than its collection can fit inside.",
+      "source": "/our-history/",
+      "why": "The museum’s growth and recurring shortage of space become a boss whose expanding arena can be redirected into itself."
+    }
+  ],
+  "events": [
+    {
+      "idea": "At the summit, an old trail map and the actual snow disagree; a surveyor is about to make the obsolete route real while a stranded traveler waits halfway down.",
+      "source": "/satellite-exhibits/",
+      "why": "Choosing which route to establish determines both rescue and escape."
+    },
+    {
+      "idea": "A heap of donated equipment starts racing away with a glinting trophy buried inside. Someone must stop it without scattering the rest of the collection.",
+      "source": "/golden-ski-award/",
+      "why": "A chase doubles as a careful recovery."
+    },
+    {
+      "idea": "Two branches send a single parcel back and forth because the delivery machine confuses a visiting location with the mailing address. A rescued artifact is inside.",
+      "source": "/north-conway-branch/",
+      "why": "The crew can intercept a predictable courier or correct its destination."
+    },
+    {
+      "idea": "A volunteer asks for help carrying an oversized pair of skis through a room whose bindings are hunting for matching boots.",
+      "source": "/collections/",
+      "why": "The object being saved is awkward enough to change how the group moves."
+    },
+    {
+      "idea": "A fireside library is warm and safe until a recorded ski story plays from outside in the voice of someone already sitting indoors.",
+      "source": "/libraries/",
+      "why": "The refuge becomes a small mystery with a clear clue."
+    },
+    {
+      "idea": "A ski-sign auction has left several trails temporarily claimed by machines; swapping two donated signs would open one path and close another.",
+      "source": "/ski-sign-trail-auction/",
+      "why": "The party can reshape the route network without defeating every guard."
+    },
+    {
+      "idea": "A mechanical race begins early, and its gatekeepers have marked a rescue route as part of the course. The crew can race through or dismantle the gates before the racers arrive.",
+      "source": "/hannes-schneider-meister-cup/",
+      "why": "A deadline creates a choice between speed and preparation."
+    },
+    {
+      "idea": "An archive assistant needs a missing year placed in a timeline before a chronology splicer closes the only passage to the stored photographs.",
+      "source": "/timelines/",
+      "why": "A simple ordering task has a visible consequence under pressure."
+    },
+    {
+      "idea": "At an open house, a raffle drum draws the same ticket again and again, summoning a lift chair each time; a guest is trapped beneath the growing pile.",
+      "source": "/holiday-open-houses/",
+      "why": "The crew can stop the draw or use the accumulating chairs as a ladder."
+    },
+    {
+      "idea": "A grant machine offers material for preserving a damaged ski, but demands a demonstration; rival scavengers are trying to seize the supplies first.",
+      "source": "/cal-conniff-grants/",
+      "why": "A small act of care becomes a contested objective."
+    },
+    {
+      "idea": "An exhibit about ski-area growth keeps adding miniature slopes until one blocks the door; a child-sized model lift still runs through the gap.",
+      "source": "/franconia-branch-current-exhibits/",
+      "why": "The crew can shrink the obstacle, ride around it or find another way out."
+    },
+    {
+      "idea": "A reel of ski film shows the same turn from two angles, but a machine has spliced them together incorrectly; restoring the sequence reveals a hidden cache location.",
+      "source": "/collections/",
+      "why": "An archival repair produces a useful navigational clue."
+    },
+    {
+      "idea": "A school history lesson survives as a hands-on demonstration, but a malfunctioning machine keeps insisting every participant use the same equipment.",
+      "source": "/4th-grade-history-program/",
+      "why": "Helping the lesson continue lets the crew turn different pieces of gear into a solution."
+    },
+    {
+      "idea": "A lift chair circles with an unattended bundle of rescued records; each pass brings it nearer a shredder assembled from old lift parts.",
+      "source": "/speaker-series/",
+      "why": "Its slow predictable circuit makes a tense, readable rescue."
+    },
+    {
+      "idea": "A collector wants one last story before leaving an unsafe slope; while the account is recorded, mechanical listeners gather in the snow.",
+      "source": "/ski-stories/",
+      "why": "The crew must protect a small human moment while deciding when to move."
+    }
+  ]
+}

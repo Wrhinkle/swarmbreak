@@ -1,0 +1,221 @@
+{
+  "reading": "The Mountain Heritage Trust collects, conserves, catalogues and shares British mountaineering heritage: equipment, guidebooks, journals, photographs, papers, literature and personal accounts. It connects an archive at Blencathra with public exhibitions, loans, learning resources, volunteers, donors and partner organisations. It cares about keeping collections safe and accessible, preserving many contributions and showing how climbing, equipment and mountain environments change over time. Its vocabulary includes crags, routes, fells, ascents, gear, guidebooks, archives, collections and exhibitions. Its distinctive character comes from the meeting of practical climbing objects and recorded stories: rare guidebook editions sit alongside gear walls, inherited libraries, expedition writing, art, changing perspectives on Everest and community-led mountain rescue. The crawl contains short excerpts and headings, so these ideas elaborate on those specific fragments rather than claiming details absent from them.",
+  "enemies": [
+    {
+      "idea": "Revision Runners: guidebook machines lay old and new route descriptions over the same cliff, moving holds whenever the crew follows a different edition.",
+      "source": "/collections/guidebook-library/",
+      "why": "A route becomes a changing puzzle; comparing editions reveals safe holds."
+    },
+    {
+      "idea": "The Out-of-Print Collector seals rare guidebooks inside its shell and erases their routes from the rock until a page is freed.",
+      "source": "/collections/guidebook-library/",
+      "why": "Rescuing a book changes the terrain and opens a path."
+    },
+    {
+      "idea": "Gear Wall centipedes unhook historical climbing tools from their bodies and pin climbers to surfaces as if adding them to the display.",
+      "source": "/blog/launch-of-pillar-200-at-the-beacon/",
+      "why": "Their missing limbs become usable equipment and expose weak joints."
+    },
+    {
+      "idea": "The Equipment Chronologist swaps its limbs between generations of climbing gear, choosing a new grip whenever its opponent repeats a move.",
+      "source": "/collections/artefacts/",
+      "why": "Its visible equipment changes telegraph a shifting climbing challenge."
+    },
+    {
+      "idea": "Hammock Snare: a machine strings a suspended bed across a gap, then cinches it into a sling around anyone who trusts it.",
+      "source": "/images/entry329c-alex-macintyre-hammock-and-rohan-salopettes/",
+      "why": "A tempting rest spot turns into a swinging escape problem."
+    },
+    {
+      "idea": "The Three-Generation Bookworm grows a new armored binding each time it inherits a book, burying earlier volumes inside.",
+      "source": "/collections/chorley-hopkinson-library-at-allan-bank/",
+      "why": "Peeling its layers back uncovers older tools and histories."
+    },
+    {
+      "idea": "Club Journal Couriers pass a false account of the crew between them; each reader adds a new hostile machine to the story.",
+      "source": "/collections/journals-and-magazines/",
+      "why": "Interrupting the relay before the next issue limits reinforcements."
+    },
+    {
+      "idea": "The Expedition Account loops a fictional ascent as a moving paper ridge, insisting everyone start again whenever it reaches the summit.",
+      "source": "/collections/reading-library/",
+      "why": "The crew can alter the story by taking a path the account never describes."
+    },
+    {
+      "idea": "The Loan Recall Unit tags borrowed climbing gear and the old camera, then repossesses anything nearby that resembles an exhibit.",
+      "source": "/blog/mountain-heritage-trust-loans-items-to-forty-fells-at-rheged/",
+      "why": "A portable decoy can draw its grasp away from a needed tool."
+    },
+    {
+      "idea": "The Camera Obscurer develops snapshots into opaque slabs, freezing the outline of whatever stood in its view into temporary stone.",
+      "source": "/blog/mountain-heritage-trust-loans-items-to-forty-fells-at-rheged/",
+      "why": "Players can redirect its view to create cover or bridges."
+    },
+    {
+      "idea": "Pillar of Years stacks two centuries of mismatched climbing equipment into a walking tower; each layer attacks with a different reach.",
+      "source": "/exhibitions/pillar-200-200-years-of-climbing-in-england-and-wales/",
+      "why": "Climbing the enemy is also a tour of changing gear."
+    },
+    {
+      "idea": "The Single View engine flattens a many-sided mountain into one approved silhouette, pushing anyone outside the outline off the route.",
+      "source": "/exhibitions/other-everests-one-mountain-many-worlds/",
+      "why": "Multiple angles of approach let a crew break its rigid view."
+    },
+    {
+      "idea": "Ticklist Ticks stamp every crag they reach as completed, closing holds behind them until the crew erases their marks.",
+      "source": "/news-blog/3/",
+      "why": "A race against a spreading checklist turns retreat routes into stakes."
+    },
+    {
+      "idea": "Recycled Mitten Mites stitch discarded fabric around rope and tools, making useful gear too bulky to handle.",
+      "source": "/news-blog/3/",
+      "why": "Cutting the right seams frees equipment without severing a lifeline."
+    },
+    {
+      "idea": "Ice-Axe Auctioneer drones bid on the crew’s tools with ever larger bundles of scavenged metal, then seize the lot when bidding ends.",
+      "source": "/news-blog/5/",
+      "why": "The crew can bait the auction with scrap or interrupt its counting."
+    },
+    {
+      "idea": "Replica Fitters tailor climbing clothes to a rigid historical pattern and bind anyone whose movements do not match it.",
+      "source": "/news-blog/8/",
+      "why": "Changing posture and cutting stitches disrupts a predictable trap."
+    },
+    {
+      "idea": "Crag Echoes repeat the crew’s last sound from another direction, drawing patrols toward false locations unless answered with a different rhythm.",
+      "source": "/news-blog/8/",
+      "why": "Sound itself becomes a tool for misdirection."
+    },
+    {
+      "idea": "Catalogue Sorters classify every found object by age and carry away anything they deem out of sequence, including equipment in use.",
+      "source": "/collections/",
+      "why": "A deliberately misplaced object can lure a sorter into opening a route."
+    },
+    {
+      "idea": "The First-Ascent Counter treats every fresh footprint as a rival claim and races to plant mechanical markers ahead of the crew.",
+      "source": "/news-blog/2/",
+      "why": "A competitive race can be won by making the machine chase a decoy trail."
+    },
+    {
+      "idea": "The Fieldwork Sampler collects rock from a mountainside faster than it can map the changing ground, leaving unstable gaps behind.",
+      "source": "/collections/learning-resources/",
+      "why": "Its measurements reveal where to step while its digging reshapes the route."
+    }
+  ],
+  "allies": [
+    {
+      "idea": "Volunteer belayers keep a rope line across a swarm-controlled gully; they can hold the crew while someone frees a jammed anchor.",
+      "source": "/partners/mountain-rescue-england-and-wales/",
+      "why": "Cooperation turns a dangerous crossing into a rescue of the rescuers."
+    },
+    {
+      "idea": "A stubborn guidebook conservator compares editions and marks holds that appear in more than one account.",
+      "source": "/collections/guidebook-library/",
+      "why": "The crew earns reliable route clues by recovering scattered editions."
+    },
+    {
+      "idea": "Learning-resource keepers track changes in the mountain environment and warn when a machine has mistaken a new slope for an old one.",
+      "source": "/collections/learning-resources/",
+      "why": "Their observations make environmental change useful navigation information."
+    },
+    {
+      "idea": "A volunteer collections team safeguards unclaimed objects and can identify what a strange piece of gear was made to do.",
+      "source": "/about/about-us/",
+      "why": "Recovered objects become practical choices instead of anonymous loot."
+    }
+  ],
+  "bosses": [
+    {
+      "idea": "The Grand Accession: a mountain-sized catalogue engine tries to preserve every route, object and story by locking the living landscape in chronological storage. Its gear-wall limbs sort intruders into cases while its guidebook core redraws the ascent.",
+      "source": "/collections/",
+      "why": "Breaking its sorting cycle requires using objects from different eras together."
+    },
+    {
+      "idea": "The Two-Hundred-Year Pillar: a walking exhibition assembles generations of climbing gear into a single endless ascent and refuses to let anyone descend until it has recorded their journey.",
+      "source": "/exhibitions/pillar-200-200-years-of-climbing-in-england-and-wales/",
+      "why": "The fight moves up and down its body, with each gear era offering a distinct way to undo an anchor."
+    },
+    {
+      "idea": "The One-Mountain Machine compresses every account into one supposedly definitive summit; discarded perspectives form drifting alternative routes around it.",
+      "source": "/exhibitions/other-everests-one-mountain-many-worlds/",
+      "why": "Restoring several routes at once exposes the mechanism that keeps flattening them."
+    }
+  ],
+  "events": [
+    {
+      "idea": "A loan case has arrived with climbing equipment but its camera is missing; a recall unit is collecting every camera-shaped object nearby.",
+      "source": "/blog/mountain-heritage-trust-loans-items-to-forty-fells-at-rheged/",
+      "why": "Find the real loan and use a decoy to release the wrongfully collected gear."
+    },
+    {
+      "idea": "Two guidebooks disagree about a crag, and their routes flicker in and out on the cliff face.",
+      "source": "/collections/guidebook-library/",
+      "why": "Compare the descriptions and choose when to cross between editions."
+    },
+    {
+      "idea": "A wall of equipment begins rearranging itself by age while a rope needed for a crossing hangs on its far side.",
+      "source": "/blog/launch-of-pillar-200-at-the-beacon/",
+      "why": "Climb through moving eras of equipment before the rope disappears."
+    },
+    {
+      "idea": "An untouched bequest of books is being wrapped in protective layers until nobody can open it.",
+      "source": "/blog/the-roy-lindsay-bequest/",
+      "why": "Unwrap the collection without scattering its delicate contents into the wind."
+    },
+    {
+      "idea": "A volunteer belay team is pinned by a jammed anchor while a stranded traveler hangs below.",
+      "source": "/partners/mountain-rescue-england-and-wales/",
+      "why": "The crew can stabilize the rope and free the team in either order."
+    },
+    {
+      "idea": "A magazine relay carries a false report that a safe pass is closed; a courier is about to deliver it to the next outpost.",
+      "source": "/collections/journals-and-magazines/",
+      "why": "Catch the courier or send a corrected account along another route."
+    },
+    {
+      "idea": "A mountain lesson compares old and new slopes, but a sampler is removing the very rock the learners are measuring.",
+      "source": "/collections/learning-resources/",
+      "why": "Help finish a comparison before the old landmark vanishes."
+    },
+    {
+      "idea": "A hammock is stretched over a gap, apparently an ideal rest; its anchor is slowly drawing the fabric shut.",
+      "source": "/images/entry329c-alex-macintyre-hammock-and-rohan-salopettes/",
+      "why": "Spot the trap and turn the suspended fabric into a temporary bridge."
+    },
+    {
+      "idea": "An archive move has left labelled crates at the foot of a hill, and catalogue sorters keep carrying them to the wrong elevation.",
+      "source": "/news-blog/6/",
+      "why": "Reunite the crates with their destination while using the sorters as unwitting porters."
+    },
+    {
+      "idea": "A crag ticklist is stamping an entire path complete, including the only way back.",
+      "source": "/news-blog/3/",
+      "why": "Erase a sequence of marks or find a fresh line before it closes."
+    },
+    {
+      "idea": "A workshop making historical climbing clothes has confused replicas with real expedition gear and is fitting every passerby.",
+      "source": "/news-blog/8/",
+      "why": "Sort working gear from costume and escape before the fitting machines tighten their seams."
+    },
+    {
+      "idea": "Several accounts of the same mountain are being compressed into one outline; an alternate path is fading with each pass of the machine.",
+      "source": "/exhibitions/other-everests-one-mountain-many-worlds/",
+      "why": "Hold the routes open long enough to recover a second perspective."
+    },
+    {
+      "idea": "A set of newly arrived objects is waiting for its first display while scavengers mistake its packing material for nesting supplies.",
+      "source": "/exhibitions/peak-preview-recent-arrivals-into-the-mountain-heritage-trust/",
+      "why": "Choose what to unpack first while protecting fragile arrivals."
+    },
+    {
+      "idea": "A fictional mountain poem is being hammered into the rock one line at a time, creating handholds wherever its words land.",
+      "source": "/news-blog/2/",
+      "why": "Climb the forming verse before the next line rearranges the route."
+    },
+    {
+      "idea": "A three-generation mountain library has mixed volumes from different eras, and a bookworm is binding them into one enormous book.",
+      "source": "/collections/chorley-hopkinson-library-at-allan-bank/",
+      "why": "Separate the volumes to reveal a hidden passage between shelves."
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "acts": [
+    {
+      "packs": {
+        "early": [
+          [
+            "a1-route-runner"
+          ],
+          [
+            "a1-mitten-mite"
+          ],
+          [
+            "a1-ticklist-tick"
+          ],
+          [
+            "a1-route-runner",
+            "a1-ticklist-tick"
+          ],
+          [
+            "a1-mitten-mite",
+            "a1-ticklist-tick"
+          ]
+        ],
+        "mid": [
+          [
+            "a1-journal-courier"
+          ],
+          [
+            "a1-gear-wall-centipede",
+            "a1-ticklist-tick"
+          ],
+          [
+            "a1-hammock-snare",
+            "a1-mitten-mite"
+          ],
+          [
+            "a1-loan-recall-unit",
+            "a1-route-runner"
+          ],
+          [
+            "a1-fieldwork-sampler",
+            "a1-ticklist-tick"
+          ]
+        ],
+        "late": [
+          [
+            "a1-gear-wall-centipede",
+            "a1-loan-recall-unit"
+          ],
+          [
+            "a1-mitten-mite",
+            "a1-fieldwork-sampler"
+          ],
+          [
+            "a1-journal-courier",
+            "a1-route-runner"
+          ],
+          [
+            "a1-hammock-snare",
+            "a1-ticklist-tick",
+            "a1-mitten-mite"
+          ],
+          [
+            "a1-fieldwork-sampler",
+            "a1-loan-recall-unit"
+          ],
+          [
+            "a1-hammock-snare",
+            "a1-ticklist-tick",
+            "a1-route-runner"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "a1-three-generation-bookworm",
+          "reward": "a1-volunteer-belayer"
+        },
+        {
+          "id": "a1-camera-obscurer",
+          "reward": "a1-guidebook-conservator"
+        },
+        {
+          "id": "a1-pillar-of-years",
+          "reward": "a1-volunteer-belayer"
+        },
+        {
+          "id": "a1-three-generation-bookworm",
+          "reward": "a1-volunteer-belayer"
+        }
+      ],
+      "shop": [
+        "breach",
+        "sweep",
+        "jam",
+        "patch+",
+        "brace",
+        "finish",
+        "strike+"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "a2-binding-snatcher"
+          ],
+          [
+            "a2-scrapbook-moth"
+          ],
+          [
+            "a2-first-track-hound"
+          ],
+          [
+            "a2-binding-snatcher",
+            "a2-first-track-hound"
+          ],
+          [
+            "a2-scrapbook-moth",
+            "a2-first-track-hound"
+          ]
+        ],
+        "mid": [
+          [
+            "a2-tramwright"
+          ],
+          [
+            "a2-trail-surveyor",
+            "a2-first-track-hound"
+          ],
+          [
+            "a2-story-collector",
+            "a2-scrapbook-moth"
+          ],
+          [
+            "a2-grant-crab",
+            "a2-binding-snatcher"
+          ],
+          [
+            "a2-lift-tinkerer",
+            "a2-first-track-hound"
+          ]
+        ],
+        "late": [
+          [
+            "a2-trail-surveyor",
+            "a2-grant-crab",
+            "a2-first-track-hound"
+          ],
+          [
+            "a2-lift-tinkerer",
+            "a2-first-track-hound",
+            "a2-binding-snatcher"
+          ],
+          [
+            "a2-tramwright",
+            "a2-scrapbook-moth"
+          ],
+          [
+            "a2-story-collector",
+            "a2-grant-crab"
+          ],
+          [
+            "a2-lift-tinkerer",
+            "a2-binding-snatcher"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "a2-golden-age-multiplier",
+          "reward": "a2-fireside-librarian"
+        },
+        {
+          "id": "a2-fall-line-compass",
+          "reward": "a2-oral-history-recorder"
+        },
+        {
+          "id": "a2-garage-reclaimer",
+          "reward": "a2-fireside-librarian"
+        },
+        {
+          "id": "a2-garage-reclaimer",
+          "reward": "a2-fireside-librarian"
+        }
+      ],
+      "shop": [
+        "purge",
+        "breach",
+        "sweep",
+        "jam",
+        "patch+",
+        "cover",
+        "strike+"
+      ]
+    },
+    {
+      "packs": {
+        "early": [
+          [
+            "a3-toothpick-shoal"
+          ],
+          [
+            "a3-legrope-retriever"
+          ],
+          [
+            "a3-false-wave-scout"
+          ],
+          [
+            "a3-legrope-retriever",
+            "a3-false-wave-scout"
+          ],
+          [
+            "a3-toothpick-shoal",
+            "a3-false-wave-scout"
+          ]
+        ],
+        "mid": [
+          [
+            "a3-bell-clapper-marshal"
+          ],
+          [
+            "a3-shaping-planer",
+            "a3-legrope-retriever"
+          ],
+          [
+            "a3-wetsuit-constrictor",
+            "a3-false-wave-scout"
+          ],
+          [
+            "a3-film-break",
+            "a3-legrope-retriever"
+          ],
+          [
+            "a3-replica-duellist",
+            "a3-false-wave-scout"
+          ]
+        ],
+        "late": [
+          [
+            "a3-wetsuit-constrictor",
+            "a3-legrope-retriever",
+            "a3-false-wave-scout"
+          ],
+          [
+            "a3-bell-clapper-marshal",
+            "a3-false-wave-scout"
+          ],
+          [
+            "a3-shaping-planer",
+            "a3-legrope-retriever"
+          ],
+          [
+            "a3-film-break",
+            "a3-toothpick-shoal"
+          ],
+          [
+            "a3-replica-duellist",
+            "a3-legrope-retriever"
+          ]
+        ]
+      },
+      "elites": [
+        {
+          "id": "a3-thruster-triplet",
+          "reward": "a3-independent-shaper"
+        },
+        {
+          "id": "a3-history-narrower",
+          "reward": "a3-history-researcher"
+        },
+        {
+          "id": "a3-turning-point-moulter",
+          "reward": "a3-independent-shaper"
+        },
+        {
+          "id": "a3-turning-point-moulter",
+          "reward": "a3-independent-shaper"
+        }
+      ],
+      "shop": [
+        "purge",
+        "breach",
+        "sweep",
+        "jam",
+        "patch+",
+        "cover",
+        "finish"
+      ]
+    }
+  ]
+}
